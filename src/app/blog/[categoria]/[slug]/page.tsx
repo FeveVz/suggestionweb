@@ -214,7 +214,11 @@ export default async function BlogPostPage({ params }: Params) {
                 quien llega desde un asistente ya tiene la respuesta aquí arriba. */}
             {post.enCorto && post.enCorto.length > 0 && (
               <div style={{ marginTop: 24 }}>
-                <EnCorto puntos={post.enCorto} enlace={{ href: consultoriaHref(cat?.nombre), label: CTA_CONSULTORIA }} />
+                <EnCorto
+                  puntos={post.enCorto}
+                  enlace={{ href: consultoriaHref(cat?.nombre), label: CTA_CONSULTORIA }}
+                  secundario={post.whatsappEnCorto && { href: whatsappLink(post.whatsappEnCorto.mensaje), label: post.whatsappEnCorto.label, cta: "en corto whatsapp", externo: true }}
+                />
               </div>
             )}
           </div>

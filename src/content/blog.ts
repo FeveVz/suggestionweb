@@ -47,6 +47,13 @@ export type BlogPost = {
   excerpt: string;
   /** Respuesta corta bajo la entradilla (ver components/EnCorto.tsx). Solo datos del propio artículo. */
   enCorto?: string[];
+  /**
+   * Segunda salida del bloque «En corto», por WhatsApp, para quien solo quiere
+   * un número y no una reunión (decisión del owner, 4-dic-2026). La consultoría
+   * sigue como salida principal. El mensaje va ya escrito; la línea «Ref» la
+   * añade lib/whatsapp-ref.ts al hacer clic.
+   */
+  whatsappEnCorto?: { label: string; mensaje: string };
   date: string;
   /**
    * Última revisión real del texto (AAAA-MM-DD), si es posterior a `date`.
@@ -6968,6 +6975,12 @@ export const BLOG_POSTS: BlogPost[] = [
       "El presupuesto mínimo útil sale de multiplicar tu costo por resultado por 50, que son los resultados semanales que Meta necesita para aprender: con un lead de S/10, unos S/500 por semana.",
       "Aparte de los anuncios se paga la gestión, la producción de las piezas y el IGV.",
     ],
+    // 4-dic-2026: el 83 % de sus visitas llega desde ChatGPT y Gemini, lee el
+    // «En corto» y se va (0 contactos en 28 días). Salida corta por WhatsApp.
+    whatsappEnCorto: {
+      label: "¿Quieres el número para tu negocio? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cuesta la publicidad en Facebook e Instagram. ¿Cuánto tendría que invertir para mi negocio? Rubro: … Ciudad: …",
+    },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [

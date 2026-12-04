@@ -13,7 +13,9 @@ import { ArrowRight, Check } from "lucide-react";
  * Solo datos que la página ya publica más abajo: precios de content/precios.ts
  * o el cálculo del propio artículo. Nada que no esté escrito en la página.
  */
-export default function EnCorto({ puntos, enlace }: { puntos: string[]; enlace?: { href: string; label: string; externo?: boolean } }) {
+type Enlace = { href: string; label: string; externo?: boolean };
+
+export default function EnCorto({ puntos, enlace, secundario }: { puntos: string[]; enlace?: Enlace; secundario?: Enlace & { cta: string } }) {
   return (
     <aside
       className="hk-encorto"
@@ -45,6 +47,20 @@ export default function EnCorto({ puntos, enlace }: { puntos: string[]; enlace?:
           style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 18, font: "var(--fw-bold) var(--fs-sm)/1.3 var(--font-accent)", color: "var(--text-strong)" }}
         >
           {enlace.label} <ArrowRight size={15} aria-hidden />
+        </a>
+      )}
+      {/* Salida corta, más discreta que la principal: quien vino por un número
+          lo pide por WhatsApp sin agendar una reunión. */}
+      {secundario && (
+        <a
+          href={secundario.href}
+          data-cta={secundario.cta}
+          {...(secundario.externo ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          className="hk-ulink"
+          style={{ display: "block", width: "fit-content", marginTop: 12, font: "var(--fw-medium) var(--fs-sm)/1.4 var(--font-body)", color: "var(--text-body)" }}
+        >
+          {secundario.label}
+          <ArrowRight size={15} aria-hidden style={{ display: "inline", verticalAlign: "-2px", marginLeft: 6 }} />
         </a>
       )}
     </aside>
