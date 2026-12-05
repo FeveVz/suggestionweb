@@ -53,6 +53,11 @@ const OBJETIVOS = [
   { termino: "productora", donde: /^\/servicios\/produccion-audiovisual$/, grupo: "comercial" },
   { termino: "postproducc", donde: /^\/servicios\/produccion-audiovisual$/, grupo: "comercial" },
   { termino: "activaci", donde: /^\/servicios\/btl$/, grupo: "comercial" },
+  // Search Console, 28 días al 5-dic-2026: impresiones, 0 clics y posición > 20.
+  // «seo servicio», «servicio de seo» y «servicio seo» suman 183 impresiones (pos. 42-46).
+  { termino: "servicio de SEO", donde: /^\/servicios\/seo$/, grupo: "comercial" },
+  { termino: "marketing automotriz", donde: /^\/marketing-automotriz$/, grupo: "comercial" },
+  { termino: "agencia de Meta Ads", donde: /^\/servicios\/meta-ads$/, grupo: "comercial" },
 ];
 
 const soloZonas = process.argv.slice(2).includes("zonas");
