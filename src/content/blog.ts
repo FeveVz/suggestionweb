@@ -6,6 +6,7 @@
 
 import type { Seccion, Faq } from "./types";
 import { FOTOS_PORTAFOLIO, fotoPortafolio } from "./portafolio-fotos";
+import { POSTS_CRM } from "./blog-crm";
 
 /**
  * Foto del archivo propio, con sus medidas reales para que el navegador
@@ -54,6 +55,14 @@ export type BlogPost = {
    * añade lib/whatsapp-ref.ts al hacer clic.
    */
   whatsappEnCorto?: { label: string; mensaje: string };
+  /**
+   * Artículo que lleva a CierraLead (decisión del owner, 10-dic-2026: los
+   * artículos de CRM, leads, seguimiento y embudo mandan visitas a
+   * cierralead.pe). El «En corto» y el cierre apuntan allí, y tras la segunda
+   * sección aparece una caja con `texto`, escrito para el tema del artículo.
+   * El enlace interno al servicio (moneyPage) queda como salida secundaria.
+   */
+  cierralead?: { texto: string };
   date: string;
   /**
    * Última revisión real del texto (AAAA-MM-DD), si es posterior a `date`.
@@ -1721,6 +1730,12 @@ export const BLOG_POSTS: BlogPost[] = [
       "Los leads se enfrían por lo que pasa después del anuncio: tardar en responder o no hacer seguimiento. Quien escribe a tres proveedores suele quedarse con el que contestó primero.",
       "Antes de subir la publicidad, cierra las fugas: todo lead en un solo lugar con su origen anotado, respuesta rápida y seguimiento con calendario.",
     ],
+    // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
+    // Solo botones y enlaces: «actualizado» no cambia.
+    cierralead: {
+      texto:
+        "Un lead pierde valor con cada hora que pasa sin respuesta. CierraLead conecta tus formularios de Meta y TikTok y hace sonar cada lead en el celular del asesor en segundos; si nadie lo contacta en 15 minutos, se entera el supervisor.",
+    },
     date: "2026-03-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -3410,6 +3425,12 @@ export const BLOG_POSTS: BlogPost[] = [
       "Quien contesta primero se lleva la mayoría de las ventas, porque el comprador llena el formulario de tres o cuatro concesionarios la misma tarde. Cada lead necesita un dueño desde que entra.",
       "Califica con tres preguntas dentro de la conversación: para cuándo lo necesita, cómo piensa pagar y qué vehículo tiene hoy.",
     ],
+    // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
+    // Solo botones y enlaces: «actualizado» no cambia.
+    cierralead: {
+      texto:
+        "CierraLead, el CRM que hicimos en Suggestion para concesionarios, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, con su campaña de origen, y avisa al jefe de ventas si en 15 minutos nadie lo llamó.",
+    },
     date: "2026-06-13",
     actualizado: "2026-11-23",
     secciones: [
@@ -5685,6 +5706,12 @@ export const BLOG_POSTS: BlogPost[] = [
     h1: "Qué es un embudo de ventas y cómo armar el tuyo",
     excerpt:
       "Un embudo no sirve para explicar el marketing en una lámina. Sirve para una sola cosa: ver en qué escalón se te está cayendo la gente, que casi nunca es donde crees.",
+    // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
+    // Solo botones y enlaces: «actualizado» no cambia.
+    cierralead: {
+      texto:
+        "El embudo suele romperse en el primer paso: el lead que nadie llamó a tiempo. CierraLead le avisa al asesor en segundos cuando entra un lead de Meta o TikTok y le muestra al gerente cuántos se atendieron a tiempo.",
+    },
     date: "2026-10-06",
     enCorto: [
       "Un embudo de ventas es el recorrido de una persona desde que descubre tu negocio hasta que te compra, dividido en etapas que puedes contar.",
@@ -5790,6 +5817,12 @@ export const BLOG_POSTS: BlogPost[] = [
       "Una hoja de cálculo bien llevada sirve más tiempo del que se cree. Deja de alcanzar cuando dos personas se pisan los cambios, se pierden seguimientos o nadie sabe de dónde vino un cliente.",
       "Al elegir uno, importa que tu equipo lo use: que se conecte con WhatsApp, funcione bien en el celular y obligue a llenar lo esencial, empezando por el origen del contacto.",
     ],
+    // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
+    // Solo botones y enlaces: «actualizado» no cambia.
+    cierralead: {
+      texto:
+        "Si tu equipo recibe leads de formularios de Meta o TikTok, CierraLead, el CRM que hicimos en Suggestion, los hace sonar en el celular del asesor en segundos y alerta al supervisor si en 15 minutos nadie los contactó.",
+    },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6752,6 +6785,12 @@ export const BLOG_POSTS: BlogPost[] = [
       "Las etapas mínimas son: lead, contactado, visita agendada, visita realizada, separación y venta. Sin ellas no hay embudo, hay una lista de nombres.",
       "Antes de elegir, pregunta si se conecta solo con tus formularios de Meta y con WhatsApp, si tu asesor lo usa desde el celular y si los datos se pueden exportar.",
     ],
+    // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
+    // Solo botones y enlaces: «actualizado» no cambia.
+    cierralead: {
+      texto:
+        "CierraLead, el CRM que hicimos en Suggestion para inmobiliarias, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, aunque esté en el proyecto, y avisa al supervisor si en 15 minutos nadie lo llamó.",
+    },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [
@@ -7478,6 +7517,12 @@ export const BLOG_POSTS: BlogPost[] = [
       "Casi todos se conectan a la API de WhatsApp Business: además de la licencia del CRM, Meta cobra por los mensajes de plantilla.",
       "Los planes gratuitos sirven para empezar; el límite aparece cuando hay varios vendedores o necesitas medir la publicidad.",
     ],
+    // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
+    // Solo botones y enlaces: «actualizado» no cambia.
+    cierralead: {
+      texto:
+        "¿Tus clientes llenan un formulario de Meta o TikTok antes de hablar por WhatsApp? CierraLead le avisa al asesor en segundos, le abre la ficha con el botón de WhatsApp y el mensaje de presentación ya escrito, y alerta al supervisor si nadie lo contactó en 15 minutos.",
+    },
     date: "2026-11-16",
     secciones: [
       {
@@ -7584,6 +7629,8 @@ export const BLOG_POSTS: BlogPost[] = [
     moneyPage: { label: "CRM para WhatsApp", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-crm", "como-vender-por-whatsapp-paso-a-paso", "como-automatizar-whatsapp"],
   },
+  // CRM, gestión de leads, seguimiento, pipeline y Kommo → CierraLead (10-dic-2026).
+  ...POSTS_CRM,
 ];
 
 export const getCategoria = (slug: string): BlogCategoria | undefined =>

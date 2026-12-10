@@ -10,7 +10,7 @@ import JsonLd from "@/components/JsonLd";
 import EnCorto from "@/components/EnCorto";
 import CotizadorGigantografia from "@/components/CotizadorGigantografia";
 import { buildMetadata } from "@/lib/seo";
-import { CTA_CONSULTORIA, consultoriaHref } from "@/lib/cta";
+import { CTA_CONSULTORIA, CTA_CIERRALEAD, cierraleadHref, consultoriaHref } from "@/lib/cta";
 import { whatsappLink } from "@/lib/site";
 import { CTA_COTIZA, COTIZA_PRODUCCION, mensajeCotiza, ANCLA_SECTOR } from "@/content/navegacion";
 import { blogPostingSchema } from "@/lib/schema";
@@ -18,6 +18,27 @@ import { tieneServicio } from "@/lib/schema-org";
 import { BLOG_POSTS, getPost, getCategoria } from "@/content/blog";
 
 type Params = { params: Promise<{ categoria: string; slug: string }> };
+
+/**
+ * Caja a media lectura de los artículos que llevan a CierraLead (campo
+ * `cierralead` del post). Va tras la segunda sección: quien llegó buscando
+ * cómo descargar sus leads o cómo hacer seguimiento ya entendió el problema y
+ * todavía no llegó al cierre.
+ */
+function CajaCierraLead({ texto, href }: { texto: string; href: string }) {
+  return (
+    <aside
+      aria-label="CierraLead, el CRM de Suggestion"
+      style={{ margin: "var(--space-7) 0", padding: "clamp(1.25rem,3vw,1.75rem)", background: "var(--surface-raised)", border: "1px solid var(--border-subtle)", borderLeft: "3px solid var(--cyan)", borderRadius: "var(--radius-md)" }}
+    >
+      <Label dot>CierraLead, el CRM de Suggestion</Label>
+      <p style={{ font: "var(--fw-light) var(--fs-base)/1.6 var(--font-body)", color: "var(--text-strong)", margin: "12px 0 16px", maxWidth: "60ch" }}>{texto}</p>
+      <Btn as="a" href={href} data-cta="caja cierralead" target="_blank" rel="noopener" size="md">
+        {CTA_CIERRALEAD} <ArrowRight size={16} />
+      </Btn>
+    </aside>
+  );
+}
 
 /**
  * OG del post. Si el artículo tiene foto propia en alguna sección, su imagen
@@ -216,7 +237,11 @@ export default async function BlogPostPage({ params }: Params) {
               <div style={{ marginTop: 24 }}>
                 <EnCorto
                   puntos={post.enCorto}
-                  enlace={{ href: consultoriaHref(cat?.nombre), label: CTA_CONSULTORIA }}
+                  enlace={
+                    post.cierralead
+                      ? { href: cierraleadHref(`blog-${post.slug}`), label: CTA_CIERRALEAD, externo: true }
+                      : { href: consultoriaHref(cat?.nombre), label: CTA_CONSULTORIA }
+                  }
                   secundario={post.whatsappEnCorto && { href: whatsappLink(post.whatsappEnCorto.mensaje), label: post.whatsappEnCorto.label, cta: "en corto whatsapp", externo: true }}
                 />
               </div>
@@ -236,6 +261,12 @@ export default async function BlogPostPage({ params }: Params) {
               <CotizadorGigantografia titulo="¿Ya sabes lo que necesitas? Cotízalo aquí" />
               <Secciones secciones={post.secciones.slice(1)} />
             </div>
+          ) : post.cierralead && post.secciones.length > 2 ? (
+            <>
+              <Secciones secciones={post.secciones.slice(0, 2)} />
+              <CajaCierraLead texto={post.cierralead.texto} href={cierraleadHref(`blog-${post.slug}`)} />
+              <Secciones secciones={post.secciones.slice(2)} />
+            </>
           ) : (
             <Secciones secciones={post.secciones} />
           )}
@@ -275,6 +306,15 @@ export default async function BlogPostPage({ params }: Params) {
                   Producimos en Ica y entregamos en sus distritos. Todo con factura.
                 </p>
               </>
+            ) : post.cierralead ? (
+              <div style={{ marginTop: 20, display: "flex", gap: "14px 22px", flexWrap: "wrap", alignItems: "center" }}>
+                <Btn as="a" href={cierraleadHref(`blog-${post.slug}`)} data-cta="cierre del artículo" target="_blank" rel="noopener" variant="insight" size="lg">
+                  {CTA_CIERRALEAD} <ArrowRight size={18} />
+                </Btn>
+                <a href={post.moneyPage.href} className="hk-ulink" style={{ font: "var(--fw-medium) var(--fs-sm)/1.4 var(--font-body)", color: "var(--white)" }}>
+                  {post.moneyPage.label}
+                </a>
+              </div>
             ) : (
               <div style={{ marginTop: 20, display: "flex", gap: "14px 22px", flexWrap: "wrap", alignItems: "center" }}>
                 <Btn as="a" href={post.moneyPage.href} variant="insight" size="lg">
