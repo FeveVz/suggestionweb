@@ -100,7 +100,7 @@ const SERVICE_GAL: Record<string, { src: string; alt: string; cap: string }[]> =
 };
 
 /** Prueba para quien compra producción física: el trabajo hecho, no cifras de ventas ajenas a su pedido. */
-const PROOF_PRODUCCION = `${PORTAFOLIO.length} activaciones documentadas con fotos propias, tomadas en el montaje: gigantografías, módulos de marca, estructuras, unidades rotuladas y cortatráfico.`;
+const PROOF_PRODUCCION = `${PORTAFOLIO.length} activaciones documentadas con fotos propias, tomadas en el montaje: gigantografías, módulos de marca, estructuras, unidades rotuladas, bicivallas y cortatráfico.`;
 /** Servicios cuyo plan es la gestión de pauta: la inversión en anuncios va aparte (auditoría CRO-13). */
 const SERVICIOS_PAUTA = new Set(["publicidad-digital", "meta-ads", "marketing-digital"]);
 const SERVICIOS_PRODUCCION = new Set(["imprenta", "material-pop", "estructuras-publicitarias", "publicidad-movil", "merchandising", "btl", "gigantografias", "letreros-luminosos"]);

@@ -38,7 +38,7 @@ export type PiezaPortafolio = {
   fecha: string;
   fechaLabel: string;
   tipo: string;
-  sector: "Automotriz" | "Inmobiliario" | "Telecomunicaciones" | "Mixto";
+  sector: "Automotriz" | "Inmobiliario" | "Telecomunicaciones" | "Restaurantes" | "Educación" | "Mixto";
   reto: string;
   hicimos: string;
   /** El dato de oficio: lo que solo sabe quien estuvo ahí. */
@@ -76,6 +76,38 @@ export const fotosDe = (p: PiezaPortafolio): FotoPieza[] =>
 
 export const PORTAFOLIO: PiezaPortafolio[] = [
   {
+    // Fuente: el informe de campaña entregado al cliente (CLIENTES/CONTINENTAL,
+    // dic-2026). La persona de contacto del cliente no se publica.
+    slug: "centro-idiomas-continental",
+    titular: "Bicivalla, bicipluma y mochivalla en la puerta de la universidad y de los malls",
+    cliente: "Centro de Idiomas Continental",
+    fecha: "2026-11-27",
+    fechaLabel: "27 al 29 de noviembre",
+    tipo: "Publicidad móvil",
+    sector: "Educación",
+    enlace: { label: "El servicio de publicidad móvil", href: "/servicios/publicidad-movil" },
+    reto:
+      "Juntar interesados para los ciclos de inglés de verano antes del inicio de clases del 4 de enero. La meta era 150 datos por jornada durante tres jornadas.",
+    hicimos:
+      "Tres formatos en la calle a la vez —una bicivalla con código QR, una bicipluma y una mochivalla— y tres publimanes con fotocheck de la marca que repartían volantes y registraban a los interesados en su celular. Los puntos se eligieron por dónde está ese público: la salida de la Universidad Tecnológica del Perú, Plaza Vea, el Mall MegaPlaza y el C.C. Plaza del Sol.",
+    detalle:
+      "El primer día casi nadie usó el QR: la gente lo asociaba con estafas. Desde ahí los publimanes pidieron el nombre y el celular en persona, sin retirar el QR, y la cifra pasó de 90 datos el viernes a 157 el domingo. En total fueron 390 en tres jornadas: 261 tomados por los publimanes y 129 formularios llenados desde el QR.",
+    altBase: "Publicidad móvil del Centro de Idiomas Continental en Ica",
+    alts: [
+      "Publimanes de Suggestion junto a la bicivalla, la bicipluma y la mochivalla del Centro de Idiomas Continental, en un mismo punto de Ica",
+      "Bicivalla iluminada del Centro de Idiomas Continental estacionada de noche frente a la Universidad Tecnológica del Perú, en Ica",
+      "Bicivalla del Centro de Idiomas Continental en recorrido nocturno frente a la Universidad Tecnológica del Perú",
+      "Bicivalla con el mensaje «Este verano aprende inglés» y un código QR frente al C.C. Plaza del Sol, de noche",
+      "Dos publimanes con la mochivalla del Centro de Idiomas Continental a la salida de la Universidad Tecnológica del Perú",
+      "Bicipluma del Centro de Idiomas Continental frente al Mall MegaPlaza de Ica, de noche",
+      "Bicipluma con el aviso «Inicio de clases 4 de enero» en la zona del C.C. Plaza del Sol, junto a dos mototaxis",
+      "Publimán registrando los datos de dos interesadas a la salida de la Universidad Tecnológica del Perú",
+      "Dos publimanes con folletos del Centro de Idiomas Continental frente a la Universidad Tecnológica del Perú, de noche",
+      "Publimanes atendiendo a un grupo de jóvenes frente al Mall MegaPlaza de Ica",
+      "Publimán tomando los datos de una interesada en el C.C. Plaza del Sol, de noche",
+    ],
+  },
+  {
     slug: "cortatrafico-entel-nazca",
     titular: "Una semana de cortatráfico en los cruces del centro de Nazca",
     cliente: "Tienda Entel · Nazca",
@@ -99,6 +131,39 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
       "Motociclistas detenidos frente al banner de Entel al atardecer, en un cruce de Nazca",
       "Banner de Entel en un cruce de Nazca visto desde un auto detenido",
       "Cortatráfico con banner de Entel en una avenida comercial del centro de Nazca",
+    ],
+  },
+  {
+    // Fuente: el registro fotográfico entregado al cliente (rutas, horario y
+    // días) y la cotización. La cotización pedía cinco jornadas; el registro
+    // dice de miércoles a sábado, y eso es lo que se publica.
+    slug: "bicivalla-little-caesars",
+    titular: "Una bicivalla iluminada anunciando un local nuevo por el centro de Ica",
+    cliente: "Little Caesars Pizza",
+    fecha: "2026-10-21",
+    fechaLabel: "octubre",
+    tipo: "Publicidad móvil",
+    sector: "Restaurantes",
+    enlace: { label: "El servicio de publicidad móvil", href: "/servicios/publicidad-movil" },
+    reto:
+      "Avisar que abría un local nuevo de la marca en Ica, en las calles y a la hora en que la gente decide dónde va a cenar.",
+    hicimos:
+      "Bicivalla con operador y panel iluminado por LED, con el mensaje «¡Hola Ica!» y la dirección del local, en dos rutas diseñadas para la campaña por el centro de la ciudad. Cada ruta paraba frente a los locales de comida con más movimiento, y el día de la apertura la bicivalla estuvo en la puerta del local.",
+    detalle:
+      "Cuatro días, de miércoles a sábado, de 5:30 a 9:30 p. m., cuando el panel encendido se ve desde lejos. La ruta 1 medía 2.3 km y tomaba unos 25 minutos por vuelta, con paradas frente a 8 locales de comida; la ruta 2, 3.7 km y 40 minutos, frente a 10.",
+    altBase: "Bicivalla de Little Caesars Pizza con el mensaje «¡Hola Ica!» en una calle de Ica",
+    alts: [
+      "Bicivalla de Little Caesars con el mensaje «¡Hola Ica!» en la entrada del local nuevo, el día de la apertura",
+      "Operador de Suggestion con la bicivalla iluminada de Little Caesars en una avenida de Ica, de noche",
+      "Bicivalla de Little Caesars con el mensaje «¡Hola Ica!» circulando entre mototaxis por una avenida de Ica",
+      "Bicivalla de Little Caesars estacionada frente al santuario del Señor de Luren, en Ica",
+      "Bicivalla de Little Caesars en un cruce peatonal del centro de Ica, con un mototaxi pasando",
+      "Operador pedaleando con la bicivalla de Little Caesars por una calle de Ica",
+      "Operador con el polo de Little Caesars junto a la bicivalla estacionada en una calle de Ica",
+      "Anfitriona junto a la bicivalla en la puerta del local nuevo de Little Caesars, con el arco de globos de la apertura",
+      "Anfitriona saludando junto a la bicivalla de Little Caesars en la apertura del local",
+      "Bicivalla de Little Caesars en la entrada del C.C. Plaza del Sol de Ica, al atardecer",
+      "Bicivalla de Little Caesars estacionada de noche frente a un edificio de Ica",
     ],
   },
   {

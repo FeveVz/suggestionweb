@@ -35,12 +35,15 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = buildMetadata({
   title: "Portafolio de Activaciones BTL | Suggestion",
   description:
-    `${PORTAFOLIO.length} activaciones y piezas de gran formato, de 2024 a 2026, para marcas automotrices, inmobiliarias y de telecomunicaciones: qué resolvía cada una y cómo se hizo.`,
+    `${PORTAFOLIO.length} activaciones de 2024 a 2026 para marcas de autos, inmobiliarias, comida, educación y telecomunicaciones: qué resolvía cada una y cómo se montó.`,
   path: "/portafolio",
   ogImage: "/assets/og2/portafolio.png",
 });
 
-const MARCAS = 12; // 11 del Notion + la tienda Entel de Nazca (nov-2026)
+// 11 del Notion + la tienda Entel de Nazca, Little Caesars y el Centro de
+// Idiomas Continental (oct-nov 2026). Se escribe a mano porque «cliente»
+// mezcla marca y concesionario y no se puede contar con un Set.
+const MARCAS = 14;
 const PIEZAS = PORTAFOLIO.length;
 
 export default function PortafolioPage() {
