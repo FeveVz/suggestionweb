@@ -6,6 +6,7 @@
 
 import type { Servicio, Seccion, Faq } from "./types";
 import { SERVICIOS_NUEVOS } from "./servicios-nuevos";
+import { cierraleadHref } from "@/lib/cta";
 
 /** Pilar /servicios (doc 09 §A0). Página propia, no [slug]. */
 export const SERVICIOS_PILAR = {
@@ -1402,6 +1403,26 @@ const SERVICIOS_BASE: Servicio[] = [
     cta: "Agenda tu consultoría cero",
     keyword: "crm para pequeñas empresas",
     secciones: [
+      // 10-dic-2026: CierraLead, el CRM de Suggestion. Las búsquedas de CRM
+      // que llegan aquí y venden por formulario se mandan a sus páginas y a
+      // cierralead.pe (decisión del owner). La implementación a medida sigue
+      // abajo para el resto de empresas.
+      {
+        h2: "CierraLead, el CRM de Suggestion para equipos que venden por formulario",
+        parrafo:
+          "Si tus clientes llegan por formularios de Meta o TikTok y tus asesores trabajan desde el celular, no necesitas un proyecto de implementación: necesitas que nadie deje un lead sin atender. Para eso hicimos CierraLead. El lead suena en el celular del asesor en segundos, con su campaña de origen, y si en 15 minutos nadie lo contactó, se entera el supervisor.",
+        bullets: [
+          { titulo: "Aviso en segundos", texto: "con la ficha del lead y el botón de WhatsApp con el mensaje de presentación ya escrito." },
+          { titulo: "Alerta a los 15 minutos", texto: "si no hubo llamada, WhatsApp ni gestión registrada." },
+          { titulo: "Panel del gerente", texto: "atención a tiempo por asesor y costo por lead de cada campaña junto a lo que pasó con cada lead." },
+          { titulo: "Listo sin cambiar tus campañas", texto: "conectamos tus formularios, cargamos a tu equipo y dejamos la app en cada celular." },
+        ],
+        enlaces: [
+          { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" },
+          { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" },
+          { label: "Conoce CierraLead en cierralead.pe", href: cierraleadHref("crm-automatizacion") },
+        ],
+      },
       {
         h2: "Automatización de WhatsApp y chatbots",
         parrafo:
@@ -1494,7 +1515,7 @@ const SERVICIOS_BASE: Servicio[] = [
         a: "Sí: configuramos el CRM a tu proceso de venta, con las etapas de tu embudo de ventas, los campos que usa tu equipo, las alertas y las automatizaciones. Si lo que necesitas no existe en una herramienta, lo desarrollamos a medida, como hacemos con las aplicaciones web.",
       },
     ],
-    enlazaA: ["chatbot-whatsapp", "desarrollo-web", "publicidad-digital"],
+    enlazaA: ["crm-para-inmobiliarias", "crm-para-concesionarios", "chatbot-whatsapp", "desarrollo-web", "publicidad-digital"],
     cierre: { h2: "Automatiza y vende más", cta: "Agenda tu consultoría cero" },
   },
   // ---------- Marca y contenido ----------

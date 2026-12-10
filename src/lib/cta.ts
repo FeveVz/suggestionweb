@@ -36,6 +36,22 @@ export const RECLAMOS_EN_BASE = process.env.NEXT_PUBLIC_RECLAMOS_ACTIVO === "1";
 export const esCotizacion = (label: string) => /cotiz/i.test(label);
 
 /**
+ * CierraLead, el CRM de Suggestion, vive en su propio dominio (proyecto
+ * cierralead-web en Vercel). Decisión del owner (10-dic-2026): las páginas de
+ * suggestion.pe que se posicionan en búsquedas de CRM mandan a los usuarios
+ * allí. El parámetro utm dice desde qué página llegó cada visita; el clic se
+ * cuenta además en GA4 como `clic_cierralead` (ver Analytics.tsx).
+ *
+ * El botón no se llama «Agenda una llamada» ni «Enviar por WhatsApp» (ver arriba).
+ */
+export const CTA_CIERRALEAD = "Pide una demo de CierraLead";
+
+export function cierraleadHref(pagina: string): string {
+  const q = new URLSearchParams({ utm_source: "suggestion.pe", utm_medium: "referral", utm_campaign: "crm", utm_content: pagina });
+  return `https://cierralead.pe/?${q.toString()}`;
+}
+
+/**
  * Enlace a la consultoría que recuerda de qué se venía hablando. Va en el
  * fragmento, no en un parámetro: así todos los enlaces suman a una sola URL y
  * no aparecen decenas de /consultoria-cero?... para que Google las rastree.

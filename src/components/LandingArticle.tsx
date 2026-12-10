@@ -106,6 +106,7 @@ export default function LandingArticle({
   porQue,
   extraSchema,
   cotizador,
+  destinoExterno,
 }: {
   breadcrumbs: Crumb[];
   kicker: string;
@@ -141,22 +142,35 @@ export default function LandingArticle({
   extraSchema?: Json | Json[];
   /** Herramienta para armar el pedido (p. ej. CotizadorGigantografia), tras el «En corto». */
   cotizador?: ReactNode;
+  /** Página que manda a otro sitio (ver Servicio.destinoExterno): todos los botones van ahí. */
+  destinoExterno?: { href: string; banda: string };
 }) {
   // Producto a cotizar → WhatsApp con el servicio escrito. Todo lo demás → la
-  // consultoría, recordando de qué página viene (ver lib/cta.ts).
-  const cotiza = esCotizacion(ctaLabel);
+  // consultoría, recordando de qué página viene (ver lib/cta.ts). Las páginas
+  // con destino externo (CRM → cierralead.pe) no pasan por ninguno de los dos.
+  const cotiza = !destinoExterno && esCotizacion(ctaLabel);
   const plantilla = especificaciones?.length ? `\n\n${especificaciones.map((d) => `${d}: `).join("\n")}` : "";
   const waMsg = cotiza
     ? `Hola Suggestion, quiero cotizar ${tema ?? h1}.${plantilla}`
     : `Hola Suggestion, quiero agendar mi consultoría cero${tema ? ` sobre ${tema}` : ""}.`;
   const wa = whatsappLink(waMsg);
   const consultoria = consultoriaHref(tema);
-  const destino = cotiza
-    ? { href: wa, target: "_blank", rel: "noopener noreferrer" }
-    : { href: consultoria };
+  // Sin «noreferrer» hacia el sitio propio: así cierralead.pe ve que la
+  // visita viene de suggestion.pe aunque se pierda el parámetro utm.
+  const destino = destinoExterno
+    ? { href: destinoExterno.href, target: "_blank", rel: "noopener" }
+    : cotiza
+      ? { href: wa, target: "_blank", rel: "noopener noreferrer" }
+      : { href: consultoria };
   const banda = (pregunta: string) => (
     <CtaBanda
-      texto={cotiza ? `${pregunta} Pásanos las especificaciones y te cotizamos por WhatsApp.` : `${pregunta} En 30 minutos nos cuentas tu caso y te proponemos el camino. Gratis.`}
+      texto={
+        destinoExterno
+          ? `${pregunta} ${destinoExterno.banda}`
+          : cotiza
+            ? `${pregunta} Pásanos las especificaciones y te cotizamos por WhatsApp.`
+            : `${pregunta} En 30 minutos nos cuentas tu caso y te proponemos el camino. Gratis.`
+      }
       label={ctaLabel}
       destino={destino}
     />
@@ -226,7 +240,7 @@ export default function LandingArticle({
                     consultoría llevaba pedidos de producción al formulario de una
                     reunión de 30 minutos (una gigantografía entró así el 17-nov) y
                     el agente de WhatsApp los agendaba como estrategia. */}
-                {cotiza ? null : (
+                {cotiza || destinoExterno ? null : (
                   <Btn
                     as="a"
                     href={wa}
@@ -340,7 +354,13 @@ export default function LandingArticle({
           {enCorto && enCorto.length > 0 && (
             <EnCorto
               puntos={cotiza ? [...enCorto, EN_CORTO_FACTURA] : enCorto}
-              enlace={cotiza ? { href: wa, label: ctaLabel, externo: true } : { href: consultoria, label: CTA_CONSULTORIA }}
+              enlace={
+                destinoExterno
+                  ? { href: destinoExterno.href, label: ctaLabel, externo: true }
+                  : cotiza
+                    ? { href: wa, label: ctaLabel, externo: true }
+                    : { href: consultoria, label: CTA_CONSULTORIA }
+              }
             />
           )}
           {cotizador}
@@ -476,7 +496,9 @@ export default function LandingArticle({
             <Btn as="a" {...destino} data-cta="cierre" variant="onDark" size="lg">
               {cierre.cta} <ArrowRight size={18} />
             </Btn>
-            <a
+            {/* El teléfono de Suggestion no va en las páginas que mandan a
+                otro sitio: la demo de CierraLead se pide desde cierralead.pe. */}
+            {!destinoExterno && <a
               href={wa}
               data-cta="cierre"
               target="_blank"
@@ -490,7 +512,7 @@ export default function LandingArticle({
               }}
             >
               <Phone size={16} style={{ color: "var(--cyan)" }} /> {site.phoneDisplay}
-            </a>
+            </a>}
           </div>
         </div>
       </section>

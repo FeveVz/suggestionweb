@@ -19,6 +19,18 @@
 import type { Servicio } from "./types";
 import { FOTOS_PORTAFOLIO, fotoPortafolio } from "./portafolio-fotos";
 import { PORTAFOLIO } from "./portafolio";
+import { CTA_CIERRALEAD, cierraleadHref } from "@/lib/cta";
+
+/**
+ * El argumento central de CierraLead, con su fuente. Mismo dato que publica
+ * cierralead.pe: HBR comparó empresas que intentaban contactar al lead dentro
+ * de la hora con las que lo hacían una hora después o más.
+ */
+const DATO_PRIMERA_HORA = {
+  cifra: "~7 veces",
+  texto: "más probabilidad de calificar a un lead cuando se le contacta dentro de la primera hora que cuando se le llama una hora después.",
+  fuente: "Harvard Business Review, «The Short Life of Online Sales Leads», 2011",
+};
 
 /** Foto del portafolio con sus medidas reales, para reservar el hueco. */
 const foto = (slug: string, n: number, alt: string, cap: string) => {
@@ -407,6 +419,265 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     ],
     enlazaA: ["crm-automatizacion", "meta-ads", "desarrollo-web"],
     cierre: { h2: "Que ningún mensaje se quede sin respuesta", cta: "Agenda tu consultoría cero" },
+  },
+
+  // ---------------------------------------------------------------- CRM PARA INMOBILIARIAS
+  // 10-dic-2026, pedido del owner: posicionar suggestion.pe en búsquedas de CRM
+  // y mandar esas visitas a CierraLead (cierralead.pe), el CRM de Suggestion.
+  // Búsquedas: «crm para inmobiliarias», «crm inmobiliario perú», «mejor crm
+  // inmobiliario» (S/20.86, el clic más caro del grupo en el Planificador).
+  // El artículo /blog/inmobiliario/crm-inmobiliario es la guía; esta, la oferta.
+  // Solo se describe lo que publica cierralead.pe. Sin precios ni cifras de
+  // clientes: cierralead.pe cotiza por asesor, y sus cifras de uso quedan allí.
+  {
+    slug: "crm-para-inmobiliarias",
+    tipo: "servicio",
+    categoriaSlug: "web-seo",
+    nombre: "CRM para inmobiliarias",
+    destinoExterno: {
+      href: cierraleadHref("crm-para-inmobiliarias"),
+      banda: "En 20 minutos te mostramos cómo se vería tu equipo en CierraLead.",
+    },
+    proof: "CierraLead es el CRM de Suggestion, la agencia de Ica que ha trabajado para 24 marcas inmobiliarias.",
+    lecturas: [
+      { label: "CRM inmobiliario: qué debe tener y cómo elegirlo", href: "/blog/inmobiliario/crm-inmobiliario" },
+      { label: "Chatbot de WhatsApp para inmobiliarias", href: "/blog/inmobiliario/chatbot-whatsapp-inmobiliaria" },
+      { label: "Cómo conseguir clientes para vender terrenos", href: "/blog/inmobiliario/como-conseguir-clientes-para-vender-terrenos" },
+      { label: "Qué es un CRM y cuándo lo necesitas", href: "/blog/ia-automatizacion/que-es-un-crm" },
+    ],
+    metaTitle: "CRM para Inmobiliarias en Perú: Ningún Lead se Enfría",
+    metaDescription:
+      "CRM para inmobiliarias en Perú: el lead de Meta o TikTok suena en el celular del asesor en segundos y, si nadie lo llama en 15 minutos, se entera el supervisor.",
+    h1: "CRM para inmobiliarias: que ningún lead de tu pauta se enfríe",
+    hero: "Tu inmobiliaria ya paga para que lleguen formularios. Lo que se pierde viene después: el asesor está en campo, ve el lead horas más tarde y el cliente ya habló con otro proyecto. CierraLead, el CRM que hicimos en Suggestion, le avisa al asesor en segundos y te avisa a ti si nadie lo llama.",
+    enCorto: [
+      "CierraLead es el CRM de Suggestion para inmobiliarias que venden lotes, casas o departamentos con formularios de Meta y TikTok.",
+      "Cuando entra un lead, el aviso suena en el celular del asesor en segundos. Si en 15 minutos no hay llamada, WhatsApp ni gestión registrada, se entera el supervisor.",
+      "El gerente ve cuántos leads atendió a tiempo cada asesor y el costo por lead de cada campaña junto a lo que pasó con cada lead.",
+      "Funciona en el celular del asesor, iPhone o Android. El precio va por asesor y se cotiza según el tamaño del equipo.",
+    ],
+    cta: CTA_CIERRALEAD,
+    keyword: "crm para inmobiliarias",
+    secciones: [
+      {
+        h2: "Por qué se enfrían los leads de una inmobiliaria",
+        parrafo:
+          "En la mayoría de equipos el formulario de Meta llega a un correo o a un Excel, y el asesor lo ve cuando puede. En inmobiliaria eso suele ser tarde: el asesor pasa el día en el proyecto mostrando lotes, lejos de una computadora, y el interesado llenó tres formularios de tres proyectos la misma noche.",
+        dato: DATO_PRIMERA_HORA,
+      },
+      {
+        h2: "Qué pasa desde que entra el lead",
+        pasos: [
+          { titulo: "Entra el lead", texto: "del formulario de Meta, de TikTok o registrado a mano. Se asigna a un asesor o entra a la bolsa del equipo." },
+          { titulo: "Suena el aviso en el celular del asesor", texto: "lo toca y abre la ficha: los datos, la campaña y el anuncio de origen, y el botón de WhatsApp con el mensaje de presentación ya escrito." },
+          { titulo: "Pasan 15 minutos sin intento", texto: "si no hubo llamada, WhatsApp ni gestión registrada, el supervisor recibe la alerta. Si el lead lleva 10 minutos en la bolsa sin que nadie lo tome, también." },
+          { titulo: "Reasignas en un toque", texto: "el lead pasa a otro asesor con su propio aviso. Si un asesor se va, traspasas su cartera completa." },
+          { titulo: "Queda el historial", texto: "quién lo atendió, a qué hora, por qué canal y en qué etapa está. Se acaba el «yo sí lo llamé»." },
+        ],
+      },
+      {
+        h2: "Lo que ve el gerente comercial",
+        parrafo: "Todo el equipo en una pantalla, sin pedirle el reporte a nadie.",
+        bullets: [
+          { titulo: "Leads del día por hora", texto: "cuántos llegaron, cuántos tienen intento de contacto y cuántos siguen sin asesor." },
+          { titulo: "Atención en 15 minutos", texto: "por asesor: de los leads nuevos que recibió, cuántos contactó a tiempo." },
+          { titulo: "Campañas", texto: "el gasto y el costo por lead de Meta junto a lo que pasó con cada lead." },
+          { titulo: "Reportes en Excel", texto: "con el logo y el nombre de tu empresa, listos para el directorio." },
+        ],
+      },
+      {
+        h2: "El lead con formulario frente al lead con CierraLead",
+        tabla: {
+          cabeceras: ["", "Formulario a correo o Excel", "CierraLead"],
+          filas: [
+            ["Cuándo se entera el asesor", "Cuando revisa el correo o el Excel", "En segundos, con un aviso en su celular"],
+            ["Si nadie lo llama", "Nadie se entera", "Alerta al supervisor a los 15 minutos"],
+            ["Si el asesor renuncia", "Su cartera se va con su WhatsApp", "Traspasas la cartera con todo su historial"],
+            ["Qué campaña trajo la venta", "Se reconstruye de memoria", "Queda en la ficha desde que entra el lead"],
+          ],
+        },
+        enlaces: [{ label: "Qué debe tener un CRM inmobiliario, en detalle", href: "/blog/inmobiliario/crm-inmobiliario" }],
+      },
+      {
+        h2: "Hecho para asesores que trabajan en campo",
+        parrafo:
+          "La app se instala desde el navegador en iPhone y Android y recibe los avisos como cualquier otra. No hay que pasar por una tienda de aplicaciones, y cada asesor aprende a usarla con un video de un minuto. Cada inmobiliaria entra por su propia dirección, con su logo en la app, en los correos y en los reportes; sus leads y su equipo no se mezclan con los de nadie.",
+        enlaces: [{ label: "Marketing inmobiliario: la pauta que alimenta el CRM", href: "/marketing-inmobiliario" }],
+      },
+    ],
+    incluye: [
+      { titulo: "Formularios de Meta y TikTok conectados", texto: "Los que ya usas; tus anuncios siguen igual." },
+      { titulo: "Aviso en el celular de cada asesor", texto: "En segundos, con la ficha del lead." },
+      { titulo: "Alerta al supervisor", texto: "Si en 15 minutos nadie intentó contactar." },
+      { titulo: "Bolsa de leads del equipo", texto: "Con alerta si un lead pasa 10 minutos sin dueño." },
+      { titulo: "Reasignación y traspaso de cartera", texto: "En un paso, con el historial completo." },
+      { titulo: "Panel del gerente", texto: "Atención por asesor, leads por hora y campañas." },
+      { titulo: "Reportes en Excel", texto: "Con el logo y el nombre de tu inmobiliaria." },
+      { titulo: "App en cada celular", texto: "Instalada por nosotros, con un tutorial de un minuto." },
+    ],
+    proceso: [
+      { paso: "01", titulo: "Conectamos tus formularios", texto: "Las páginas y los formularios de Facebook y TikTok que ya usas. No cambias tus campañas." },
+      { paso: "02", titulo: "Cargamos a tu equipo", texto: "Asesores y supervisores, con el logo de tu inmobiliaria." },
+      { paso: "03", titulo: "Dejamos la app en cada celular", texto: "Instalada y con un tutorial en video de un minuto." },
+    ],
+    faq: [
+      {
+        q: "¿Qué es un CRM inmobiliario?",
+        a: "Es el sistema donde cada interesado en un lote, una casa o un departamento queda registrado con su origen, su asesor y su etapa, desde el primer contacto hasta la venta. Sirve para que ningún lead se pierda y para saber qué campaña trajo cada venta.",
+      },
+      {
+        q: "¿Cuál es el mejor CRM inmobiliario?",
+        a: "El que tu equipo usa de verdad. Para una inmobiliaria que vende con pauta conviene mirar tres cosas: cuánto tarda el asesor en enterarse de un lead nuevo, si alguien se entera cuando nadie lo llama y si cada venta queda unida a la campaña que la trajo.",
+      },
+      {
+        q: "¿Tengo que cambiar mis campañas?",
+        a: "No. CierraLead se conecta a los formularios de Meta y TikTok que ya usas. Tus anuncios siguen igual.",
+      },
+      {
+        q: "¿Mis asesores tienen que instalar algo desde una tienda de apps?",
+        a: "No. La app se instala desde el navegador en iPhone y Android y recibe avisos como cualquier otra. Cada asesor recibe un tutorial en video de un minuto.",
+      },
+      {
+        q: "¿Qué pasa si un asesor renuncia?",
+        a: "Traspasas su cartera a otro asesor en un paso, con todo el historial de cada lead.",
+      },
+      {
+        q: "¿Otra inmobiliaria puede ver mis leads?",
+        a: "No. Cada empresa entra por su propia dirección, con sus usuarios, y sus leads no se mezclan con los de nadie.",
+      },
+      {
+        q: "¿Cuánto cuesta un CRM para inmobiliarias?",
+        a: "En CierraLead el precio va por asesor y depende de lo que necesites conectar. Pide la demo en cierralead.pe y te mandamos la cotización para tu equipo.",
+      },
+    ],
+    enlazaA: ["crm-para-concesionarios", "crm-automatizacion", "meta-ads", "chatbot-whatsapp"],
+    cierre: { h2: "Mira cómo se vería tu equipo en CierraLead", cta: CTA_CIERRALEAD },
+  },
+
+  // ---------------------------------------------------------------- CRM PARA CONCESIONARIOS
+  // Mismo pedido y mismas reglas que la de inmobiliarias. Búsquedas: «crm para
+  // concesionarios», «crm automotriz», «crm para agencias de autos». cierralead.pe
+  // cubre autos, motos y maquinaria. Prueba: «19 marcas de vehículos atendidas»
+  // (nunca junto a las 24 inmobiliarias ni sumadas).
+  {
+    slug: "crm-para-concesionarios",
+    tipo: "servicio",
+    categoriaSlug: "web-seo",
+    nombre: "CRM para concesionarios",
+    destinoExterno: {
+      href: cierraleadHref("crm-para-concesionarios"),
+      banda: "En 20 minutos te mostramos cómo se vería tu equipo de ventas en CierraLead.",
+    },
+    proof: "CierraLead es el CRM de Suggestion, la agencia de Ica que ha atendido 19 marcas de vehículos, de livianos a línea amarilla.",
+    lecturas: [
+      { label: "Leads para concesionarios: de dónde salen y cómo atenderlos", href: "/blog/automotriz/leads-para-concesionarios" },
+      { label: "Qué es un CRM y cuándo lo necesitas", href: "/blog/ia-automatizacion/que-es-un-crm" },
+      { label: "CRM para WhatsApp: qué debe tener", href: "/blog/ia-automatizacion/crm-para-whatsapp" },
+    ],
+    metaTitle: "CRM para Concesionarios: CRM Automotriz en Perú",
+    metaDescription:
+      "CRM automotriz para concesionarios de autos, motos y maquinaria: el lead de Meta o TikTok suena en el celular del asesor en segundos, con su campaña de origen.",
+    h1: "CRM para concesionarios: cada cotización atendida antes de que se enfríe",
+    hero: "Quien pide una cotización por un formulario de Facebook la está comparando con otras dos marcas esa misma tarde. CierraLead, el CRM de Suggestion, hace sonar el lead en el celular del asesor en segundos y le avisa al jefe de ventas si en 15 minutos nadie lo llamó.",
+    enCorto: [
+      "CierraLead es el CRM de Suggestion para concesionarios de autos, motos y maquinaria que reciben leads por formularios de Meta y TikTok.",
+      "El lead suena en el celular del asesor en segundos, con la campaña y el anuncio de origen. Si en 15 minutos no hay intento de contacto, se entera el supervisor.",
+      "El jefe de ventas ve cuántos leads atendió a tiempo cada asesor y el costo por lead de cada campaña junto a lo que pasó con cada uno.",
+      "Funciona en el celular del asesor, iPhone o Android. El precio va por asesor y se cotiza según el tamaño del equipo.",
+    ],
+    cta: CTA_CIERRALEAD,
+    keyword: "crm para concesionarios",
+    secciones: [
+      {
+        h2: "Una cotización no puede esperar al día siguiente",
+        parrafo:
+          "El comprador de un auto pide precio en varias marcas a la vez y suele quedarse con la primera que lo atiende bien. Si el formulario llega a un correo que el asesor revisa entre una prueba de manejo y otra, la llamada sale cuando el cliente ya agendó en otro concesionario.",
+        dato: DATO_PRIMERA_HORA,
+      },
+      {
+        h2: "Qué pasa desde que entra el lead",
+        pasos: [
+          { titulo: "Entra el lead", texto: "del formulario de Meta, de TikTok o registrado a mano en el piso de ventas. Se asigna a un asesor o entra a la bolsa del equipo." },
+          { titulo: "Suena el aviso en el celular del asesor", texto: "abre la ficha con los datos, la campaña y el anuncio de origen, y el botón de WhatsApp con el mensaje de presentación ya escrito." },
+          { titulo: "Pasan 15 minutos sin intento", texto: "el supervisor recibe la alerta. Si el lead pasa 10 minutos en la bolsa sin que nadie lo tome, también." },
+          { titulo: "Reasignas en un toque", texto: "el lead pasa a otro asesor con su propio aviso, y si un asesor deja el concesionario, su cartera completa pasa a otro." },
+          { titulo: "Queda el historial", texto: "quién atendió cada lead, a qué hora, por qué canal y en qué etapa está." },
+        ],
+      },
+      {
+        h2: "Lo que ve el jefe de ventas",
+        bullets: [
+          { titulo: "Leads del día por hora", texto: "cuántos llegaron, cuántos tienen intento de contacto y cuántos siguen sin asesor." },
+          { titulo: "Atención en 15 minutos por asesor", texto: "de los leads nuevos que recibió cada uno, cuántos contactó a tiempo." },
+          { titulo: "Campañas", texto: "el gasto y el costo por lead de Meta de cada campaña junto a lo que pasó con cada lead: sirve para saber qué modelo o qué promoción trae clientes y cuál solo trae formularios." },
+          { titulo: "Reportes en Excel", texto: "con el logo y el nombre del concesionario." },
+        ],
+      },
+      {
+        h2: "Para autos, motos y maquinaria",
+        parrafo:
+          "El flujo es el mismo para un SUV, una moto o un cargador frontal: el lead entra, suena en el celular del asesor y queda registrado con su campaña. Cambia el ritmo. En livianos y motos la venta se juega en horas; en línea amarilla el comprador es una empresa, la decisión toma semanas y lo que importa es que el seguimiento no dependa de la memoria de un asesor.",
+        enlaces: [
+          { label: "Marketing automotriz: la pauta que alimenta el CRM", href: "/marketing-automotriz" },
+          { label: "Cómo vender maquinaria pesada", href: "/blog/automotriz/como-vender-maquinaria-pesada" },
+        ],
+      },
+      {
+        h2: "El lead con formulario frente al lead con CierraLead",
+        tabla: {
+          cabeceras: ["", "Formulario a correo o Excel", "CierraLead"],
+          filas: [
+            ["Cuándo se entera el asesor", "Cuando revisa el correo", "En segundos, con un aviso en su celular"],
+            ["Si nadie lo llama", "Nadie se entera", "Alerta al supervisor a los 15 minutos"],
+            ["Si el asesor deja el concesionario", "Sus clientes se van con su WhatsApp", "Traspasas la cartera con todo su historial"],
+            ["Qué campaña trajo la venta", "Nadie lo anotó", "Queda en la ficha desde que entra el lead"],
+          ],
+        },
+      },
+    ],
+    incluye: [
+      { titulo: "Formularios de Meta y TikTok conectados", texto: "Los de tus campañas actuales, sin tocarlas." },
+      { titulo: "Aviso en el celular de cada asesor", texto: "En segundos, con la campaña de origen." },
+      { titulo: "Alerta al supervisor", texto: "Si en 15 minutos nadie intentó contactar." },
+      { titulo: "Bolsa de leads del equipo", texto: "Con alerta si un lead pasa 10 minutos sin dueño." },
+      { titulo: "Reasignación y traspaso de cartera", texto: "En un paso, con el historial completo." },
+      { titulo: "Panel del jefe de ventas", texto: "Atención por asesor, leads por hora y campañas." },
+      { titulo: "Reportes en Excel", texto: "Con el logo del concesionario." },
+      { titulo: "App en cada celular", texto: "Instalada por nosotros, con un tutorial de un minuto." },
+    ],
+    proceso: [
+      { paso: "01", titulo: "Conectamos tus formularios", texto: "Las páginas y los formularios de Facebook y TikTok que ya usas. No cambias tus campañas." },
+      { paso: "02", titulo: "Cargamos a tu equipo", texto: "Asesores, supervisores y jefe de ventas, con el logo del concesionario." },
+      { paso: "03", titulo: "Dejamos la app en cada celular", texto: "Instalada y con un tutorial en video de un minuto." },
+    ],
+    faq: [
+      {
+        q: "¿Qué es un CRM automotriz?",
+        a: "Es el sistema donde cada persona que pide una cotización o una prueba de manejo queda registrada con su origen, su asesor y su etapa, hasta la venta. En un concesionario sirve sobre todo para que nadie quede sin atender y para saber qué campaña trajo cada auto vendido.",
+      },
+      {
+        q: "¿Sirve para motos y maquinaria?",
+        a: "Sí. CierraLead está hecho para concesionarios de autos, motos y maquinaria: cualquier equipo que recibe leads por formularios y necesita atenderlos rápido.",
+      },
+      {
+        q: "¿Tengo que cambiar mis campañas?",
+        a: "No. Se conecta a los formularios de Meta y TikTok que ya usas. Tus anuncios siguen igual.",
+      },
+      {
+        q: "¿Los asesores tienen que instalar algo?",
+        a: "Solo la app, que se instala desde el navegador en iPhone y Android, sin pasar por una tienda. Cada asesor recibe un tutorial en video de un minuto.",
+      },
+      {
+        q: "¿Qué pasa si un asesor se va del concesionario?",
+        a: "Traspasas su cartera a otro asesor en un paso, con todo el historial de cada lead.",
+      },
+      {
+        q: "¿Cuánto cuesta un CRM para concesionarios?",
+        a: "En CierraLead el precio va por asesor y depende de lo que necesites conectar. Pide la demo en cierralead.pe y te mandamos la cotización para tu equipo.",
+      },
+    ],
+    enlazaA: ["crm-para-inmobiliarias", "crm-automatizacion", "meta-ads", "chatbot-whatsapp"],
+    cierre: { h2: "Mira cómo se vería tu equipo de ventas en CierraLead", cta: CTA_CIERRALEAD },
   },
 
   // ---------------------------------------------------------------- EVENTOS CORPORATIVOS

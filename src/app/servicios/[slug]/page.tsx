@@ -52,6 +52,11 @@ const SERVICE_IMG: Record<string, { src: string; alt: string; w?: number; h?: nu
   gigantografias: delPortafolio("ahorra-o-nunca-despliegue", 1, "Gigantografía impresa instalada en la fachada de vidrio de un concesionario en Ica"),
   "letreros-luminosos": delPortafolio("relanzamiento-mitsubishi-autoniza", 4, "Letras corpóreas iluminadas y estructura de marca montadas en la fachada de una tienda en Ica"),
   "eventos-corporativos": delPortafolio("inauguracion-autoplan", 2, "Exhibición vehicular protocolar en la inauguración del local de Autoplan"),
+  // CRM → CierraLead (10-dic-2026): mockups del propio producto, del manual de
+  // marca de CierraLead (SUGGESTION/CIERRALEAD/mockups). Datos de ejemplo.
+  "crm-para-inmobiliarias": { src: "/assets/servicios/crm-cierralead-aviso-celular.webp", alt: "Celular con el aviso de CierraLead «Nuevo lead · Meta» de una persona que pide el precio de un lote de 120 m²", w: 1200, h: 750 },
+  "crm-para-concesionarios": { src: "/assets/servicios/crm-cierralead-panel-gerente.webp", alt: "Panel de CierraLead en una laptop con los leads del día, los atendidos en menos de 5 minutos, las citas y los leads sin atender", w: 1200, h: 750 },
+  "crm-automatizacion": { src: "/assets/servicios/crm-cierralead-panel-gerente.webp", alt: "Panel de CierraLead, el CRM de Suggestion, con los leads del día y su origen en Meta o TikTok", w: 1200, h: 750 },
 };
 
 /**
@@ -260,6 +265,7 @@ export default async function ServicioPage({ params }: Params) {
       tema={s.nombre}
       especificaciones={s.especificaciones}
       cotizador={s.cotizador === "gigantografias" ? <CotizadorGigantografia /> : undefined}
+      destinoExterno={s.destinoExterno}
       precios={getPrecios(s.slug)}
       notaPrecios={SERVICIOS_PAUTA.has(s.slug) ? "Es el precio de la gestión: la inversión en anuncios se paga aparte." : undefined}
       related={related}

@@ -43,6 +43,8 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       { label: "Tienda Virtual", href: "/servicios/tienda-virtual" },
       { label: "SEO", href: "/servicios/seo" },
       { label: "CRM y Automatización", href: "/servicios/crm-automatizacion" },
+      { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" },
+      { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" },
       { label: "Agente de IA para WhatsApp", href: "/servicios/chatbot-whatsapp" },
     ],
   },

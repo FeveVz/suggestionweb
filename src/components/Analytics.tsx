@@ -84,6 +84,13 @@ export default function Analytics() {
       const a = (e.target as HTMLElement | null)?.closest?.("a");
       if (!a) return;
       const href = a.getAttribute("href") || "";
+      // Salida a CierraLead (páginas de CRM, ver cierraleadHref en lib/cta.ts).
+      // Solo GA4: no es un contacto con Suggestion y no debe contar como
+      // Contact en Meta ni como conversión.
+      if (/^https:\/\/cierralead\.pe/i.test(href)) {
+        window.gtag?.("event", "clic_cierralead", { page_path: window.location.pathname, cta: a.dataset.cta || "" });
+        return;
+      }
       let method: "whatsapp" | "phone" | "email" | null = null;
       if (/(?:wa\.me\/|api\.whatsapp\.com|whatsapp:)/i.test(href)) method = "whatsapp";
       else if (href.startsWith("tel:")) method = "phone";

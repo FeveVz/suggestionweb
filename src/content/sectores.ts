@@ -115,7 +115,7 @@ export const SECTORES: Sector[] = [
     serviciosQueUsa: [
       "publicidad-digital",
       "desarrollo-web",
-      "crm-automatizacion",
+      "crm-para-inmobiliarias",
       "produccion-audiovisual",
     ],
     lecturas: [
@@ -264,7 +264,7 @@ export const SECTORES: Sector[] = [
     ],
     serviciosQueUsa: [
       "publicidad-digital",
-      "crm-automatizacion",
+      "crm-para-concesionarios",
       "redes-sociales",
       "btl",
     ],

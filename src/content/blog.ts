@@ -3448,6 +3448,9 @@ export const BLOG_POSTS: BlogPost[] = [
           texto: "menos probabilidades de calificar un lead si lo contactas a los 30 minutos en vez de a los 5. La media de primera respuesta medida en 2.241 empresas fue de 42 horas: por eso llegar primero sigue siendo una ventaja disponible.",
           fuente: "Lead Response Management Study (MIT / InsideSales.com) y Oldroyd, McElheran y Elkington, Harvard Business Review",
         },
+        // 10-dic-2026: salida al CRM de Suggestion (CierraLead). Solo enlace:
+        // no cambia el texto, así que «actualizado» se queda como está.
+        enlaces: [{ label: "CRM para concesionarios: el lead suena en el celular del asesor en segundos", href: "/servicios/crm-para-concesionarios" }],
       },
       {
         h2: "Qué preguntar para calificar sin espantar",
@@ -5843,7 +5846,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Que puedas sacar tus datos", texto: "pregunta cómo se exporta todo antes de entrar. Es la pregunta que nadie hace y la que duele cuando quieres cambiar." },
           { titulo: "Que empiece simple", texto: "es preferible arrancar con lo mínimo y crecer, que configurar un sistema completo que el equipo abandona la segunda semana." },
         ],
-        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }],
+        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" }, { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" }],
       },
     ],
     faq: [
@@ -6809,6 +6812,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "¿Los datos son tuyos?", texto: "pregunta cómo se exportan los contactos y el historial. Tu base de clientes es lo más valioso que tienes." },
           { titulo: "¿Cuánto cuesta cuando crece el equipo?", texto: "muchos se cobran por usuario al mes. Haz la cuenta con el equipo que vas a tener, no con el de hoy." },
         ],
+        enlaces: [{ label: "CierraLead, el CRM de Suggestion para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" }],
       },
       {
         h2: "Los errores que hacen fracasar un CRM",
@@ -6845,7 +6849,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cierre:
       "En Suggestion configuramos el CRM de inmobiliarias con el origen de cada lead guardado desde el primer contacto, para que al cerrar el mes sepas qué campaña vendió.",
-    moneyPage: { label: "CRM para inmobiliarias", href: "/servicios/crm-automatizacion" },
+    moneyPage: { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" },
     relacionados: ["chatbot-whatsapp-inmobiliaria", "que-es-un-crm", "como-conseguir-clientes-para-vender-terrenos"],
   },
   {
@@ -7491,6 +7495,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Pagas anuncios que abren WhatsApp", texto: "y no puedes decir cuál de ellos trajo a los clientes que compraron." },
           { titulo: "Nadie vuelve a escribir", texto: "a quien preguntó precio y dejó de responder, que suele ser la venta más fácil de recuperar." },
         ],
+        enlaces: [{ label: "CRM para inmobiliarias que reciben leads de Meta y TikTok", href: "/servicios/crm-para-inmobiliarias" }, { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" }],
       },
       {
         h2: "Las funciones que importan",

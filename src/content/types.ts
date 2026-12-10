@@ -125,6 +125,13 @@ export type Servicio = {
   /** schema dominante de la página. */
   schema?: "service" | "localbusiness";
   noindex?: boolean;
+  /**
+   * Página que existe para mandar visitas a otro sitio de Suggestion (hoy,
+   * las de CRM hacia cierralead.pe). Los botones del hero, la banda, el «En
+   * corto» y el cierre van a `href` en lugar de a la consultoría o a WhatsApp.
+   * `banda` es el texto que acompaña al botón a media página.
+   */
+  destinoExterno?: { href: string; banda: string };
 };
 
 /** Sector vertical (5). URLs a raíz, p. ej. /marketing-inmobiliario. */
