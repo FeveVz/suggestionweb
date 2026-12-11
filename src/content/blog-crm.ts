@@ -52,6 +52,7 @@ export const POSTS_CRM: BlogPost[] = [
       texto:
         "Si descargas los leads una vez por semana, llegan al asesor con días de retraso. CierraLead se conecta a tus formularios de Meta y TikTok y hace sonar cada lead en el celular del asesor en segundos. Si en 15 minutos nadie lo contacta, se entera el supervisor.",
     },
+    imagen: { src: "/assets/blog/hero-como-descargar-clientes-potenciales-de-facebook.webp", alt: "Formulario de clientes potenciales con nombre, teléfono e interés, y los tres lugares de Meta donde se descargan los leads: Administrador de anuncios, Formularios instantáneos y Centro de clientes potenciales", w: 1200, h: 750 },
     date: "2026-12-10",
     secciones: [
       {
@@ -180,6 +181,7 @@ export const POSTS_CRM: BlogPost[] = [
       texto:
         "CierraLead hace la parte de la gestión que más se cae: le avisa al asesor en segundos cuando entra un lead de Meta o TikTok, alerta al supervisor si en 15 minutos nadie lo contactó y muestra al gerente cuántos leads atendió a tiempo cada asesor.",
     },
+    imagen: { src: "/assets/blog/hero-gestion-de-leads.webp", alt: "Las cinco etapas de la gestión de leads —captura, asignación, primer contacto en menos de 15 minutos, calificación A, B o C y seguimiento— con el aviso de un lead nuevo asignado a un asesor", w: 1200, h: 750 },
     date: "2026-12-10",
     secciones: [
       {
@@ -289,6 +291,7 @@ export const POSTS_CRM: BlogPost[] = [
       texto:
         "En CierraLead cada lead queda con su asesor, su etapa y su historial, y el gerente ve qué leads están sin seguimiento. El primer contacto lo asegura el aviso: el lead suena en el celular del asesor en segundos y, si nadie lo llama en 15 minutos, se entera el supervisor.",
     },
+    imagen: { src: "/assets/blog/hero-seguimiento-de-clientes.webp", alt: "Cadencia de seguimiento de clientes por WhatsApp: mensajes el día 0, 3, 7 y 14 sobre una línea de tiempo que termina en un contacto mensual", w: 1200, h: 750 },
     date: "2026-12-10",
     secciones: [
       {
@@ -408,6 +411,7 @@ export const POSTS_CRM: BlogPost[] = [
       texto:
         "En CierraLead cada lead entra al pipeline en cuanto llega de Meta o TikTok, con su asesor y su etapa. El gerente ve los leads del día, cuántos se atendieron a tiempo y el costo por lead de cada campaña junto a lo que pasó con cada uno.",
     },
+    imagen: { src: "/assets/blog/hero-pipeline-de-ventas.webp", alt: "Tablero de pipeline de ventas con las columnas Nuevo, Contactado, Visita, Propuesta y Ganado, y una tarjeta por cliente con su producto, su origen y su asesor", w: 1200, h: 750 },
     date: "2026-12-10",
     secciones: [
       {
@@ -530,6 +534,7 @@ export const POSTS_CRM: BlogPost[] = [
       texto:
         "Si tus leads llegan por formularios de Meta o TikTok y tus asesores trabajan desde el celular, mira también CierraLead, el CRM que hicimos en Suggestion: el lead suena en el celular del asesor en segundos y, si nadie lo llama en 15 minutos, se entera el supervisor.",
     },
+    imagen: { src: "/assets/blog/hero-kommo-crm-precios.webp", alt: "Precios de Kommo CRM para Latinoamérica en diciembre de 2026: Básico US$20, Avanzado US$30 y Pro US$45 por usuario al mes, con pago mínimo de 6 meses", w: 1200, h: 750 },
     date: "2026-12-10",
     secciones: [
       {

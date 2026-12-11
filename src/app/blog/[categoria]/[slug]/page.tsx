@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Btn, Label } from "@/components/brand/parts";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -193,7 +194,7 @@ export default async function BlogPostPage({ params }: Params) {
           datePublished: post.date,
           dateModified: post.actualizado,
           image: ogDelPost(post),
-          imagenes: post.secciones.flatMap((s) => (s.foto ? [s.foto.src] : [])),
+          imagenes: [...(post.imagen ? [post.imagen.src] : []), ...post.secciones.flatMap((s) => (s.foto ? [s.foto.src] : []))],
           url: `/blog/${categoria}/${slug}`,
           seccion: cat?.nombre,
           palabras: palabras(post),
@@ -231,6 +232,19 @@ export default async function BlogPostPage({ params }: Params) {
             <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", marginTop: 18, maxWidth: "64ch" }}>
               {post.excerpt}
             </p>
+            {/* Imagen del hero (campo `imagen`): es lo primero que se ve, así
+                que va con medidas y precarga, como la de los servicios. */}
+            {post.imagen && (
+              <Image
+                src={post.imagen.src}
+                alt={post.imagen.alt}
+                width={post.imagen.w}
+                height={post.imagen.h}
+                sizes="(min-width: 860px) 820px, 100vw"
+                preload
+                style={{ width: "100%", height: "auto", marginTop: 24, borderRadius: "var(--radius-md)", border: "1px solid var(--border-subtle)", display: "block" }}
+              />
+            )}
             {/* Con enlace a la consultoría por decisión del owner (2026-11-13):
                 quien llega desde un asistente ya tiene la respuesta aquí arriba. */}
             {post.enCorto && post.enCorto.length > 0 && (

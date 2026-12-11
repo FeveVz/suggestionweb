@@ -63,6 +63,13 @@ export type BlogPost = {
    * El enlace interno al servicio (moneyPage) queda como salida secundaria.
    */
   cierralead?: { texto: string };
+  /**
+   * Imagen del hero (pedido del owner, 10-dic-2026: «al menos una imagen en el
+   * hero de cada página»). Foto propia, mockup de un producto propio o
+   * ilustración hecha a medida con scripts/hero-blog.mjs; nunca banco de
+   * imágenes. Con medidas reales para reservar el espacio.
+   */
+  imagen?: { src: string; alt: string; w: number; h: number };
   date: string;
   /**
    * Última revisión real del texto (AAAA-MM-DD), si es posterior a `date`.
@@ -1736,6 +1743,7 @@ export const BLOG_POSTS: BlogPost[] = [
       texto:
         "Un lead pierde valor con cada hora que pasa sin respuesta. CierraLead conecta tus formularios de Meta y TikTok y hace sonar cada lead en el celular del asesor en segundos; si nadie lo contacta en 15 minutos, se entera el supervisor.",
     },
+    imagen: { src: "/assets/blog/hero-que-es-un-lead.webp", alt: "Un formulario con nombre y teléfono convertido en un lead con origen, interés, plazo, responsable y calificación A", w: 1200, h: 750 },
     date: "2026-03-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -3431,6 +3439,7 @@ export const BLOG_POSTS: BlogPost[] = [
       texto:
         "CierraLead, el CRM que hicimos en Suggestion para concesionarios, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, con su campaña de origen, y avisa al jefe de ventas si en 15 minutos nadie lo llamó.",
     },
+    imagen: { src: fotoPortafolio("relanzamiento-mitsubishi-autoniza", 10), alt: "Asesor mostrando el motor de una camioneta Mitsubishi a un grupo de interesados durante un evento de Autoniza en Ica", w: 1173, h: 880 },
     date: "2026-06-13",
     actualizado: "2026-11-23",
     secciones: [
@@ -5712,6 +5721,7 @@ export const BLOG_POSTS: BlogPost[] = [
       texto:
         "El embudo suele romperse en el primer paso: el lead que nadie llamó a tiempo. CierraLead le avisa al asesor en segundos cuando entra un lead de Meta o TikTok y le muestra al gerente cuántos se atendieron a tiempo.",
     },
+    imagen: { src: "/assets/blog/hero-que-es-un-embudo-de-ventas.webp", alt: "Embudo de ventas con cinco etapas: leads, contactados, interesados, cita o visita y venta", w: 1200, h: 750 },
     date: "2026-10-06",
     enCorto: [
       "Un embudo de ventas es el recorrido de una persona desde que descubre tu negocio hasta que te compra, dividido en etapas que puedes contar.",
@@ -5823,6 +5833,7 @@ export const BLOG_POSTS: BlogPost[] = [
       texto:
         "Si tu equipo recibe leads de formularios de Meta o TikTok, CierraLead, el CRM que hicimos en Suggestion, los hace sonar en el celular del asesor en segundos y alerta al supervisor si en 15 minutos nadie los contactó.",
     },
+    imagen: { src: "/assets/blog/hero-que-es-un-crm.webp", alt: "Ficha de cliente en un CRM con origen, responsable, etapa, próxima acción e historial de contactos, junto a las etapas de la venta", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6791,6 +6802,7 @@ export const BLOG_POSTS: BlogPost[] = [
       texto:
         "CierraLead, el CRM que hicimos en Suggestion para inmobiliarias, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, aunque esté en el proyecto, y avisa al supervisor si en 15 minutos nadie lo llamó.",
     },
+    imagen: { src: "/assets/servicios/crm-cierralead-aviso-celular.webp", alt: "Celular con el aviso de CierraLead «Nuevo lead · Meta» de una persona que pide el precio de un lote de 120 m²", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [
@@ -7523,6 +7535,7 @@ export const BLOG_POSTS: BlogPost[] = [
       texto:
         "¿Tus clientes llenan un formulario de Meta o TikTok antes de hablar por WhatsApp? CierraLead le avisa al asesor en segundos, le abre la ficha con el botón de WhatsApp y el mensaje de presentación ya escrito, y alerta al supervisor si nadie lo contactó en 15 minutos.",
     },
+    imagen: { src: "/assets/blog/hero-crm-para-whatsapp.webp", alt: "Bandeja compartida de un CRM para WhatsApp con chats asignados a cada asesor y su etapa, y una conversación abierta con el origen del cliente", w: 1200, h: 750 },
     date: "2026-11-16",
     secciones: [
       {
