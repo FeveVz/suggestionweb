@@ -622,6 +622,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Un logo se juzga por si funciona: legible a 16 píxeles, a una sola tinta, bordado en un polo o visto de lejos.",
       "Exige los archivos: el vectorial editable (SVG, AI o EPS), un PDF vectorial para imprenta, PNG con fondo transparente, la versión para fondo oscuro y el ícono cuadrado.",
     ],
+    imagen: { src: "/assets/blog/hero-como-crear-un-logo.webp", alt: "Logo de Aura Andina aplicado en el empaque negro y cobre de Black Maca Reserve", w: 1200, h: 750 },
     date: "2026-01-14",
     actualizado: "2026-11-23",
     secciones: [
@@ -2315,6 +2316,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El 82 % de la población usa internet, sobre todo desde el celular (Digital 2026 Report — Perú), y la conversación comercial ocurre en WhatsApp.",
       "Segmenta por momento, no solo por perfil: la campaña escolar, Fiestas Patrias, Navidad, la vendimia o un cambio de vida explican por qué alguien compra hoy.",
     ],
+    imagen: { src: "/assets/blog/hero-comportamiento-del-consumidor-peruano.webp", alt: "Promotora con catálogos junto a visitantes que se registran desde su celular durante una exhibición en Ica", w: 1100, h: 688 },
     date: "2026-04-08",
     actualizado: "2026-11-23",
     secciones: [
@@ -2422,6 +2424,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Funcionan porque el cerebro decide por atajos. Cada uno tiene que apoyarse en algo verdadero: la escasez falsa y los testimonios inventados funcionan una vez y destruyen la confianza.",
       "Se prueban cambiando una sola cosa a la vez y mirando citas o ventas.",
     ],
+    imagen: { src: "/assets/blog/hero-psicologia-de-ventas.webp", alt: "Exhibición nocturna de una camioneta Mitsubishi en la Plaza de Armas de Ica, con visitantes pidiendo información", w: 1200, h: 750 },
     date: "2026-04-15",
     actualizado: "2026-11-23",
     secciones: [
@@ -2540,6 +2543,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El formulario instantáneo da más leads y más baratos, pero con más ruido; una landing propia da menos volumen y mejor intención.",
       "La publicidad genera el interés y el seguimiento lo convierte en cita: sin respuesta rápida, pagas por leads que se enfrían.",
     ],
+    imagen: { src: "/assets/blog/hero-publicidad-inmobiliaria-en-redes.webp", alt: "Vista de dron de las áreas comunes de Paso Alto: losa deportiva techada, veredas y áreas verdes", w: 1200, h: 750 },
     date: "2026-04-22",
     actualizado: "2026-11-23",
     secciones: [
@@ -2878,6 +2882,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Se logra eligiendo a quién le hablas, tu diferencial real y una idea simple y propia, y sosteniéndola en todo. Querer ser todo para todos es el error más caro.",
       "Funciona cuando los clientes repiten tus palabras, te buscan por nombre y el precio deja de ser la discusión principal. Se construye en meses, no en semanas.",
     ],
+    imagen: { src: "/assets/blog/hero-posicionamiento-de-marca.webp", alt: "Gorra de El Charcutero junto a un pack de cerveza y una caja de chorizo artesanal", w: 1200, h: 750 },
     date: "2026-05-13",
     actualizado: "2026-11-23",
     secciones: [
@@ -3174,6 +3179,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Antes del primer sol en pauta necesitas render y recorrido del terreno, precio de lanzamiento por etapas, plan de pagos y alguien que responda rápido.",
       "La mayoría de ventas se cae entre el «sí, quiero ir» y la visita: confirmar por escrito, mandar la ubicación y recordar el día anterior sube las visitas efectivas.",
     ],
+    imagen: { src: "/assets/blog/hero-vender-proyecto-en-preventa.webp", alt: "Vista aérea de una lotización trazada en terreno desértico", w: 990, h: 619 },
     date: "2026-06-03",
     actualizado: "2026-11-23",
     secciones: [
@@ -3300,6 +3306,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Son siete acciones: el modelo del mes, la cuota al frente, el evento con convocatoria previa, la posventa, el auto en uso, volver a quien cotizó y la venta de línea amarilla a empresas.",
       "Si solo puedes hacer una cosa, ordena tu base y activa posventa y remarketing antes de invertir en captación nueva.",
     ],
+    imagen: { src: "/assets/blog/hero-marketing-automotriz-ejemplos.webp", alt: "Activación en la tienda de AutoPlan: camioneta en exhibición, ruleta de premios y la mascota de la marca", w: 1100, h: 688 },
     date: "2026-06-08",
     actualizado: "2026-11-23",
     secciones: [
@@ -3544,6 +3551,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Meta Ads genera deseo y capta interesados; Google Ads captura a quien ya busca la marca o el modelo. Juntos cubren todo el recorrido del comprador.",
       "La conversión que predice la venta es la prueba de manejo: mide el costo por prueba agendada y por unidad vendida, y contesta el formulario por WhatsApp antes de cinco minutos.",
     ],
+    imagen: { src: "/assets/blog/hero-publicidad-para-venta-de-autos.webp", alt: "Prueba de manejo de Changan en la vía pública de Ica, con interesados junto a la unidad", w: 1169, h: 731 },
     date: "2026-06-17",
     actualizado: "2026-11-23",
     secciones: [
@@ -3871,6 +3879,7 @@ export const BLOG_POSTS: BlogPost[] = [
     h1: "Gigantografías: qué material pedir, qué medidas y cuánto cuesta",
     excerpt:
       "La mitad de los problemas con una gigantografía se deciden antes de imprimir: en el material que elegiste y en una medida que desperdicia medio rollo sin que nadie te avise.",
+    imagen: { src: "/assets/blog/hero-gigantografias-medidas-materiales-precios.webp", alt: "Banner de gran formato de una tienda Entel sostenido como cortatráfico en un cruce del centro de Nazca", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -4352,6 +4361,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La cantidad mínima decide si una pieza es viable para un negocio pequeño: la mayoría arranca en 50 unidades y los lapiceros suelen pedir 100.",
       "Cuanto más discreto el logo, más se usa el objeto. Y no pidas de más lo que caduca, como agendas y calendarios.",
     ],
+    imagen: { src: "/assets/blog/hero-merchandising-corporativo-que-regalar.webp", alt: "Gorra azul bordada con los logos de Renault y Alpine", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -4587,6 +4597,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Una pieza se entiende en tres segundos o no funciona: una sola idea y, si hay promoción, el número grande.",
       "El fracaso más común es que la pieza nunca salga del almacén: acuerda el espacio con la tienda antes de fabricar y diseña algo que se arme sin instrucciones.",
     ],
+    imagen: { src: "/assets/blog/hero-material-pop-punto-de-venta.webp", alt: "Stand en un centro comercial con banners de la campaña Conduce tu Rumbo de Pacífico Motors y su código QR", w: 1171, h: 732 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -4693,6 +4704,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "A la velocidad de una avenida solo se lee la marca y una idea: pocas palabras, muy grandes, y una sola cosa que hacer.",
       "Antes de firmar un alquiler, pregunta si incluye la impresión y el cambio de lona, si tiene iluminación y si el operador tiene autorización municipal.",
     ],
+    imagen: { src: "/assets/blog/hero-panel-valla-bicivalla-o-vehiculo-rotulado.webp", alt: "Bicivalla de Little Caesars con el mensaje «¡Hola Ica!» circulando entre mototaxis por una avenida de Ica", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -6399,6 +6411,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Ten listo el expediente antes de publicar: partida registral actualizada, documento del propietario, planos con área y linderos, y tributos municipales al día.",
       "El precio lo fija lo que se vende hoy en la zona, comparado por metro cuadrado. Tres semanas sin consultas serias con un buen anuncio indican que está fuera de mercado.",
     ],
+    imagen: { src: "/assets/blog/hero-como-vender-un-terreno-rapido-en-peru.webp", alt: "Vista de dron del avance de obra de La Reserva: áreas verdes ya sembradas y maquinaria abriendo vías en el arenal", w: 992, h: 620 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6524,6 +6537,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Usa las plataformas para captar a quien no te conoce, y deja de pagarles comisión por el que repite o busca tu nombre en Google.",
       "Compite por la reserva directa con valor, no con descuento: late checkout, desayuno o upgrade, y un motor de reservas que funcione en el celular.",
     ],
+    imagen: { src: "/assets/blog/hero-como-promocionar-un-hotel.webp", alt: "Terraza de un beach club frente al mar, al atardecer", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
