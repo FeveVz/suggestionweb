@@ -4489,6 +4489,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "A mediados de noviembre conviene elegir artículos que el proveedor ya tiene en stock y personalizarlos con grabado o impresión, no fabricar desde cero ni importar.",
       "Lo que más se recuerda es un objeto de uso diario con la marca discreta, una tarjeta escrita a mano y una entrega antes de la última semana del año.",
     ],
+    imagen: { src: "/assets/blog/hero-regalos-corporativos-de-navidad.webp", alt: "Entrega de obsequios corporativos en el lanzamiento de XCMG, en Ica", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [
@@ -6811,6 +6812,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Las tres vías que funcionan desde Perú son las ferias internacionales, los programas de Promperú, como la Ruta Exportadora, y la prospección propia.",
       "Ten lista la documentación antes de la primera feria, con la ficha técnica en inglés y las certificaciones vigentes, y escribe a cada contacto en 48 horas con algo concreto.",
     ],
+    imagen: { src: "/assets/blog/hero-como-conseguir-clientes-para-exportar.webp", alt: "Las tres vías para conseguir clientes de exportación desde Perú y los documentos que pide el importador", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -7064,6 +7066,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "En planilla, en el régimen general, un sueldo de S/2,000 le cuesta a la empresa unos S/2,738 al mes, casi 37 % más, por gratificaciones, CTS y EsSalud.",
       "La inversión en anuncios no va incluida en el fee: se paga aparte, directo a la plataforma.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cobra-un-community-manager-en-peru.webp", alt: "Lo que cobra un community manager en Perú, de S/1,500 a S/8,000 al mes, y el costo en planilla de un sueldo de S/2,000: S/2,738 para la empresa", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [
@@ -7180,6 +7183,7 @@ export const BLOG_POSTS: BlogPost[] = [
       label: "¿Quieres el número para tu negocio? Escríbenos por WhatsApp",
       mensaje: "Hola Suggestion, leí cuánto cuesta la publicidad en Facebook e Instagram. ¿Cuánto tendría que invertir para mi negocio? Rubro: … Ciudad: …",
     },
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru.webp", alt: "Costo de la publicidad en Facebook e Instagram en Perú: CPM de S/8 a S/25, lead de S/3 a S/40, y el presupuesto mínimo de S/500 por semana con un lead de S/10", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [
@@ -7309,6 +7313,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Cada venta paga una comisión a la pasarela de pago: en Perú las guías publicadas en 2026 la ubican entre 2.99 % y 5.50 % más IGV, según proveedor y volumen.",
       "Si usas una plataforma de suscripción como Shopify, suma su cuota mensual y, con una pasarela externa, su propia comisión por venta.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-una-tienda-virtual-en-peru.webp", alt: "Tienda virtual de ejemplo y lo que cuesta: construirla de S/2,500 a S/15,000, la pasarela de 2.99 a 5.50 % por venta y Shopify Basic a US$39 al mes", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-11-21",
     secciones: [
@@ -7421,6 +7426,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Los compradores buscan ficha técnica, consumo, repuestos, servicio técnico y financiamiento. El contenido que responde eso vende más que la foto de la máquina.",
       "La demostración o el evento con la máquina presente es donde se decide la compra: todo lo anterior existe para llevar ahí a quien puede comprar.",
     ],
+    imagen: { src: "/assets/blog/hero-como-vender-maquinaria-pesada.webp", alt: "Línea de maquinaria XCMG exhibida en el patio del local, en Ica", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-11-23",
     secciones: [

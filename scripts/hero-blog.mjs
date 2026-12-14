@@ -778,6 +778,67 @@ ${filasPrecio(500, 72, 646, "Precio por millar, full color por ambas caras", [
 ], "Rangos de mercado en Perú, octubre de 2026.")}
 <div class="pill orange abs" style="left:500px;top:440px;font-size:17px;padding:12px 18px">Pregunta si incluye IGV: la diferencia es de 18 %</div>
 <div class="m abs" style="left:500px;top:500px;font-size:15px">Volante de ejemplo.</div>`,
+  // ------------------------------------------------------------------ tienda virtual
+  "cuanto-cuesta-una-tienda-virtual-en-peru": `
+${navegador(56, 56, 620, 600, "tienda.trigal.pe", `
+  <div style="padding:26px 28px">
+    <div class="row" style="justify-content:space-between"><div class="row" style="gap:8px">${espiga(30)}<span style="font:700 20px G">Trigal</span></div><span class="pill dark" style="font-size:13px">Carrito · 2</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:24px">
+      ${[["Pan de masa madre", "S/12"], ["Panetón artesanal", "S/45"], ["Caja de alfajores", "S/28"], ["Pan integral", "S/10"], ["Galletas de avena", "S/15"], ["Torta de chocolate", "S/85"]].map(([n, pr]) => `<div><div style="height:118px;border-radius:12px;background:repeating-linear-gradient(135deg,#eef1f4 0 12px,#f6f8f9 12px 24px)"></div><div style="font:500 15px/1.3 S;margin-top:8px">${n}</div><div style="font:700 17px G;margin-top:2px">${pr}</div></div>`).join("")}
+    </div>
+  </div>`)}
+${filasPrecio(710, 56, 436, "Lo que cuesta", [
+  ["Construirla", "S/2,500 – 15,000", true],
+  ["Pasarela, por venta", "2.99 – 5.50 %"],
+  ["Shopify Basic, al mes", "US$39"],
+  ["Shopify con pasarela externa", "+2 %"],
+], "Pasarela más IGV. Shopify: US$29 con pago anual. Referencias de 2026; tienda de ejemplo.")}`,
+
+  // ------------------------------------------------------------------ publicidad en Facebook e Instagram
+  "cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru": `
+${filasPrecio(56, 60, 560, "Costo de referencia en Perú, octubre de 2026", [
+  ["Mil impresiones (CPM)", "S/8 – 25"],
+  ["Clic en campañas de tráfico", "S/0.20 – 0.70"],
+  ["Lead registrado", "S/3 – 40", true],
+], "Cada anuncio entra en una subasta: no hay tarifa fija.")}
+<div class="card abs" style="left:650px;top:60px;width:496px;padding:30px">
+  <div class="k">Presupuesto mínimo útil</div>
+  <div class="row" style="margin-top:22px;gap:14px;align-items:flex-end"><div><div style="font:700 50px/1 G">S/10</div><div class="m" style="margin-top:6px">por lead</div></div><div style="font:700 34px G;color:#00bfff;padding-bottom:22px">×</div><div><div style="font:700 50px/1 G">50</div><div class="m" style="margin-top:6px">leads por semana</div></div></div>
+  <div style="height:1px;background:#e1e5ea;margin:24px 0 18px"></div>
+  <div style="font:700 60px/1 G;color:#00739a">S/500</div>
+  <div class="m" style="margin-top:8px;font-size:17px">por semana, unos S/71 al día</div>
+</div>
+<div class="pill orange abs" style="left:56px;top:430px;font-size:17px;padding:12px 18px">Aparte: la gestión, la producción de las piezas y el IGV</div>`,
+
+  // ------------------------------------------------------------------ community manager
+  "cuanto-cobra-un-community-manager-en-peru": `
+${filasPrecio(56, 60, 600, "Freelance o agencia, al mes", [
+  ["Junior, una red", "S/1,500 – 2,500"],
+  ["Sénior, varias redes y pauta básica", "S/2,500 – 4,500"],
+  ["Líder con equipo", "S/4,500 – 8,000"],
+], "Mercado formal en Perú, octubre de 2026, antes de IGV. La pauta va aparte.")}
+<div class="card abs" style="left:690px;top:60px;width:456px;padding:30px">
+  <div class="k">En planilla, régimen general</div>
+  <div class="row" style="margin-top:22px;justify-content:space-between"><span class="m" style="font-size:17px">Sueldo</span><span style="font:700 30px G">S/2,000</span></div>
+  <div class="row" style="margin-top:16px;justify-content:space-between"><span class="m" style="font-size:17px">Costo para la empresa</span><span style="font:700 40px G;color:#00739a">S/2,738</span></div>
+  <div style="height:1px;background:#e1e5ea;margin:22px 0 16px"></div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px">${["Gratificaciones", "CTS", "EsSalud"].map((t) => `<span class="pill cyan">${t}</span>`).join("")}</div>
+  <div class="pill orange" style="margin-top:16px">Casi 37 % más que el sueldo</div>
+</div>`,
+
+  // ------------------------------------------------------------------ clientes para exportar
+  "como-conseguir-clientes-para-exportar": `
+<div class="k abs" style="left:60px;top:58px">Las tres vías que funcionan desde Perú</div>
+${[
+  ["Ferias internacionales", "Contacto directo con compradores reales, en pocos días"],
+  ["Promperú y la Ruta Exportadora", "Asesoría, estudios de mercado y ruedas de negocio"],
+  ["Prospección directa", "Control total sobre a quién le hablas"],
+].map(([t, s], i) => `<div class="card abs" style="left:${60 + i * 366}px;top:100px;width:342px;padding:26px"><div class="av ${i === 0 ? "c" : ""}">${i + 1}</div><div class="t" style="margin-top:18px;font-size:23px">${t}</div><div class="m" style="margin-top:8px">${s}</div></div>`).join("")}
+<div class="card abs" style="left:60px;top:330px;width:1074px;padding:26px 30px">
+  <div class="k">Lo que pide el importador antes de la primera orden</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 40px;margin-top:8px">${["Ficha técnica en inglés", "Certificaciones vigentes", "Volúmenes y ventanas de campaña", "Capacidad de planta con fotos reales"].map((t) => `<div class="row" style="gap:12px;margin-top:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#dff5ff;color:#00739a">${ico.check}</span><span style="font:500 19px S">${t}</span></div>`).join("")}</div>
+</div>
+<div class="pill orange abs" style="left:60px;top:560px;font-size:17px;padding:12px 18px">Escribe a cada contacto de la feria en 48 horas, con algo concreto</div>`,
 };
 
 const pedidas = process.argv.slice(2);

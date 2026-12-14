@@ -33,6 +33,8 @@ const FOTOS = [
   ["como-promocionar-un-hotel", "sectores/turismo-beach-club-atardecer.webp", "centre"],
   ["psicologia-de-ventas", "sectores/automotriz-exhibicion-plaza-de-armas-ica.webp", "centre"],
   ["comportamiento-del-consumidor-peruano", "blog/registro-de-datos-en-exhibicion.webp", "centre"],
+  ["como-vender-maquinaria-pesada", "portafolio/xcmg-linea-amarilla-ica-15.26ee025c.webp", "centre"],
+  ["regalos-corporativos-de-navidad", "portafolio/xcmg-linea-amarilla-ica-14.8c8b31bf.webp", "centre"],
 ];
 
 const pedidas = process.argv.slice(2);
