@@ -5709,14 +5709,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "que-es-un-embudo-de-ventas",
     categoria: "conversion",
-    title: "Qué Es un Embudo de Ventas: Etapas y Cómo Armar el Tuyo",
+    title: "Qué Es un Embudo de Ventas (Funnel): Etapas y Ejemplo",
     description:
-      "Qué es un embudo de ventas, cómo se construye con las etapas de tu negocio real y por qué el que más vende es el que enseña dónde se te cae la gente.",
+      "Qué es un embudo de ventas o funnel, sus etapas, en qué se diferencia del embudo de marketing y del de conversión, y cómo armar el tuyo paso a paso.",
     h1: "Qué es un embudo de ventas y cómo armar el tuyo",
     excerpt:
-      "Un embudo no sirve para explicar el marketing en una lámina. Sirve para una sola cosa: ver en qué escalón se te está cayendo la gente, que casi nunca es donde crees.",
+      "Un embudo de ventas cuenta cuántas personas pasan de cada etapa a la siguiente, desde que te descubren hasta que te compran. Bien armado, muestra en qué escalón se te cae la gente, que casi nunca es donde crees.",
     // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
-    // Solo botones y enlaces: «actualizado» no cambia.
     cierralead: {
       texto:
         "El embudo suele romperse en el primer paso: el lead que nadie llamó a tiempo. CierraLead le avisa al asesor en segundos cuando entra un lead de Meta o TikTok y le muestra al gerente cuántos se atendieron a tiempo.",
@@ -5724,27 +5723,28 @@ export const BLOG_POSTS: BlogPost[] = [
     imagen: { src: "/assets/blog/hero-que-es-un-embudo-de-ventas.webp", alt: "Embudo de ventas con cinco etapas: leads, contactados, interesados, cita o visita y venta", w: 1200, h: 750 },
     date: "2026-10-06",
     enCorto: [
-      "Un embudo de ventas es el recorrido de una persona desde que descubre tu negocio hasta que te compra, dividido en etapas que puedes contar.",
-      "En cada etapa quedan menos personas, y eso es normal. Lo que importa es el porcentaje que pasa de un escalón al siguiente.",
-      "Las etapas son las de tu negocio, no las de una lámina genérica: sirve para ver dónde se cae la gente y decidir dónde invertir.",
+      "Un embudo de ventas, o funnel de ventas, es el recorrido de una persona desde que descubre tu negocio hasta que te compra, dividido en etapas que puedes contar.",
+      "En cada etapa quedan menos personas. Lo que importa es el porcentaje que pasa de un escalón al siguiente, porque ahí se ve dónde se pierde la gente.",
+      "El modelo clásico tiene tres partes: atraer, interesar y cerrar. Para medir, conviene usar las etapas de tu propia venta, con un número para cada una.",
     ],
-    actualizado: "2026-11-23",
+    // 13-dic-2026: reescrito para «qué es un embudo», «embudo de ventas»,
+    // «funnel de ventas» y «embudo de conversión» (Search Console y Planificador).
+    actualizado: "2026-12-13",
     secciones: [
       {
-        h2: "Qué es un embudo de ventas, sin la lámina de siempre",
+        h2: "Qué es un embudo de ventas y para qué sirve",
         parrafo:
-          "Un embudo de ventas es el recorrido que hace una persona desde que descubre que existes hasta que te compra, dividido en etapas que puedes contar. Se llama embudo porque en cada paso quedan menos: eso es normal y no es el problema. El problema es no saber en cuál de los pasos se van, porque entonces se invierte a ciegas en el escalón equivocado.",
+          "Un embudo de ventas, también llamado funnel de ventas, es el recorrido que hace una persona desde que descubre que existes hasta que te compra, dividido en etapas que puedes contar. Se llama embudo porque en cada paso quedan menos personas, y eso es normal. Sirve para saber en cuál de los pasos se va la gente: sin ese dato se invierte a ciegas en el escalón equivocado.",
         bullets: [
-          { titulo: "Es un conteo", texto: "cada etapa tiene que tener su número." },
-          { titulo: "Las etapas son las tuyas", texto: "las de un consultorio no son las de una inmobiliaria. Copiar un embudo genérico de internet es el error de arranque más común." },
-          { titulo: "Se mide hacia abajo, no hacia arriba", texto: "la métrica que importa es qué porcentaje pasa de cada escalón al siguiente." },
+          { titulo: "Es un conteo", texto: "cada etapa tiene su número de personas, del mismo período." },
+          { titulo: "Se lee de arriba hacia abajo", texto: "la métrica que importa es qué porcentaje pasa de cada escalón al siguiente." },
           { titulo: "Sirve para decidir dónde gastar", texto: "si la caída está en la respuesta a los mensajes, invertir más en publicidad solo compra más gente a la que no vas a contestar." },
         ],
       },
       {
-        h2: "Un embudo real, con sus caídas",
+        h2: "Ejemplo de embudo de ventas, con sus caídas",
         parrafo:
-          "Este es un ejemplo con números inventados, pero con la forma que suelen tener los embudos reales. Lo interesante no son las cifras: es dónde está el escalón que más se encoge.",
+          "Este ejemplo usa números inventados, con la forma que suelen tener los embudos reales. La tasa de cada escalón se calcula dividiendo las personas que llegaron a esa etapa entre las de la etapa anterior: 260 ÷ 400 = 65 %. Lo que hay que buscar es el escalón que más se encoge.",
         tabla: {
           cabeceras: ["Etapa", "Personas", "Pasa a la siguiente"],
           filas: [
@@ -5755,13 +5755,45 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Agendaron una cita", "35", "39 %"],
             ["Compraron", "12", "34 %"],
           ],
-          nota: "Cifras de ejemplo para ilustrar la estructura. El escalón que salta a la vista es el segundo del cuadro: 140 personas escribieron y nadie las atendió de forma efectiva. Recuperar la mitad de esas daría más ventas que duplicar la inversión en publicidad, y cuesta bastante menos.",
+          nota: "Cifras de ejemplo. La caída que salta a la vista es la segunda: de 400 personas que escribieron, 140 no recibieron una respuesta efectiva. Recuperar la mitad de ellas suma unas 3 ventas con la misma inversión; conseguir esas 3 ventas comprando más publicidad exigiría subir el presupuesto en alrededor de un 25 %.",
         },
+      },
+      {
+        h2: "Las etapas de un embudo de ventas",
+        parrafo:
+          "El modelo clásico divide el embudo en tres partes, que en marketing se conocen por sus siglas en inglés: TOFU, MOFU y BOFU (parte alta, media y baja del embudo).",
+        sub: [
+          { h3: "Parte alta (TOFU): atraer", texto: "la persona descubre que existes: ve un anuncio, encuentra un artículo, pasa frente a tu local. Aquí se miden alcance y visitas, y todavía no hay nadie identificado." },
+          { h3: "Parte media (MOFU): interesar", texto: "la persona compara y pregunta: escribe por WhatsApp, deja su dato en un formulario, pide precios. Desde aquí ya es un lead, alguien con nombre y teléfono." },
+          { h3: "Parte baja (BOFU): cerrar", texto: "la persona está por decidir: agenda una cita, visita el proyecto o el local, recibe la cotización, negocia y compra." },
+          { h3: "Después de la venta: fidelizar", texto: "muchos modelos suman una etapa final para que el cliente vuelva a comprar o te recomiende. En compras únicas, como un lote o un auto, lo que se busca es la recomendación." },
+        ],
+        nota: {
+          tipo: "info",
+          titulo: "Para medir, usa las etapas de tu negocio",
+          texto: "El modelo clásico sirve para entender la idea. Para contar, hacen falta las etapas que ocurren en tu venta, con el nombre que usa tu equipo: una inmobiliaria cuenta leads, contactados, visitas al proyecto, separaciones y ventas; un consultorio cuenta mensajes, citas agendadas, pacientes que asistieron y tratamientos.",
+        },
+        enlaces: [{ label: "Qué es un lead y cómo se mide", href: "/blog/conversion/que-es-un-lead" }],
+      },
+      {
+        h2: "Embudo de ventas, de marketing y de conversión: en qué se diferencian",
+        parrafo: "Son nombres que se cruzan mucho. Esta es la forma más común de usarlos:",
+        tabla: {
+          cabeceras: ["Término", "Qué abarca"],
+          filas: [
+            ["Embudo de marketing", "La parte alta: desde que alguien te descubre hasta que deja su dato. Lo trabaja el área de marketing."],
+            ["Embudo de ventas", "El recorrido completo hasta la compra o, en algunas empresas, solo el tramo que atiende el equipo comercial."],
+            ["Embudo o funnel de conversión", "Los pasos para completar una acción concreta en la web o la app, como comprar en una tienda virtual o llenar un formulario."],
+            ["Pipeline de ventas", "Las oportunidades concretas que hay hoy en cada etapa, con su responsable y su próxima acción."],
+          ],
+          nota: "Separar marketing y ventas ayuda a repartir responsabilidades, pero conviene mirar el embudo completo: si cada área mira solo su mitad, nadie ve dónde se corta la cadena.",
+        },
+        enlaces: [{ label: "Pipeline de ventas: qué es, etapas y ejemplos por rubro", href: "/blog/conversion/pipeline-de-ventas" }],
       },
       {
         h2: "Cómo armar el tuyo en una tarde",
         parrafo:
-          "No hace falta software ni consultoría para empezar. Hace falta decidir las etapas y conseguir un número para cada una, aunque el primer mes sea aproximado.",
+          "Para empezar no hace falta software. Hace falta decidir las etapas y conseguir un número para cada una, aunque el primer mes sea aproximado.",
         pasos: [
           { titulo: "Escribe las etapas de tu venta real", texto: "las que ocurren en tu negocio, con el nombre que usa tu equipo. Entre cuatro y seis suelen bastar." },
           { titulo: "Define cuándo alguien pasa de una a otra", texto: "es la parte que más discusiones evita. ¿«Interesado» es que respondió o que preguntó el precio? Que esté escrito." },
@@ -5772,8 +5804,9 @@ export const BLOG_POSTS: BlogPost[] = [
         nota: {
           tipo: "aviso",
           titulo: "El escalón que casi siempre es el culpable",
-          texto: "En la mayoría de negocios pequeños que hemos medido, la caída más grande no está en la publicidad ni en el cierre: está entre el mensaje que entra y la respuesta. Gente que escribió y nadie contestó a tiempo. Es el arreglo más barato y el que más rápido se nota.",
+          texto: "En la mayoría de negocios pequeños que hemos medido, la caída más grande está entre el mensaje que entra y la respuesta: gente que escribió y nadie contestó a tiempo. Es el arreglo más barato y el que más rápido se nota.",
         },
+        enlaces: [{ label: "Gestión de leads: cómo organizarla paso a paso", href: "/blog/conversion/gestion-de-leads" }],
       },
       {
         h2: "Los errores que lo vuelven inútil",
@@ -5793,65 +5826,128 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Es el recorrido que hace una persona desde que te descubre hasta que te compra, dividido en etapas que puedes contar. Sirve para ver en qué escalón estás perdiendo gente y arreglar ese en lugar de gastar más arriba.",
       },
       {
+        q: "¿Qué es un funnel de ventas?",
+        a: "Es el mismo embudo de ventas con su nombre en inglés: funnel significa embudo. Se usa más en agencias y cursos de marketing digital.",
+      },
+      {
+        q: "¿Cuáles son las etapas de un embudo de ventas?",
+        a: "El modelo clásico tiene tres: atraer (parte alta), interesar (parte media) y cerrar (parte baja), y muchos suman una cuarta para fidelizar. Para medir conviene usar las etapas reales de tu venta, por ejemplo: lead, contactado, cita, propuesta y venta.",
+      },
+      {
         q: "¿Cuántas etapas debe tener?",
         a: "Entre cuatro y seis suele ser suficiente para un negocio pequeño o mediano. Más etapas no dan más precisión: dan más campos que nadie llena. Lo importante es que esté escrito cuándo alguien pasa de una a la siguiente.",
       },
       {
         q: "¿Necesito un software para tener un embudo?",
-        a: "Para empezar, no. Una hoja de cálculo con las etapas y un conteo semanal te muestra la forma del embudo y dónde está la caída. El software se vuelve necesario cuando el volumen hace imposible contar a mano o cuando varias personas tienen que trabajar sobre los mismos contactos.",
-      },
-      {
-        q: "¿Cuál es la diferencia entre embudo de marketing y de ventas?",
-        a: "Suele llamarse de marketing a la parte de arriba, hasta que alguien deja su dato, y de ventas a la parte de abajo, donde interviene una persona. Separarlos sirve para repartir responsabilidades, pero el embudo que vale es el completo: si cada área mira solo su mitad, nadie ve dónde se rompe la cadena.",
+        a: "Para empezar, no. Una hoja de cálculo con las etapas y un conteo semanal te muestra la forma del embudo y dónde está la caída. El software se vuelve necesario cuando el volumen hace imposible contar a mano o cuando varias personas trabajan sobre los mismos contactos.",
       },
       {
         q: "¿Qué porcentaje de conversión es bueno?",
-        a: "Depende tanto del rubro y del ticket que compararte con un promedio ajeno sirve de poco. El punto de referencia útil es tu propio mes anterior: si el paso entre dos etapas mejora, lo que hiciste funcionó. Esa comparación sí es válida porque es con tu mismo negocio.",
+        a: "Depende tanto del rubro y del ticket que compararte con un promedio ajeno sirve de poco. El punto de referencia útil es tu propio mes anterior: si el paso entre dos etapas mejora, lo que hiciste funcionó.",
       },
     ],
     cierre: "En Suggestion montamos el embudo con las etapas de tu operación y dejamos el seguimiento automatizado, para que la caída se vea sola.",
     moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
-    relacionados: ["que-es-un-lead", "que-es-un-crm", "cpl-vs-roas"],
+    relacionados: ["pipeline-de-ventas", "gestion-de-leads", "que-es-un-lead"],
   },
   {
     slug: "que-es-un-crm",
     categoria: "ia-automatizacion",
-    title: "Qué es un CRM y Cuándo lo Necesitas | Suggestion",
+    title: "Qué es un CRM: Para Qué Sirve, Tipos y Ejemplos | Suggestion",
     description:
-      "Qué es un CRM, para qué sirve en ventas y marketing, cuándo deja de alcanzar la hoja de cálculo y los cuatro campos que deciden si va a servir de algo.",
-    h1: "Qué es un CRM y cuándo lo necesitas",
+      "Qué es un CRM y para qué sirve en ventas y marketing: cómo funciona, tipos, ejemplos conocidos y cuándo deja de alcanzar el Excel en tu negocio.",
+    h1: "Qué es un CRM, para qué sirve y cuándo lo necesitas",
     excerpt:
-      "La mayoría de negocios no necesita un CRM más potente: necesita que alguien llene el que ya tiene. Esa diferencia explica casi todas las implementaciones que no sirvieron para nada.",
+      "Un CRM guarda la historia de cada cliente potencial: de dónde vino, qué se le dijo y qué toca hacer después. Aquí va cómo funciona, qué tipos hay, ejemplos conocidos y cómo saber si tu negocio ya lo necesita.",
     enCorto: [
-      "Un CRM es el lugar donde queda escrito quién te contactó, cuándo, de dónde vino, qué se habló y en qué etapa está: la memoria del área comercial, fuera de la cabeza de cada vendedor.",
-      "Una hoja de cálculo bien llevada sirve más tiempo del que se cree. Deja de alcanzar cuando dos personas se pisan los cambios, se pierden seguimientos o nadie sabe de dónde vino un cliente.",
-      "Al elegir uno, importa que tu equipo lo use: que se conecte con WhatsApp, funcione bien en el celular y obligue a llenar lo esencial, empezando por el origen del contacto.",
+      "Un CRM (Customer Relationship Management, «gestión de la relación con el cliente») es el sistema donde queda escrito quién te contactó, de dónde vino, qué se habló y en qué etapa está la venta.",
+      "Sirve para que ningún contacto se pierda por olvido, para que cada uno tenga un responsable y una próxima acción, y para saber qué campaña trajo cada venta.",
+      "Una hoja de cálculo alcanza mientras una sola persona lleve el seguimiento. El CRM hace falta cuando varias personas atienden los mismos contactos, se pierden seguimientos o nadie sabe de dónde vino un cliente.",
     ],
     // 10-dic-2026: lleva a CierraLead (caja a media lectura, «En corto» y cierre).
-    // Solo botones y enlaces: «actualizado» no cambia.
     cierralead: {
       texto:
         "Si tu equipo recibe leads de formularios de Meta o TikTok, CierraLead, el CRM que hicimos en Suggestion, los hace sonar en el celular del asesor en segundos y alerta al supervisor si en 15 minutos nadie los contactó.",
     },
     imagen: { src: "/assets/blog/hero-que-es-un-crm.webp", alt: "Ficha de cliente en un CRM con origen, responsable, etapa, próxima acción e historial de contactos, junto a las etapas de la venta", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    // 13-dic-2026: reescrito para «crm», «qué es un crm», «sistema crm» y
+    // «gestión de crm» (Search Console: «crm» en posición 52).
+    actualizado: "2026-12-13",
     secciones: [
       {
-        h2: "Qué es un CRM, en una frase",
+        h2: "Qué es un CRM",
         parrafo:
-          "Un CRM es el lugar donde queda escrito quién te contactó, cuándo, de dónde vino, qué se habló con esa persona y en qué etapa está hoy. El nombre viene de «gestión de la relación con el cliente», pero en la práctica es más simple: es la memoria del área comercial, fuera de la cabeza de cada vendedor.",
+          "Un CRM es el sistema donde queda escrito quién te contactó, cuándo, de dónde vino, qué se habló con esa persona y en qué etapa está hoy. La sigla viene del inglés Customer Relationship Management, «gestión de la relación con el cliente», y también se le dice sistema CRM o software CRM. En la práctica funciona como la memoria del área comercial: lo que antes estaba en la cabeza o en el celular de cada vendedor queda en un solo lugar, a nombre de la empresa.",
         bullets: [
-          { titulo: "No es una base de datos de contactos", texto: "una agenda guarda nombres y teléfonos; un CRM guarda el estado de cada conversación y qué toca hacer después." },
-          { titulo: "No es un software de facturación", texto: "se confunden a menudo. Uno gestiona oportunidades antes de la venta; el otro, documentos después." },
-          { titulo: "Sirve igual en marketing y en ventas", texto: "marketing necesita saber qué campaña trajo a quién; ventas necesita saber a quién le toca llamar hoy. El mismo registro responde las dos cosas." },
-          { titulo: "Su valor real es la continuidad", texto: "cuando un vendedor se va, con CRM se va la persona; sin CRM se van también sus clientes y todo lo que sabía de ellos." },
+          { titulo: "CRM y agenda de contactos", texto: "la agenda guarda nombres y teléfonos. El CRM guarda además el estado de cada conversación y qué toca hacer después." },
+          { titulo: "CRM y software de facturación", texto: "se confunden a menudo. El CRM trabaja las oportunidades antes de la venta; la facturación, los documentos después." },
         ],
       },
       {
-        h2: "Cuándo deja de alcanzar la hoja de cálculo",
+        h2: "Cómo funciona un CRM, paso a paso",
         parrafo:
-          "Una hoja de cálculo bien llevada es un CRM perfectamente válido durante más tiempo del que la mayoría cree. Estas son las señales de que ya se quedó corta, y conviene esperarlas en lugar de adelantarse.",
+          "Cambie la marca o el rubro, todos los CRM siguen el mismo recorrido. Así avanza un contacto desde que llega hasta que compra o se descarta:",
+        pasos: [
+          { titulo: "Entra el contacto", texto: "desde un formulario de Facebook o TikTok, un mensaje de WhatsApp, una llamada o la web. Se registra con su origen y su fecha, de preferencia sin que nadie los escriba a mano." },
+          { titulo: "Se asigna a un responsable", texto: "una persona con nombre, por turnos o por zona. Desde ese momento hay alguien a quien preguntarle qué pasó con ese cliente." },
+          { titulo: "Se le contacta y se anota", texto: "cada llamada, mensaje o visita queda en la ficha, con lo que se habló. Así cualquiera del equipo puede retomar la conversación." },
+          { titulo: "Avanza por etapas", texto: "nuevo, contactado, interesado, cita, propuesta, venta. El tablero con esas columnas se llama pipeline de ventas." },
+          { titulo: "Se programa la próxima acción", texto: "con fecha. El CRM la recuerda y avisa si se venció, y ahí se recuperan las ventas que se perdían por olvido." },
+          { titulo: "Se mide", texto: "cuántos contactos entran por canal, cuántos se atienden a tiempo, cuántos llegan a cita y cuántos compran. Con eso se decide dónde poner el presupuesto." },
+        ],
+        enlaces: [
+          { label: "Pipeline de ventas: qué es, etapas y ejemplos", href: "/blog/conversion/pipeline-de-ventas" },
+          { label: "Gestión de leads: cómo organizarla paso a paso", href: "/blog/conversion/gestion-de-leads" },
+        ],
+      },
+      {
+        h2: "Para qué sirve un CRM en ventas y marketing",
+        parrafo: "La misma ficha responde preguntas distintas según quién la mire.",
+        bullets: [
+          { titulo: "Para el vendedor", texto: "a quién le toca llamar hoy, qué le dijo la última vez y qué le prometió." },
+          { titulo: "Para marketing", texto: "qué campaña, anuncio o canal trajo a cada cliente, y cuál trae contactos que de verdad compran." },
+          { titulo: "Para el gerente", texto: "cuántos contactos atendió cada asesor, en cuánto tiempo y cuántos convirtió en venta." },
+          { titulo: "Para la empresa", texto: "la continuidad: si un vendedor se va, sus clientes y todo lo que sabía de ellos se quedan en el sistema." },
+        ],
+      },
+      {
+        h2: "Tipos de CRM",
+        parrafo:
+          "La clasificación clásica distingue tres tipos según para qué se usa la información. Casi todos los programas actuales mezclan los tres, y en una empresa pequeña el que rinde primero es el operativo.",
+        sub: [
+          { h3: "CRM operativo", texto: "ordena el día a día comercial: registrar contactos, asignarlos, programar seguimientos y mover cada oportunidad por etapas. Es lo que la mayoría tiene en mente cuando dice «CRM»." },
+          { h3: "CRM analítico", texto: "cruza los datos para responder qué canal trae mejores clientes, en qué etapa se pierden y cuánto tarda una venta en cerrarse. Depende de que el operativo esté bien llenado." },
+          { h3: "CRM colaborativo", texto: "comparte la historia del cliente entre áreas: ventas, atención al cliente, cobranza. Sirve cuando un mismo cliente habla con varias personas de la empresa." },
+          { h3: "CRM por canal o por rubro", texto: "además de los tres clásicos, hay CRM pensados para un canal, como los que trabajan dentro de WhatsApp, y otros para un rubro, como el inmobiliario o el automotriz, que traen sus etapas y reportes ya armados." },
+        ],
+        enlaces: [
+          { label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" },
+          { label: "CRM inmobiliario: qué debe tener", href: "/blog/inmobiliario/crm-inmobiliario" },
+        ],
+      },
+      {
+        h2: "Ejemplos de CRM conocidos",
+        parrafo:
+          "Estos son algunos de los más usados. Ninguno es el mejor para todos: conviene elegir por cómo te llegan los clientes y por lo que se te cae hoy.",
+        tabla: {
+          cabeceras: ["CRM", "Enfoque", "Encaja si…"],
+          filas: [
+            ["Salesforce", "CRM muy configurable para empresas grandes", "tienes varios equipos comerciales y presupuesto para implementarlo con especialistas"],
+            ["HubSpot", "CRM con herramientas de marketing", "quieres CRM, correos y páginas de captura juntos; tiene un plan gratuito para empezar"],
+            ["Zoho CRM", "CRM general muy configurable", "necesitas adaptar campos, procesos y reportes a tu operación"],
+            ["Pipedrive", "Pipeline de ventas visual", "tu equipo trabaja oportunidades de venta consultiva, una por una"],
+            ["Kommo", "CRM centrado en los chats de WhatsApp, Instagram y Facebook", "casi todas tus ventas se conversan por mensajes"],
+            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con aviso al celular del asesor", "eres inmobiliaria o concesionario, pautas con formularios y tus asesores están en campo"],
+          ],
+          nota: "CierraLead es el CRM que desarrollamos en Suggestion. Está en la lista porque resuelve un caso puntual: los leads de formularios que se enfrían si nadie los llama a tiempo.",
+        },
+        enlaces: [{ label: "Kommo CRM: precios en Perú y alternativas", href: "/blog/ia-automatizacion/kommo-crm-precios" }],
+      },
+      {
+        h2: "Cuándo deja de alcanzar el Excel",
+        parrafo:
+          "Una hoja de cálculo bien llevada funciona como CRM durante más tiempo del que se cree. Estas son las señales de que ya se quedó corta:",
         tabla: {
           cabeceras: ["Señal", "Qué está pasando"],
           filas: [
@@ -5861,13 +5957,14 @@ export const BLOG_POSTS: BlogPost[] = [
             ["El reporte mensual se arma a mano y tarda un día", "Necesitas que los datos ya estén estructurados"],
             ["Los mensajes de WhatsApp viven en el celular de alguien", "Necesitas que la conversación sea de la empresa, no de la persona"],
           ],
-          nota: "Si ninguna de estas te pasa todavía, un CRM no te va a dar más ventas: te va a dar más trabajo administrativo. La herramienta tiene que llegar cuando el problema ya existe.",
+          nota: "Si ninguna de estas te pasa todavía, un CRM te va a dar más trabajo administrativo antes que más ventas. Conviene que llegue cuando el problema ya existe.",
         },
+        enlaces: [{ label: "Seguimiento de clientes: la planilla en Excel, paso a paso", href: "/blog/conversion/seguimiento-de-clientes" }],
       },
       {
         h2: "Los cuatro campos que deciden si va a servir",
         parrafo:
-          "Casi todas las implementaciones que fracasan lo hacen por la misma razón: se configuraron treinta campos y el equipo no llena ninguno. Estos cuatro, bien puestos y obligatorios, valen más que el resto juntos.",
+          "La gestión de un CRM falla casi siempre por la misma razón: se configuraron treinta campos y el equipo no llena ninguno. Estos cuatro, bien puestos y obligatorios, valen más que el resto juntos.",
         pasos: [
           { titulo: "Origen", texto: "de dónde vino la persona, escrito al crear el registro y no después. Sin este campo no hay forma de saber qué campaña funcionó." },
           { titulo: "Fecha de entrada", texto: "porque una venta que cierra hoy con un contacto de hace dos meses no la pagó la campaña de este mes. Sin la fecha, los números se inflan solos." },
@@ -5877,13 +5974,13 @@ export const BLOG_POSTS: BlogPost[] = [
         nota: {
           tipo: "aviso",
           titulo: "La regla que salva implementaciones",
-          texto: "Tres campos obligatorios y bien llenados valen más que veinte opcionales a medias. Si el equipo tarda más de treinta segundos en registrar un contacto, va a dejar de hacerlo, y un CRM a medio llenar miente con mucha seguridad.",
+          texto: "Tres campos obligatorios y bien llenados valen más que veinte opcionales a medias. Si registrar un contacto toma más de treinta segundos, el equipo deja de hacerlo y los reportes salen con huecos que nadie ve.",
         },
       },
       {
         h2: "Qué mirar al elegir uno",
         parrafo:
-          "La comparación de funcionalidades es la peor forma de elegir: todos los CRM del mercado hacen lo básico. Lo que cambia es si tu equipo lo va a usar.",
+          "Todos los CRM del mercado hacen lo básico, así que comparar listas de funciones ayuda poco. Lo que decide es si tu equipo lo va a usar.",
         bullets: [
           { titulo: "Que se conecte con WhatsApp", texto: "en Perú la mayoría de conversaciones comerciales pasa por ahí. Un CRM al que hay que copiar los mensajes a mano no se va a usar." },
           { titulo: "Que funcione bien en celular", texto: "si tu equipo vende en calle o en sala, la app importa más que el panel de escritorio." },
@@ -5899,6 +5996,10 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Es el sistema donde queda registrado quién te contactó, de dónde vino, qué se conversó y en qué etapa está. Sirve para que ningún contacto se pierda por olvido, para saber qué campaña trajo qué venta y para que la información del área comercial sea de la empresa y no de la memoria de cada vendedor.",
       },
       {
+        q: "¿Qué significa CRM?",
+        a: "Son las siglas de Customer Relationship Management: gestión de la relación con los clientes. «Sistema CRM», «software CRM» y «plataforma CRM» se usan como sinónimos para el programa donde se lleva esa gestión.",
+      },
+      {
         q: "¿Cuál es la diferencia entre un CRM y un ERP?",
         a: "El CRM gestiona lo que pasa antes de la venta: contactos, oportunidades y seguimiento. El ERP gestiona la operación interna: inventario, compras, producción, contabilidad. Son sistemas distintos con públicos distintos, aunque muchas empresas terminan conectándolos.",
       },
@@ -5907,29 +6008,25 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "No necesariamente. Mientras una persona pueda llevar el seguimiento sin perder nada, una hoja de cálculo ordenada funciona. El CRM se vuelve necesario cuando hay varias personas trabajando los mismos contactos, cuando se pierden seguimientos por olvido o cuando no puedes decir de dónde vino cada cliente.",
       },
       {
+        q: "¿Hay CRM gratis?",
+        a: "Sí. HubSpot tiene un plan gratuito y otros, como Zoho CRM, ofrecen versiones gratis con funciones básicas y pocos usuarios. Sirven para empezar; los límites aparecen al sumar usuarios, automatizaciones o la conexión con WhatsApp.",
+      },
+      {
         q: "¿Cuánto cuesta un CRM?",
-        a: "Hay opciones gratuitas con las funciones básicas y planes por usuario al mes que suben según lo que necesites. Pero el costo del software casi nunca es el costo real: la partida más grande es configurarlo bien y lograr que el equipo lo use. Un CRM caro sin adopción cuesta más que uno gratuito bien llevado.",
+        a: "Los planes pagados se cobran casi siempre por usuario al mes. Kommo, por ejemplo, cuesta entre 20 y 45 dólares por usuario al mes en Latinoamérica, con pago semestral. El software rara vez es el gasto más grande: lo que más cuesta es configurarlo bien y lograr que el equipo lo use todos los días.",
+      },
+      {
+        q: "¿Un CRM sirve para WhatsApp?",
+        a: "Sí, si se conecta por la API oficial de WhatsApp Business: los mensajes entran al CRM, quedan en la ficha del cliente y cualquier asesor puede continuar la conversación. Sin esa conexión, los chats se quedan en el celular de cada vendedor.",
       },
       {
         q: "¿Cuánto tarda en implementarse?",
-        a: "Una configuración básica con los campos esenciales y un pipeline simple puede estar en semanas. Lo que toma tiempo es acordar las etapas, decidir qué se registra y conseguir que el equipo lo haga todos los días. Eso toma meses.",
-      },
-      {
-        q: "¿Qué significa CRM?",
-        a: "Son las siglas de Customer Relationship Management: gestión de la relación con los clientes. En la práctica, es el sistema donde queda cada contacto, en qué etapa está y cuál es el próximo paso.",
-      },
-      {
-        q: "¿Qué tipos de CRM hay?",
-        a: "Se suelen distinguir tres: el operativo, que ordena el día a día de ventas y seguimiento; el analítico, que cruza los datos para ver qué canal y qué etapa rinden; y el colaborativo, que comparte la información del cliente entre áreas. En una empresa pequeña, lo primero que rinde es el operativo.",
-      },
-      {
-        q: "¿Qué beneficios tiene un CRM para las empresas?",
-        a: "Que ningún contacto se pierda, que cada uno tenga una próxima acción con fecha y que puedas medir cuántos pasan de interesado a venta y de qué canal vienen. Además, la información queda en la empresa aunque el asesor se vaya.",
+        a: "Una configuración básica con los campos esenciales y un pipeline simple puede estar lista en semanas. Lo que toma meses es acordar las etapas, decidir qué se registra y conseguir que el equipo lo haga todos los días.",
       },
     ],
     cierre: "En Suggestion implementamos el CRM con los campos mínimos que el equipo sí llena, y conectado a WhatsApp, que es por donde entra casi todo.",
     moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
-    relacionados: ["crm-inmobiliario", "que-es-un-lead", "como-automatizar-whatsapp"],
+    relacionados: ["crm-para-whatsapp", "gestion-de-leads", "kommo-crm-precios"],
   },
   {
     slug: "que-es-el-remarketing",
