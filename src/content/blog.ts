@@ -736,6 +736,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Pide en blanco y negro, fondo blanco y estilo plano; genera varias rondas cambiando una cosa a la vez y quédate con dos o tres rumbos.",
       "La IA entrega PNG: para imprimir hay que pasarlo a vector. Y en Perú el INDECOPI rechazó en 2024 registrar por derecho de autor obras hechas solo con IA; registrar la marca es otro trámite.",
     ],
+    imagen: { src: "/assets/blog/hero-crear-logo-con-ia.webp", alt: "Prompt para crear un logo con IA y cuatro variantes del logo de una panadería de ejemplo, del PNG de la IA al vector para imprimir", w: 1200, h: 750 },
     date: "2026-01-21",
     actualizado: "2026-11-23",
     secciones: [
@@ -937,6 +938,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Conviene cuando la marca ya no representa lo que el negocio hace hoy, no conecta con el cliente que quieres o cambió tu modelo de negocio. No porque a ti ya te aburre.",
       "Cuanto más te conocen tus clientes, más caro sale romper con lo anterior. Si cambia el dominio, cada URL antigua necesita su redirección para no perder posicionamiento.",
     ],
+    imagen: { src: "/assets/blog/hero-que-es-rebranding.webp", alt: "Diferencia entre un refresh, que actualiza el logo y conserva el nombre, y un rebranding total, que cambia el nombre y la identidad", w: 1200, h: 750 },
     date: "2026-01-28",
     actualizado: "2026-11-23",
     secciones: [
@@ -1045,6 +1047,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Funciona en tres etapas: atraer, convertir y fidelizar. Si una falla, se cae la cadena entera.",
       "Se mide en leads, citas, cierres y costo por lead. Los primeros leads pueden llegar en la primera semana de pauta; saber si el canal es rentable toma unos 90 días, y el SEO, de 6 a 12 meses.",
     ],
+    imagen: { src: "/assets/blog/hero-que-es-el-marketing-digital.webp", alt: "Las tres etapas del marketing digital, atraer, convertir y fidelizar, con sus canales y las métricas con que se mide", w: 1200, h: 750 },
     date: "2026-02-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -1177,6 +1180,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Meta necesita unos 50 eventos de optimización por semana en cada conjunto de anuncios para salir de la fase de aprendizaje. Si tu presupuesto no llega, optimiza por un evento más frecuente.",
       "En Perú el costo por lead va de S/3 a S/40 según el rubro (rangos de mercado de octubre de 2026, sin la gestión).",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-invertir-en-ads-peru.webp", alt: "Cálculo del presupuesto de publicidad desde la meta: 10 ventas, 20 % de cierre, 50 leads a S/15 cada uno, S/750 de pauta al mes", w: 1200, h: 750 },
     date: "2026-02-11",
     actualizado: "2026-11-23",
     secciones: [
@@ -1334,6 +1338,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El orden correcto empieza por definir una sola acción principal y registrar el dominio a tu nombre. El diseño es la última capa.",
       "Google evalúa la experiencia con tres medidas de usuarios reales, las Core Web Vitals. Para que la carga se considere buena, el LCP tiene que estar por debajo de 2,5 segundos.",
     ],
+    imagen: { src: "/assets/blog/hero-como-crear-una-pagina-web.webp", alt: "Página web de ejemplo con una sola acción principal y las tres Core Web Vitals con sus umbrales: LCP, INP y CLS", w: 1200, h: 750 },
     date: "2026-02-18",
     actualizado: "2026-11-23",
     secciones: [
@@ -1446,6 +1451,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Estar indexado no es estar posicionado: Google muestra la página que mejor responde a lo que se buscó, así que necesitas una página por intención.",
       "Decide si tu servicio se busca con el nombre de tu ciudad o sin él, y abre Search Console, que es gratis, para ver qué páginas tiene Google y con qué búsquedas apareces.",
     ],
+    imagen: { src: "/assets/blog/hero-posicionamiento-web-como-aparecer-en-google.webp", alt: "Cuatro búsquedas con intenciones distintas y la página que le corresponde a cada una: artículo, guía, servicio y ficha local", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -1562,6 +1568,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Casi todas entregan PNG en el plan gratis. El vector, que es lo que pide una imprenta, suele estar en los planes de pago.",
       "Antes de pagar, revisa si permite uso comercial y si lo que generas queda público: el plan gratis de Recraft no permite uso comercial y en el de Ideogram las imágenes son públicas.",
     ],
+    imagen: { src: "/assets/blog/hero-mejores-ia-para-crear-logos.webp", alt: "Comparación de siete IA para crear logos: ChatGPT, Gemini, Ideogram, Recraft, Illustrator, Canva y Looka, con lo que mejor hace y el formato que entrega cada una", w: 1200, h: 750 },
     date: "2026-02-25",
     actualizado: "2026-11-23",
     secciones: [
@@ -1873,6 +1880,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "No lee la mente ni es un botón de compra: muestra tendencias en grupos. Lo aplicable son sesgos como el ancla de precio y la prueba social.",
       "No necesitas un laboratorio: con pruebas comparativas y mapas de calor se consigue la mayor parte del beneficio.",
     ],
+    imagen: { src: "/assets/blog/hero-que-es-neuromarketing.webp", alt: "Ficha de un producto de ejemplo con mapa de calor de la mirada, precio ancla tachado y reseñas como prueba social", w: 1200, h: 750 },
     date: "2026-03-11",
     actualizado: "2026-11-23",
     secciones: [
@@ -1982,6 +1990,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El ROAS es cuánto vendiste por cada sol invertido: S/1,000 que se vuelven S/5,000 en ventas dan un ROAS de 5. Sirve cuando la venta es directa, como en e-commerce.",
       "Un ROAS no dice nada sin tu margen: divide 1 entre tu margen bruto y sabrás por debajo de qué ROAS pierdes dinero. Con 50 % de margen, el equilibrio es 2.",
     ],
+    imagen: { src: "/assets/blog/hero-cpl-vs-roas.webp", alt: "CPL y ROAS con ejemplo: S/1,000 entre 50 leads da un CPL de S/20; S/5,000 en ventas entre S/1,000 invertidos da un ROAS de 5", w: 1200, h: 750 },
     date: "2026-03-18",
     actualizado: "2026-11-23",
     secciones: [
@@ -2080,6 +2089,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El desarrollo profesional cuesta más y tarda semanas, pero permite optimizar la velocidad, el SEO técnico y la conversión: es la opción cuando la web es tu canal de ventas.",
       "El costo que casi nadie cuenta es migrar: el contenido no se exporta de forma útil y las URLs cambian, así que dejar un constructor es rehacer la web.",
     ],
+    imagen: { src: "/assets/blog/hero-crear-pagina-web-wix-vs-profesional.webp", alt: "Comparación entre un constructor como Wix y el desarrollo profesional en tiempo, costo, velocidad, SEO y diseño", w: 1200, h: 750 },
     date: "2026-03-25",
     actualizado: "2026-11-23",
     secciones: [
@@ -2193,6 +2203,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La app gratuita de WhatsApp Business basta para un negocio pequeño con una persona atendiendo; la API es para equipos con varios asesores y volumen alto.",
       "No se automatiza un reclamo ni una negociación de precio. Y pasadas 24 horas desde el último mensaje del cliente, WhatsApp solo permite plantillas aprobadas.",
     ],
+    imagen: { src: "/assets/blog/hero-como-automatizar-whatsapp.webp", alt: "Conversación de WhatsApp con una respuesta automática que deriva un lead caliente a una asesora, y los cinco pasos para automatizar", w: 1200, h: 750 },
     date: "2026-04-01",
     actualizado: "2026-11-23",
     secciones: [
@@ -2658,6 +2669,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Las reseñas se piden en el momento: al pagar, con un QR en la cuenta o en la mesa que lleve directo a escribirla.",
       "Para llenar los días flojos, mueve el día y no el precio: una propuesta que solo existe de martes a jueves. Mide reservas, pedidos y ticket promedio.",
     ],
+    imagen: { src: "/assets/blog/hero-marketing-para-restaurantes.webp", alt: "Tarjeta de mesa con QR para pedir reseñas, la semana con martes a jueves destacados y los números que mide un restaurante", w: 1200, h: 750 },
     date: "2026-04-29",
     actualizado: "2026-11-23",
     secciones: [
@@ -2789,6 +2801,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La cita perdida cuesta más que el lead caro: una confirmación por WhatsApp el día anterior reduce las ausencias y cuesta prácticamente nada.",
       "En publicidad de salud, las plataformas rechazan los anuncios que dan por hecho el estado de salud de quien los ve o que prometen resultados. Escribirlos en tercera persona suele bastar.",
     ],
+    imagen: { src: "/assets/blog/hero-como-conseguir-mas-pacientes.webp", alt: "Recordatorio de cita por WhatsApp confirmado por la paciente y la agenda del día siguiente con citas confirmadas", w: 1200, h: 750 },
     date: "2026-05-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -2979,6 +2992,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Es ruido creer que reemplaza la estrategia, o publicar contenido 100 % automático sin edición: se nota y daña la marca.",
       "Empieza por una sola tarea repetitiva y medible, anota cuánto te toma hoy y comprueba si ahorra tiempo.",
     ],
+    imagen: { src: "/assets/blog/hero-ia-en-el-marketing.webp", alt: "Lo que la IA sí hace bien en marketing y lo que necesita siempre a una persona", w: 1200, h: 750 },
     date: "2026-05-20",
     actualizado: "2026-11-23",
     secciones: [
@@ -3084,6 +3098,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El formato decide si te creen: un recorrido en video vertical por el terreno real trae menos leads que un anuncio bonito, pero mejor informados.",
       "La venta suele perderse entre el lead y la visita: agenda cerrada («el sábado a las 10»), recordatorio con la ubicación exacta y, en proyectos alejados, transporte resuelto.",
     ],
+    imagen: { src: "/assets/blog/hero-marketing-inmobiliario-ejemplos.webp", alt: "Video vertical de recorrido por un terreno y los tres ángulos que venden un lote: valorización, oportunidad con fecha y proyección de vida", w: 1200, h: 750 },
     date: "2026-05-27",
     actualizado: "2026-11-23",
     secciones: [
@@ -3677,6 +3692,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La denominación de origen no te distingue por sí sola: en Ica hay 235 productores autorizados, de 533 en todo el país (registro de la DO Pisco, julio de 2025).",
       "La venta se concentra en fechas como Fiestas Patrias, el Día del Pisco Sour y el regalo corporativo de fin de año, y esas campañas se preparan semanas antes. El enoturismo es tu otra tienda.",
     ],
+    imagen: { src: "/assets/blog/hero-como-vender-pisco-y-vino-por-internet.webp", alt: "Botella de pisco y las fechas que concentran la venta: Día del Pisco Sour, Vendimia, Fiestas Patrias y regalo corporativo", w: 1200, h: 750 },
     date: "2026-06-20",
     actualizado: "2026-11-23",
     secciones: [
@@ -3779,6 +3795,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Ica es la segunda región agroexportadora del país, detrás de La Libertad, y la uva pesa el 32,8 % de su valor agroexportado (referencia de 2024).",
       "Una oportunidad de exportación no se cierra en la feria, se abre ahí: entre el primer contacto y la primera orden pueden pasar meses, y el seguimiento es la mitad del trabajo.",
     ],
+    imagen: { src: "/assets/blog/hero-marketing-para-agroexportadoras.webp", alt: "Peso de la uva, la palta, el arándano y el espárrago en el valor agroexportado de Ica, y lo que revisa un importador en la web", w: 1200, h: 750 },
     date: "2026-06-24",
     actualizado: "2026-11-23",
     secciones: [
@@ -4047,6 +4064,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "El estándar profesional es couché de 350 g, y el acabado más elegido, el plastificado mate: no deja huellas y se puede escribir encima.",
       "En octubre de 2026, el millar a full color por ambas caras con plastificado mate va desde unos S/60 (rangos de mercado). Medio millar no cuesta la mitad: casi todo el costo es preparar la máquina.",
     ],
+    imagen: { src: "/assets/blog/hero-tarjetas-de-presentacion-medidas-y-errores.webp", alt: "Tarjetas de presentación de 9 × 5 cm y de 8.5 × 5.5 cm con sus medidas, en couché de 350 g con plastificado mate", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -4149,6 +4167,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "En octubre de 2026, las letras corpóreas iluminadas van de unos S/1,200 a S/5,000 en formato pequeño o mediano y hasta S/15,000 en gran formato (rangos de mercado). La instalación casi nunca viene en el primer precio.",
       "Pregunta en tu municipalidad antes de fabricar: la autorización la tramita el negocio y las medidas máximas cambian según el distrito y la vía.",
     ],
+    imagen: { src: "/assets/blog/hero-letreros-para-negocio-cual-elegir.webp", alt: "Fachada de un negocio de ejemplo con letras corpóreas iluminadas y letrero de bandera, junto a los tipos de letrero según el local", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -4256,6 +4275,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "En octubre de 2026, el bordado en pecho va desde unos S/8 por prenda a partir de 12 unidades, y el DTF baja de unos S/25 por una sola prenda a unos S/12 por prenda en 50 (rangos de mercado).",
       "Hay costos que se pagan una sola vez, como la digitalización del logo para bordado, de S/30 a S/80: pide que te entreguen ese archivo.",
     ],
+    imagen: { src: "/assets/blog/hero-polos-personalizados-para-empresa.webp", alt: "Polo con el logo en el pecho y las tres técnicas de personalización: bordado, DTF y serigrafía, con la cantidad mínima de cada una", w: 1200, h: 750 },
     date: "2026-10-04",
     actualizado: "2026-11-23",
     secciones: [
@@ -4810,6 +4830,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Lo que mueve el precio son las integraciones (pagos, CRM, reservas) y quién hace los textos y las fotos.",
       "Construir no es lo mismo que tener: el dominio y el hosting se pagan cada año, y tienen que quedar a nombre de tu empresa.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-una-pagina-web-en-peru.webp", alt: "Precios de una página web en Perú: landing desde S/300, web informativa desde S/800, corporativa desde S/2,000 y tienda virtual desde S/2,500", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-11-23",
     secciones: [
@@ -4915,6 +4936,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Cuando la agencia cobra un porcentaje de la inversión en pauta, la comisión habitual va de 12 % a 18 %, según el monto invertido.",
       "El fee no incluye la publicidad: pide el fee y la inversión en anuncios en líneas separadas, y el alcance mensual por escrito para comparar propuestas.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cobra-una-agencia-de-marketing-digital-en-peru.webp", alt: "Lo que cobra al mes un community manager o una agencia de marketing en Perú, de S/1,500 a S/60,000, y la comisión de 12 a 18 % sobre la pauta", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-11-23",
     secciones: [
@@ -5022,6 +5044,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La diferencia de precio no está en el dibujo: está en la investigación previa y en el sistema con el que vas a aplicar el logo. Un logo suelto no es una identidad de marca.",
       "En cualquier rango tienes que recibir el vectorial editable y las versiones horizontal, vertical, a un color y en negativo, con los derechos a tu nombre por escrito.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-logotipo-en-peru.webp", alt: "Precios de un logo en Perú: de S/800 a S/2,500 con un freelance, de S/3,500 a S/9,000 con un estudio y de S/10,000 a S/25,000 con una agencia", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-11-23",
     secciones: [
@@ -5123,6 +5146,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Antes de comparar cotizaciones, pregunta si el precio incluye IGV: la diferencia es de 18 % y explica buena parte de los presupuestos que parecen distintos.",
       "Imprimir es lo barato; repartirlos bien es lo que decide si la campaña sirve. Un volante funciona con una sola oferta y un motivo para guardarlo.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-millar-de-volantes-en-peru.webp", alt: "Volante A5 de ejemplo y el precio por millar: desde S/100 en couché de 115 g y desde S/140 en couché de 150 g", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-11-23",
     secciones: [
@@ -5224,6 +5248,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Se paga por clase: registra solo las clases en las que vendes o vas a vender pronto. Registrar «por si acaso» multiplica el costo sin darte más protección.",
       "La tasa no se devuelve si te deniegan la solicitud. La búsqueda previa cuesta unas decenas de soles por clase y es lo que te protege de pagar por un rechazo.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-registrar-una-marca-en-indecopi.webp", alt: "Tasas de Indecopi para registrar una marca: S/534.90 la primera clase, S/533.30 cada clase adicional y S/401.20 para MYPE", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-11-23",
     secciones: [
@@ -5331,6 +5356,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "En octubre de 2026, una sesión estratégica de unas dos horas va desde unos S/300 y un plan estratégico completo, entre S/5,000 y S/15,000 (rangos de mercado).",
       "Vale lo que cuesta si trae un objetivo en número y con fecha, a quién le hablas y quién ejecuta cada cosa. La mayoría de planes fracasa porque nadie los ejecutó.",
     ],
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-plan-de-marketing-en-peru.webp", alt: "Cuatro formas de comprar un plan de marketing y su precio: sesión estratégica, diagnóstico, plan estratégico y acompañamiento mensual", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-11-23",
     secciones: [
@@ -5435,6 +5461,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Desconfía de quien garantiza posiciones o ventas concretas, o de quien no quiere que la cuenta publicitaria esté a tu nombre.",
       "Antes de firmar, acuerda por escrito que las cuentas, el píxel, la analítica y el dominio quedan a nombre de tu empresa, y qué se entrega cada mes, con cantidades.",
     ],
+    imagen: { src: "/assets/blog/hero-como-elegir-una-agencia-de-marketing-digital.webp", alt: "Lista de lo que hay que pedir a una agencia de marketing antes de firmar y señales para desconfiar", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -5534,6 +5561,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La relevancia se trabaja completando el perfil con precisión, empezando por la categoría principal, que es el campo que más pesa.",
       "La prominencia se construye con reseñas recientes y respondidas, pedidas de forma sistemática. Y antes que nada, confirma que el perfil está verificado.",
     ],
+    imagen: { src: "/assets/blog/hero-como-aparecer-primero-en-google-maps.webp", alt: "Mapa con un negocio de ejemplo destacado y los tres factores con que Google ordena el mapa: relevancia, distancia y prominencia", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-22",
     secciones: [
@@ -5633,6 +5661,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Busca primero si tu negocio ya existe: Google crea fichas solo, a partir de información pública. Si existe, se reclama; si no, se crea.",
       "Google decide qué métodos de verificación te ofrece, como teléfono, correo, video o postal. Ya verificada, completa primero la categoría principal y el nombre, la dirección y el teléfono escritos igual que en tu web.",
     ],
+    imagen: { src: "/assets/blog/hero-ficha-de-empresa-en-google-crear-y-verificar.webp", alt: "Ficha de empresa verificada de un negocio de ejemplo y los métodos de verificación de Google con su tiempo", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6054,6 +6083,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "No crea demanda ni funciona hacia atrás: solo alcanza a quien llegó después de instalar la medición, así que conviene instalarla desde hoy aunque todavía no pautes.",
       "Para no cansar a nadie, pon tope de frecuencia, fecha de caducidad a la audiencia y un mensaje distinto según lo que hizo cada persona.",
     ],
+    imagen: { src: "/assets/blog/hero-que-es-el-remarketing.webp", alt: "Remarketing: cinco audiencias según lo que hizo cada persona y el anuncio que le corresponde a cada una", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6153,6 +6183,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Esconder el precio no sube la conversión, la baja. Un precio de referencia o la cuota mensual ayuda, sobre todo en tratamientos de monto alto.",
       "El dinero suele estar en la silla vacía: citas que no se cumplen, presupuestos sin seguimiento y pacientes que no regresan. Un recordatorio la víspera y el mismo día tapa la primera fuga.",
     ],
+    imagen: { src: "/assets/blog/hero-marketing-para-clinicas-dentales.webp", alt: "Línea de tiempo de recordatorios y seguimientos de una clínica dental y las tres fugas que dejan la silla vacía", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6275,6 +6306,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Pon en el anuncio el rango de precio, la inicial y la ubicación real: recibes menos contactos y más visitas de gente que puede pagar.",
       "En lotes la venta ocurre en la visita: confírmala la víspera y el mismo día, y mide cuántos contactos llegan a visitar, que es lo que mejor anticipa las ventas del mes siguiente.",
     ],
+    imagen: { src: "/assets/blog/hero-como-conseguir-clientes-para-vender-terrenos.webp", alt: "Tres compradores de terrenos, qué busca cada uno y qué le da miedo", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-23",
     secciones: [
@@ -6657,6 +6689,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La venta suele morir cuando el cliente pregunta el precio y recibe solo la cifra: responde la cifra, qué incluye y una pregunta de vuelta.",
       "El tiempo de respuesta decide casi todo: define por escrito quién contesta y en qué horario. Y no escribas a listas compradas: es la vía rápida a que te restrinjan la cuenta.",
     ],
+    imagen: { src: "/assets/blog/hero-como-vender-por-whatsapp-paso-a-paso.webp", alt: "Conversación de venta por WhatsApp Business con precio, qué incluye y una pregunta de vuelta, junto a etiquetas y respuestas rápidas", w: 1200, h: 750 },
     date: "2026-10-06",
     actualizado: "2026-11-22",
     secciones: [
@@ -7512,6 +7545,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Nunca debe dar descuentos, separar una unidad ni prometer plazos o financiamiento por su cuenta.",
       "Cada conversación tiene que quedar en el CRM con la campaña de origen; si no, no sabrás qué anuncio trajo la venta.",
     ],
+    imagen: { src: "/assets/blog/hero-chatbot-whatsapp-inmobiliaria.webp", alt: "Agente de IA en WhatsApp que califica a un interesado en un lote y agenda la visita, con la ficha del lead calificado", w: 1200, h: 750 },
     date: "2026-11-16",
     actualizado: "2026-11-20",
     secciones: [

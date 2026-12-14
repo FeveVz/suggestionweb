@@ -202,9 +202,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const blogPosts: MetadataRoute.Sitemap = BLOG_POSTS.map((p) => {
-    // Las fotos propias que ilustran el artículo, para que Google las indexe
-    // asociadas a él y no solo sueltas en /portafolio.
-    const fotos = p.secciones.flatMap((s) => (s.foto ? [u(s.foto.src)] : []));
+    // La imagen del hero y las fotos propias que ilustran el artículo, para
+    // que Google las indexe asociadas a él y no solo sueltas en /portafolio.
+    const fotos = [...(p.imagen ? [u(p.imagen.src)] : []), ...p.secciones.flatMap((s) => (s.foto ? [u(s.foto.src)] : []))];
     return {
       url: u(`/blog/${p.categoria}/${p.slug}`),
       lastModified: fechaPost(p),
