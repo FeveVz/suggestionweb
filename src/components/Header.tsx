@@ -167,7 +167,7 @@ export default function Header() {
                 <span className="hk-cta-corto">Cotizar</span>
               </Btn>
             ) : (
-              <Btn as="a" href={CTA_PRIMARY.href} size="sm">
+              <Btn as="a" href={CTA_PRIMARY.href} target="_blank" rel="noopener noreferrer" size="sm">
                 {CTA_PRIMARY.label}
               </Btn>
             )}

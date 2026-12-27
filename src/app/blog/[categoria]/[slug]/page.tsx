@@ -180,7 +180,7 @@ export default async function BlogPostPage({ params }: Params) {
   const cat = getCategoria(categoria);
   // PRUEBA (27-dic-2026): el lector del blog no quiere una reunión, quiere el
   // número para su caso. El enlace abre WhatsApp con el artículo ya nombrado.
-  const waCaso = whatsappLink(`Hola Suggestion, leí «${post.h1}» y quiero saber cuánto sería en mi caso. Vendo: `);
+  const waCaso = whatsappLink(`Hola Suggestion, leí «${post.h1}» y quiero saber cuánto sería en mi caso. Les cuento qué vendo.`);
 
   const relatedLinks: RelatedLink[] = (post.relacionados ?? []).flatMap((rs) => {
     const r = BLOG_POSTS.find((p) => p.slug === rs);

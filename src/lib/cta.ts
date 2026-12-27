@@ -26,7 +26,7 @@ export const CTA_CONSULTORIA = "Agenda tu consultoría cero";
  */
 export const CTA_WHATSAPP = "Pide tu precio por WhatsApp";
 export const CTA_HABLAR = "Hablar por WhatsApp";
-export const MSG_HABLAR = "Hola Suggestion, quiero hablar de mi negocio. Vendo: ";
+export const MSG_HABLAR = "Hola Suggestion, quiero hablar de mi negocio. Les cuento qué vendo.";
 
 /** ¿El texto del botón es el de la consultoría cero? */
 export const esConsultoria = (label: string) => /consultor[ií]a cero/i.test(label);
@@ -37,8 +37,8 @@ export const etiquetaCta = (label: string) => (esConsultoria(label) ? CTA_WHATSA
 /** Mensaje de WhatsApp para quien evalúa un servicio, con el tema de la página. */
 export function mensajePrecio(tema?: string): string {
   return tema
-    ? `Hola Suggestion, me interesa ${tema} y quiero saber el precio para mi caso. Mi negocio es: `
-    : "Hola Suggestion, quiero saber el precio para mi caso. Mi negocio es: ";
+    ? `Hola Suggestion, me interesa ${tema} y quiero saber el precio para mi caso. Les cuento de mi negocio.`
+    : "Hola Suggestion, quiero saber el precio para mi caso. Les cuento de mi negocio.";
 }
 
 /**

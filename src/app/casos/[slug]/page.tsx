@@ -37,7 +37,7 @@ export default async function CasoPage({ params }: Params) {
 
   // PRUEBA (27-dic-2026): quien lee un caso está evaluando. El botón abre
   // WhatsApp con el caso ya nombrado, en vez de llevar a otra página.
-  const WA_CASO = whatsappLink(`Hola Suggestion, vi su caso del sector ${c.sector.toLowerCase()} y quiero un resultado así. Mi negocio es: `);
+  const WA_CASO = whatsappLink(`Hola Suggestion, vi su caso del sector ${c.sector.toLowerCase()} y quiero un resultado así. Les cuento de mi negocio.`);
 
   // Se excluyen los casos del mismo cliente: dos períodos del mismo proyecto,
   // medidos con criterios distintos, invitan a una comparación que no se

@@ -8,6 +8,7 @@ import { Section, Btn, TaglineStrip, Blot } from "@/components/brand/parts";
 import { Percepcion } from "@/components/brand/interactive";
 import AuditForm from "@/components/AuditForm";
 import ProofBar from "@/components/ProofBar";
+import HeroPortada from "@/components/HeroPortada";
 import ClientLogos from "@/components/ClientLogos";
 import SectorList from "@/components/SectorList";
 import SectionHeading from "@/components/SectionHeading";
@@ -50,9 +51,6 @@ import { fotoPortafolio } from "@/content/portafolio-fotos";
  *  (Meta cuenta 27 clics a WhatsApp por cada 4 formularios), y el mensaje
  *  nombra la consultoría para que en la bandeja se sepa de dónde vino. */
 const WA_CONSULTORIA = whatsappLink("Hola Suggestion, quiero agendar mi consultoría cero.");
-// PRUEBA (27-dic-2026): los dos mensajes de la primera pantalla nueva.
-const WA_HERO = whatsappLink("Hola Suggestion, quiero saber cuánto me cuesta cada venta. Mi negocio es: ");
-const WA_COTIZA_HERO = whatsappLink("Hola Suggestion, quiero cotizar: ");
 
 /**
  * Entrada por el problema, no por el servicio.
@@ -173,75 +171,14 @@ export default function Home() {
         ]}
       />
       {/* HERO — PRUEBA (27-dic-2026, rama prueba/portada-y-whatsapp).
-          Con el mapa de calor de 30 días, 9 de cada 10 visitas no bajaban de
-          esta pantalla y el botón principal recibía 1 clic al mes. Tenía dos
-          botones, dos animaciones y un nombre («consultoría cero») que había
-          que explicar. Ahora: una pregunta, una prueba con cifra publicada,
-          un botón a WhatsApp con el mensaje escrito y una puerta aparte para
-          quien solo viene a cotizar producción (casi la mitad de los
-          contactos de la web). El embudo y los casos siguen más abajo. */}
+          La primera pantalla vive en components/HeroPortada.tsx, con tres
+          opciones (a, b, c) para que el dueño elija. Aquí va la «a». Las tres
+          se ven una por una en /prueba-portada/a, /b y /c (sin indexar).
+          La versión anterior ponía de prueba la cifra de un solo rubro
+          («S/231 por lote vendido») y el dueño la rechazó: la agencia no es
+          solo inmobiliaria. */}
       <section style={{ background: "var(--white)", position: "relative", overflow: "hidden" }}>
-        <div
-          className="hk-hero"
-          style={{ position: "relative", zIndex: 1, maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(1.75rem,3vw,2.75rem) var(--gutter) clamp(1.25rem,2.5vw,2rem)", display: "grid", gridTemplateColumns: "minmax(0,1.15fr) minmax(0,0.85fr)", gap: "clamp(2rem,5vw,4rem)", alignItems: "center", minHeight: "min(calc(86vh - 68px), 680px)" }}
-        >
-          <div style={{ minWidth: 0 }}>
-            {/* Rótulo dentro del h1. Sin «en Ica» por decisión del dueño (27-dic-2026):
-                «en Ica» solo va en los servicios que dependen del lugar, como la
-                imprenta; lo demás se ofrece a nivel nacional. */}
-            <h1 className="hk-enter-2 hk-display" style={{ margin: 0, maxWidth: 720 }}>
-              <span className="hk-h2-rotulo">Agencia de marketing · para marcas de todo el Perú</span>
-              <span className="big hk-h2-titular">¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</span>
-            </h1>
-            <p className="hk-enter-3 hk-h2-sub">
-              A una inmobiliaria de lotes, cada lote vendido le costó <strong>S/231 en anuncios</strong>. Lo sabemos porque medimos hasta la venta cerrada, no hasta el clic.
-            </p>
-            <div className="hk-enter-4 hk-hero-ctas" style={{ display: "flex", gap: 14, marginTop: 26, flexWrap: "wrap", alignItems: "center" }}>
-              <Magnetic>
-                <Btn as="a" href={WA_HERO} target="_blank" rel="noopener noreferrer" data-cta="hero" size="lg">
-                  Averigua el tuyo por WhatsApp <ArrowRight size={18} />
-                </Btn>
-              </Magnetic>
-            </div>
-            {/* Lo que quita el miedo a tocar el botón, pegado al botón. */}
-            <p className="hk-enter-4 hk-hero-garantia">
-              <span><strong>Gratis</strong> · 30 minutos · sin compromiso</span>
-              <Link href="/casos">
-                <strong>Más de 50 marcas</strong> ya trabajaron con nosotros
-              </Link>
-            </p>
-            {/* La otra puerta: quien busca un precio de producción no quiere
-                una reunión. Va a WhatsApp con el pedido empezado. */}
-            <p className="hk-enter-4 hk-h2-puerta">
-              ¿Solo necesitas imprenta, gigantografías o letreros?{" "}
-              <a href={WA_COTIZA_HERO} target="_blank" rel="noopener noreferrer" data-cta="hero cotiza">
-                Cotiza aquí <ArrowRight size={15} aria-hidden />
-              </a>
-            </p>
-          </div>
-          {/* La llave es la venta cerrada; la etiqueta, lo que costó. */}
-          <div className="hk-enter-3 hk-h2-art" style={{ minWidth: 0 }}>
-            <svg viewBox="0 0 600 500" role="img" aria-label="Una llave con una etiqueta de precio que dice S/231 por lote vendido">
-              <g transform="rotate(36 250 150)">
-                <circle cx="250" cy="150" r="78" fill="none" stroke="#000" strokeWidth="34" />
-                <rect x="340" y="133" width="250" height="34" fill="#000" />
-                <rect x="500" y="167" width="30" height="52" fill="#000" />
-                <rect x="548" y="167" width="30" height="34" fill="#000" />
-              </g>
-              <path d="M214 228 C 196 270, 168 280, 150 318" fill="none" stroke="#000" strokeWidth="4" />
-              <g transform="rotate(-9 150 325)">
-                <path d="M122 298 L360 298 Q378 298 378 316 L378 442 Q378 460 360 460 L96 460 Q78 460 78 442 L78 342 Z" fill="#FF8D00" />
-                <circle cx="128" cy="336" r="11" fill="#fff" />
-                <text x="100" y="412" fontSize="80" fontWeight="700" letterSpacing="-2" fill="#000" style={{ fontFamily: "var(--font-display)" }}>S/231</text>
-                <text x="104" y="442" fontSize="19" fontWeight="500" fill="#000" style={{ fontFamily: "var(--font-body)" }}>por lote vendido</text>
-              </g>
-            </svg>
-            <p className="hk-h2-nota">
-              Ago–sep 2026 · 18 lotes · S/4,149 en anuncios. Es solo la inversión en anuncios.{" "}
-              <Link href="/casos/ceinys-septiembre-2026">Ver el caso</Link>
-            </p>
-          </div>
-        </div>
+        <HeroPortada variante="a" />
         <div className="hk-nav" style={{ position: "relative", zIndex: 1, maxWidth: "var(--container-max)", margin: "0 auto", padding: "0 var(--gutter) clamp(1.25rem,2.5vw,2rem)" }}>
           <a href="#problemas" className="hk-scrollcue"><ArrowDown size={14} /> Desliza</a>
         </div>

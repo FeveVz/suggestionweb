@@ -142,14 +142,11 @@ export default function FloatingMenu() {
                     {CTA_COTIZA} <ArrowRight size={16} />
                   </a>
                 ) : (
-                  <>
-                    <Link href={CTA_PRIMARY.href} onClick={() => setOpen(false)} className="hk-fab-cta">
-                      {CTA_PRIMARY.label} <ArrowRight size={16} />
-                    </Link>
-                    <a href={whatsappLink(mensajePorRuta(pathname))} target="_blank" rel="noopener noreferrer" className="hk-fab-wa">
-                      <MessageCircle size={16} /> WhatsApp
-                    </a>
-                  </>
+                  // PRUEBA (27-dic-2026): el botón principal ya abre WhatsApp, así que
+                  // el segundo botón «WhatsApp» que había al lado sobraba.
+                  <a href={CTA_PRIMARY.href} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className="hk-fab-cta">
+                    {CTA_PRIMARY.label} <ArrowRight size={16} />
+                  </a>
                 )}
               </div>
             </div>
