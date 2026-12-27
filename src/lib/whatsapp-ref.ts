@@ -30,15 +30,16 @@ const NOMBRES: Record<string, string> = Object.fromEntries([
   ...SECTORS.map((s) => [s.href, anclaSector(s.href, s.label).replace(/^Marketing/, "marketing")] as const),
 ]);
 
-const CONSULTORIA_GENERAL = "Hola Suggestion, vengo de suggestion.pe y quiero agendar mi consultoría cero.";
+/** En la copia de prueba la burbuja ya no pide «consultoría cero»: dice lo mismo que los botones. */
+const SALUDO_GENERAL = "Hola Suggestion, vengo de suggestion.pe y quiero hablar de mi negocio. Les cuento qué vendo.";
 
 /** Saludo para un enlace sin texto, según la página donde está. */
 export function mensajePorRuta(path: string | null | undefined): string {
   const ruta = (path || "/").replace(/\/+$/, "") || "/";
   if (COTIZA_PRODUCCION[ruta]) return mensajeCotiza(COTIZA_PRODUCCION[ruta]);
-  if (NOMBRES[ruta]) return `Hola Suggestion, quiero agendar mi consultoría cero sobre ${NOMBRES[ruta]}.`;
+  if (NOMBRES[ruta]) return `Hola Suggestion, me interesa ${NOMBRES[ruta]} y quiero saber el precio para mi caso. Les cuento de mi negocio.`;
   if (ruta.startsWith("/blog/imprenta-btl/")) return "Hola Suggestion, vengo de su guía y quiero cotizar.";
-  return CONSULTORIA_GENERAL;
+  return SALUDO_GENERAL;
 }
 
 /** De qué anuncio vino la visita, en una palabra; vacío si llegó sola. */
