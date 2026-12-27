@@ -189,7 +189,7 @@ export default function Home() {
             {/* La frase de búsqueda sigue dentro del h1, como rótulo. */}
             <h1 className="hk-enter-2 hk-display" style={{ margin: 0, maxWidth: 720 }}>
               <span className="hk-h2-rotulo">Agencia de marketing en Ica · para marcas de todo el Perú</span>
-              <span className="big">¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</span>
+              <span className="big hk-h2-titular">¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</span>
             </h1>
             <p className="hk-enter-3 hk-h2-sub">
               A una inmobiliaria de lotes, cada lote vendido le costó <strong>S/231 en anuncios</strong>. Lo sabemos porque medimos hasta la venta cerrada, no hasta el clic.
