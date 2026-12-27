@@ -186,9 +186,11 @@ export default function Home() {
           style={{ position: "relative", zIndex: 1, maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(1.75rem,3vw,2.75rem) var(--gutter) clamp(1.25rem,2.5vw,2rem)", display: "grid", gridTemplateColumns: "minmax(0,1.15fr) minmax(0,0.85fr)", gap: "clamp(2rem,5vw,4rem)", alignItems: "center", minHeight: "min(calc(86vh - 68px), 680px)" }}
         >
           <div style={{ minWidth: 0 }}>
-            {/* La frase de búsqueda sigue dentro del h1, como rótulo. */}
+            {/* Rótulo dentro del h1. Sin «en Ica» por decisión del dueño (27-dic-2026):
+                «en Ica» solo va en los servicios que dependen del lugar, como la
+                imprenta; lo demás se ofrece a nivel nacional. */}
             <h1 className="hk-enter-2 hk-display" style={{ margin: 0, maxWidth: 720 }}>
-              <span className="hk-h2-rotulo">Agencia de marketing en Ica · para marcas de todo el Perú</span>
+              <span className="hk-h2-rotulo">Agencia de marketing · para marcas de todo el Perú</span>
               <span className="big hk-h2-titular">¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</span>
             </h1>
             <p className="hk-enter-3 hk-h2-sub">
