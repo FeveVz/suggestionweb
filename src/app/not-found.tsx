@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Btn, Blot, Label } from "@/components/brand/parts";
+import { whatsappLink } from "@/lib/site";
+import { CTA_HABLAR, MSG_HABLAR } from "@/lib/cta";
 
 /**
  * Title propio y un solo robots: antes heredaba el title de la home y el
@@ -37,9 +39,7 @@ export default function NotFound() {
             <Btn as="a" href="/" size="lg">
               Ir al inicio <ArrowRight size={18} />
             </Btn>
-            <Btn as="a" href="/consultoria-cero" variant="secondary" size="lg">
-              Consultoría cero gratis
-            </Btn>
+            <Btn as="a" href={whatsappLink(MSG_HABLAR)} target="_blank" rel="noopener noreferrer" variant="secondary" size="lg">{CTA_HABLAR}</Btn>
           </div>
           <nav aria-label="Enlaces útiles" style={{ display: "flex", gap: "10px 22px", flexWrap: "wrap", marginTop: 26 }}>
             {links.map((l) => (

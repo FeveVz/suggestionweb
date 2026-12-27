@@ -8,7 +8,8 @@ import RelatedLinks from "@/components/RelatedLinks";
 import { buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
-import { ORG_ID } from "@/lib/site";
+import { ORG_ID, whatsappLink } from "@/lib/site";
+import { CTA_HABLAR, MSG_HABLAR } from "@/lib/cta";
 import type { Seccion, Faq as FaqItem } from "@/content/types";
 
 /**
@@ -145,7 +146,7 @@ export default function MetodoPage() {
               <Btn as="a" href="/casos/ceinys-septiembre-2026" size="lg">
                 Ver un reporte aplicado <ArrowRight size={18} />
               </Btn>
-              <Btn as="a" href="/consultoria-cero" variant="secondary" size="lg">Consultoría cero gratis</Btn>
+              <Btn as="a" href={whatsappLink(MSG_HABLAR)} target="_blank" rel="noopener noreferrer" variant="secondary" size="lg">{CTA_HABLAR}</Btn>
             </div>
           </div>
         </div>

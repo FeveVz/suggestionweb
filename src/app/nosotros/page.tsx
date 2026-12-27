@@ -7,6 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 import { site, whatsappLink, absoluteUrl, ORG_ID, aniosActivos } from "@/lib/site";
+import { CTA_HABLAR, MSG_HABLAR } from "@/lib/cta";
 import Secciones from "@/components/Secciones";
 import Faq from "@/components/Faq";
 import type { Seccion, Faq as FaqItem } from "@/content/types";
@@ -152,7 +153,7 @@ export default function Nosotros() {
               Convertimos la atención de tu mercado en ventas, de la estrategia al cierre, y te mostramos los números.
             </p>
             <div className="hk-enter-4" style={{ display: "flex", gap: 14, marginTop: 30, flexWrap: "wrap" }}>
-              <Btn as="a" href="/consultoria-cero" size="lg">Agenda tu consultoría cero <ArrowRight size={18} /></Btn>
+              <Btn as="a" href={whatsappLink(MSG_HABLAR)} target="_blank" rel="noopener noreferrer" size="lg">{CTA_HABLAR} <ArrowRight size={18} /></Btn>
               <Btn as="a" href="/casos" variant="secondary" size="lg">Ver casos</Btn>
               <Btn as="a" href="/portafolio" variant="secondary" size="lg">Ver el portafolio</Btn>
             </div>
@@ -263,7 +264,7 @@ export default function Nosotros() {
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "var(--section-y) var(--gutter)", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 24 }}>
           <SectionHeading level={2} tone="dark" maxWidth="16ch">Trabajemos juntos.</SectionHeading>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
-            <Btn as="a" href="/consultoria-cero" variant="onDark" size="lg">Agenda tu consultoría cero <ArrowRight size={18} /></Btn>
+            <Btn as="a" href={whatsappLink(MSG_HABLAR)} target="_blank" rel="noopener noreferrer" variant="onDark" size="lg">{CTA_HABLAR} <ArrowRight size={18} /></Btn>
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 10, font: "var(--fw-light) var(--fs-sm) var(--font-body)", color: "var(--white)" }}>
               <Phone size={16} style={{ color: "var(--cyan)" }} /> {site.phoneDisplay}
             </a>

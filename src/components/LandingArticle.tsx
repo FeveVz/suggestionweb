@@ -15,7 +15,7 @@ import PricingSection from "@/components/PricingSection";
 import JsonLd from "@/components/JsonLd";
 import EnCorto from "@/components/EnCorto";
 import { site, whatsappLink } from "@/lib/site";
-import { CTA_CONSULTORIA, consultoriaHref, esCotizacion } from "@/lib/cta";
+import { CTA_WHATSAPP, consultoriaHref, esCotizacion, etiquetaCta, mensajePrecio } from "@/lib/cta";
 import { PORTAFOLIO } from "@/content/portafolio";
 import type { Seccion, Faq as FaqType, Cierre, ItemTT, Paso, PlanPrecio } from "@/content/types";
 
@@ -152,7 +152,7 @@ export default function LandingArticle({
   const plantilla = especificaciones?.length ? `\n\n${especificaciones.map((d) => `${d}: `).join("\n")}` : "";
   const waMsg = cotiza
     ? `Hola Suggestion, quiero cotizar ${tema ?? h1}.${plantilla}`
-    : `Hola Suggestion, quiero agendar mi consultoría cero${tema ? ` sobre ${tema}` : ""}.`;
+    : mensajePrecio(tema);
   const wa = whatsappLink(waMsg);
   const consultoria = consultoriaHref(tema);
   // Sin «noreferrer» hacia el sitio propio: así cierralead.pe ve que la
@@ -161,7 +161,8 @@ export default function LandingArticle({
     ? { href: destinoExterno.href, target: "_blank", rel: "noopener" }
     : cotiza
       ? { href: wa, target: "_blank", rel: "noopener noreferrer" }
-      : { href: consultoria };
+      : { href: wa, target: "_blank", rel: "noopener noreferrer" };
+  const etiqueta = etiquetaCta(ctaLabel);
   const banda = (pregunta: string) => (
     <CtaBanda
       texto={
@@ -169,9 +170,9 @@ export default function LandingArticle({
           ? `${pregunta} ${destinoExterno.banda}`
           : cotiza
             ? `${pregunta} Pásanos las especificaciones y te cotizamos por WhatsApp.`
-            : `${pregunta} En 30 minutos nos cuentas tu caso y te proponemos el camino. Gratis.`
+            : `${pregunta} Escríbenos qué vendes y te decimos por WhatsApp el camino y el precio.`
       }
-      label={ctaLabel}
+      label={etiqueta}
       destino={destino}
     />
   );
@@ -234,7 +235,7 @@ export default function LandingArticle({
                 style={{ display: "flex", gap: 14, marginTop: 30, flexWrap: "wrap", alignItems: "center" }}
               >
                 <Btn as="a" {...destino} data-cta="hero" size="lg">
-                  {ctaLabel} <ArrowRight size={18} />
+                  {etiqueta} <ArrowRight size={18} />
                 </Btn>
                 {/* En las páginas de producto no hay segundo botón: el de la
                     consultoría llevaba pedidos de producción al formulario de una
@@ -243,14 +244,12 @@ export default function LandingArticle({
                 {cotiza || destinoExterno ? null : (
                   <Btn
                     as="a"
-                    href={wa}
+                    href={consultoria}
                     data-cta="hero"
                     variant="secondary"
                     size="lg"
-                    target="_blank"
-                    rel="noopener noreferrer"
                   >
-                    WhatsApp
+                    ¿Cómo es la primera reunión?
                   </Btn>
                 )}
               </div>
@@ -359,7 +358,7 @@ export default function LandingArticle({
                   ? { href: destinoExterno.href, label: ctaLabel, externo: true }
                   : cotiza
                     ? { href: wa, label: ctaLabel, externo: true }
-                    : { href: consultoria, label: CTA_CONSULTORIA }
+                    : { href: wa, label: CTA_WHATSAPP, externo: true }
               }
             />
           )}
@@ -494,7 +493,7 @@ export default function LandingArticle({
           </SectionHeading>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
             <Btn as="a" {...destino} data-cta="cierre" variant="onDark" size="lg">
-              {cierre.cta} <ArrowRight size={18} />
+              {etiquetaCta(cierre.cta)} <ArrowRight size={18} />
             </Btn>
             {/* El teléfono de Suggestion no va en las páginas que mandan a
                 otro sitio: la demo de CierraLead se pide desde cierralead.pe. */}

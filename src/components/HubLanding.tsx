@@ -11,7 +11,7 @@ import MetodoSection from "@/components/MetodoSection";
 import PorQueSection from "@/components/PorQueSection";
 import JsonLd from "@/components/JsonLd";
 import { site, whatsappLink } from "@/lib/site";
-import { consultoriaHref, esCotizacion } from "@/lib/cta";
+import { consultoriaHref, esCotizacion, etiquetaCta, mensajePrecio } from "@/lib/cta";
 
 /**
  * Página hub (pilar de servicios, categorías y hub de sectores):
@@ -59,10 +59,9 @@ export default function HubLanding({
   // Los pilares no tienen un tema concreto; las categorías sí.
   const tema = breadcrumbs.length > 2 ? breadcrumbs[breadcrumbs.length - 1]?.name : undefined;
   const cotiza = esCotizacion(cta);
-  const wa = whatsappLink(cotiza ? `Hola Suggestion, quiero cotizar ${tema ?? "un servicio"}.` : undefined);
-  const destino = cotiza
-    ? { href: wa, target: "_blank", rel: "noopener noreferrer" }
-    : { href: consultoriaHref(tema) };
+  const wa = whatsappLink(cotiza ? `Hola Suggestion, quiero cotizar ${tema ?? "un servicio"}.` : mensajePrecio(tema));
+  // PRUEBA (27-dic-2026): el botón principal abre siempre WhatsApp (ver lib/cta.ts).
+  const destino = { href: wa, target: "_blank", rel: "noopener noreferrer" };
   return (
     <>
       {extraSchema && <JsonLd data={extraSchema} />}
@@ -104,20 +103,18 @@ export default function HubLanding({
               </p>
               <div className="hk-enter-4" style={{ display: "flex", gap: 14, marginTop: 30, flexWrap: "wrap" }}>
                 <Btn as="a" {...destino} size="lg">
-                  {cta} <ArrowRight size={18} />
+                  {etiquetaCta(cta)} <ArrowRight size={18} />
                 </Btn>
                 {/* Igual que en LandingArticle: en los hubs de producto, sin el
                     segundo botón a la consultoría (ver el comentario de allí). */}
                 {cotiza ? null : (
                   <Btn
                     as="a"
-                    href={wa}
+                    href={consultoriaHref(tema)}
                     variant="secondary"
                     size="lg"
-                    target="_blank"
-                    rel="noopener noreferrer"
                   >
-                    WhatsApp
+                    ¿Cómo es la primera reunión?
                   </Btn>
                 )}
               </div>
@@ -179,7 +176,7 @@ export default function HubLanding({
           </SectionHeading>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
             <Btn as="a" {...destino} variant="onDark" size="lg">
-              {cta} <ArrowRight size={18} />
+              {etiquetaCta(cta)} <ArrowRight size={18} />
             </Btn>
             <a
               href={wa}

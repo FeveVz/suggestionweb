@@ -11,7 +11,7 @@ import JsonLd from "@/components/JsonLd";
 import EnCorto from "@/components/EnCorto";
 import CotizadorGigantografia from "@/components/CotizadorGigantografia";
 import { buildMetadata } from "@/lib/seo";
-import { CTA_CONSULTORIA, CTA_CIERRALEAD, cierraleadHref, consultoriaHref } from "@/lib/cta";
+import { CTA_CIERRALEAD, cierraleadHref } from "@/lib/cta";
 import { whatsappLink } from "@/lib/site";
 import { CTA_COTIZA, COTIZA_PRODUCCION, mensajeCotiza, ANCLA_SECTOR } from "@/content/navegacion";
 import { blogPostingSchema } from "@/lib/schema";
@@ -178,6 +178,9 @@ export default async function BlogPostPage({ params }: Params) {
   const post = getPost(categoria, slug);
   if (!post) notFound();
   const cat = getCategoria(categoria);
+  // PRUEBA (27-dic-2026): el lector del blog no quiere una reunión, quiere el
+  // número para su caso. El enlace abre WhatsApp con el artículo ya nombrado.
+  const waCaso = whatsappLink(`Hola Suggestion, leí «${post.h1}» y quiero saber cuánto sería en mi caso. Vendo: `);
 
   const relatedLinks: RelatedLink[] = (post.relacionados ?? []).flatMap((rs) => {
     const r = BLOG_POSTS.find((p) => p.slug === rs);
@@ -254,7 +257,7 @@ export default async function BlogPostPage({ params }: Params) {
                   enlace={
                     post.cierralead
                       ? { href: cierraleadHref(`blog-${post.slug}`), label: CTA_CIERRALEAD, externo: true }
-                      : { href: consultoriaHref(cat?.nombre), label: CTA_CONSULTORIA }
+                      : { href: waCaso, label: "Pide el número para tu caso", externo: true }
                   }
                   secundario={post.whatsappEnCorto && { href: whatsappLink(post.whatsappEnCorto.mensaje), label: post.whatsappEnCorto.label, cta: "en corto whatsapp", externo: true }}
                 />
@@ -337,8 +340,8 @@ export default async function BlogPostPage({ params }: Params) {
                 {/* El cierre es el sitio del artículo donde se deriva (solo 4 de 52
                     tenían un enlace para hablar con nosotros); la única otra salida
                     es el bloque «En corto», en los posts que lo tienen. */}
-                <a href={consultoriaHref(cat?.nombre)} className="hk-ulink" style={{ font: "var(--fw-medium) var(--fs-sm)/1.4 var(--font-body)", color: "var(--white)" }}>
-                  O cuéntanos tu caso: consultoría cero, gratis
+                <a href={waCaso} target="_blank" rel="noopener noreferrer" className="hk-ulink" style={{ font: "var(--fw-medium) var(--fs-sm)/1.4 var(--font-body)", color: "var(--white)" }}>
+                  ¿Cuánto sería en tu caso? Dinos qué vendes y te mandamos el número por WhatsApp
                 </a>
               </div>
             )}

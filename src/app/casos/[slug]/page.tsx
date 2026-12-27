@@ -14,7 +14,7 @@ import { buildMetadata } from "@/lib/seo";
 import { webPageSchema, articuloId, paginaId, servicioId, conHora } from "@/lib/schema";
 import { tieneServicio } from "@/lib/schema-org";
 import { absoluteUrl, ORG_ID, site, whatsappLink } from "@/lib/site";
-import { CTA_CONSULTORIA, consultoriaHref } from "@/lib/cta";
+
 import { CASOS_DETALLE, getCaso, allCasoSlugs } from "@/content/casos";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -34,6 +34,10 @@ export default async function CasoPage({ params }: Params) {
   const { slug } = await params;
   const c = getCaso(slug);
   if (!c) notFound();
+
+  // PRUEBA (27-dic-2026): quien lee un caso está evaluando. El botón abre
+  // WhatsApp con el caso ya nombrado, en vez de llevar a otra página.
+  const WA_CASO = whatsappLink(`Hola Suggestion, vi su caso del sector ${c.sector.toLowerCase()} y quiero un resultado así. Mi negocio es: `);
 
   // Se excluyen los casos del mismo cliente: dos períodos del mismo proyecto,
   // medidos con criterios distintos, invitan a una comparación que no se
@@ -153,10 +157,10 @@ export default async function CasoPage({ params }: Params) {
       <aside style={{ background: "var(--surface-raised)", borderTop: "1px solid var(--border-subtle)", borderBottom: "1px solid var(--border-subtle)" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(1.5rem,3vw,2rem) var(--gutter)", display: "flex", gap: "16px 32px", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ font: "var(--fw-medium) var(--fs-base)/1.45 var(--font-body)", color: "var(--text-strong)", margin: 0, maxWidth: "56ch" }}>
-            ¿Quieres saber dónde se escapa tu venta? En 30 minutos lo vemos contigo, gratis.
+            ¿Quieres saber cuánto te costaría cada venta a ti? Escríbenos qué vendes y te lo decimos.
           </p>
-          <Btn as="a" href={consultoriaHref()} data-cta="banda del caso" size="md">
-            {CTA_CONSULTORIA} <ArrowRight size={16} />
+          <Btn as="a" href={WA_CASO} target="_blank" rel="noopener noreferrer" data-cta="banda del caso" size="md">
+            Quiero un resultado así <ArrowRight size={16} />
           </Btn>
         </div>
       </aside>
@@ -234,11 +238,11 @@ export default async function CasoPage({ params }: Params) {
             ¿Quieres resultados así en tu negocio?
           </SectionHeading>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
-            <Btn as="a" href={consultoriaHref()} variant="onDark" size="lg">
-              {CTA_CONSULTORIA} <ArrowRight size={18} />
+            <Btn as="a" href={WA_CASO} target="_blank" rel="noopener noreferrer" data-cta="cierre" variant="onDark" size="lg">
+              Quiero un resultado así <ArrowRight size={18} />
             </Btn>
-            <Btn as="a" href={whatsappLink("Hola Suggestion, quiero agendar mi consultoría cero.")} variant="ghostDark" size="lg" target="_blank" rel="noopener noreferrer">
-              WhatsApp
+            <Btn as="a" href="/consultoria-cero" variant="ghostDark" size="lg">
+              ¿Cómo es la primera reunión?
             </Btn>
           </div>
         </div>

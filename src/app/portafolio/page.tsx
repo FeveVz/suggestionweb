@@ -12,7 +12,7 @@ import { absoluteUrl, ORG_ID, WEBSITE_ID } from "@/lib/site";
 import CarruselFotos from "@/components/CarruselFotos";
 import { CARRUSEL_CSS } from "@/components/carrusel-css";
 import { PORTAFOLIO, TIPOS_PORTAFOLIO, fotosDe } from "@/content/portafolio";
-import { site } from "@/lib/site";
+import { site, whatsappLink } from "@/lib/site";
 
 /**
  * /portafolio — el trabajo de producción BTL y ATL.
@@ -308,8 +308,8 @@ export default function PortafolioPage() {
             ¿Tienes un evento que producir?
           </SectionHeading>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
-            <Btn as="a" href="/consultoria-cero#tema=activaci%C3%B3n%20BTL" variant="onDark" size="lg">
-              Agenda tu consultoría cero <ArrowRight size={18} />
+            <Btn as="a" href={whatsappLink("Hola Suggestion, vi su portafolio y quiero cotizar una activación así. Es para: ")} target="_blank" rel="noopener noreferrer" variant="onDark" size="lg">
+              Cotiza una activación así <ArrowRight size={18} />
             </Btn>
             <Btn as="a" href="/servicios/btl" variant="ghostDark" size="lg">
               Ver el servicio de BTL

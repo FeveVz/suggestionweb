@@ -15,6 +15,33 @@
 export const CTA_CONSULTORIA = "Agenda tu consultoría cero";
 
 /**
+ * PRUEBA (27-dic-2026, rama prueba/portada-y-whatsapp). En cuatro meses el
+ * botón «Cotiza», que abre WhatsApp con el pedido escrito, sacó 35 de los 76
+ * clics de contacto; el de la consultoría, que lleva a otra página con
+ * formulario, casi ninguno (12 personas llegaron a /consultoria-cero). Aquí
+ * todo botón de la consultoría pasa a abrir WhatsApp con el tema de la página
+ * ya escrito. /consultoria-cero sigue existiendo como explicación.
+ *
+ * Los textos evitan «Enviar por WhatsApp» y «Agenda una llamada» (ver abajo).
+ */
+export const CTA_WHATSAPP = "Pide tu precio por WhatsApp";
+export const CTA_HABLAR = "Hablar por WhatsApp";
+export const MSG_HABLAR = "Hola Suggestion, quiero hablar de mi negocio. Vendo: ";
+
+/** ¿El texto del botón es el de la consultoría cero? */
+export const esConsultoria = (label: string) => /consultor[ií]a cero/i.test(label);
+
+/** El texto que se muestra: el de la consultoría pasa a ser el de WhatsApp. */
+export const etiquetaCta = (label: string) => (esConsultoria(label) ? CTA_WHATSAPP : label);
+
+/** Mensaje de WhatsApp para quien evalúa un servicio, con el tema de la página. */
+export function mensajePrecio(tema?: string): string {
+  return tema
+    ? `Hola Suggestion, me interesa ${tema} y quiero saber el precio para mi caso. Mi negocio es: `
+    : "Hola Suggestion, quiero saber el precio para mi caso. Mi negocio es: ";
+}
+
+/**
  * Los formularios de consultoría y auditoría se guardan en el servidor antes
  * de contar el Lead (tarea 2.01, decisión 5 del dueño, 20-nov-2026): una Hoja
  * de Google vía /api/lead. Si el servidor aún no tiene dónde guardar (503

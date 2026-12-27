@@ -6,6 +6,8 @@
  */
 
 import { CIUDADES } from "./ciudades";
+import { whatsappLink } from "@/lib/site";
+import { CTA_HABLAR, MSG_HABLAR } from "@/lib/cta";
 
 export type NavLink = { label: string; href: string };
 
@@ -122,7 +124,8 @@ export const MAIN_NAV: NavLink[] = [
 
 // La cabecera lleva a la misma oferta que toda la home: la consultoría cero.
 // /contacto sigue en el pie para quien lo busque.
-export const CTA_PRIMARY: NavLink = { label: "Consultoría cero", href: "/consultoria-cero" };
+// PRUEBA (27-dic-2026): la cabecera abre WhatsApp directo (ver lib/cta.ts).
+export const CTA_PRIMARY: NavLink = { label: CTA_HABLAR, href: whatsappLink(MSG_HABLAR) };
 
 /**
  * Páginas de producción: quien llega quiere un precio, no una reunión. Ahí la

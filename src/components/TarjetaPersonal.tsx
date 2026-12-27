@@ -6,7 +6,8 @@ import { DualReveal } from "@/components/brand/interactive";
 import { usePrefersReduced } from "@/components/brand/usePrefersReduced";
 import CountUp from "@/components/CountUp";
 import { Btn, Blot } from "@/components/brand/parts";
-import { aniosActivos, site } from "@/lib/site";
+import { aniosActivos, site, whatsappLink } from "@/lib/site";
+import { CTA_HABLAR, MSG_HABLAR } from "@/lib/cta";
 import type { Talento } from "@/content/equipo";
 
 /**
@@ -188,8 +189,8 @@ export default function TarjetaPersonal({ t }: { t: Talento }) {
               Consultoría cero, gratis: nos cuentas tu problema o lo que quieres mejorar y te proponemos el camino.
             </p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
-              <Btn as="a" href="/consultoria-cero" variant="insight" size="md">
-                Agenda tu consultoría cero <ArrowRight size={16} />
+              <Btn as="a" href={whatsappLink(MSG_HABLAR)} target="_blank" rel="noopener noreferrer" variant="insight" size="md">
+                {CTA_HABLAR} <ArrowRight size={16} />
               </Btn>
               <Btn as="a" href="/casos" variant="ghostDark" size="md">
                 Ver resultados

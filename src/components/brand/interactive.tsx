@@ -4,6 +4,8 @@ import React from 'react';
 import { m, LazyMotion, AnimatePresence } from 'framer-motion';
 import { usePrefersReduced } from './usePrefersReduced';
 import { Label, Btn, Blot } from './parts';
+import { whatsappLink } from '@/lib/site';
+import { CTA_HABLAR, MSG_HABLAR } from '@/lib/cta';
 
 const BLOT = (shape: number, tint: 'orange' | 'cyan') => `/assets/blots/blot-${shape}-${tint}.png`;
 
@@ -390,7 +392,7 @@ export function Percepcion({ shape = 1 }: { shape?: number }) {
                   Nuestra estrategia empieza ahí: <strong style={{ color: 'var(--white)', fontWeight: 700 }}>identificamos los perfiles que deciden tu venta</strong> y construimos el mensaje que cada uno necesita ver. Es el mismo método detrás de {sel!.prueba}.
                 </p>
                 <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                  <Btn as="a" href="/consultoria-cero" variant="insight" size="md">Agenda tu consultoría cero</Btn>
+                  <Btn as="a" href={whatsappLink(MSG_HABLAR)} target="_blank" rel="noopener noreferrer" variant="insight" size="md">{CTA_HABLAR}</Btn>
                   <button onClick={() => { setFase('ask'); setSel(null); }} className="hk-chip" style={chip}>
                     Probar con otro rubro
                   </button>
