@@ -16,7 +16,7 @@ import { lineaRef } from "@/lib/whatsapp-ref";
  *   el cliente cuenta su problema o lo que quiere mejorar. Pide solo nombre,
  *   WhatsApp y eso, en texto libre, que es el insumo de la conversación; el
  *   negocio y la inversión se conversan después. Se guarda con tipo "contacto"
- *   y la página de origen: /api/lead solo acepta contacto, auditoria y reclamo,
+ *   y la página de origen: /api/lead solo acepta contacto y auditoria,
  *   y no se sabe si la tabla de Supabase restringe el campo, así que un tipo
  *   nuevo podría hacer fallar el guardado. Para separarlo en el panel hay que
  *   dar de alta el valor primero en la base y en TIPOS.

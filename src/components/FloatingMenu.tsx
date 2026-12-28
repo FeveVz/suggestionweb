@@ -83,8 +83,12 @@ export default function FloatingMenu() {
 
   const otras = MAIN_NAV.filter((l) => l.href !== "/servicios" && l.href !== "/sectores");
 
-  // Tarjetas personales: tienen su propia botonera de contacto — los FAB estorban (se montaban sobre "Llamar"/"Compartir").
-  if (pathname?.startsWith("/equipo/")) return null;
+  // Tarjetas personales: tienen su propia botonera de contacto, así que la
+  // burbuja de WhatsApp no se muestra (se montaba sobre «Llamar» y «Compartir»).
+  // El panel del menú SÍ se dibuja: antes este componente devolvía null aquí,
+  // y al tocar el menú de la cabecera la página quedaba bloqueada (sin scroll
+  // e inerte) sin ningún panel que cerrar. Auditoría del 27-dic-2026.
+  const esTarjeta = !!pathname?.startsWith("/equipo/");
 
   return (
     <div className="hk-fab-wrap">
@@ -155,7 +159,7 @@ export default function FloatingMenu() {
 
       {/* Botones flotantes */}
       <div className="hk-fab">
-        {!open && (
+        {!open && !esTarjeta && (
           <a href={whatsappLink(mensajePorRuta(pathname))} target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" className="hk-fab-btn" style={{ background: "#25D366" }}>
             <MessageCircle size={24} color="#fff" />
           </a>

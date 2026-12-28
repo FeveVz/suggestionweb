@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { sendLeadCapi } from "@/lib/meta-capi";
 
 /**
- * Captura de leads. Tipos: contacto | auditoria | reclamo. Dos capas contra
+ * Captura de leads. Tipos: contacto | auditoria. Dos capas contra
  * abuso: honeypot `website` (bots) y límite de 5 envíos por IP cada 10 min.
  *
  * Dónde se guarda (decisión 5 del dueño, 20-nov-2026; tarea 2.01):
@@ -14,7 +14,14 @@ import { sendLeadCapi } from "@/lib/meta-capi";
  * La URL de la hoja y la service key solo viven en el servidor.
  */
 
-const TIPOS = new Set(["contacto", "auditoria", "reclamo"]);
+/**
+ * «reclamo» NO se acepta aquí (auditoría del 27-dic-2026). Un reclamo solo
+ * entra por /api/reclamo, que tiene su interruptor (RECLAMOS_EN_BASE). Si esta
+ * ruta lo dejara pasar, cualquiera podría hacer que la hoja numere reclamos
+ * falsos y envíe constancias por correo a terceros. Un tipo desconocido se
+ * guarda como «contacto».
+ */
+const TIPOS = new Set(["contacto", "auditoria"]);
 const s = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
 /**
