@@ -198,6 +198,19 @@ export default function PortafolioPage() {
                       {p.enlace.label}<ArrowRight size={15} aria-hidden className="hk-enlace-flecha" />
                     </Link>
                   )}
+                  {/* Salida en cada pieza (28-dic-2026). Antes el único botón
+                      estaba al final de la página, 25 piezas más abajo. El
+                      mensaje es una frase completa porque al hacer clic se le
+                      añade sola la línea «Ref:». */}
+                  <a
+                    href={whatsappLink(`Hola Suggestion, vi en su portafolio «${p.titular}» y quiero cotizar algo así. Les cuento para qué negocio es.`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cta="portafolio-pieza"
+                    className="hk-pf-cotiza"
+                  >
+                    Cotizar algo así<ArrowRight size={15} aria-hidden />
+                  </a>
                 </div>
               </article>
             ))}
@@ -247,6 +260,12 @@ export default function PortafolioPage() {
             border-left:2px solid var(--cyan);
           }
           .hk-pf-detalle strong { font-weight:700; color:var(--text-strong); }
+          .hk-pf-cotiza {
+            display:inline-flex; align-items:center; gap:8px; margin-top:18px; padding:11px 18px;
+            border:1px solid var(--text-strong); border-radius:var(--radius-pill);
+            font:var(--fw-bold) var(--fs-sm)/1 var(--font-accent); color:var(--text-strong); text-decoration:none;
+          }
+          .hk-pf-cotiza:hover { background:var(--black); color:var(--white); }
           .hk-pf-caso {
             display:block; width:fit-content; margin-top:18px;
             font:var(--fw-bold) var(--fs-sm)/1.35 var(--font-accent); color:var(--text-strong);
@@ -308,7 +327,7 @@ export default function PortafolioPage() {
             ¿Tienes un evento que producir?
           </SectionHeading>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
-            <Btn as="a" href={whatsappLink("Hola Suggestion, vi su portafolio y quiero cotizar una activación así. Es para: ")} target="_blank" rel="noopener noreferrer" variant="onDark" size="lg">
+            <Btn as="a" href={whatsappLink("Hola Suggestion, vi su portafolio y quiero cotizar una activación así. Les cuento para qué negocio es.")} target="_blank" rel="noopener noreferrer" variant="onDark" size="lg">
               Cotiza una activación así <ArrowRight size={18} />
             </Btn>
             <Btn as="a" href="/servicios/btl" variant="ghostDark" size="lg">

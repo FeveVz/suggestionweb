@@ -1,12 +1,14 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
-
 /**
- * Cuenta un número al entrar en viewport (comunica resultados/performance).
- * Acepta el string final (ej. "S/350K", "+350", "75") y anima la parte
- * numérica conservando prefijo/sufijo. SEO-safe: el SSR y el render inicial
- * muestran el valor final; respeta prefers-reduced-motion.
+ * Muestra una cifra con su formato local (ej. "S/230.51", "+50", "75").
+ *
+ * Antes animaba de cero al valor al entrar en pantalla. Se quitó el
+ * 28-dic-2026 (auditoría de la web): durante un segundo y medio la página
+ * enseñaba cifras que no son verdad («S/97» camino de «S/230.51»), y en una
+ * marca que promete medir sin adornos eso desmiente el mensaje. Ahora la
+ * cifra sale correcta desde el primer fotograma y no cambia.
+ *
+ * Se conserva el nombre y las props para no tocar los nueve sitios que lo
+ * usan; `duration` ya no hace nada.
  */
 
 function parse(s: string) {
@@ -15,81 +17,19 @@ function parse(s: string) {
   return { prefix: m[1], raw: m[2], suffix: m[3] };
 }
 
-export default function CountUp({ to, duration = 1600, locale = "es-PE" }: { to: string; duration?: number; locale?: string }) {
+export default function CountUp({ to, locale = "es-PE" }: { to: string; duration?: number; locale?: string }) {
   const { prefix, raw, suffix } = parse(to);
   const target = raw != null ? parseFloat(raw.replace(/,/g, "")) : null;
+  if (target == null || !Number.isFinite(target)) return <span>{to}</span>;
   const decimals = raw && raw.includes(".") ? raw.split(".")[1].length : 0;
-  const [val, setVal] = useState(target ?? 0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const started = useRef(false);
 
-  useEffect(() => {
-    if (target == null) return;
-    const el = ref.current;
-    if (!el) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setVal(target);
-      return;
-    }
-    // Aquí NO se pone la cifra a cero.
-    //
-    // Antes sí: al montar quedaba en 0 y volvía a su valor al entrar en
-    // pantalla o, como tarde, a los 3 s. El efecto colateral era que cualquier
-    // cifra por debajo del pliegue enseñaba un 0 a quien bajara despacio. Se
-    // vio con las barras de un gráfico, donde había tres ceros seguidos al
-    // lado de barras ya dibujadas. Ahora la cifra sale correcta desde el
-    // primer fotograma y solo baja a cero en el instante en que empieza a
-    // contar, que es cuando ya está a la vista.
-
-    // Red de seguridad: si el observador no llega a dispararse, la cifra se
-    // queda como está, que ya es la correcta. Se vio de verdad en un navegador
-    // cuyo panel estaba oculto: sin composición, IntersectionObserver no
-    // reporta intersecciones nunca. Pasados 3 s se da por buena y no se anima.
-    const red = setTimeout(() => {
-      if (!started.current) {
-        started.current = true;
-        setVal(target);
-      }
-    }, 3000);
-
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting && !started.current) {
-            started.current = true;
-            setVal(0);
-            const t0 = performance.now();
-            const tick = (t: number) => {
-              const p = Math.min(1, (t - t0) / duration);
-              const eased = 1 - Math.pow(1 - p, 3);
-              setVal(target * eased);
-              if (p < 1) requestAnimationFrame(tick);
-              else setVal(target);
-            };
-            requestAnimationFrame(tick);
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { threshold: 0.4 }
-    );
-    io.observe(el);
-    return () => {
-      clearTimeout(red);
-      io.disconnect();
-    };
-  }, [target, duration]);
-
-  if (target == null) return <span>{to}</span>;
-
-  // Math.max + 0 evita el "-0" fugaz que es-PE formatea con signo durante la animación
-  const formatted = (Math.max(0, val) + 0).toLocaleString(locale, {
+  const formatted = target.toLocaleString(locale, {
     minimumFractionDigits: decimals,
     maximumFractionDigits: decimals,
   });
 
   return (
-    <span ref={ref}>
+    <span>
       {prefix}
       {formatted}
       {suffix}

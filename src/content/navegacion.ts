@@ -17,7 +17,7 @@ export type ServiceCategory = {
   children: NavLink[]; // servicios hijos (href absoluto)
 };
 
-/** 5 categorías → 22 servicios (16 del doc 18 + 6 del keyword research de nov-2026). */
+/** 5 categorías → 24 servicios (16 del doc 18 + 8 añadidos tras el keyword research de nov-2026). El número se cuenta, no se escribe: `SERVICE_CATEGORIES.flatMap((c) => c.children).length`. */
 export const SERVICE_CATEGORIES: ServiceCategory[] = [
   {
     label: "Estrategia y datos",
@@ -75,7 +75,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   },
 ];
 
-/** 5 sectores — URLs a raíz (doc 01/02). */
+/** 7 sectores — URLs a raíz (doc 01/02). */
 export const SECTORS: NavLink[] = [
   { label: "Inmobiliario", href: "/marketing-inmobiliario" },
   { label: "Automotriz", href: "/marketing-automotriz" },
@@ -176,6 +176,11 @@ export const FOOTER_COLUMNS: { title: string; links: NavLink[] }[] = [
       { label: "Casos", href: "/casos" },
       { label: "Portafolio BTL", href: "/portafolio" },
       { label: "Blog", href: "/blog" },
+      // Las dos ofertas gratuitas, con su nombre exacto. La auditoría de 48
+      // horas solo se alcanzaba desde el pie de otra página (auditoría del
+      // 27-dic-2026): aquí gana un enlace entrante desde todo el sitio.
+      { label: "Consultoría cero", href: "/consultoria-cero" },
+      { label: "Auditoría gratis en 48 horas", href: "/auditoria-gratis" },
       { label: "Contacto", href: "/contacto" },
     ],
   },

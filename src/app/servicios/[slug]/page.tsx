@@ -192,7 +192,7 @@ export default async function ServicioPage({ params }: Params) {
   const guias: RelatedLink[] = BLOG_POSTS.filter((p) => p.moneyPage.href === `/servicios/${s.slug}`)
     .map((p) => ({ label: p.h1, href: `/blog/${p.categoria}/${p.slug}` }))
     .filter((g) => !s.lecturas?.some((l) => l.href === g.href));
-  const lecturas = [...(s.lecturas ?? []), ...guias].slice(0, 8);
+  const lecturas = [...(s.lecturas ?? []), ...guias].slice(0, 12);
   if (lecturas.length) {
     related.push({ title: "Para decidir mejor", links: lecturas, columns: 2 });
   }

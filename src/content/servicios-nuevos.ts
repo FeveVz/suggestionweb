@@ -10,8 +10,11 @@
  * - gigantografias: el artículo de medidas y precios ya estaba en el top 10 y
  *   no había una página donde cotizar.
  * - letreros-luminosos: «letreros luminosos», «letras corpóreas».
- * - tienda-virtual: el plan E-commerce de content/precios.ts no tenía página.
+ * - tienda-virtual: el plan Tienda en línea (antes «E-commerce») de
+ *   content/precios.ts no tenía página.
  * - chatbot-whatsapp: el owner confirmó que vende agentes de IA para WhatsApp.
+ * - crm-para-inmobiliarias y crm-para-concesionarios (10-dic-2026): mandan las
+ *   búsquedas de CRM a CierraLead. Con ellas el archivo tiene 8 páginas.
  *
  * Mismas reglas que el resto: los servicios de producción van por cotización,
  * sin tarifas ni plazos fijos; solo se citan cifras ya publicadas en el sitio.
@@ -38,13 +41,27 @@ const foto = (slug: string, n: number, alt: string, cap: string) => {
   return { src: fotoPortafolio(slug, n), alt, cap, w: m?.[0], h: m?.[1] };
 };
 
+/**
+ * Barra de prueba para los servicios que no tienen caso ni pieza propia
+ * publicada (regla del 28-dic-2026: lo inmobiliario no es la prueba por
+ * defecto). Texto fijado por el dueño del encargo: no cambiar cifras.
+ */
+export const PRUEBA_GENERAL =
+  "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.";
+
+/**
+ * Prueba de quien compra producción física: el trabajo hecho y fotografiado.
+ * El número se cuenta en portafolio.ts, no se escribe.
+ */
+export const PRUEBA_PORTAFOLIO = `${PORTAFOLIO.length} trabajos documentados en el portafolio, con fotos propias tomadas en el montaje.`;
+
 /** El caso de pauta publicado. Etiquetas exactas de docs-fuente/21. */
 const CASO_CEINYS_SEPTIEMBRE = {
   h2: "Un resultado medido",
   parrafo:
     "Del 26 de agosto al 29 de septiembre de 2026, Grupo Inmobiliario Ceinys, venta de lotes, con campañas en Meta Ads. Es el último reporte que publicamos con autorización del cliente, y está entero —con la resta de lo que no nos corresponde— en la página del caso.",
   tabla: {
-    cabeceras: ["", ""],
+    cabeceras: ["Qué medimos", "Resultado"],
     filas: [
       ["Invertido en Meta Ads", "S/4,149.21 en 35 días"],
       ["Lotes cerrados por leads que entraron durante el período de pauta", "18"],
@@ -61,9 +78,12 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     tipo: "servicio",
     categoriaSlug: "marketing-digital-publicidad",
     nombre: "Meta Ads",
+    // Los dos casos de Meta Ads publicados son del mismo cliente inmobiliario:
+    // se suma la lista de casos para que la prueba no sea solo de lotes.
     pruebas: [
       { label: "Caso Ceinys · septiembre 2026", href: "/casos/ceinys-septiembre-2026" },
       { label: "Caso Ceinys · agosto 2026", href: "/casos/ceinys-agosto-2026" },
+      { label: "Casos de otros rubros: autos, reservas y contratos", href: "/casos" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
     ],
     lecturas: [
@@ -73,21 +93,26 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     ],
     metaTitle: "Agencia de Meta Ads y Facebook Ads en Perú | Suggestion",
     metaDescription:
-      "Agencia de Meta Ads (Facebook Ads) en Perú: anuncios en Facebook e Instagram medidos en ventas, con campañas a WhatsApp y formularios. Consultoría gratis.",
+      "Agencia de Meta Ads (Facebook Ads) en Perú: anuncios en Facebook e Instagram medidos en ventas, con campañas a WhatsApp. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de Meta Ads: anuncios en Facebook e Instagram que venden",
     hero: "En Facebook e Instagram tu cliente no está buscando comprar: hay que interrumpirlo con una oferta que valga la pena. Armamos tus campañas y las medimos hasta la venta.",
     enCorto: [
       "Meta Ads, lo que antes se llamaba Facebook Ads, son los anuncios de Facebook, Instagram y Messenger, incluidos los que abren una conversación de WhatsApp. Se compran todos desde el mismo administrador.",
+      // FALTA DATO DEL DUEÑO: qué es «una plataforma», «dos» y «todas» en una
+      // página que solo trata de Meta (Facebook e Instagram salen de la misma
+      // campaña, según la pregunta «¿Facebook o Instagram?»). Ver content/precios.ts.
       "La gestión cuesta S/800 al mes con una plataforma, S/1,500 con dos y S/3,000 con todas. Precios más IGV.",
       "Medimos el costo por venta: cruzamos los contactos que llegan con lo que cierra tu equipo.",
       "Meta necesita unos 50 resultados por semana en cada conjunto de anuncios para salir de la fase de aprendizaje. Si el presupuesto no llega, se optimiza por algo más frecuente, como iniciar una conversación.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "agencia de meta ads",
-    // Barra propia, sin Ceinys: más abajo va el bloque del corte de septiembre
-    // y la barra por defecto pondría el caso de julio a su lado (CON-02).
+    // Barra propia, de varios rubros y con cifras exactas de casos.ts. Sale el
+    // dato de Autoniza (los autos se vendieron en eventos presenciales, no con
+    // anuncios) y entra el caso de Meta Ads, que es la prueba de este servicio.
+    // El caso de julio (S/350K) no va: no se repite fuera de su página de caso.
     proof:
-      "Autoniza: 3 autos el 22 de mayo y 5 el 25 de junio · Granjas Bonanza: 15 contratos con S/2,500 de inversión · Señor de Luren: 75 reservas en una sola campaña.",
+      "Pauta medida hasta la venta: 15 contratos con S/2,500 de inversión (Granjas Bonanza, consumo) · 75 reservas en una sola campaña (Hoteles Señor de Luren) · 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote en Meta Ads, del 26 de agosto al 29 de septiembre de 2026.",
     secciones: [
       CASO_CEINYS_SEPTIEMBRE,
       {
@@ -97,7 +122,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
         tabla: {
           cabeceras: ["Campaña", "Cuándo conviene", "Qué miramos"],
           filas: [
-            ["Mensajes a WhatsApp", "Lo que se vende conversando: lotes, autos, salud, servicios", "Conversaciones que tu equipo pudo atender y cuántas terminaron en cita o venta"],
+            ["Mensajes a WhatsApp", "Lo que se vende conversando: autos, lotes, salud, servicios", "Conversaciones que tu equipo pudo atender y cuántas terminaron en cita o venta"],
             ["Formulario instantáneo", "Cuando necesitas volumen de contactos con datos", "Cuántos contestan cuando los llamas, no cuántos dejaron el dato"],
             ["Tráfico a una landing", "Cuando la página ya convierte y quieres medirlo todo", "Costo por lead y por venta desde la web"],
             ["Remarketing", "Quien ya vio tu anuncio o visitó tu web y no escribió", "Cuántos vuelven y compran"],
@@ -130,6 +155,10 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
         },
       },
     ],
+    // FALTA DATO DEL DUEÑO: esta lista promete para todos los planes cosas que la
+    // tabla de precios reparte por plan («Pruebas A/B» desde el plan Negocio,
+    // «Embudo completo» y «Modelo de atribución» solo en el plan Empresa). Falta
+    // saber qué incluye de verdad cada plan.
     incluye: [
       { titulo: "Estrategia de campaña", texto: "Objetivo, públicos, presupuesto y calendario según lo que vendes." },
       { titulo: "Creatividades", texto: "Imagen, video corto y textos que filtran al curioso." },
@@ -139,7 +168,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       { titulo: "Remarketing", texto: "Volver a mostrar tu oferta a quien ya mostró interés." },
       { titulo: "Pruebas A/B", texto: "Creatividades, públicos y ofertas comparados con datos." },
       { titulo: "Reporte de costo por venta", texto: "Cuánto costó cada contacto y cada venta, por campaña." },
-      { titulo: "Cuentas a tu nombre", texto: "Todo se configura en tu Business Manager." },
+      { titulo: "Cuentas a tu nombre", texto: "Todo se configura en tu administrador comercial de Meta." },
     ],
     beneficios: [
       { titulo: "Costo por venta", texto: "Medimos lo que cuesta conseguir un cliente." },
@@ -168,7 +197,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Sirve Meta Ads para vender a empresas?",
-        a: "Sí, sobre todo cuando quien decide es el dueño. Lo usamos para inmobiliarias, concesionarios y negocios de servicios. Para cargos muy específicos dentro de grandes empresas, LinkedIn suele ser mejor opción.",
+        a: "Sí, sobre todo cuando quien decide la compra es el dueño del negocio. Para cargos muy específicos dentro de grandes empresas, LinkedIn suele ser mejor opción.",
       },
       {
         q: "¿En cuánto tiempo veo resultados?",
@@ -176,7 +205,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Las cuentas quedan a mi nombre?",
-        a: "Sí. La cuenta publicitaria, la página y el píxel quedan en tu Business Manager, y nosotros trabajamos con acceso de socio.",
+        a: "Sí. La cuenta publicitaria, la página y el píxel quedan en tu administrador comercial de Meta, y nosotros trabajamos con acceso de socio.",
       },
     ],
     enlazaA: ["publicidad-digital", "redes-sociales", "chatbot-whatsapp"],
@@ -196,16 +225,19 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     ],
     metaTitle: "Diseño de Tienda Virtual para Empresas en Perú | Suggestion",
     metaDescription:
-      "Diseño de tienda virtual en Perú con catálogo, pasarela de pagos e inventario, lista para vender. Plan E-commerce de S/8,000 por proyecto + IGV.",
+      "Diseño de tienda virtual en Perú con catálogo, pasarela de pagos e inventario, lista para vender. Plan Tienda en línea de S/8,000 por proyecto + IGV.",
     h1: "Diseño de tienda virtual lista para vender",
     hero: "Una tienda virtual necesita tráfico, confianza y un proceso de pago que no se caiga en el último paso. La diseñamos con catálogo, pasarela de pagos e inventario, y la conectamos con tu publicidad.",
     enCorto: [
-      "El plan E-commerce cuesta S/8,000 por proyecto + IGV e incluye catálogo ilimitado, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte.",
-      "Si vendes pocos productos o cierras por WhatsApp, una landing page de S/1,500 + IGV puede bastar antes que una tienda completa.",
+      "El plan Tienda en línea cuesta S/8,000 por proyecto, más IGV, e incluye catálogo de productos, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte.",
+      "Si vendes pocos productos o cierras por WhatsApp, una landing page de S/1,500 más IGV puede bastar antes que una tienda completa.",
       "Una tienda sin visitas no vende: la conectamos con Meta Ads y Google Ads desde el lanzamiento.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "diseño de tienda virtual",
+    // FALTA DATO DEL DUEÑO: una tienda hecha por Suggestion que se pueda enseñar.
+    // Sin `proof` propio le caía la barra por defecto, que habla de lotes.
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
         h2: "Tienda virtual, landing page o catálogo de WhatsApp: qué te conviene",
@@ -215,16 +247,17 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
           cabeceras: ["Opción", "Cuándo conviene", "Inversión"],
           filas: [
             ["Catálogo de WhatsApp", "Pocos productos y venta conversada", "Gratis, dentro de WhatsApp Business"],
-            ["Landing page", "Un producto o servicio, captar contactos o vender por WhatsApp", "Plan Landing: S/1,500 por proyecto + IGV"],
-            ["Tienda virtual", "Muchos productos, pago en línea y control de stock", "Plan E-commerce: S/8,000 por proyecto + IGV"],
+            ["Landing page", "Un producto o servicio, captar contactos o vender por WhatsApp", "Plan Landing page: S/1,500 por proyecto, más IGV"],
+            ["Tienda virtual", "Muchos productos, pago en línea y control de stock", "Plan Tienda en línea: S/8,000 por proyecto, más IGV"],
           ],
           nota: "Los precios son los planes publicados en nuestra página de diseño web. Un proyecto con integraciones especiales se cotiza aparte.",
         },
       },
       {
-        h2: "Qué incluye el plan E-commerce",
+        h2: "Qué incluye el plan Tienda en línea",
         bullets: [
-          { titulo: "Catálogo ilimitado", texto: "con categorías, filtros y fichas de producto completas." },
+          // FALTA DATO DEL DUEÑO: si el catálogo tiene tope de productos (decía «Catálogo ilimitado»).
+          { titulo: "Catálogo de productos", texto: "con categorías, filtros y fichas de producto completas." },
           { titulo: "Pasarela de pagos", texto: "para cobrar con tarjeta y los medios que usa tu cliente." },
           { titulo: "Gestión de inventario", texto: "el stock se descuenta solo con cada venta." },
           { titulo: "SEO avanzado", texto: "para que tus productos aparezcan cuando alguien los busca en Google." },
@@ -234,10 +267,10 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       {
         h2: "Lo que hace que una tienda venda",
         parrafo:
-          "La mayoría de tiendas que no venden tienen un buen diseño. Lo que falla está en otra parte.",
+          "Una tienda puede tener buen diseño y no vender. Lo que falla suele estar en otra parte.",
         bullets: [
           { titulo: "Fotos reales y descripciones completas", texto: "medidas, materiales, qué incluye. Cada duda sin respuesta es un carrito abandonado." },
-          { titulo: "El costo de envío antes del pago", texto: "descubrirlo en el último paso es la causa más común de abandono." },
+          { titulo: "El costo de envío antes del pago", texto: "descubrirlo en el último paso es una de las causas más comunes de abandono." },
           { titulo: "Un pago corto", texto: "pocos campos y sin obligar a crear una cuenta para comprar." },
           { titulo: "WhatsApp a la vista", texto: "en Perú mucha gente pregunta antes de pagar. Si no puede preguntar, se va." },
           { titulo: "Tráfico desde el día uno", texto: "una tienda nueva no aparece en Google de inmediato: la pauta trae las primeras ventas mientras el SEO madura." },
@@ -246,7 +279,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     ],
     incluye: [
       { titulo: "Diseño a medida", texto: "Con tu marca, pensado para comprar desde el celular." },
-      { titulo: "Catálogo ilimitado", texto: "Productos, variantes y categorías sin límite." },
+      { titulo: "Catálogo de productos", texto: "Productos, variantes y categorías." },
       { titulo: "Pasarela de pagos", texto: "Cobros en línea integrados." },
       { titulo: "Gestión de inventario", texto: "Stock actualizado con cada venta." },
       { titulo: "SEO avanzado", texto: "Fichas y categorías preparadas para Google." },
@@ -269,7 +302,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     faq: [
       {
         q: "¿Cuánto cuesta una tienda virtual?",
-        a: "Nuestro plan E-commerce cuesta S/8,000 por proyecto + IGV e incluye catálogo ilimitado, pasarela de pagos, inventario, SEO avanzado y 3 meses de soporte. Si necesitas integraciones especiales, las cotizamos aparte.",
+        a: "Nuestro plan Tienda en línea cuesta S/8,000 por proyecto, más IGV, e incluye catálogo de productos, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte. Si necesitas integraciones especiales, las cotizamos aparte.",
       },
       {
         q: "¿Cuánto demora hacer una tienda virtual?",
@@ -281,15 +314,15 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Una tienda virtual o una landing page?",
-        a: "Si vendes muchos productos y quieres cobrar en línea, tienda. Si vendes uno o pocos, o cierras conversando, una landing page de S/1,500 + IGV suele bastar para empezar.",
+        a: "Si vendes muchos productos y quieres cobrar en línea, tienda. Si vendes uno o pocos, o cierras conversando, una landing page de S/1,500 más IGV suele bastar para empezar.",
       },
       {
         q: "¿Me ayudan a conseguir ventas?",
         a: "Sí. La tienda sale con la medición lista para Meta Ads y Google Ads, y podemos llevar la pauta y el SEO desde el lanzamiento.",
       },
       {
-        q: "¿Hacen tiendas online para negocios de todo el Perú?",
-        a: "Sí. Diseñamos la tienda online desde Ica para negocios de cualquier ciudad del Perú, con pasarela de pagos para cobrar con tarjeta y los medios que usa tu cliente.",
+        q: "¿Hacen tiendas en línea para negocios de todo el Perú?",
+        a: "Sí. Diseñamos tiendas en línea para negocios de cualquier ciudad del Perú, desde nuestra base en Ica.",
       },
     ],
     enlazaA: ["desarrollo-web", "meta-ads", "seo"],
@@ -302,11 +335,15 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     tipo: "servicio",
     categoriaSlug: "web-seo",
     nombre: "Agente de IA para WhatsApp",
-    proof: "Lo usamos nosotros: la atención de 24 horas de Suggestion funciona con un agente de IA.",
+    // Misma promesa que lib/site.ts (decisión 6 del dueño, 20-nov-2026): el
+    // agente responde a toda hora y una persona confirma en el horario de
+    // atención. FALTA DATO DEL DUEÑO: confirmar que el agente está activo hoy en
+    // el WhatsApp de la agencia (cualquiera lo comprueba escribiendo de noche).
+    proof: "Lo usamos nosotros: en el WhatsApp de Suggestion responde un agente de IA a toda hora, y una persona confirma de lunes a sábado, de 8:30 a 18:30.",
     lecturas: [
       { label: "Cómo automatizar WhatsApp en tu negocio", href: "/blog/ia-automatizacion/como-automatizar-whatsapp" },
       { label: "Cómo vender por WhatsApp paso a paso", href: "/blog/ia-automatizacion/como-vender-por-whatsapp-paso-a-paso" },
-      { label: "CRM inmobiliario: qué debe tener", href: "/blog/inmobiliario/crm-inmobiliario" },
+      { label: "CRM para WhatsApp: qué debe tener", href: "/blog/ia-automatizacion/crm-para-whatsapp" },
     ],
     // 16-nov: «agente de ia para whatsapp» tiene más sugerencias comerciales
     // (precio, business, meta) que «chatbot whatsapp»; el título lleva los dos.
@@ -314,7 +351,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     metaDescription:
       "Agente de IA para WhatsApp que responde a cualquier hora, califica a cada contacto y agenda por tu equipo, conectado a tu CRM. Lo usamos en Suggestion.",
     h1: "Agente de IA para WhatsApp: el chatbot que responde, califica y agenda",
-    hero: "La mayoría de ventas por WhatsApp se pierde en los mensajes que nadie contestó a tiempo. Configuramos un agente de inteligencia artificial que responde al instante y a cualquier hora, hace las preguntas que haría tu vendedor y le pasa la conversación cuando hay alguien listo para comprar.",
+    hero: "Muchas ventas por WhatsApp se pierden en los mensajes que nadie contestó a tiempo. Configuramos un agente de inteligencia artificial que responde al instante y a cualquier hora, hace las preguntas que haría tu vendedor y le pasa la conversación cuando hay alguien listo para comprar.",
     enCorto: [
       "Un agente de IA responde en WhatsApp al instante y a cualquier hora, con la información de tu negocio que tú apruebas.",
       "Hace las preguntas de calificación, agenda citas y pasa la conversación a una persona cuando el cliente está listo.",
@@ -394,7 +431,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     faq: [
       {
         q: "¿Qué diferencia hay entre un chatbot y un agente de IA?",
-        a: "El chatbot clásico funciona con un menú de botones y respuestas fijas. El agente de IA entiende lo que el cliente escribe, como lo escriba, y responde con la información de tu negocio. Para ventas que necesitan conversación, el agente rinde mucho más.",
+        a: "El chatbot clásico funciona con un menú de botones y respuestas fijas. El agente de IA entiende lo que el cliente escribe, como lo escriba, y responde con la información de tu negocio. Para ventas que necesitan conversación, el agente encaja mejor.",
       },
       {
         q: "¿El agente puede equivocarse?",
@@ -694,7 +731,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       { label: "Marketing automotriz: ejemplos que funcionan", href: "/blog/automotriz/marketing-automotriz-ejemplos" },
       { label: "Regalos corporativos de Navidad", href: "/blog/imprenta-btl/regalos-corporativos-de-navidad" },
     ],
-    proof: `Autoniza: 3 autos el 22 de mayo y 5 el 25 de junio · un relanzamiento de tienda que cubrieron ocho canales de prensa · ${PORTAFOLIO.length} activaciones documentadas con fotos propias.`,
+    proof: `Autoniza: 3 autos vendidos el 22 de mayo y 5 el 25 de junio de 2026 · Relanzamiento de tienda cubierto por ocho canales de prensa · ${PRUEBA_PORTAFOLIO}`,
     metaTitle: "Eventos Corporativos y de Fin de Año en Ica | Suggestion",
     metaDescription:
       "Producimos eventos corporativos en Ica y el Perú: lanzamientos, inauguraciones, eventos con clientes y de fin de año. Convocatoria, montaje y registro. Cotiza.",
@@ -703,12 +740,12 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     enCorto: [
       "Producimos lanzamientos, inauguraciones, relanzamientos de tienda, eventos con clientes y eventos de fin de año.",
       "No hay precio fijo: cotizamos según el tipo de evento, la fecha, la ciudad, los invitados y lo que necesitas que pongamos.",
-      "Un evento comercial vende si la convocatoria está bien hecha: con Autoniza, en Ica, salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio.",
-      "Organización de eventos corporativos con un solo equipo: montaje, estructuras, foto, video y merchandising.",
+      "Un evento comercial vende si la convocatoria está bien hecha: con Autoniza, en Ica, salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio de 2026.",
+      "Un solo equipo organiza todo el evento corporativo: montaje, estructuras, foto, video y merchandising.",
     ],
     cta: "Cotiza tu evento",
     keyword: "eventos corporativos",
-    especificaciones: ["Tipo de evento", "Fecha y ciudad", "Número de invitados", "Si ya tienes local", "Qué necesitas que pongamos (montaje, convocatoria, foto y video, merchandising)"],
+    especificaciones: ["Tipo de evento", "Fecha y ciudad", "Número de invitados", "Si ya tengo local", "Qué necesito que pongan (montaje, convocatoria, foto y video, merchandising)"],
     secciones: [
       {
         h2: "Cuánto cuesta un evento corporativo: qué necesitamos para cotizarte",
@@ -782,7 +819,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       { titulo: "Contenido para después", texto: "El evento sigue trabajando en tus redes." },
     ],
     proceso: [
-      { paso: "01", titulo: "Brief", texto: "Objetivo, invitados, fecha y presupuesto." },
+      { paso: "01", titulo: "Datos del evento", texto: "Objetivo, invitados, fecha y presupuesto." },
       { paso: "02", titulo: "Propuesta", texto: "Concepto, programa y cotización detallada." },
       { paso: "03", titulo: "Producción", texto: "Convocatoria, montaje y proveedores coordinados." },
       { paso: "04", titulo: "El día y después", texto: "Coordinación en sitio, registro y seguimiento." },
@@ -810,7 +847,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Un evento de verdad vende?",
-        a: "Si la convocatoria está bien hecha, sí. Con Autoniza, en Ica, salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio. Sin convocatoria, un evento es un gasto en toldo y bocaditos.",
+        a: "Si la convocatoria está bien hecha, sí: el caso de Autoniza, con 8 autos vendidos en 2 eventos, está publicado con su detalle. Sin convocatoria, un evento es un gasto en toldo y bocaditos.",
       },
     ],
     enlazaA: ["btl", "estructuras-publicitarias", "produccion-audiovisual"],
@@ -823,8 +860,15 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     tipo: "servicio",
     categoriaSlug: "btl-medios",
     nombre: "Gigantografías",
+    // Piezas de gran formato del portafolio.
+    pruebas: [
+      { label: "Gigantografía de fachada de una campaña, con sus colgantes y banderolas", href: "/portafolio#ahorra-o-nunca-despliegue" },
+      { label: "Banner de gran formato para una semana de cortatráfico en Nazca", href: "/portafolio#cortatrafico-entel-nazca" },
+      { label: "Todo el portafolio", href: "/portafolio" },
+    ],
+    proof: `Gigantografía de fachada, colgantes, banderolas y roll-ups de una misma campaña instalados en un concesionario, en junio de 2025 · Banner de gran formato para una semana de cortatráfico en Nazca, del 12 al 18 de noviembre de 2026 · ${PRUEBA_PORTAFOLIO}`,
     lecturas: [
-      { label: "Gigantografías: medidas, materiales y precios", href: "/blog/imprenta-btl/gigantografias-medidas-materiales-precios" },
+      { label: "Gigantografías: medidas, material y precio por m²", href: "/blog/imprenta-btl/gigantografias-medidas-materiales-precios" },
       { label: "Panel, valla, bicivalla o vehículo rotulado", href: "/blog/imprenta-btl/panel-valla-bicivalla-o-vehiculo-rotulado" },
       { label: "Letreros para negocio: cuál elegir", href: "/blog/imprenta-btl/letreros-para-negocio-cual-elegir" },
     ],
@@ -837,12 +881,12 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       "Una gigantografía es una impresión de gran formato, casi siempre en lona o vinil, para fachadas, ferias, obras y eventos.",
       "No hay precio fijo: cotizamos según la medida, el material, el acabado y la cantidad.",
       "Las medidas más pedidas son 1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m. El rollo más común mide 3.20 m de ancho.",
-      "Para exterior, lona con tinta que resiste el sol; una tinta de interior se destiñe en un par de meses de verano.",
+      "Para exterior, lona con tinta que resiste el sol; una tinta de interior se destiñe rápido a la intemperie.",
     ],
     cta: "Cotiza tu gigantografía",
     keyword: "gigantografías en Ica",
     schema: "localbusiness",
-    especificaciones: ["Medida (ancho x alto)", "Dónde va a ir (interior o exterior)", "Material (si lo sabes)", "Acabado: ojales, bastidor o bolsillo", "Cantidad", "Fecha y lugar de entrega"],
+    especificaciones: ["Medida (ancho × alto)", "Dónde va a ir (interior o exterior)", "Material (si lo sé)", "Acabado: ojales, bastidor o bolsillo", "Cantidad", "Fecha y lugar de entrega"],
     cotizador: "gigantografias",
     secciones: [
       {
@@ -868,14 +912,14 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
             ["Vinil adhesivo", "Vidrios, paredes, vehículos y escaparates", "Se pega sobre superficie lisa y limpia"],
             ["Vinil microperforado", "Ventanas que no deben quedar a oscuras", "Se ve desde afuera y deja pasar luz hacia adentro"],
             ["Rígidos (foam, PVC)", "Señalética y piezas que deben sostenerse solas", "Mejor para interior o con estructura"],
-            ["Textil", "Banderolas y roll ups", "Más liviano y fácil de transportar"],
+            ["Textil", "Banderolas y roll-ups", "Más liviano y fácil de transportar"],
           ],
         },
       },
       {
         h2: "La medida se define por el espacio",
         parrafo:
-          "La medida correcta es la que encaja en la estructura o en la pared que ya tienes. El material viene en rollos —el más común mide 3.20 metros de ancho— y se paga lo que se consume del rollo, no lo que mide el arte: ajustar la pieza a ese ancho evita pagar recorte. Si la pieza es más ancha que el rollo, se imprime en partes que se unen, y conviene saberlo antes de diseñar.",
+          "La medida correcta es la que encaja en la estructura o en la pared que ya tienes. El material viene en rollos —el más común mide 3.20 metros de ancho— y se paga lo que se consume del rollo, no lo que mide el arte: ajustar la pieza a ese ancho evita pagar recorte. Si la pieza pasa ese ancho en sus dos lados, se imprime en partes que se unen, y conviene saberlo antes de diseñar.",
         foto: foto("gira-conduce-tu-rumbo", 4, "Roll-up impreso con código QR y ruleta de premios de una campaña", "Roll-up de campaña: el gran formato también se lleva a ferias y eventos"),
       },
       {
@@ -890,12 +934,12 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       {
         h2: "Entrega en Ica y envíos",
         parrafo:
-          "Trabajamos por pedido y no atendemos al paso. Coordinamos la entrega o el recojo en Ica y sus distritos —Parcona, Subtanjalla, La Tinguiña, Los Aquijes, Salas Guadalupe—, y hacemos envíos a otras regiones con la fecha confirmada en la cotización. Si necesitas la instalación, dínoslo al pedir y la incluimos en el precio.",
+          "Trabajamos por pedido y no atendemos al paso. Coordinamos la entrega o el recojo en Ica y sus distritos —Parcona, Subtanjalla, La Tinguiña, Los Aquijes, Salas Guadalupe—, y hacemos envíos a otras regiones con la fecha confirmada en la cotización. Si necesitas la instalación, dínoslo al pedir y la sumamos a la cotización.",
       },
     ],
     incluye: [
       { titulo: "Lonas para fachada", texto: "Con refuerzo y ojales, listas para colgar." },
-      { titulo: "Banner publicitario con estructura", texto: "Roll ups y banners para ferias, eventos y puntos de venta." },
+      { titulo: "Banners publicitarios con estructura", texto: "Roll-ups y banners para ferias, eventos y puntos de venta." },
       { titulo: "Vinil adhesivo", texto: "Para vidrios, paredes y vehículos." },
       { titulo: "Vinil microperforado", texto: "Ventanas con publicidad sin perder luz." },
       { titulo: "Rígidos", texto: "Foam y PVC para señalética." },
@@ -941,7 +985,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Imprimen banners publicitarios en Ica?",
-        a: "Sí: banners en lona o en vinil, con estructura tipo roll up o para colgar, para fachadas, ferias y eventos. Se cotizan igual que una gigantografía: con la medida, el material, el acabado y la cantidad.",
+        a: "Sí: banners en lona o en vinil, con estructura tipo roll-up o para colgar, para fachadas, ferias y eventos. Se cotizan igual que una gigantografía: con la medida, el material, el acabado y la cantidad.",
       },
     ],
     enlazaA: ["imprenta", "letreros-luminosos", "estructuras-publicitarias"],
@@ -954,10 +998,12 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     tipo: "servicio",
     categoriaSlug: "btl-medios",
     nombre: "Letreros Luminosos",
-    pruebas: [
-      { label: "Portafolio de activaciones", href: "/portafolio" },
-      { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
-    ],
+    // FALTA DATO DEL DUEÑO: una foto o un trabajo de letrero luminoso hecho por
+    // Suggestion. El portafolio no tiene ninguno, así que la prueba es el
+    // portafolio en general (antes enlazaba el caso de los autos vendidos en
+    // eventos, que no tiene relación con letreros).
+    pruebas: [{ label: "Portafolio de producción y montaje, con fotos propias", href: "/portafolio" }],
+    proof: PRUEBA_PORTAFOLIO,
     lecturas: [
       { label: "Letreros para negocio: cuál elegir", href: "/blog/imprenta-btl/letreros-para-negocio-cual-elegir" },
       { label: "Panel, valla, bicivalla o vehículo rotulado", href: "/blog/imprenta-btl/panel-valla-bicivalla-o-vehiculo-rotulado" },
@@ -975,7 +1021,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     ],
     cta: "Cotiza tu letrero",
     keyword: "letreros luminosos",
-    especificaciones: ["Tipo de letrero (luminoso, letras corpóreas, panel LED, toldo)", "Medida o espacio disponible", "Dónde va (fachada, interior, altura)", "Si ya tienes el logo en archivo", "Fecha"],
+    especificaciones: ["Tipo de letrero (luminoso, letras corpóreas, panel LED, toldo)", "Medida o espacio disponible", "Dónde va (fachada, interior, altura)", "Si ya tengo el logo en archivo", "Fecha"],
     secciones: [
       {
         h2: "Cuánto cuesta un letrero luminoso: qué necesitamos para cotizarte",
@@ -1020,7 +1066,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
     ],
     incluye: [
-      { titulo: "Letreros luminosos", texto: "Letreros acrílicos luminosos: cajas de luz para tu fachada." },
+      { titulo: "Letreros luminosos", texto: "Cajas de luz en acrílico para tu fachada." },
       { titulo: "Letras corpóreas", texto: "Con volumen, con o sin iluminación." },
       { titulo: "Letras retroiluminadas", texto: "Luz por detrás, efecto halo." },
       { titulo: "Avisos en acrílico", texto: "Para interior y exterior." },
@@ -1052,7 +1098,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Con qué materiales trabajan?",
-        a: "Según la pieza: acrílico, PVC, metal y LED.",
+        a: "Según la pieza: acrílico, PVC y metal, con iluminación LED.",
       },
       {
         q: "¿Hacen la instalación?",

@@ -18,7 +18,7 @@ import { METRICOOL_JS } from "@/lib/tracking";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${site.name} | Agencia de marketing de performance en Ica, Perú`,
+    default: `${site.name} | Agencia de marketing que mide hasta la venta`,
     template: `%s | ${site.name}`,
   },
   description: site.description,

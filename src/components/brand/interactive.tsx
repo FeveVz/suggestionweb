@@ -165,7 +165,9 @@ const RUBROS_TEST: RubroTest[] = [
   {
     k: 'lotes', chip: 'Lotes y casas', cosa: 'tu proyecto',
     img: '/assets/sectores/inmobiliario.webp', alt: 'Render de proyecto inmobiliario',
-    prueba: 'los S/350K en ventas de Inmobiliaria Ceinys',
+    // Caso de septiembre, con su frase exacta (guardarraíles del caso): nunca
+    // «la pauta vendió 18» ni la cifra de facturación del caso antiguo.
+    prueba: 'los 18 lotes cerrados por leads que entraron durante el período de pauta de Ceinys, medidos al 29 de septiembre de 2026',
     miradas: [
       { quien: 'El inversionista', ve: 'plusvalía: comprar hoy, vender al doble', dot: 'var(--cyan)', pos: POS[0] },
       { quien: 'La pareja joven', ve: 'el patio donde crecerán sus hijos', dot: 'var(--orange)', pos: POS[1] },
@@ -209,7 +211,7 @@ const RUBROS_TEST: RubroTest[] = [
 const RUBRO_OTRO: RubroTest = {
   k: 'otro', chip: 'Mi rubro es otro', cosa: 'tu producto',
   img: BLOT(1, 'cyan'), alt: 'Mancha del test de percepción',
-  prueba: 'resultados como los de Ceinys y Autoniza',
+  prueba: 'los casos publicados, contados en ventas cerradas: lotes, autos, reservas y contratos',
   miradas: [
     { quien: 'El inversionista', ve: 'retorno', dot: 'var(--cyan)', pos: POS[0] },
     { quien: 'La mamá de 34', ve: 'seguridad para los suyos', dot: 'var(--orange)', pos: POS[1] },
@@ -311,7 +313,7 @@ export function Percepcion({ shape = 1 }: { shape?: number }) {
               )}
               {fase === 'scan' && (
                 <m.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} style={{ position: 'absolute', left: '50%', bottom: 14, transform: 'translateX(-50%)', font: 'var(--fw-bold) var(--fs-micro)/1 var(--font-accent)', textTransform: 'uppercase', letterSpacing: 'var(--tracking-label)', color: 'var(--cyan)', background: 'rgba(0,0,0,0.72)', border: '1px solid rgba(0,191,255,0.4)', borderRadius: 'var(--radius-pill)', padding: '8px 14px', backdropFilter: 'blur(4px)', whiteSpace: 'nowrap' }}>
-                  <span className="hk-perc-blink" aria-hidden>●</span>&nbsp; Analizando perfiles de compra…
+                  <span className="hk-perc-blink" aria-hidden>●</span>&nbsp; Tres compradores, tres miradas
                 </m.span>
               )}
               {/* Pins de compradores: caen con física + anillo */}
@@ -364,7 +366,7 @@ export function Percepcion({ shape = 1 }: { shape?: number }) {
                   {esBlot ? <>Cualquier rubro. <span style={{ color: 'var(--cyan)' }}>El mismo principio</span>.</> : <>Mismo producto. <span style={{ color: 'var(--cyan)' }}>Tres compradores</span>.</>}
                 </h2>
                 <p style={{ font: 'var(--fw-light) var(--fs-md)/1.55 var(--font-body)', color: 'var(--text-on-inverse-mut)', margin: '18px 0 26px', maxWidth: '40ch' }}>
-                  {fase === 'scan' ? <>Analizando {esBlot ? 'tu oferta' : sel!.cosa} con los criterios de tu mercado…</> : <>Tres perfiles. Tres decisiones de compra distintas — sobre {esBlot ? 'la misma oferta' : `el mismo ${sel!.cosa.replace('tu ', '')}`}.</>}
+                  {fase === 'scan' ? <>{esBlot ? 'Tu oferta' : sel!.cosa.charAt(0).toUpperCase() + sel!.cosa.slice(1)} no se ve igual desde cada comprador.</> : <>Tres perfiles. Tres decisiones de compra distintas — sobre {esBlot ? 'la misma oferta' : `el mismo ${sel!.cosa.replace('tu ', '')}`}.</>}
                 </p>
                 <m.button
                   onClick={() => setFase('lesson')}

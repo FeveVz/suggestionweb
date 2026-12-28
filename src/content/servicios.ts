@@ -1,11 +1,18 @@
 /**
- * Datos de las 5 categorías hub + 16 servicios de suggestion.pe.
+ * Datos de las 5 categorías hub + 16 servicios de suggestion.pe (los otros 8
+ * viven en servicios-nuevos.ts: en total son 24).
  * Copy literal de docs-fuente 06 (top 5), 07 (11 restantes) y 09 (categorías).
  * Slugs idénticos a content/navegacion.ts. Una keyword principal por página.
+ *
+ * 28-dic-2026 (copia de prueba): cada servicio lleva su propia barra de prueba
+ * (`proof`) con la prueba de SU servicio, tomada de casos.ts o portafolio.ts.
+ * Donde no hay caso ni pieza propia va PRUEBA_GENERAL. Las páginas de
+ * producción enlazan piezas del portafolio (/portafolio#slug), no el caso de
+ * los autos vendidos en eventos.
  */
 
 import type { Servicio, Seccion, Faq } from "./types";
-import { SERVICIOS_NUEVOS } from "./servicios-nuevos";
+import { SERVICIOS_NUEVOS, PRUEBA_GENERAL, PRUEBA_PORTAFOLIO } from "./servicios-nuevos";
 import { cierraleadHref } from "@/lib/cta";
 
 /** Pilar /servicios (doc 09 §A0). Página propia, no [slug]. */
@@ -48,7 +55,7 @@ export const SERVICIOS_PILAR_SECCIONES: Seccion[] = [
   {
     h2: "Por qué lo digital y la calle están en el mismo sitio",
     parrafo:
-      "La mayoría de agencias hace una cosa u otra: o campañas o producción física. Nosotros hacemos las dos, y no por ampliar catálogo. En Ica y en buena parte del Perú, la decisión de compra rara vez ocurre entera en la pantalla: alguien ve un anuncio, pregunta por WhatsApp, pasa por el local y decide delante del producto. Cuando la campaña la lleva una empresa y el material del punto de venta otra, el cliente nota la costura —el envase no se parece al anuncio, el mensaje cambia a mitad de camino— y esa incoherencia se paga en ventas.",
+      "La mayoría de agencias hace una cosa u otra: o campañas o producción física. Nosotros hacemos las dos, y no por ampliar catálogo. En buena parte del Perú, la decisión de compra rara vez ocurre entera en la pantalla: alguien ve un anuncio, pregunta por WhatsApp, pasa por el local y decide delante del producto. Cuando la campaña la lleva una empresa y el material del punto de venta otra, el cliente nota la costura —el envase no se parece al anuncio, el mensaje cambia a mitad de camino— y esa incoherencia se paga en ventas.",
     bullets: [
       { titulo: "Un solo mensaje", texto: "lo que ve en Instagram, lo que lee en la web y lo que encuentra en el local dicen lo mismo." },
       { titulo: "Un solo responsable", texto: "si algo falla, no hay dos proveedores echándose la culpa." },
@@ -82,7 +89,7 @@ export const SERVICIOS_PILAR_SECCIONES: Seccion[] = [
         ["Coordinación", "La haces tú", "Va incluida", "La haces tú"],
         ["Cobertura", "Una especialidad", "Todo el proceso", "La que contrates"],
         ["Riesgo", "Depende de una persona", "Depende de la relación", "Costo fijo alto"],
-        ["Se nota antes en", "Coste", "Consistencia", "Conocimiento del producto"],
+        ["Se nota antes en", "Costo", "Consistencia", "Conocimiento del producto"],
       ],
       nota: "Muchos negocios acaban combinando: equipo interno para el día a día y agencia para lo que exige método y volumen.",
     },
@@ -102,11 +109,11 @@ export const SERVICIOS_PILAR_FAQ: Faq[] = [
   },
   {
     q: "¿Cuánto cuesta?",
-    a: "Cada página de servicio tiene sus planes publicados, para que puedas hacerte una idea sin pedir cotización. La cifra que importa, en todo caso, no es el precio del servicio sino cuánto te cuesta hoy conseguir un cliente: si no lo tienes medido, es lo primero que calculamos juntos.",
+    a: "Los servicios con plan fijo tienen su precio publicado en su página, para que puedas hacerte una idea sin pedir cotización. Lo que depende del pedido —imprenta, gigantografías, letreros, estructuras, material POP, merchandising, publicidad móvil, BTL y eventos— se cotiza por WhatsApp con tus especificaciones. La cifra que importa, en todo caso, no es el precio del servicio sino cuánto te cuesta hoy conseguir un cliente: si no lo tienes medido, es lo primero que calculamos juntos.",
   },
   {
-    q: "¿Atienden fuera de Ica?",
-    a: "Sí. Operamos desde Ica y trabajamos con marcas de todo el Perú; la parte digital es igual en cualquier ciudad. Para producción física y activaciones coordinamos envíos y equipos según el destino, y lo decimos por adelantado cuando el plazo cambia.",
+    q: "¿Atienden en todo el Perú?",
+    a: "Sí. Nuestro equipo está en Ica y trabajamos con marcas de todo el Perú; la parte digital es igual en cualquier ciudad. Para producción física y activaciones coordinamos envíos y equipos según el destino, y lo decimos por adelantado cuando el plazo cambia.",
   },
   {
     q: "¿Y si ya tengo un equipo de marketing?",
@@ -114,7 +121,7 @@ export const SERVICIOS_PILAR_FAQ: Faq[] = [
   },
   {
     q: "¿Garantizan resultados?",
-    a: "No, y desconfía de quien lo haga: nadie controla la competencia, el mercado ni tu capacidad de cierre. Lo que sí garantizamos es transparencia en los números —costo por lead, por cita y por venta— y decirte cuando algo no está funcionando, incluso si eso significa recomendarte parar.",
+    a: "No, y desconfía de quien lo haga: nadie controla la competencia, el mercado ni tu capacidad de cierre. A lo que sí nos comprometemos es a la transparencia en los números —costo por lead, por cita y por venta— y a decirte cuando algo no está funcionando, incluso si eso significa recomendarte parar.",
   },
 ];
 
@@ -125,9 +132,9 @@ const CATEGORIAS_RAW: Servicio[] = [
     nombre: "Estrategia y datos",
     metaTitle: "Estrategia y Datos de Marketing | Suggestion",
     metaDescription:
-      "Estrategia y datos para crecer con certeza: consultoría e investigación de mercado antes de invertir. Ordena tu marketing. Consultoría gratis.",
+      "Estrategia y datos para crecer con certeza: consultoría e investigación de mercado antes de invertir. Consultoría cero: 30 minutos, gratis.",
     h1: "Estrategia y datos para crecer con certeza",
-    hero: "Antes de gastar en marketing, entiende el terreno. Aquí vive el “pensar” que hace rentable todo lo demás.",
+    hero: "Antes de gastar en marketing, entiende el terreno. Aquí vive el «pensar» que hace rentable todo lo demás.",
     cta: "Agenda tu consultoría cero",
     keyword: "estrategia de marketing",
     secciones: [
@@ -174,9 +181,12 @@ const CATEGORIAS_RAW: Servicio[] = [
       },
       {
         q: "¿Sirve una consultoría si mi negocio es pequeño?",
-        a: "Suele servir más, porque con presupuesto limitado equivocarse cuesta proporcionalmente más. Media hora ordenando prioridades puede ahorrarte meses invirtiendo en el canal equivocado.",
+        a: "Suele servir más, porque con presupuesto limitado equivocarse cuesta proporcionalmente más. La consultoría cero —30 minutos, gratis— ya sirve para ordenar prioridades y puede ahorrarte meses invirtiendo en el canal equivocado.",
       },
       {
+        // FALTA DATO DEL DUEÑO: cuánto dura el plan Diagnóstico (S/1,500). Aquí dice
+        // «cuestión de días»; la página de consultoría, «de 2 a 4 horas» la
+        // consultoría puntual y «de 2 a 4 semanas» el proyecto completo.
         q: "¿Cuánto dura un diagnóstico?",
         a: "Un diagnóstico inicial es cuestión de días, no de meses: revisar tu situación, hablar contigo y devolverte las prioridades. Los estudios de mercado más profundos requieren más tiempo porque implican recoger datos de terceros.",
       },
@@ -186,7 +196,9 @@ const CATEGORIAS_RAW: Servicio[] = [
       },
       {
         q: "¿Y si el diagnóstico dice que no necesito una agencia?",
-        a: "Te lo decimos igual. Preferimos perder un contrato que cobrar por algo que no iba a mover tu negocio: la mitad de nuestros clientes llegan por recomendación, y eso no sobrevive a vender humo.",
+        // FALTA DATO DEL DUEÑO: qué parte de los clientes llega por recomendación
+        // (decía «la mitad de nuestros clientes», sin respaldo; se quitó la cifra).
+        a: "Te lo decimos igual. Preferimos perder un contrato que cobrar por algo que no iba a mover tu negocio: una recomendación no sobrevive a vender humo.",
       },
     ],
     enlazaA: ["consultoria", "investigacion-de-mercado"],
@@ -198,7 +210,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     nombre: "Marketing y publicidad digital",
     metaTitle: "Marketing y Publicidad Digital | Suggestion",
     metaDescription:
-      "Marketing y publicidad digital de performance: estrategia, pauta y comunidad conectadas en un solo embudo que vende. Quiero más leads.",
+      "Marketing y publicidad digital de performance: estrategia, pauta y comunidad conectadas en un solo embudo. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing y publicidad digital de performance",
     hero: "Atraer al cliente correcto y convertirlo en venta. Estrategia, pauta y comunidad, conectadas en un solo embudo.",
     cta: "Agenda tu consultoría cero",
@@ -222,17 +234,18 @@ const CATEGORIAS_RAW: Servicio[] = [
       {
         h2: "Cómo medimos que funciona",
         parrafo:
-          "Reportamos la cadena completa: contactos, citas y cierres, con el costo de cada paso. El alcance y los seguidores aparecen en el informe, pero no son la métrica que decide si seguimos invirtiendo. Este enfoque es el que llevó a una inmobiliaria de Ica a S/350K en ventas con S/3,000 en Meta Ads: 350 contactos, 20 visitas a sala de ventas y 8 lotes vendidos. La cifra que importa no fue el alcance, fueron los 8 lotes.",
+          "Reportamos la cadena completa: contactos, citas y cierres, con el costo de cada paso. El alcance y los seguidores aparecen en el informe, pero no son la métrica que decide si seguimos invirtiendo. Por eso los casos que publicamos se cuentan en ventas cerradas y no en clics: lotes, autos, reservas y contratos, cada uno con su período.",
+        enlaces: [{ label: "Casos con cifras, por rubro", href: "/casos" }],
       },
       {
         h2: "Un método por rubro",
         parrafo:
-          "Un concesionario necesita llenar el piso de pruebas de manejo; una clínica, llenar la agenda sin quemar presupuesto; una inmobiliaria, citas calificadas en sala de ventas. Los tres podrían usar las mismas herramientas y fracasar con la misma estrategia. Por eso trabajamos con un enfoque distinto para cada uno de los siete sectores que atendemos, en lugar de aplicar la misma plantilla a todos.",
+          "Un concesionario necesita llenar el piso de pruebas de manejo; una clínica, llenar la agenda sin quemar presupuesto; una inmobiliaria, citas calificadas en sala de ventas. Los tres podrían usar las mismas herramientas y fracasar con la misma estrategia. Por eso trabajamos con un enfoque distinto para cada uno de los siete rubros en los que nos enfocamos, en lugar de aplicar la misma plantilla a todos.",
       },
       {
         h2: "Qué necesitas tener antes de invertir en pauta",
         parrafo:
-          "La publicidad acelera lo que ya funciona, pero no arregla lo que falla. Antes de encender campañas conviene tener resuelto a dónde llega el interesado —una página o un WhatsApp que responda—, quién atiende y en cuánto tiempo, y qué se le ofrece exactamente. Si falta alguna de las tres, la pauta solo consigue que más gente descubra el problema. Cuando detectamos eso en el diagnóstico, lo decimos antes de cobrar.",
+          "La publicidad acelera lo que ya funciona, pero no arregla lo que falla. Antes de encender campañas conviene tener resuelto a dónde llega el interesado —una página o un WhatsApp que responda—, quién atiende y en cuánto tiempo, y qué se le ofrece exactamente. Si falta alguna de las tres, la pauta solo consigue que más gente descubra el problema. Cuando detectamos eso en la consultoría cero, lo decimos antes de cobrar.",
       },
     ],
     faq: [
@@ -245,8 +258,12 @@ const CATEGORIAS_RAW: Servicio[] = [
         a: "Google captura a quien ya está buscando lo que vendes, así que suele traer intención más alta y funciona bien para servicios que se buscan por necesidad. Meta genera demanda en quien no te estaba buscando y rinde mejor en productos visuales y decisiones más impulsivas. Muchos negocios terminan usando ambos, pero conviene empezar por el que corresponde a cómo compra tu cliente.",
       },
       {
+        // FALTA DATO DEL DUEÑO: en cuántas semanas se estabiliza el costo por
+        // contacto. Aquí decía «entre 4 y 8 semanas»; las páginas de Google Ads y
+        // de Meta Ads dicen «dos a cuatro semanas». Se dejó sin cifra para no
+        // contradecirlas.
         q: "¿En cuánto tiempo veo resultados?",
-        a: "Los primeros contactos por publicidad llegan en días. Estabilizar el costo por contacto toma entre 4 y 8 semanas, porque la plataforma necesita datos para aprender. El posicionamiento orgánico y el contenido van en otra escala: meses. Desconfía de quien te prometa ventas garantizadas la primera semana.",
+        a: "Los primeros contactos por publicidad llegan en días. Estabilizar el costo por contacto toma varias semanas, porque la plataforma necesita datos para aprender. El posicionamiento orgánico y el contenido van en otra escala: meses. Desconfía de quien te prometa ventas garantizadas la primera semana.",
       },
       {
         q: "¿Manejan el presupuesto de pauta o lo pago yo directamente?",
@@ -258,7 +275,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       },
     ],
     enlazaA: ["marketing-digital", "publicidad-digital", "redes-sociales"],
-    cierre: { h2: "Quiero más leads", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Que tu publicidad traiga ventas", cta: "Agenda tu consultoría cero" },
   },
   {
     slug: "web-seo",
@@ -268,7 +285,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     metaDescription:
       "Web, SEO y automatización que venden: una web que convierte, posicionamiento que te hace visible y CRM que no deja caer ningún lead.",
     h1: "Web, SEO y automatización que venden",
-    hero: "Tu activo digital trabajando 24/7: una web que convierte, posicionamiento que te hace visible y automatización que no deja caer ningún lead.",
+    hero: "Tu activo digital trabajando todos los días: una web que convierte, posicionamiento que te hace visible y automatización que no deja caer ningún lead.",
     cta: "Agenda tu consultoría cero",
     keyword: "web seo y automatización",
     secciones: [
@@ -327,7 +344,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       },
       {
         q: "¿Puedo actualizar la web yo mismo?",
-        a: "Sí, las hacemos para que puedas cambiar textos, fotos y publicaciones sin depender de nadie. Lo que conviene dejar en manos técnicas son los cambios de estructura, porque ahí es donde un ajuste mal hecho puede afectar el posicionamiento que costó meses.",
+        a: "La web corporativa incluye un administrador de contenido para que cambies textos, fotos y publicaciones, y en la tienda en línea subes productos y cambias precios desde el panel. Lo que conviene dejar en manos técnicas son los cambios de estructura, porque ahí es donde un ajuste mal hecho puede afectar el posicionamiento que costó meses.",
       },
     ],
     enlazaA: ["desarrollo-web", "seo", "crm-automatizacion"],
@@ -351,7 +368,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       {
         h2: "La marca es lo que queda cuando apagas la pauta",
         parrafo:
-          "Puedes comprar atención todos los meses o construir una razón para que te elijan sin pagar por ella. La marca es eso: la diferencia entre competir por precio y competir por preferencia. En mercados como el iqueño, donde muchos ofrecen lo mismo, la marca suele ser la única forma de ganar sin bajar el margen.",
+          "Puedes comprar atención todos los meses o construir una razón para que te elijan sin pagar por ella. La marca es eso: la diferencia entre competir por precio y competir por preferencia. En mercados donde muchos ofrecen lo mismo, la marca suele ser la única forma de ganar sin bajar el margen.",
       },
       {
         h2: "Qué incluye esta categoría",
@@ -370,7 +387,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       {
         h2: "El video ya no es opcional",
         parrafo:
-          "Para un producto que se toca, un servicio que se explica o un proyecto que aún no existe, el video hace algo que ninguna foto puede: demuestra. Un recorrido por la obra, un testimonio real de un cliente, el producto funcionando. Es también el formato que más rinde en pauta, porque retiene la atención lo suficiente para que el mensaje llegue completo.",
+          "Para un producto que se toca, un servicio que se explica o un local que todavía no abre, el video hace algo que ninguna foto puede: demuestra. Un recorrido por el local, un testimonio real de un cliente, el producto funcionando. Es también el formato que más rinde en pauta, porque retiene la atención lo suficiente para que el mensaje llegue completo.",
       },
       {
         h2: "Marca fuerte, publicidad más barata",
@@ -432,7 +449,7 @@ const CATEGORIAS_RAW: Servicio[] = [
         bullets: [
           { titulo: "BTL y activaciones", texto: "presencia en eventos, ferias y punto de venta, con equipo y guion de contacto para que cada activación deje datos de contacto." },
           { titulo: "Publicidad móvil", texto: "tu marca circulando por las rutas donde está tu público, con cobertura que un panel fijo no alcanza." },
-          { titulo: "Estructuras publicitarias", texto: "tótems, letras volumétricas y señalización que convierten tu fachada en el mejor anuncio permanente que puedes tener." },
+          { titulo: "Estructuras publicitarias", texto: "paneles, tótems, letreros y señalización que convierten tu fachada en el mejor anuncio permanente que puedes tener." },
           { titulo: "Material POP", texto: "lo que decide la compra en el último metro: exhibidores, señalética de góndola, piezas de mostrador." },
           { titulo: "Imprenta", texto: "gigantografías, banners, tarjetas y todo el impreso corporativo, con producción rápida y color controlado." },
           { titulo: "Merchandising", texto: "el objeto útil que se queda meses en el escritorio de tu cliente recordándole quién eres." },
@@ -446,7 +463,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       {
         h2: "Se puede medir, y así lo hacemos",
         parrafo:
-          "Que sea físico no significa que sea a ciegas. En cada activación registramos cuántos contactos se captaron y cuántos terminaron en venta; en material y estructuras medimos el efecto en consultas y en tráfico al local. La prueba está en los eventos que operamos para un concesionario: 3 vehículos vendidos en la activación del 22 de mayo y 5 en la del 25 de junio. No es alcance estimado: son unidades salidas del piso.",
+          "Que sea físico no significa que sea a ciegas. En cada activación registramos cuántos contactos se captaron y cuántos terminaron en venta; en material y estructuras medimos el efecto en consultas y en tráfico al local. La prueba está en los eventos que operamos para un concesionario: 3 vehículos vendidos en la activación del 22 de mayo y 5 en la del 25 de junio de 2026. No es alcance estimado: son unidades salidas del piso.",
       },
       {
         h2: "Producción y montaje, sin intermediarios",
@@ -456,7 +473,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       {
         h2: "Para qué tipo de negocio funciona mejor",
         parrafo:
-          "Para el que necesita presencia local visible y decisiones de compra que ocurren cerca: concesionarios y marcas de vehículos —atendemos 19 marcas, de livianos a línea amarilla—, inmobiliarias con sala de ventas, marcas de consumo en punto de venta, hoteles y restaurantes, y empresas que van a ferias sectoriales. Si tu cliente decide sin verte físicamente nunca, probablemente te convenga empezar por el frente digital.",
+          "Para el que necesita presencia local visible y decisiones de compra que ocurren cerca: concesionarios y marcas de vehículos —19 marcas de vehículos atendidas, de livianos a línea amarilla—, inmobiliarias con sala de ventas, marcas de consumo en punto de venta, hoteles y restaurantes, y empresas que van a ferias sectoriales. Si tu cliente decide sin verte físicamente nunca, probablemente te convenga empezar por el frente digital.",
       },
     ],
     faq: [
@@ -498,7 +515,7 @@ const CATEGORIAS_RAW: Servicio[] = [
 ];
 
 /**
- * Las 5 categorías son INDEXABLES: tienen copy propio (256–382 palabras, 4 H2
+ * Las 5 categorías son INDEXABLES: tienen copy propio (varias secciones H2
  * cada una) y title propio que ataca su keyword de categoría, así que aportan
  * valor al usuario y al buscador. Antes iban `noindex` para no canibalizar a los
  * hijos, pero eso dejaba al pilar /servicios enlazando solo a páginas excluidas
@@ -521,22 +538,26 @@ const SERVICIOS_BASE: Servicio[] = [
     nombre: "Consultoría",
     metaTitle: "Consultoría de Marketing Digital para Empresas | Suggestion",
     metaDescription:
-      "Consultoría de marketing: diagnóstico, estrategia y detección de fugas para que tu negocio venda más. Agenda tu sesión de diagnóstico hoy.",
+      "Consultoría de marketing: diagnóstico, estrategia y detección de fugas para que tu negocio venda más. Empieza con la consultoría cero: 30 minutos, gratis.",
     h1: "Consultoría de marketing digital que ordena tu crecimiento",
     hero: "Invertir más en marketing sin estrategia es acelerar en la dirección equivocada. Primero ordenamos: dónde estás, a dónde vas y qué te está frenando. Después, ejecutas con foco.",
     enCorto: [
       "La consultoría ordena antes de invertir: dónde estás, a dónde vas y qué te está frenando, con un plan atado a metas de venta.",
-      "Hay tres formatos: Diagnóstico por S/1,500 en pago único, Plan Completo por S/3,500 con 2 meses de seguimiento y Retainer de S/2,000 al mes con un consultor dedicado. Precios más IGV.",
-      "Una consultoría puntual dura de 2 a 4 horas; un proyecto completo de auditoría y plan estratégico, de 2 a 4 semanas.",
-      "Para empezar necesitamos acceso a tus cuentas de marketing, a la analítica y a tus datos de ventas.",
+      "Hay tres formatos de pago: Diagnóstico por S/1,500 en pago único, Plan completo por S/3,500 con 2 meses de seguimiento y Acompañamiento mensual de S/2,000 al mes con un consultor dedicado. Precios más IGV.",
+      "Antes de pagar nada puedes pedir la consultoría cero: una reunión de 30 minutos, gratis, en la que nos cuentas tu caso y te llevas qué conviene hacer, en qué orden y con qué servicios.",
+      "Una consultoría puntual dura de 2 a 4 horas; un proyecto completo de auditoría y plan estratégico, de 2 a 4 semanas. Para empezar necesitamos acceso a tus cuentas de marketing, a la analítica y a tus datos de ventas.",
     ],
+    // Para otro archivo (lib/cta): el botón de esta página, que vende la
+    // consultoría de pago, es el de la consultoría cero (gratis). El plan
+    // Diagnóstico no tiene un botón propio fuera de la tabla de precios.
     cta: "Agenda tu consultoría cero",
     keyword: "consultoría de marketing",
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
         h2: "Estrategia de marketing a medida",
         parrafo:
-          "No te entregamos teoría de manual. Construimos una estrategia accionable, atada a metas de venta, con prioridades claras para los próximos meses.",
+          "No te entregamos teoría de manual. Construimos una estrategia que se puede ejecutar, atada a metas de venta, con prioridades claras para los próximos meses.",
         sub: [
           {
             h3: "Estrategia de marca y posicionamiento",
@@ -553,35 +574,35 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Qué resolvemos",
         parrafo:
-          "Diagnóstico honesto de tu marketing, detección de fugas en el embudo y un plan accionable. Te decimos qué funciona, qué no y qué dejar.",
+          "Diagnóstico honesto de tu marketing, detección de fugas en el embudo y un plan que puedes ejecutar. Te decimos qué funciona, qué no y qué dejar.",
       },
       {
         h2: "Cómo trabajamos",
         parrafo:
-          "Leemos · Moldeamos · Convertimos · Medimos. La consultoría es el “Leemos” hecho profundidad.",
+          "Leemos · Moldeamos · Convertimos · Medimos. La consultoría es el «Leemos» llevado a fondo.",
       },
     ],
     incluye: [
       { titulo: "Auditoría digital completa", texto: "Análisis de canales, métricas, procesos y herramientas actuales." },
-      { titulo: "Plan estratégico", texto: "Documento con objetivos, estrategias, tácticas y KPIs atados a venta." },
+      { titulo: "Plan estratégico", texto: "Documento con objetivos, estrategias, tácticas e indicadores atados a venta." },
       { titulo: "Auditoría de competencia", texto: "Análisis de la estrategia digital de tus principales competidores." },
-      { titulo: "Definición de buyer persona", texto: "Perfiles detallados de tus clientes ideales y qué los mueve a comprar." },
+      { titulo: "Perfil del cliente ideal", texto: "Perfiles detallados de tus clientes ideales y qué los mueve a comprar." },
       { titulo: "Mapa del recorrido del cliente", texto: "Mapeo de los puntos de contacto y dónde se pierde la conversión." },
       { titulo: "Análisis del embudo", texto: "Identificación de fugas y oportunidades de mejora en el embudo." },
-      { titulo: "Stack de herramientas", texto: "Recomendación del set tecnológico óptimo para tu operación." },
-      { titulo: "Capacitación del equipo", texto: "Training en herramientas y mejores prácticas para tu gente." },
+      { titulo: "Herramientas", texto: "Recomendación de las herramientas que conviene usar en tu operación." },
+      { titulo: "Capacitación del equipo", texto: "Capacitación en herramientas y buenas prácticas para tu gente." },
       { titulo: "Sesiones de seguimiento", texto: "Reuniones periódicas para ajustar el rumbo con datos." },
     ],
     beneficios: [
-      { titulo: "Visión objetiva", texto: "Una auditoría imparcial de tu situación actual, con recomendaciones accionables." },
-      { titulo: "Plan de acción", texto: "Un roadmap con prioridades, tiempos y recursos —no teoría de manual." },
-      { titulo: "Experiencia probada", texto: "Consejo basado en casos reales, como el de Ceinys." },
+      { titulo: "Visión objetiva", texto: "Una auditoría imparcial de tu situación actual, con recomendaciones que puedes ejecutar." },
+      { titulo: "Plan de acción", texto: "Una hoja de ruta con prioridades, tiempos y recursos —no teoría de manual." },
+      { titulo: "Casos con cifras", texto: "Recomendaciones apoyadas en casos medidos hasta la venta: lotes, autos, reservas y contratos." },
       { titulo: "Acompañamiento", texto: "No solo decimos qué hacer: te acompañamos en la implementación." },
     ],
     proceso: [
       { paso: "01", titulo: "Diagnóstico", texto: "Entrevistas, auditoría y análisis de tu situación actual." },
       { paso: "02", titulo: "Análisis", texto: "Identificación de oportunidades y áreas de mejora prioritarias." },
-      { paso: "03", titulo: "Propuesta", texto: "Documento con plan de acción y roadmap detallado." },
+      { paso: "03", titulo: "Propuesta", texto: "Documento con plan de acción y hoja de ruta detallada." },
       { paso: "04", titulo: "Implementación", texto: "Acompañamiento en la ejecución de las recomendaciones." },
     ],
     faq: [
@@ -595,19 +616,19 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Cuánto dura una consultoría?",
-        a: "Una consultoría puntual puede ser de 2-4 horas. Un proyecto completo de auditoría y plan estratégico toma de 2 a 4 semanas.",
+        a: "Una consultoría puntual puede ser de 2 a 4 horas. Un proyecto completo de auditoría y plan estratégico toma de 2 a 4 semanas. La consultoría cero, que es gratis, dura 30 minutos.",
       },
       {
         q: "¿Qué necesito preparar?",
-        a: "Acceso a tus cuentas de marketing, analytics y datos de ventas, y disposición para compartir información honesta de tu negocio.",
+        a: "Acceso a tus cuentas de marketing, a la analítica y a tus datos de ventas, y disposición para compartir información honesta de tu negocio.",
       },
       {
         q: "¿Trabajan con cualquier industria?",
-        a: "Tenemos una estrategia propia por sector (inmobiliario, automotriz, turismo, consumo, salud). Si tu industria es nueva para nosotros, la investigamos antes de recomendar.",
+        a: "Trabajamos con un enfoque propio para siete rubros: inmobiliario, automotriz, turismo, marcas y consumo, salud, agroexportación, y pisco y vino. Si tu industria es nueva para nosotros, la investigamos antes de recomendar.",
       },
       {
         q: "¿Es lo mismo que una asesoría de marketing digital?",
-        a: "Sí: es asesoría de marketing con un consultor que revisa tu caso, prioriza qué hacer primero y te deja un plan. Puedes empezar por la consultoría cero, que es gratis.",
+        a: "Sí: es asesoría de marketing con un consultor que revisa tu caso, prioriza qué hacer primero y te deja un plan. Puedes empezar por la consultoría cero: una reunión de 30 minutos, gratis, en la que nos cuentas tu caso y te llevas qué conviene hacer, en qué orden y con qué servicios. El Diagnóstico de S/1,500 más IGV es el trabajo de pago que viene después, si lo necesitas.",
       },
     ],
     enlazaA: ["investigacion-de-mercado", "marketing-digital"],
@@ -620,9 +641,9 @@ const SERVICIOS_BASE: Servicio[] = [
     nombre: "Investigación de Mercado",
     metaTitle: "Empresa de Investigación de Mercados en Perú | Suggestion",
     metaDescription:
-      "Investigación de mercado con datos e insights para decidir con certeza: demanda, competencia y consumidor. Pide tu estudio. Consultoría gratis.",
+      "Investigación de mercado con datos para decidir con menos riesgo: demanda, competencia y consumidor. Pide tu estudio. Consultoría cero: 30 minutos, gratis.",
     h1: "Investigación de mercados que guía tus decisiones",
-    hero: "Decidir por intuición es caro. Te damos datos e insights reales sobre tu demanda, tu competencia y tu consumidor, para que inviertas donde sí hay oportunidad.",
+    hero: "Decidir por intuición es caro. Te damos datos y hallazgos reales sobre tu demanda, tu competencia y tu consumidor, para que inviertas donde sí hay oportunidad.",
     enCorto: [
       "Un estudio de mercado responde una pregunta de negocio concreta: si hay demanda, a qué precio, qué hace tu competencia y qué quiere tu cliente.",
       "Hay tres planes por proyecto: S/1,500 con 50 encuestas, S/3,000 con 150 y S/6,000 con 300 encuestas más 10 a 15 entrevistas a clientes reales. Precios más IGV.",
@@ -631,6 +652,7 @@ const SERVICIOS_BASE: Servicio[] = [
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "investigación de mercado",
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
         h2: "Estudio de mercado a la medida de tu negocio",
@@ -656,10 +678,10 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Análisis de competencia", texto: "Mapeo de competidores, estrategias y posicionamiento." },
       { titulo: "Estudios de mercado", texto: "Tamaño de mercado, segmentación, tendencias y proyecciones." },
-      { titulo: "Consumer insights", texto: "Entrevistas, focus groups, encuestas y observación." },
-      { titulo: "Brand tracking", texto: "Monitoreo de percepción, awareness y salud de marca." },
-      { titulo: "Benchmarking", texto: "Comparación con las mejores prácticas de la industria." },
-      { titulo: "Satisfacción de cliente", texto: "NPS, CSAT y estudios de satisfacción y lealtad." },
+      { titulo: "Conocimiento del consumidor", texto: "Entrevistas, focus groups, encuestas y observación." },
+      { titulo: "Seguimiento de marca", texto: "Monitoreo de percepción, recordación y salud de marca." },
+      { titulo: "Comparación con el sector", texto: "Comparación con las mejores prácticas de la industria." },
+      { titulo: "Satisfacción de cliente", texto: "Encuestas de satisfacción y de recomendación (NPS, CSAT) y estudios de lealtad." },
       { titulo: "Pruebas de producto", texto: "Test de concepto, producto y precio antes de lanzar." },
       { titulo: "Análisis de tendencias", texto: "Identificación de tendencias emergentes en tu categoría." },
       { titulo: "Investigación secundaria", texto: "Análisis de datos, reportes y fuentes existentes." },
@@ -674,7 +696,7 @@ const SERVICIOS_BASE: Servicio[] = [
       { paso: "01", titulo: "Objetivos", texto: "Definimos las preguntas clave que necesitas responder." },
       { paso: "02", titulo: "Metodología", texto: "Elegimos los métodos óptimos para cada objetivo." },
       { paso: "03", titulo: "Recolección", texto: "Ejecutamos la investigación de campo y el análisis de datos." },
-      { paso: "04", titulo: "Insights", texto: "Entregamos hallazgos con recomendaciones accionables." },
+      { paso: "04", titulo: "Hallazgos", texto: "Entregamos hallazgos con recomendaciones que puedes ejecutar." },
     ],
     lecturas: [
       { label: "Comportamiento del consumidor peruano: cómo decide tu cliente", href: "/blog/psicologia-de-mercado/comportamiento-del-consumidor-peruano" },
@@ -688,7 +710,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Cómo se hace un estudio de mercado?",
-        a: "Definimos la pregunta, elegimos el método (análisis de datos, encuestas, observación del SERP), recopilamos y traducimos los hallazgos en decisiones.",
+        a: "Definimos la pregunta, elegimos el método (análisis de datos, encuestas, entrevistas o focus groups), recopilamos y traducimos los hallazgos en decisiones.",
       },
       {
         q: "¿Qué métodos de investigación utilizan?",
@@ -723,14 +745,23 @@ const SERVICIOS_BASE: Servicio[] = [
     hero: "La mayoría de marcas invierte en marketing digital y mide likes. Nosotros medimos lo que importa: leads, citas y cierres. Una sola estrategia, todo el embudo conectado.",
     enCorto: [
       "Una sola estrategia con todo el embudo conectado, medida en leads, citas y cierres.",
-      "Planes mensuales: Starter S/1,500 con 2 redes y 8 publicaciones, Pro S/2,500 con 4 redes, 15 publicaciones y una campaña, y Enterprise S/4,500 con redes ilimitadas, varias campañas y SEO avanzado. Precios más IGV.",
+      "Planes mensuales: Inicial S/1,500 con 2 redes y 8 publicaciones, Profesional S/2,500 con 4 redes, 15 publicaciones y una campaña, y Empresa S/4,500 con varias campañas y SEO avanzado. Precios más IGV.",
       "La pauta puede traer leads en días; el posicionamiento y la marca, en meses.",
       "No hace falta contratar todo junto: se empieza por lo esencial y se escala con resultados.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "agencia de marketing digital",
+    // Barra de prueba de varios rubros, con las cifras exactas de casos.ts.
+    // Antes citaba solo el caso inmobiliario de S/350K, que no se repite fuera
+    // de su propia página de caso (regla del 28-dic-2026).
     proof:
-      "El mismo método que llevó a Ceinys a S/350K en ventas con S/3,000 de inversión.",
+      "Pauta medida hasta la venta: 15 contratos con S/2,500 de inversión (Granjas Bonanza, consumo) · 75 reservas en una sola campaña (Hoteles Señor de Luren) · 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote, del 26 de agosto al 29 de septiembre de 2026.",
+    pruebas: [
+      { label: "Caso Granjas Bonanza · 15 contratos con S/2,500", href: "/casos/granjas-bonanza" },
+      { label: "Caso Señor de Luren · 75 reservas en una campaña", href: "/casos/hoteles-senor-de-luren" },
+      { label: "Todos los casos, por rubro", href: "/casos" },
+      { label: "Cómo medimos una campaña", href: "/metodo" },
+    ],
     secciones: [
       {
         h2: "Estrategia de marketing digital a medida",
@@ -758,31 +789,31 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Marketing digital en Perú orientado a performance",
         parrafo:
-          "Conocemos al consumidor peruano y operamos en todo el país desde Ica. Sabemos qué mensaje activa a un progresista y qué tranquiliza a un conservador. Eso no se improvisa.",
+          "Conocemos al consumidor peruano y operamos en todo el país desde Ica. No le hablamos igual a todos: el mensaje que mueve a un comprador que busca progresar no es el que tranquiliza a uno más conservador.",
       },
     ],
     incluye: [
       { titulo: "Análisis de mercado", texto: "Investigación de tu industria, competencia y audiencia objetivo." },
-      { titulo: "Estrategia digital", texto: "Plan con objetivos claros y roadmap de implementación atado a venta." },
+      { titulo: "Estrategia digital", texto: "Plan con objetivos claros y hoja de ruta de implementación atada a venta." },
       { titulo: "SEO técnico", texto: "Optimización técnica para mejorar tu visibilidad en buscadores." },
       { titulo: "Publicidad digital", texto: "Campañas en Google Ads, Meta Ads y plataformas relevantes." },
       { titulo: "Marketing de contenidos", texto: "Contenido que atrae, educa y convierte —no que rellena el feed." },
       { titulo: "Email marketing", texto: "Secuencias que nutren leads y fidelizan clientes." },
-      { titulo: "Analytics y reporting", texto: "Dashboards con las métricas que importan (CPL, ROAS, cierres)." },
+      { titulo: "Medición y reportes", texto: "Paneles con las métricas que importan: costo por lead, retorno de la inversión en anuncios y cierres." },
       { titulo: "Optimización continua", texto: "Mejora constante basada en datos y pruebas A/B." },
       { titulo: "Gestión de redes", texto: "Manejo profesional de tus redes sociales con foco comercial." },
     ],
     beneficios: [
-      { titulo: "Resultados medibles", texto: "Cada estrategia tiene KPIs claros: medimos, analizamos y optimizamos tu ROI." },
+      { titulo: "Resultados medibles", texto: "Cada estrategia tiene metas claras: medimos, analizamos y ajustamos para mejorar tu retorno." },
       { titulo: "Estrategia personalizada", texto: "No hay dos negocios iguales; la armamos a medida de tus objetivos y mercado." },
-      { titulo: "Enfoque integral", texto: "SEO, pauta, contenido y redes en una sola estrategia cohesiva." },
-      { titulo: "Equipo experto", texto: "Conocimiento actualizado en Google, Meta y más, aplicado a tu caso." },
+      { titulo: "Enfoque integral", texto: "SEO, pauta, contenido y redes en una sola estrategia." },
+      { titulo: "Un solo equipo", texto: "Estrategia, pauta, contenido y web en el mismo equipo de siete personas." },
     ],
     proceso: [
       { paso: "01", titulo: "Descubrimiento", texto: "Analizamos tu negocio, competencia y mercado para hallar oportunidades." },
       { paso: "02", titulo: "Estrategia", texto: "Plan personalizado con objetivos claros y medibles." },
       { paso: "03", titulo: "Ejecución", texto: "Implementación con agilidad y comunicación transparente." },
-      { paso: "04", titulo: "Optimización", texto: "Medimos resultados y optimizamos para maximizar el ROI." },
+      { paso: "04", titulo: "Optimización", texto: "Medimos resultados y ajustamos para mejorar el retorno." },
     ],
     faq: [
       {
@@ -803,7 +834,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Cómo miden el éxito de las campañas?",
-        a: "Con KPIs alineados a tu negocio, no likes: CPL, ROAS y cierres, medidos en GA4, Google Ads, Meta y dashboards propios.",
+        a: "Con indicadores de tu negocio, no likes: costo por lead, retorno de la inversión en anuncios y cierres, medidos en GA4, Google Ads, Meta y paneles propios.",
       },
       {
         q: "¿Trabajan con pymes y con empresas B2B?",
@@ -821,9 +852,12 @@ const SERVICIOS_BASE: Servicio[] = [
       { label: "Cuánto cuesta la publicidad en Facebook e Instagram", href: "/blog/performance/cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru" },
     ],
     tipo: "servicio",
+    // FALTA DATO DEL DUEÑO: un caso medido de Google Ads. Hoy no hay ninguno
+    // publicado (los seis casos de casos.ts son de Meta Ads, de eventos o no
+    // dicen la plataforma), así que esta página enlaza los casos en general y
+    // el método, y su barra de prueba es la línea general.
     pruebas: [
-      { label: "Caso Ceinys · septiembre 2026", href: "/casos/ceinys-septiembre-2026" },
-      { label: "Caso Ceinys · agosto 2026", href: "/casos/ceinys-agosto-2026" },
+      { label: "Casos con cifras, por rubro", href: "/casos" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
     ],
     categoriaSlug: "marketing-digital-publicidad",
@@ -832,30 +866,33 @@ const SERVICIOS_BASE: Servicio[] = [
     nombre: "Google Ads",
     metaTitle: "Agencia de Google Ads (AdWords) en Perú | Suggestion",
     metaDescription:
-      "Agencia de Google Ads (antes AdWords) en Perú: búsqueda, display y YouTube medidos en leads y ventas. Desde S/800 al mes + IGV. Consultoría gratis.",
+      "Agencia de Google Ads (antes AdWords) en Perú: búsqueda, display y YouTube medidos en ventas. Desde S/800 al mes + IGV. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de Google Ads en Perú: campañas que se miden en ventas",
-    hero: "Google Ads te pone delante de quien ya está buscando lo que vendes. Gestionamos tus campañas para que cada sol invertido vuelva en leads y ventas.",
+    hero: "Google Ads te pone delante de quien ya está buscando lo que vendes. Gestionamos tus campañas y medimos cada sol invertido en leads y ventas.",
     enCorto: [
       "Google Ads (antes Google AdWords) te muestra a quien ya está buscando lo que vendes, en la Búsqueda de Google, en Display y en YouTube.",
+      // FALTA DATO DEL DUEÑO: qué es «una plataforma», «dos» y «todas» en una
+      // página que solo trata de Google Ads (ver content/precios.ts).
       "La gestión cuesta S/800 al mes con una plataforma, S/1,500 con dos y landing page, y S/3,000 con todas. Precios más IGV.",
-      "Medimos hasta la venta, con costo por lead y ROAS.",
+      "Medimos hasta la venta, con costo por lead y retorno de la inversión en anuncios (ROAS).",
       "Si te buscan por nombre o por servicio, empieza por Google; si primero tienen que conocerte, por Meta.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "agencia de google ads",
-    // Barra de prueba propia: la de por defecto abre con el caso de Ceinys de
-    // S/3,000 → S/350K, y en esta página queda a tres líneas del bloque del
-    // caso nuevo del MISMO cliente. Dos períodos distintos, medidos con
-    // criterios distintos, invitando a una comparación que no se sostiene.
-    proof:
-      "Autoniza: 3 autos el 22 de mayo y 5 el 25 de junio · Granjas Bonanza: 15 contratos con S/2,500 de inversión · Señor de Luren: 75 reservas en una sola campaña.",
+    // Barra de prueba: la línea general. La anterior abría con los autos de
+    // Autoniza, que se vendieron en eventos presenciales y no con Google Ads
+    // (auditoría del 27-dic-2026, C17). No hay caso de Google Ads publicado.
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
-        h2: "Un resultado medido",
+        // El ejemplo es de Meta Ads y de venta de lotes: se dice en el título
+        // para que no pase por prueba de Google Ads (auditoría, C18).
+        h2: "Cómo se ve un resultado medido (campaña en Meta Ads)",
         parrafo:
           "Del 26 de agosto al 29 de septiembre de 2026, Grupo Inmobiliario Ceinys, venta de lotes. Esa campaña fue en Meta Ads; en Google Ads medimos igual, hasta la venta. Es el último reporte que publicamos con autorización del cliente, y está entero —con la resta de lo que no nos corresponde— en la página del caso.",
+        enlaces: [{ label: "El caso completo, con la resta hecha", href: "/casos/ceinys-septiembre-2026" }],
         tabla: {
-          cabeceras: ["", ""],
+          cabeceras: ["Qué medimos", "Resultado"],
           filas: [
             ["Invertido en Meta Ads", "S/4,149.21 en 35 días"],
             ["Lotes cerrados por leads que entraron durante el período de pauta", "18"],
@@ -887,7 +924,7 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Gestión y optimización de campañas",
         parrafo:
-          "No “prendemos y olvidamos”. Optimizamos pauta, segmentación y creatividades con pruebas A/B, mirando CPL y ROAS.",
+          "No «prendemos y olvidamos». Ajustamos pauta, segmentación y creatividades con pruebas A/B, mirando el costo por lead y el retorno de la inversión en anuncios.",
       },
     ],
     // Solo Google Ads (auditoría EXT3-02, tarea 2.05 del plan): antes
@@ -900,19 +937,19 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Remarketing", texto: "Recupera a quien visitó tu web con anuncios personalizados." },
       { titulo: "Medición de conversiones", texto: "Definimos qué cuenta como contacto o venta —formulario, WhatsApp o llamada— para optimizar hacia eso y no hacia clics." },
       { titulo: "Palabras clave negativas", texto: "Cortamos las búsquedas que gastan sin vender, como las de quien busca empleo o algo gratis." },
-      { titulo: "A/B testing", texto: "Probamos anuncios, mensajes y páginas de destino." },
+      { titulo: "Pruebas A/B", texto: "Probamos anuncios, mensajes y páginas de destino." },
       { titulo: "Landing pages", texto: "Páginas de destino hechas para convertir el clic en contacto." },
     ],
     beneficios: [
-      { titulo: "ROI medible", texto: "Cada conversión se rastrea: sabes cuánto cuesta cada cliente y tu retorno." },
+      { titulo: "Costo por cliente", texto: "Medimos las conversiones que se pueden registrar —formulario, WhatsApp o llamada— para saber cuánto cuesta cada cliente." },
       { titulo: "Intención de compra", texto: "Pagas por aparecer ante quien ya busca lo que vendes, en la zona donde vendes." },
-      { titulo: "Optimización constante", texto: "No “prendemos y olvidamos”: optimizamos a diario." },
+      { titulo: "Revisión constante", texto: "Revisamos las campañas con frecuencia y cambiamos solo cuando los datos lo piden, para no reiniciar el aprendizaje de la plataforma." },
       { titulo: "Reportes claros", texto: "Cuánto costó cada contacto y cada venta, y qué cambiamos por eso." },
     ],
     proceso: [
       { paso: "01", titulo: "Estrategia", texto: "Definimos objetivos, presupuesto y canales según tu negocio." },
-      { paso: "02", titulo: "Setup", texto: "Configuramos la cuenta, la medición de conversiones, las palabras clave y las campañas." },
-      { paso: "03", titulo: "Lanzamiento", texto: "Activamos con testing inicial de variables." },
+      { paso: "02", titulo: "Configuración", texto: "Configuramos la cuenta, la medición de conversiones, las palabras clave y las campañas." },
+      { paso: "03", titulo: "Lanzamiento", texto: "Activamos con las primeras pruebas de anuncios y palabras clave." },
       { paso: "04", titulo: "Escala", texto: "Escalamos lo que funciona y cortamos lo que no." },
     ],
     // 8 preguntas comerciales escritas como se buscan (auditoría EXT3-02 y
@@ -941,11 +978,11 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Necesito una landing page?",
-        a: "Ayuda mucho: el anuncio promete algo y la página tiene que cumplirlo de un vistazo, con un solo botón. Puede ser una página de tu web si ya convierte; si no, el plan Business incluye una landing.",
+        a: "Ayuda mucho: el anuncio promete algo y la página tiene que cumplirlo de un vistazo, con un solo botón. Puede ser una página de tu web si ya convierte; si no, el plan Negocio incluye una landing page.",
       },
       {
-        q: "¿Trabajan con empresas fuera de Ica?",
-        a: "Sí. Gestionamos Google Ads para empresas de todo el Perú desde Ica: la campaña se segmenta por la ciudad o región donde vendes, sea Ica, Lima o cualquier otra.",
+        q: "¿Trabajan con empresas de todo el Perú?",
+        a: "Sí. Gestionamos Google Ads para empresas de todo el Perú desde Ica: la campaña se segmenta por la ciudad o región donde vendes, sea Lima, Ica o cualquier otra.",
       },
       {
         q: "¿Incluye la creación de los anuncios?",
@@ -981,6 +1018,14 @@ const SERVICIOS_BASE: Servicio[] = [
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "community manager",
+    // Los dos casos publicados que listan «Gestión de Redes Sociales» entre
+    // sus servicios (casos.ts). Cifras exactas; ninguno publica fecha.
+    proof:
+      "Casos publicados que usaron este servicio junto con pauta: Granjas Bonanza, 15 contratos con S/2,500 de inversión · Hoteles Señor de Luren, 75 reservas en una sola campaña.",
+    pruebas: [
+      { label: "Caso Granjas Bonanza · 15 contratos con S/2,500", href: "/casos/granjas-bonanza" },
+      { label: "Caso Señor de Luren · 75 reservas en una campaña", href: "/casos/hoteles-senor-de-luren" },
+    ],
     secciones: [
       {
         h2: "Servicio de community manager profesional",
@@ -988,14 +1033,14 @@ const SERVICIOS_BASE: Servicio[] = [
           "Somos una agencia de redes sociales: hacemos el manejo de redes sociales de tu marca —contenido, respuestas y mensajería— con tono de marca y foco comercial.",
       },
       {
-        h2: "Estrategia de social media",
+        h2: "Estrategia de redes sociales",
         parrafo:
           "Detrás de cada post hay un plan: objetivos, formatos y calendario pensados para generar conversaciones y leads.",
         sub: [
           {
             h3: "Manejo de contenido y comunidad",
             texto:
-              "Publicación constante, interacción real y gestión de mensajes que sí responden.",
+              "Publicación constante, interacción real y mensajes que sí se responden.",
           },
           {
             h3: "Paquetes y entregables",
@@ -1058,18 +1103,24 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Estrategia de contenidos", texto: "Calendario editorial mensual alineado con tus objetivos de negocio." },
       { titulo: "Creación de contenido", texto: "Diseño gráfico, fotografía y video profesional para tus redes." },
       { titulo: "Community management", texto: "Gestión diaria de comentarios, mensajes y menciones." },
-      { titulo: "Reportes mensuales", texto: "Métricas de crecimiento, engagement y conversiones." },
-      { titulo: "Campañas de pauta", texto: "Publicidad pagada en Meta, TikTok, LinkedIn y más." },
+      { titulo: "Reportes mensuales", texto: "Métricas de crecimiento, interacción y conversiones." },
+      // Antes: «Campañas de pauta: Publicidad pagada en Meta, TikTok, LinkedIn y
+      // más». La propia página dice que los anuncios van aparte, y TikTok y
+      // LinkedIn Ads no constan como servicio.
+      // FALTA DATO DEL DUEÑO: si algún plan de redes incluye gestión de pauta.
+      { titulo: "Pauta, por separado", texto: "La gestión de anuncios en Meta Ads o Google Ads es un servicio aparte, con sus propios planes." },
+      // FALTA DATO DEL DUEÑO: si estos tres servicios se prestan de verdad y en
+      // qué plan (no figuran en ningún plan de content/precios.ts).
       { titulo: "Influencer marketing", texto: "Conexión con influencers relevantes para tu marca." },
-      { titulo: "Social listening", texto: "Monitoreo de menciones y tendencias en tu industria." },
+      { titulo: "Escucha de redes", texto: "Monitoreo de menciones y tendencias en tu industria." },
       { titulo: "Gestión de crisis", texto: "Protocolos y manejo profesional de situaciones complejas." },
-      { titulo: "Stories y Reels", texto: "Contenido efímero que humaniza tu marca." },
+      { titulo: "Historias y reels", texto: "Formatos cortos que muestran el día a día de tu marca." },
     ],
     beneficios: [
       { titulo: "Comunidad activa", texto: "Construimos comunidades comprometidas que interactúan y defienden tu marca." },
       { titulo: "Contenido estratégico", texto: "Cada post tiene un propósito: educa, entretiene y convierte." },
-      { titulo: "Engagement real", texto: "Interacciones auténticas, no vanity metrics: comentarios, shares y conversiones." },
-      { titulo: "Respuesta inmediata", texto: "Community management que responde y capitaliza oportunidades en tiempo real." },
+      { titulo: "Interacción que importa", texto: "Conversaciones iniciadas y clics al WhatsApp, no métricas de vanidad." },
+      { titulo: "Respuesta a tiempo", texto: "Comentarios y mensajes atendidos en horario comercial, que es donde se pierden más ventas." },
     ],
     proceso: [
       { paso: "01", titulo: "Auditoría", texto: "Analizamos tu presencia actual, competencia y oportunidades." },
@@ -1083,8 +1134,11 @@ const SERVICIOS_BASE: Servicio[] = [
         a: "Estrategia, contenido, gestión de comunidad y reportes.",
       },
       {
+        // FALTA DATO DEL DUEÑO: el plan Premium vende «publicaciones diarias» y la
+        // categoría dice que no hace falta publicar todos los días (contradicción
+        // sin resolver; ver registro).
         q: "¿Con qué frecuencia se publica?",
-        a: "Según tu plan; lo definimos por objetivos.",
+        a: "Según tu plan: 12 publicaciones al mes en el plan Inicial, 24 en el plan Negocio y publicaciones diarias en el plan Premium.",
       },
       {
         q: "¿Qué redes sociales gestionan?",
@@ -1099,8 +1153,8 @@ const SERVICIOS_BASE: Servicio[] = [
         a: "S/800 al mes con 2 redes y 12 publicaciones, S/1,500 con 3 redes, 24 publicaciones y 4 reels, y S/2,800 con 4 redes o más y publicaciones diarias. Lo que inviertas en anuncios va aparte. Precios más IGV.",
       },
       {
-        q: "¿Tienen community manager en Ica?",
-        a: "Sí. Somos community manager en Ica para marcas de la región, y también llevamos las redes de clientes de Lima y del resto del país.",
+        q: "¿Llevan las redes de empresas de cualquier ciudad del Perú?",
+        a: "Sí. Nuestro equipo está en Ica y hace community management para marcas de todo el Perú: de la región, de Lima y del resto del país.",
       },
     ],
     enlazaA: ["marketing-digital", "publicidad-digital", "produccion-audiovisual"],
@@ -1118,18 +1172,20 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "Diseño de páginas web para empresas que convierten visitas en clientes",
     hero: "Una web bonita que no vende es un gasto. Diseñamos páginas web rápidas, claras y pensadas para una sola cosa: que el visitante haga lo que tú necesitas —comprar, escribir o agendar.",
     enCorto: [
-      "Tres formatos por proyecto: landing page por S/1,500, web corporativa por S/4,000 y tienda virtual por S/8,000. Precios más IGV.",
+      "Tres formatos por proyecto: landing page por S/1,500, web corporativa por S/4,000 y tienda en línea por S/8,000. Precios más IGV.",
       "Si vendes un producto o cierras por WhatsApp, muchas veces basta una landing page: una sola página pensada para una sola acción.",
       "Una landing está en pocos días; una web corporativa o una tienda, en algunas semanas.",
       "Después del lanzamiento hay planes de mantenimiento mensual: actualizaciones, copias de seguridad y soporte.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "diseño de páginas web",
+    // FALTA DATO DEL DUEÑO: una web hecha por Suggestion que se pueda enseñar.
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
         h2: "Diseño web profesional: estrategia, diseño y desarrollo",
         parrafo:
-          "Somos una agencia de diseño web: la creación de páginas web va de principio a fin en un mismo equipo, con estrategia, diseño y programación web. Tu web puede vender las 24 horas.",
+          "Somos una agencia de diseño web: la creación de páginas web va de principio a fin en un mismo equipo, con estrategia, diseño y programación web. Tu web puede vender a cualquier hora.",
       },
       {
         h2: "¿Qué incluye?",
@@ -1158,7 +1214,7 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Landing page: cuando basta una sola página",
         parrafo:
-          "Si vendes un producto o un servicio, o cierras por WhatsApp, muchas veces no necesitas una web completa: necesitas una landing page, una sola página pensada para que el visitante haga una cosa. Es la que mejor rinde con publicidad, porque no distrae con menús ni secciones. Nuestro plan Landing cuesta S/1,500 por proyecto + IGV; si después necesitas más, la web crece desde ahí. Y si vendes muchos productos con pago en línea, lo tuyo es una tienda virtual.",
+          "Si vendes un producto o un servicio, o cierras por WhatsApp, muchas veces no necesitas una web completa: necesitas una landing page, una sola página pensada para que el visitante haga una cosa. Es la que mejor rinde con publicidad, porque no distrae con menús ni secciones. Nuestro plan Landing page cuesta S/1,500 por proyecto, más IGV; si después necesitas más, la web crece desde ahí. Y si vendes muchos productos con pago en línea, lo tuyo es una tienda en línea.",
       },
       {
         h2: "Tipos de web que desarrollamos",
@@ -1169,7 +1225,7 @@ const SERVICIOS_BASE: Servicio[] = [
           },
           { titulo: "Webs corporativas", texto: "Tu presencia profesional, completa y escalable." },
           {
-            titulo: "Tiendas online (e-commerce)",
+            titulo: "Tiendas en línea",
             texto: "Vende directo, con una experiencia de compra sin fricción.",
           },
         ],
@@ -1178,30 +1234,30 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Landing pages", texto: "Páginas de aterrizaje optimizadas para campañas y conversión." },
       { titulo: "Sitios corporativos", texto: "Webs institucionales que reflejan tu marca y generan confianza." },
-      { titulo: "E-commerce", texto: "Tiendas online optimizadas para venta y remarketing." },
-      { titulo: "Aplicaciones web a medida", texto: "CRM, dashboards y portales de clientes hechos para tu negocio." },
+      { titulo: "Tiendas en línea", texto: "Tiendas preparadas para vender y para volver a mostrar tu oferta a quien ya te visitó." },
+      { titulo: "Aplicaciones web a medida", texto: "CRM, paneles y portales de clientes hechos para tu negocio." },
       { titulo: "CMS personalizado", texto: "Gestiona tu contenido fácilmente, sin saber de código." },
-      { titulo: "PWA", texto: "Progressive Web Apps que funcionan como apps nativas." },
-      { titulo: "Integraciones", texto: "Conexión con CRM, pagos, analytics y automatizaciones." },
+      { titulo: "Aplicaciones web progresivas (PWA)", texto: "Se instalan desde el navegador y se abren como una app." },
+      { titulo: "Integraciones", texto: "Conexión con CRM, pagos, analítica y automatizaciones." },
       { titulo: "Mantenimiento", texto: "Soporte, actualizaciones y mejoras continuas." },
-      { titulo: "Hosting optimizado", texto: "Servidores configurados para máximo rendimiento." },
+      { titulo: "Hosting optimizado", texto: "Servidores configurados para que el sitio cargue rápido." },
     ],
     beneficios: [
-      { titulo: "Velocidad óptima", texto: "Sitios que cargan rápido (Core Web Vitals); el usuario no espera." },
-      { titulo: "Mobile-first", texto: "Diseñados primero para el celular, donde está la mayoría de tu tráfico." },
+      { titulo: "Carga rápida", texto: "Sitios que cargan rápido (Core Web Vitals); el usuario no espera." },
+      { titulo: "Primero el celular", texto: "Diseñados primero para el celular, donde está la mayoría de tu tráfico." },
       { titulo: "SEO de base", texto: "Estructura técnica optimizada para buscadores desde el día uno." },
-      { titulo: "Seguridad", texto: "SSL, backups y protección, para que tu web no se caiga." },
+      { titulo: "Seguridad", texto: "Certificado SSL, copias de seguridad y protección frente a los ataques más comunes." },
     ],
     proceso: [
       { paso: "01", titulo: "Descubrimiento", texto: "Definimos objetivos, funcionalidades y arquitectura del sitio." },
-      { paso: "02", titulo: "Diseño UX/UI", texto: "Wireframes, prototipo y diseño visual de toda la experiencia." },
+      { paso: "02", titulo: "Diseño", texto: "Esquema de cada página, prototipo y diseño visual de toda la experiencia." },
       { paso: "03", titulo: "Desarrollo", texto: "Programación con buenas prácticas y tecnología moderna." },
-      { paso: "04", titulo: "Lanzamiento", texto: "Testing, optimización y puesta en producción con soporte." },
+      { paso: "04", titulo: "Lanzamiento", texto: "Pruebas, optimización y puesta en producción con soporte." },
     ],
     faq: [
       {
         q: "¿Cuánto cuesta una página web?",
-        a: "La landing page cuesta S/1,500, la web corporativa S/4,000 y la tienda virtual S/8,000, por proyecto. El precio final depende del alcance y te lo confirmamos en la consultoría cero. Precios más IGV.",
+        a: "La landing page cuesta S/1,500, la web corporativa S/4,000 y la tienda en línea S/8,000, por proyecto. El precio final depende del alcance y te lo confirmamos en la consultoría cero. Precios más IGV.",
       },
       {
         q: "¿En cuánto tiempo está lista?",
@@ -1209,15 +1265,16 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Qué tecnologías utilizan?",
-        a: "Según el proyecto: React/Next.js, WordPress o a medida. Elegimos la que conviene a tu caso.",
+        a: "Según el proyecto: WordPress, o desarrollo a medida con React y Next.js. Elegimos la que conviene a tu caso.",
       },
       {
         q: "¿Qué pasa después del lanzamiento?",
-        a: "Planes de mantenimiento mensual: actualizaciones, backups, soporte y mejoras continuas.",
+        // FALTA DATO DEL DUEÑO: precio y alcance del mantenimiento mensual (no está en content/precios.ts).
+        a: "Planes de mantenimiento mensual: actualizaciones, copias de seguridad, soporte y mejoras continuas.",
       },
       {
         q: "¿Cuánto cuesta una landing page?",
-        a: "S/1,500 por proyecto + IGV: una sola página con un objetivo, diseño responsive, formulario de contacto, optimización SEO básica y una revisión incluida. Es la opción para una campaña o para empezar.",
+        a: "S/1,500 por proyecto, más IGV: una sola página con un objetivo, diseño responsive, formulario de contacto, optimización SEO básica y una revisión incluida. Es la opción para una campaña o para empezar.",
       },
       {
         q: "¿Hacen páginas web económicas?",
@@ -1244,15 +1301,21 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Servicio SEO mensual en Perú: auditoría, SEO técnico, contenidos y SEO local para que te encuentren en Google. Planes desde S/1,200 al mes + IGV.",
     h1: "Agencia SEO que te hace visible cuando te buscan",
-    hero: "El mejor lugar para esconder un cadáver es la segunda página de Google. Te llevamos a la primera, justo cuando tu cliente busca lo que ofreces —sin pagar por cada clic.",
+    hero: "El mejor lugar para esconder un cadáver es la segunda página de Google. Trabajamos para sacarte de ahí y que te encuentren justo cuando tu cliente busca lo que ofreces —sin pagar por cada clic.",
     enCorto: [
-      "Planes mensuales: Básico S/1,200 con 5 palabras clave, Profesional S/2,500 con 15 y contenido mensual, y Enterprise S/5,000 sin límite de palabras clave. Precios más IGV.",
+      // FALTA DATO DEL DUEÑO: qué incluye el plan Empresa (decía «sin límite de
+      // palabras clave»; se quitó). Y esta página critica vender SEO por número
+      // de palabras clave mientras los planes Básico y Profesional se venden así.
+      "Planes mensuales: Básico S/1,200 con 5 palabras clave, Profesional S/2,500 con 15 y contenido mensual, y Empresa S/5,000 con estrategia completa y consultoría dedicada. Precios más IGV.",
       "Los primeros movimientos se ven en semanas y los resultados sólidos en meses. Nadie honesto puede garantizar el primer puesto.",
       "Empezamos por una auditoría: qué tienes indexado de verdad, qué te frena en lo técnico y para qué búsquedas te encuentran hoy.",
       "Si tu equipo ya escribe y edita la web, también trabajamos como consultor SEO: auditamos, priorizamos y revisamos lo que publica.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "posicionamiento web",
+    // FALTA DATO DEL DUEÑO: un resultado de SEO que se pueda enseñar (por
+    // ejemplo, Search Console de la propia web o de un cliente, con permiso).
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
         h2: "Posicionamiento web orgánico",
@@ -1329,19 +1392,19 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Auditoría SEO", texto: "Análisis completo de tu sitio: técnico, contenido y autoridad." },
       { titulo: "SEO técnico", texto: "Optimización de velocidad, estructura, schema e indexación." },
-      { titulo: "Keyword research", texto: "Identificamos las búsquedas rentables de tu industria." },
-      { titulo: "Contenido SEO", texto: "Creación de contenido optimizado que posiciona y convierte." },
-      { titulo: "Link building", texto: "Estrategia de backlinks de calidad para aumentar autoridad." },
-      { titulo: "SEO local", texto: "Posicionamiento en mapas y búsquedas locales (clave en Ica)." },
-      { titulo: "SEO para e-commerce", texto: "Optimización de fichas de producto y categorías." },
-      { titulo: "Reportes mensuales", texto: "Posiciones, tráfico orgánico, keywords y conversiones." },
+      { titulo: "Investigación de palabras clave", texto: "Identificamos las búsquedas rentables de tu industria." },
+      { titulo: "Contenido SEO", texto: "Creación de contenido optimizado para posicionar y convertir." },
+      { titulo: "Enlaces entrantes (link building)", texto: "Estrategia para conseguir enlaces de calidad hacia tu web, que suman autoridad." },
+      { titulo: "SEO local", texto: "Posicionamiento en mapas y búsquedas locales, para negocios que atienden en persona." },
+      { titulo: "SEO para tiendas en línea", texto: "Optimización de fichas de producto y categorías." },
+      { titulo: "Reportes mensuales", texto: "Posiciones, tráfico orgánico, palabras clave y conversiones." },
       { titulo: "Core Web Vitals", texto: "Optimización de las métricas de experiencia de usuario." },
     ],
     beneficios: [
       { titulo: "Tráfico orgánico de calidad", texto: "Visitantes que buscan justo lo que ofreces: intención de compra real." },
       { titulo: "Resultados sostenibles", texto: "A diferencia de la pauta, el SEO genera resultados que persisten." },
-      { titulo: "Contenido que posiciona", texto: "Contenido que atrae y convierte mientras sube posiciones." },
-      { titulo: "Autoridad de marca", texto: "Aparecer primero genera confianza: ser primero es ser referente." },
+      { titulo: "Contenido que trabaja", texto: "Contenido que responde lo que tu cliente busca y lo lleva a contactarte." },
+      { titulo: "Confianza antes del contacto", texto: "Aparecer en las búsquedas de tu rubro genera confianza antes de la primera conversación." },
     ],
     proceso: [
       { paso: "01", titulo: "Auditoría", texto: "Analizamos tu sitio, competencia y oportunidades de posicionamiento." },
@@ -1360,19 +1423,19 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Garantizan las primeras posiciones?",
-        a: "Nadie honesto puede garantizar posiciones específicas en Google. Lo que garantizamos es trabajo profesional y resultados medibles.",
+        a: "No. Nadie honesto puede garantizar posiciones específicas en Google. A lo que nos comprometemos es al trabajo y a reportarlo cada mes: posiciones, tráfico orgánico y conversiones, también cuando no suben.",
       },
       {
         q: "¿Qué incluye el servicio de posicionamiento en Google?",
-        a: "Auditoría inicial, SEO técnico, investigación de keywords, estrategia de contenido, link building y reportes mensuales.",
+        a: "Auditoría inicial, SEO técnico, investigación de palabras clave, estrategia de contenido, enlaces entrantes y reportes mensuales.",
       },
       {
         q: "¿Cuánto cuesta contratar posicionamiento SEO?",
-        a: "El servicio de SEO mensual cuesta S/1,200 en el plan Básico, S/2,500 en el Profesional y S/5,000 en el Enterprise. El detalle de cada plan está en la tabla de precios de esta página. Precios más IGV.",
+        a: "El servicio de SEO mensual cuesta S/1,200 en el plan Básico, S/2,500 en el plan Profesional y S/5,000 en el plan Empresa. El detalle de cada plan está en la tabla de precios de esta página. Precios más IGV.",
       },
     ],
     enlazaA: ["desarrollo-web", "marketing-digital", "crm-automatizacion"],
-    cierre: { h2: "Aparece primero en Google", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Que te encuentren en Google", cta: "Agenda tu consultoría cero" },
   },
   {
     pruebas: [
@@ -1395,13 +1458,17 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "CRM para pequeñas empresas que no deja caer ningún lead",
     hero: "¿Cuántos leads se te enfrían por no responder a tiempo? Automatizamos la captura, el seguimiento y la calificación para que ningún cliente potencial se pierda —y tu equipo cierre más.",
     enCorto: [
-      "La implementación es en pago único: Starter S/1,800, Business S/3,500 con integración de WhatsApp y correo, y Enterprise S/6,500 con automatizaciones multicanal y lead scoring. Precios más IGV.",
+      "La implementación es en pago único: plan Inicial S/1,800, plan Negocio S/3,500 con integración de WhatsApp y correo, y plan Empresa S/6,500 con automatizaciones multicanal y puntuación de leads (lead scoring). Precios más IGV.",
       "La campaña queda guardada en cada lead desde el primer contacto, para saber qué publicidad trajo cada venta.",
       "Un proyecto típico de CRM con automatizaciones básicas toma de 4 a 8 semanas.",
       "Un CRM ordena y recuerda, pero no vende: si nadie contesta los leads, solo documenta cuántos se enfriaron.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "crm para pequeñas empresas",
+    // Prueba propia del servicio: el caso se mide cruzando la pauta contra el
+    // CRM del cliente (casos.ts, ceinys-septiembre-2026). Cifras y frase exactas.
+    proof:
+      "18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote, del 26 de agosto al 29 de septiembre de 2026: la cuenta sale de cruzar la inversión contra el CRM del cliente.",
     secciones: [
       // 10-dic-2026: CierraLead, el CRM de Suggestion. Las búsquedas de CRM
       // que llegan aquí y venden por formulario se mandan a sus páginas y a
@@ -1426,12 +1493,13 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Automatización de WhatsApp y chatbots",
         parrafo:
-          "Respuestas inmediatas, seguimiento automático y citas agendadas sin que muevas un dedo.",
+          "Respuestas al momento, seguimiento automático y citas agendadas desde el chat. La conversación que cierra la sigue haciendo una persona.",
+        enlaces: [{ label: "Agente de IA para WhatsApp", href: "/servicios/chatbot-whatsapp" }],
       },
       {
         h2: "Implementación de CRM",
         parrafo:
-          "Centralizamos tus contactos y tu pipeline para que veas, en un solo lugar, en qué etapa está cada venta.",
+          "Centralizamos tus contactos y tu embudo de ventas para que veas, en un solo lugar, en qué etapa está cada venta.",
         sub: [
           {
             h3: "Captación y calificación de leads",
@@ -1473,24 +1541,24 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Implementación de CRM", texto: "HubSpot, Pipedrive, Zoho o el que encaje con tu operación." },
       { titulo: "Migración de datos", texto: "Importamos y limpiamos tu base de datos existente." },
-      { titulo: "Email automation", texto: "Secuencias de bienvenida, nurturing y reactivación." },
-      { titulo: "Lead scoring", texto: "Puntuación automática para priorizar los mejores leads." },
-      { titulo: "Workflows", texto: "Automatizaciones basadas en triggers y comportamientos." },
-      { titulo: "Integraciones", texto: "Conexión con tu web, ads, calendarios y herramientas." },
-      { titulo: "Pipelines de ventas", texto: "Etapas personalizadas con seguimiento automático." },
+      { titulo: "Correos automáticos", texto: "Secuencias de bienvenida, de seguimiento y de reactivación." },
+      { titulo: "Puntuación de leads (lead scoring)", texto: "Puntuación automática para priorizar los mejores leads." },
+      { titulo: "Flujos automáticos", texto: "Automatizaciones que se activan según lo que hace cada contacto." },
+      { titulo: "Integraciones", texto: "Conexión con tu web, tus anuncios, calendarios y herramientas." },
+      { titulo: "Embudo de ventas", texto: "Etapas personalizadas con seguimiento automático." },
       { titulo: "Chatbots", texto: "Atención automatizada en web y WhatsApp." },
-      { titulo: "Reportes y dashboards", texto: "Visibilidad total del embudo de ventas y marketing." },
+      { titulo: "Reportes y paneles", texto: "El embudo de ventas y de marketing en un solo panel." },
     ],
     beneficios: [
       { titulo: "Ahorro de tiempo", texto: "Automatiza tareas repetitivas y libera a tu equipo para lo importante." },
-      { titulo: "Leads nutridos", texto: "Secuencias que convierten leads fríos en oportunidades calientes." },
+      { titulo: "Seguimiento que no se olvida", texto: "Secuencias que mantienen el contacto con quien todavía no decide." },
       { titulo: "Todo en un lugar", texto: "Contactos, oportunidades, tareas y métricas en un solo sistema." },
-      { titulo: "Escalabilidad", texto: "El sistema maneja 10 leads o 10,000 sin que agregues personal." },
+      { titulo: "Crece contigo", texto: "El sistema ordena el mismo proceso con diez leads o con miles; atenderlos sigue siendo trabajo de tu equipo." },
     ],
     proceso: [
       { paso: "01", titulo: "Auditoría", texto: "Revisamos tus procesos actuales y herramientas." },
       { paso: "02", titulo: "Arquitectura", texto: "Diseñamos el flujo de datos y las automatizaciones." },
-      { paso: "03", titulo: "Implementación", texto: "Configuramos CRM, integraciones y workflows." },
+      { paso: "03", titulo: "Implementación", texto: "Configuramos el CRM, las integraciones y los flujos automáticos." },
       { paso: "04", titulo: "Capacitación", texto: "Entrenamos a tu equipo y documentamos todo." },
     ],
     faq: [
@@ -1504,11 +1572,11 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Qué CRM recomiendan?",
-        a: "Depende de tu presupuesto y necesidades: HubSpot para marketing, Pipedrive para ventas simples, soluciones más robustas para empresas grandes.",
+        a: "Depende de cómo vendes. Si tus clientes llegan por formularios de Meta o TikTok y tus asesores trabajan desde el celular, CierraLead, nuestro propio CRM. Para otros casos, según presupuesto y necesidades: HubSpot para marketing, Pipedrive para ventas simples y soluciones más robustas para empresas grandes.",
       },
       {
         q: "¿Cuánto toma implementar?",
-        a: "Un proyecto típico de CRM + automatizaciones básicas toma de 4 a 8 semanas; los complejos, algo más.",
+        a: "Un proyecto típico de CRM con automatizaciones básicas toma de 4 a 8 semanas; los complejos, algo más.",
       },
       {
         q: "¿Hacen un CRM personalizado para mi empresa?",
@@ -1535,13 +1603,15 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "Branding que deja huella y vende",
     hero: "Una marca no es un logo bonito. Es la razón por la que alguien te elige y paga más. Construimos branding estratégico que se queda en la mente de tu cliente y empuja la decisión de compra.",
     enCorto: [
-      "Tres alcances en pago único: Starter S/1,800 con logotipo, paleta, tipografías y manual básico; Business S/3,500 con sistema visual completo y aplicaciones; Enterprise S/6,500 con la estrategia de marca completa. Precios más IGV.",
+      "Tres alcances en pago único: plan Inicial S/1,800 con logotipo, paleta, tipografías y manual básico; plan Negocio S/3,500 con sistema visual completo y aplicaciones; plan Empresa S/6,500 con la estrategia de marca completa. Precios más IGV.",
       "Primero definimos qué debe sentir y pensar tu cliente; el diseño viene después.",
       "Un proyecto completo de identidad toma de 4 a 8 semanas.",
       "Entregamos archivos vectoriales y en PNG y JPG de todas las versiones, el manual de marca y una sesión de presentación.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "branding",
+    // FALTA DATO DEL DUEÑO: una marca hecha por Suggestion que se pueda enseñar.
+    proof: PRUEBA_GENERAL,
     secciones: [
       {
         h2: "¿Qué incluye nuestro servicio de branding?",
@@ -1593,10 +1663,10 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Señalética", texto: "Diseño de señales y espacios físicos." },
     ],
     beneficios: [
-      { titulo: "Diferenciación real", texto: "Te destacamos de la competencia con una identidad única y memorable." },
+      { titulo: "Diferenciación real", texto: "Te distingues de la competencia con una identidad propia y reconocible." },
       { titulo: "Conexión emocional", texto: "Diseñamos para que tu marca se recuerde." },
-      { titulo: "Consistencia total", texto: "Tu marca se ve igual en todos los puntos de contacto." },
-      { titulo: "Valor a largo plazo", texto: "Una marca fuerte es un activo que aprecia con el tiempo." },
+      { titulo: "Consistencia", texto: "Un manual para que tu marca se vea igual en todos los puntos de contacto." },
+      { titulo: "Valor a largo plazo", texto: "Una marca fuerte es un activo que gana valor con el tiempo." },
     ],
     proceso: [
       { paso: "01", titulo: "Descubrimiento", texto: "Entendemos tu negocio, valores y audiencia objetivo." },
@@ -1611,7 +1681,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Cuánto cuesta un manual de marca?",
-        a: "El manual básico va incluido desde el plan Starter, de S/1,800 en pago único; Business (S/3,500) y Enterprise (S/6,500) suman el sistema visual completo y la estrategia de marca. En la consultoría cero definimos qué necesitas realmente, sin venderte de más. Precios más IGV.",
+        a: "El manual básico va incluido desde el plan Inicial, de S/1,800 en pago único; los planes Negocio (S/3,500) y Empresa (S/6,500) suman el sistema visual completo y la estrategia de marca. En la consultoría cero definimos qué necesitas realmente, sin venderte de más. Precios más IGV.",
       },
       {
         q: "¿Cuánto tiempo toma un proyecto de branding?",
@@ -1644,13 +1714,22 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "Productora audiovisual: videos corporativos que cuentan y venden",
     hero: "El video es lo que más se ve y lo que más vende —si está bien hecho. Producimos contenido audiovisual de alto impacto que cuenta tu historia y mueve a la acción.",
     enCorto: [
-      "Planes mensuales: Starter S/1,200 con 1 jornada de grabación y 8 piezas, Business S/2,500 con 3 jornadas y 16 piezas, y Enterprise S/4,500 con 5 jornadas y 31 piezas. Precios más IGV.",
+      "Planes mensuales: Inicial S/1,200 con 1 jornada de grabación y 8 piezas, Negocio S/2,500 con 3 jornadas y 16 piezas, y Empresa S/4,500 con 5 jornadas y 31 piezas. Precios más IGV.",
       "De un solo rodaje salen el video principal, los cortes verticales para redes, fotos y material de recurso para meses.",
       "Como productora audiovisual hacemos videos de empresas, spots y comerciales, fotografía publicitaria y postproducción, en Ica y en todo el país.",
       "Si ya tienes material grabado, podemos encargarnos solo de la postproducción.",
     ],
     cta: "Agenda tu consultoría cero",
     keyword: "producción audiovisual",
+    // Pieza propia publicada: la cobertura de los dos eventos del caso Autoniza
+    // (casos.ts: «Cobertura del evento (incluido drone)»). Sin cifra de ventas,
+    // porque los autos los vendió el evento, no el video.
+    proof:
+      "Cobertura audiovisual, con drone, de los dos eventos del caso Autoniza: el 22 de mayo y el 25 de junio de 2026.",
+    pruebas: [
+      { label: "Caso Autoniza · los dos eventos que cubrimos", href: "/casos/autoniza-eventos" },
+      { label: "Portafolio, con fotos propias de cada montaje", href: "/portafolio" },
+    ],
     secciones: [
       {
         h2: "Videos corporativos para empresas",
@@ -1660,7 +1739,7 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Spots publicitarios",
         parrafo:
-          "Piezas pensadas para vender: gancho en los primeros segundos, mensaje claro y CTA.",
+          "Piezas pensadas para vender: gancho en los primeros segundos, mensaje claro y llamado a la acción.",
       },
       {
         h2: "Fotografía publicitaria",
@@ -1673,7 +1752,7 @@ const SERVICIOS_BASE: Servicio[] = [
           {
             h3: "Video con drone",
             texto:
-              "Tomas aéreas que elevan tus proyectos —especialmente inmobiliarios— a otro nivel.",
+              "Tomas aéreas para mostrar locales, terrenos, eventos y avances de obra.",
           },
           {
             h3: "Videos institucionales y para redes",
@@ -1681,10 +1760,10 @@ const SERVICIOS_BASE: Servicio[] = [
           },
         ],
       },
-          {
+      {
         h2: "Productora de contenido audiovisual en Ica",
         parrafo:
-          "Trabajamos como productora de contenido audiovisual de punta a punta: idea, guión, rodaje y entrega final. Eso significa que no tienes que coordinar por tu cuenta al camarógrafo, al editor y a quien hace las locuciones, ni asumir el riesgo de que cada uno entienda la marca a su manera. Un solo responsable del calendario y del resultado, y una marca que se ve igual en todas las piezas.",
+          "Trabajamos como productora de contenido audiovisual de punta a punta: idea, guion, rodaje y entrega final. Eso significa que no tienes que coordinar por tu cuenta al camarógrafo, al editor y a quien hace las locuciones, ni asumir el riesgo de que cada uno entienda la marca a su manera. Un solo responsable del calendario y del resultado, y una marca que se ve igual en todas las piezas.",
       },
       {
         h2: "Servicios de postproducción",
@@ -1699,26 +1778,26 @@ const SERVICIOS_BASE: Servicio[] = [
     ],
     incluye: [
       { titulo: "Videos corporativos", texto: "Presentación de empresa, cultura y testimonios de clientes." },
-      { titulo: "Spots publicitarios", texto: "Piezas para digital, redes y TV con gancho y CTA." },
-      { titulo: "Contenido para redes", texto: "Reels, TikToks, Stories y más para tu marca." },
-      { titulo: "Videos de producto", texto: "Demostraciones, unboxings y reviews que venden." },
-      { titulo: "Videos de capacitación", texto: "Training interno y manuales en video." },
+      { titulo: "Spots publicitarios", texto: "Piezas para digital, redes y TV con gancho y llamado a la acción." },
+      { titulo: "Contenido para redes", texto: "Reels, TikToks, historias y más para tu marca." },
+      { titulo: "Videos de producto", texto: "Demostraciones, aperturas de producto y reseñas." },
+      { titulo: "Videos de capacitación", texto: "Capacitación interna y manuales en video." },
       { titulo: "Cobertura de eventos", texto: "Registro audiovisual de eventos presenciales y virtuales." },
-      { titulo: "Fotografía comercial", texto: "Producto, lifestyle y retratos corporativos." },
-      { titulo: "Tomas con drone", texto: "Aéreas para inmobiliaria, eventos y avance de obra." },
-      { titulo: "Postproducción", texto: "Edición, color, motion graphics y efectos." },
+      { titulo: "Fotografía comercial", texto: "Producto, estilo de vida y retratos corporativos." },
+      { titulo: "Tomas con drone", texto: "Aéreas para eventos, locales, terrenos y avance de obra." },
+      { titulo: "Postproducción", texto: "Edición, color, gráficos en movimiento y efectos." },
     ],
     beneficios: [
       { titulo: "Contenido que engancha", texto: "El video retiene más que el texto." },
-      { titulo: "Calidad profesional", texto: "Equipo, técnica y experiencia para resultados que destacan." },
-      { titulo: "Versatilidad total", texto: "Un shooting, múltiples formatos para todos tus canales." },
-      { titulo: "Storytelling efectivo", texto: "No solo grabamos: creamos narrativas que conectan y venden." },
+      { titulo: "Productora propia", texto: "Rodaje, edición y postproducción en el mismo equipo." },
+      { titulo: "Varios formatos", texto: "Un rodaje, varias piezas para todos tus canales." },
+      { titulo: "Historia antes que cámara", texto: "Definimos qué se cuenta y para qué antes de grabar." },
     ],
     proceso: [
       { paso: "01", titulo: "Concepto", texto: "Definimos el mensaje, el formato y el enfoque creativo." },
-      { paso: "02", titulo: "Pre-producción", texto: "Guion, locaciones, casting y planificación." },
+      { paso: "02", titulo: "Preproducción", texto: "Guion, locaciones, casting y planificación." },
       { paso: "03", titulo: "Producción", texto: "Grabación con equipo profesional y dirección." },
-      { paso: "04", titulo: "Post-producción", texto: "Edición, color, audio, motion graphics y entregables." },
+      { paso: "04", titulo: "Postproducción", texto: "Edición, color, audio, gráficos en movimiento y entregables." },
     ],
     lecturas: [
       { label: "Marketing automotriz: ejemplos con contenido del auto en uso", href: "/blog/automotriz/marketing-automotriz-ejemplos" },
@@ -1741,7 +1820,7 @@ const SERVICIOS_BASE: Servicio[] = [
         q: "¿Pueden grabar en locación?",
         a: "Sí: cubrimos producciones en Ica y en todo el país según el proyecto.",
       },
-          {
+      {
         q: "¿Hacen solo la postproducción si yo ya tengo el material grabado?",
         a: "Sí. Podemos encargarnos solo del montaje, el color, el sonido y los gráficos sobre material que grabaste tú o que tenías archivado. Lo único que pedimos es revisar antes los archivos originales: de la calidad de la grabación depende hasta dónde se puede llegar en postproducción.",
       },
@@ -1773,7 +1852,7 @@ const SERVICIOS_BASE: Servicio[] = [
     nombre: "BTL y Activaciones",
     metaTitle: "Activaciones BTL y Campañas BTL en Perú | Suggestion",
     metaDescription:
-      "BTL y activaciones que conectan: marketing experiencial, sampling y presencia en punto clave con captación de datos. Agenda tu activación hoy.",
+      "BTL y activaciones que conectan: marketing experiencial, sampling y presencia en puntos clave con captación de datos. Cotiza tu activación.",
     h1: "Activaciones BTL que conectan y captan datos",
     hero: "Lo digital atrae; lo presencial convence. Diseñamos activaciones que hacen vivir tu marca y, a la vez, capturan datos para seguir vendiendo después del evento.",
     enCorto: [
@@ -1783,8 +1862,11 @@ const SERVICIOS_BASE: Servicio[] = [
       "Somos una agencia BTL en Perú con base en Ica y equipo propio en Nazca: hacemos activaciones publicitarias y roadshows en Lima y otras regiones.",
     ],
     cta: "Cotiza tu activación",
-    especificaciones: ["Qué quieres lograr (ventas, datos o lanzamiento)", "Lugar y fecha", "Duración", "Personal (anfitrionas, impulsadoras, volanteo, cortatráfico, animación o perifoneo)", "Cuántas activaciones"],
+    especificaciones: ["Qué quiero lograr (ventas, datos o lanzamiento)", "Lugar y fecha", "Duración", "Personal (anfitrionas, impulsadoras, volanteo, cortatráfico, animación o perifoneo)", "Cuántas activaciones"],
     keyword: "activaciones btl",
+    // Prueba propia: el caso de eventos (casos.ts) y una pieza de calle del
+    // portafolio (centro-idiomas-continental). Cifras y fechas exactas.
+    proof: `8 autos vendidos en 2 eventos: 3 el 22 de mayo y 5 el 25 de junio de 2026 · 390 interesados registrados en tres jornadas de calle, del 27 al 29 de noviembre de 2026 · ${PRUEBA_PORTAFOLIO}`,
     secciones: [
       {
         h2: "Marketing experiencial",
@@ -1799,7 +1881,7 @@ const SERVICIOS_BASE: Servicio[] = [
           {
             h3: "Campañas BTL a medida",
             texto:
-              "Diseñamos la mecánica según tu objetivo: prueba de producto, captación o awareness.",
+              "Diseñamos la mecánica según tu objetivo: prueba de producto, captación o recordación de marca.",
           },
           {
             h3: "Por qué una agencia BTL con data",
@@ -1856,22 +1938,22 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Sampling", texto: "Distribución de muestras con personal capacitado." },
       { titulo: "Roadshows", texto: "Tours itinerantes por múltiples locaciones." },
       { titulo: "Eventos corporativos", texto: "Lanzamientos, inauguraciones y aniversarios." },
-      { titulo: "Pop-up stores", texto: "Tiendas temporales en ubicaciones estratégicas." },
+      { titulo: "Tiendas temporales", texto: "Puntos de venta por temporada en lugares de alto tránsito." },
       { titulo: "Exhibiciones", texto: "Stands en ferias, expos y convenciones." },
-      { titulo: "Guerrilla marketing", texto: "Acciones sorpresa de alto impacto." },
+      { titulo: "Acciones de guerrilla", texto: "Acciones sorpresa en la calle." },
       { titulo: "Ambientaciones", texto: "Decoración temática de espacios." },
-      { titulo: "Staff y logística", texto: "Coordinación completa de personal y recursos." },
+      { titulo: "Personal y logística", texto: "Coordinación completa de personal y recursos." },
     ],
     beneficios: [
-      { titulo: "Conexión real", texto: "Nada supera la experiencia directa con tu marca." },
-      { titulo: "Memorable", texto: "Las experiencias se recuerdan más que la publicidad." },
+      { titulo: "Contacto directo", texto: "La persona prueba, pregunta y conversa con tu marca cara a cara." },
+      { titulo: "Se recuerda", texto: "Lo que se vive en persona se recuerda más que un anuncio." },
       { titulo: "Genera contenido", texto: "Cada activación es contenido orgánico para redes." },
-      { titulo: "Datos de primera mano", texto: "Obtienes feedback directo de tu audiencia." },
+      { titulo: "Datos de primera mano", texto: "Escuchas a tu público en persona y te quedas con sus datos." },
     ],
     proceso: [
       { paso: "01", titulo: "Concepto", texto: "Idea creativa alineada a los objetivos de marca." },
       { paso: "02", titulo: "Planificación", texto: "Logística, permisos, recursos y cronograma." },
-      { paso: "03", titulo: "Producción", texto: "Montaje, staff, materiales y ejecución." },
+      { paso: "03", titulo: "Producción", texto: "Montaje, personal, materiales y ejecución." },
       { paso: "04", titulo: "Informe", texto: "Métricas, fotos, videos y aprendizajes." },
     ],
     lecturas: [
@@ -1881,7 +1963,7 @@ const SERVICIOS_BASE: Servicio[] = [
     faq: [
       {
         q: "¿Qué es el BTL en publicidad?",
-        a: "Es marketing “below the line”: acciones directas y presenciales con el público (activaciones, sampling, eventos), en vez de medios masivos.",
+        a: "Es marketing «below the line»: acciones directas y presenciales con el público (activaciones, sampling, eventos), en vez de medios masivos.",
       },
       {
         q: "¿Incluye personal y logística?",
@@ -1924,9 +2006,12 @@ const SERVICIOS_BASE: Servicio[] = [
     cierre: { h2: "Activemos tu marca en la calle", cta: "Cotiza tu activación" },
   },
   {
+    // Piezas de publicidad móvil del portafolio (antes enlazaba el caso de los
+    // autos vendidos en eventos, que no es de bicivallas).
     pruebas: [
-      { label: "Portafolio de activaciones BTL", href: "/portafolio" },
-      { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
+      { label: "Bicivalla iluminada para la apertura de un local · octubre de 2026", href: "/portafolio#bicivalla-little-caesars" },
+      { label: "Bicivalla, bicipluma y publimanes · 390 interesados en tres jornadas", href: "/portafolio#centro-idiomas-continental" },
+      { label: "Todo el portafolio", href: "/portafolio" },
     ],
     slug: "publicidad-movil",
     tipo: "servicio",
@@ -1938,24 +2023,29 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "Publicidad móvil y bicivallas: tu marca en movimiento",
     hero: "La publicidad que no espera a que te encuentren: va a donde está tu cliente. Llevamos tu marca por las calles de Ica con bicivallas, rotulación y volanteo.",
     enCorto: [
+      // FALTA DATO DEL DUEÑO: qué es una bicipluma, en una frase. La palabra sale
+      // aquí y en el pedido de WhatsApp y ninguna parte de la web la explica.
       "Se cotiza según cuántas bicivallas o biciplumas, cuántas horas al día, cuántos días y por qué zonas: nos escribes por WhatsApp y te pasamos la propuesta.",
       "La ruta se diseña según dónde está tu público y a qué hora.",
       "Circula a velocidad de peatón, así que admite más texto que un panel de avenida, y en su versión luminosa se ve de noche.",
       "Rinde más junto con volanteo con captura de datos: la bicivalla da el reconocimiento y el volanteo convierte el interés en contactos.",
     ],
     cta: "Pide tu cotización",
-    especificaciones: ["Qué quieres anunciar", "Bicivallas o biciplumas, y cuántas", "Zonas o rutas", "Horas al día y cuántos días", "Fecha de inicio"],
+    especificaciones: ["Qué quiero anunciar", "Bicivallas o biciplumas, y cuántas", "Zonas o rutas", "Horas al día y cuántos días", "Fecha de inicio"],
     keyword: "publicidad móvil ica",
+    // Dos piezas propias del portafolio, con sus fechas y cifras exactas.
+    proof:
+      "Bicivalla iluminada cuatro noches, de miércoles a sábado, en octubre de 2026, para la apertura de un local de pizzas · 390 interesados registrados en tres jornadas, del 27 al 29 de noviembre de 2026, para un centro de idiomas: 261 por publimanes y 129 por formulario con QR.",
     schema: "localbusiness",
     secciones: [
       {
         h2: "Bicivallas y publicidad rodante",
         parrafo:
-          "Impacto en zonas de alto tránsito, a una fracción del costo de un panel fijo.",
+          "Presencia en zonas de alto tránsito, contratada por días y no por meses.",
       },
       {
         h2: "Publicidad en vehículos",
-        parrafo: "Tu marca recorriendo la ciudad todo el día.",
+        parrafo: "Rotulamos tu vehículo o tu flota para que la marca circule por las rutas de tu operación.",
         sub: [
           {
             h3: "Volanteo con captura de datos",
@@ -1995,35 +2085,38 @@ const SERVICIOS_BASE: Servicio[] = [
         parrafo:
           "Una bicivalla dando vueltas sin plan es un gasto bonito. La diferencia entre una campaña que se nota y una que no está en decidir estas cuatro cosas antes de salir.",
         pasos: [
-          { titulo: "Dónde está tu público, no dónde hay gente", texto: "el mercado central concentra multitud, pero si vendes departamentos tu comprador está en otro lado. Más flujo no es mejor flujo." },
-          { titulo: "A qué hora", texto: "las cuatro horas de activación no rinden igual a las diez de la mañana que a la salida de oficinas. La franja se elige según cuándo está disponible tu cliente." },
+          { titulo: "Dónde está tu público, no dónde hay gente", texto: "el mercado central concentra multitud, pero si tu cliente es universitario, está en otra puerta. Más flujo no es mejor flujo." },
+          { titulo: "A qué hora", texto: "las horas de salida no rinden igual a las diez de la mañana que a la salida de oficinas. La franja se elige según cuándo está disponible tu cliente." },
           { titulo: "Cuántas pasadas por el mismo punto", texto: "la publicidad exterior funciona por repetición: ver una vez no deja huella, ver cinco veces en una semana sí. Eso se planifica antes de salir." },
           { titulo: "Qué queremos que pase después", texto: "si el mensaje pide escribir por WhatsApp, alguien tiene que estar contestando esa tarde. Si no, la campaña genera interés y lo deja caer." },
         ],
       },
     ],
     incluye: [
-      { titulo: "Bicivallas", texto: "Publicidad rodante eco-amigable para zonas de alto tránsito." },
+      { titulo: "Bicivallas", texto: "Publicidad rodante a pedal para zonas de alto tránsito." },
       { titulo: "Rotulado vehicular", texto: "Impresión e instalación en flotas o vehículos propios." },
-      { titulo: "Pantallas LED móviles", texto: "Videobillboards en vehículos para campañas itinerantes." },
-      { titulo: "Publicidad en vehículos", texto: "Tu marca recorriendo la ciudad todo el día." },
-      { titulo: "Flotas de reparto", texto: "Branding de vehículos de delivery y logística." },
+      // FALTA DATO DEL DUEÑO: si se ofrecen pantallas LED en vehículos y reporte
+      // con GPS. El resumen de la página solo habla de bicivallas, biciplumas,
+      // rotulación y volanteo.
+      { titulo: "Pantallas LED móviles", texto: "Pantallas de video en vehículos para campañas itinerantes." },
+      { titulo: "Publicidad en vehículos", texto: "Tu marca en las rutas que tu vehículo ya recorre." },
+      { titulo: "Flotas de reparto", texto: "Rotulado de vehículos de reparto y logística." },
       { titulo: "Volanteo con captura", texto: "Reparto que además deja base de datos de clientes." },
       { titulo: "Rutas personalizadas", texto: "Recorridos según tu público y objetivos." },
-      { titulo: "Reporte con GPS", texto: "Tracking de rutas y cobertura de la operación." },
+      { titulo: "Reporte con GPS", texto: "Registro de rutas y cobertura de la operación." },
       { titulo: "Diseño e instalación", texto: "Servicio completo de producción e instalación." },
     ],
     beneficios: [
-      { titulo: "Alcance amplio", texto: "Tu mensaje recorre múltiples zonas en un solo día." },
-      { titulo: "Alto impacto", texto: "Nadie ignora un vehículo o pantalla llamativa en movimiento." },
-      { titulo: "Flexibilidad", texto: "Rutas personalizadas según tu target y objetivos." },
-      { titulo: "Costo-efectivo", texto: "Más impresiones por sol invertido que un panel fijo." },
+      { titulo: "Alcance amplio", texto: "Tu mensaje recorre varias zonas en un solo día." },
+      { titulo: "Va donde está tu público", texto: "Sale a las calles y a las horas en que está tu cliente, en lugar de esperarlo en un punto fijo." },
+      { titulo: "Flexibilidad", texto: "Rutas personalizadas según tu público y objetivos." },
+      { titulo: "Se contrata por días", texto: "Sin comprometer meses de un soporte fijo." },
     ],
     proceso: [
-      { paso: "01", titulo: "Estrategia", texto: "Definimos zonas objetivo y rutas óptimas." },
+      { paso: "01", titulo: "Estrategia", texto: "Definimos zonas objetivo y rutas." },
       { paso: "02", titulo: "Producción", texto: "Diseño e impresión del material publicitario." },
-      { paso: "03", titulo: "Instalación", texto: "Aplicación profesional en vehículos o pantallas." },
-      { paso: "04", titulo: "Operación", texto: "Ejecución de rutas con tracking y reportes." },
+      { paso: "03", titulo: "Instalación", texto: "Colocación de la gráfica en la bicivalla o en el vehículo." },
+      { paso: "04", titulo: "Operación", texto: "Ejecución de rutas con registro y reportes." },
     ],
     lecturas: [
       { label: "Panel, valla, bicivalla o vehículo rotulado: cuál te conviene", href: "/blog/imprenta-btl/panel-valla-bicivalla-o-vehiculo-rotulado" },
@@ -2040,7 +2133,9 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Cuánto dura un rotulado vehicular?",
-        a: "Con buen mantenimiento, varios años; ofrecemos garantía de instalación.",
+        // FALTA DATO DEL DUEÑO: si hay garantía de instalación y por cuánto tiempo
+        // (decía «ofrecemos garantía de instalación», sin condiciones; se quitó).
+        a: "Con buen mantenimiento, varios años.",
       },
       {
         q: "¿Puedo elegir las rutas?",
@@ -2075,9 +2170,14 @@ const SERVICIOS_BASE: Servicio[] = [
     cierre: { h2: "Lleva tu marca a la calle", cta: "Pide tu cotización" },
   },
   {
+    // Piezas del portafolio con módulos y stands montados (antes enlazaba el
+    // caso de los autos vendidos en eventos, que no es de estructuras).
+    // FALTA DATO DEL DUEÑO: fotos de paneles, tótems o letreros fabricados e
+    // instalados por Suggestion; hoy el portafolio no tiene ninguno.
     pruebas: [
-      { label: "Portafolio de activaciones BTL", href: "/portafolio" },
-      { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
+      { label: "Módulos de marca montados en un mercado", href: "/portafolio#mercado-santo-domingo-dfsk" },
+      { label: "Stand en un campeonato de natación", href: "/portafolio#campeonato-natacion-pb" },
+      { label: "Todo el portafolio", href: "/portafolio" },
     ],
     slug: "estructuras-publicitarias",
     tipo: "servicio",
@@ -2087,7 +2187,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Paneles publicitarios y estructuras de alto impacto: paneles LED, tótems, toldos, stands y módulos para tu marca. Diseño, fabricación e instalación. Cotiza hoy.",
     h1: "Paneles publicitarios y estructuras de alto impacto",
-    hero: "Presencia física que no se ignora. Diseñamos y fabricamos las estructuras que ponen tu marca en grande, donde tu cliente la ve sí o sí.",
+    hero: "Presencia física que no se ignora. Diseñamos y fabricamos las estructuras que ponen tu marca en grande, donde tu cliente pasa todos los días.",
     enCorto: [
       "Diseñamos, fabricamos e instalamos paneles, paneles LED, tótems, letreros, módulos y stands para ferias, y toldos.",
       "No hay precio fijo: cotizamos según la estructura, la medida, el lugar y si necesitas diseño e instalación.",
@@ -2096,6 +2196,7 @@ const SERVICIOS_BASE: Servicio[] = [
     ],
     cta: "Pide tu cotización",
     keyword: "paneles publicitarios",
+    proof: PRUEBA_PORTAFOLIO,
     especificaciones: ["Qué estructura necesito", "Medida", "Dónde va a ir", "Si necesito diseño e instalación", "Fecha"],
     secciones: [
       {
@@ -2130,7 +2231,7 @@ const SERVICIOS_BASE: Servicio[] = [
         sub: [
           {
             h3: "Letreros luminosos",
-            texto: "Visibilidad garantizada también de noche.",
+            texto: "Para que tu local se encuentre también de noche.",
           },
         ],
       },
@@ -2189,25 +2290,32 @@ const SERVICIOS_BASE: Servicio[] = [
         },
       },
     ],
+    // FALTA DATO DEL DUEÑO: ¿Suggestion solo fabrica e instala estructuras, o
+    // también alquila espacios publicitarios? El resumen, el texto y tres
+    // preguntas dicen «diseñamos, fabricamos e instalamos»; en cambio
+    // «Paraderos», el proceso (mapa de ubicaciones con costos, monitoreo de la
+    // campaña) y la pregunta del «tiempo mínimo de contratación» describen
+    // alquiler de espacios. No se puede deducir del contenido: quedan los dos y
+    // se anota en el registro.
     incluye: [
-      { titulo: "Paneles y espectaculares", texto: "Gran formato en avenidas y vías de alto tránsito." },
-      { titulo: "Paneles LED", texto: "Video digital en ubicaciones premium." },
+      { titulo: "Paneles de gran formato", texto: "Gran formato en avenidas y vías de alto tránsito." },
+      { titulo: "Paneles LED", texto: "Video digital para mensajes que cambian." },
       { titulo: "Tótems publicitarios", texto: "Estructuras verticales de alta visibilidad." },
       { titulo: "Letreros y avisos", texto: "Identifican tu negocio y atraen a quien pasa." },
       { titulo: "Mantas y banderolas", texto: "Cobertura en fachadas e intersecciones clave." },
       { titulo: "Paraderos", texto: "Publicidad en puntos de transporte público." },
-      { titulo: "Módulos publicitarios", texto: "Tu punto de marca móvil para ferias y centros comerciales." },
-      { titulo: "Letreros luminosos", texto: "Visibilidad garantizada también de noche." },
+      { titulo: "Módulos publicitarios", texto: "Tu punto de marca para ferias y centros comerciales." },
+      { titulo: "Letreros luminosos", texto: "Cajas de luz y letras iluminadas para la fachada." },
       { titulo: "Producción e instalación", texto: "Del diseño a la colocación, todo en un lugar." },
     ],
     beneficios: [
-      { titulo: "Máxima visibilidad", texto: "Impacto visual garantizado en ubicaciones estratégicas." },
-      { titulo: "Cobertura amplia", texto: "Llega a audiencias masivas en puntos de alto tránsito." },
-      { titulo: "Recordación alta", texto: "El medio exterior tiene de las tasas más altas de recordación." },
-      { titulo: "Activo 24/7", texto: "Tu mensaje trabaja todos los días, todo el día." },
+      { titulo: "Visibilidad", texto: "Piezas pensadas para leerse a la distancia y a la velocidad reales de quien pasa." },
+      { titulo: "Presencia diaria", texto: "Un panel bien ubicado trabaja todos los días frente a quien pasa." },
+      { titulo: "Recordación", texto: "La publicidad exterior funciona por repetición: quien pasa a diario la ve muchas veces." },
+      { titulo: "Siempre a la vista", texto: "Tu mensaje trabaja todos los días, todo el día." },
     ],
     proceso: [
-      { paso: "01", titulo: "Análisis", texto: "Definimos ubicaciones según tu target y presupuesto." },
+      { paso: "01", titulo: "Análisis", texto: "Definimos ubicaciones según tu público y presupuesto." },
       { paso: "02", titulo: "Propuesta", texto: "Mapa con ubicaciones, fotos, tránsito y costos." },
       { paso: "03", titulo: "Producción", texto: "Diseño e impresión del material publicitario." },
       { paso: "04", titulo: "Instalación", texto: "Colocación y monitoreo durante la campaña." },
@@ -2219,10 +2327,11 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Con qué materiales trabajan?",
-        a: "Según la pieza: acrílico, PVC, metal, LED y más.",
+        a: "Según la pieza: acrílico, PVC y metal, con iluminación LED cuando la pieza lo pide.",
       },
-      { q: "¿Hacen la instalación?", a: "Sí, diseñamos, fabricamos e instalamos." },
       {
+        // FALTA DATO DEL DUEÑO: esta pregunta describe alquiler de espacios
+        // (ver el comentario sobre «incluye»).
         q: "¿Cuál es el tiempo mínimo de contratación?",
         a: "Generalmente 4 semanas, aunque hay ubicaciones con periodos más cortos.",
       },
@@ -2255,9 +2364,12 @@ const SERVICIOS_BASE: Servicio[] = [
     cierre: { h2: "Destaca con tu estructura", cta: "Pide tu cotización" },
   },
   {
+    // Piezas de punto de venta del portafolio (antes enlazaba el caso de los
+    // autos vendidos en eventos, que no es de material POP).
     pruebas: [
-      { label: "Portafolio de activaciones BTL", href: "/portafolio" },
-      { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
+      { label: "Colgantes, banderolas y roll-ups de una campaña en sala de ventas", href: "/portafolio#ahorra-o-nunca-despliegue" },
+      { label: "Corona de PVC, vinilo de piso y ficha impresa para un lanzamiento", href: "/portafolio#changan-cs15-presentacion" },
+      { label: "Todo el portafolio", href: "/portafolio" },
     ],
     slug: "material-pop",
     tipo: "servicio",
@@ -2276,7 +2388,9 @@ const SERVICIOS_BASE: Servicio[] = [
     ],
     cta: "Pide tu cotización",
     keyword: "material pop",
-    especificaciones: ["Qué pieza necesito", "Medida", "Material (si lo sabes)", "Cantidad", "Fecha y lugar de entrega"],
+    // Pieza propia del portafolio (ahorra-o-nunca-despliegue, junio 2025).
+    proof: `Una campaña desplegada en todos los soportes de un concesionario: gigantografía de fachada, colgantes de techo, banderolas y roll-ups, en junio de 2025 · ${PRUEBA_PORTAFOLIO}`,
+    especificaciones: ["Qué pieza necesito", "Medida", "Material (si lo sé)", "Cantidad", "Fecha y lugar de entrega"],
     secciones: [
       {
         h2: "Cuánto cuesta el material POP: qué necesitamos para cotizarte",
@@ -2296,7 +2410,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         h2: "Letras volumétricas",
-        parrafo: "Marca con cuerpo y presencia, imposible de ignorar.",
+        parrafo: "Tu marca con volumen, para el mostrador, la vitrina o el espacio de marca dentro de la tienda.",
       },
       {
         h2: "Publicidad POP en el punto de venta",
@@ -2351,7 +2465,7 @@ const SERVICIOS_BASE: Servicio[] = [
           { titulo: "No medir el espacio real", texto: "el plano del local y lo que hay de verdad rara vez coinciden. Una foto con una cinta métrica evita rehacer la pieza entera." },
           { titulo: "Demasiado texto", texto: "el cliente pasa por delante en segundos. Si hay que detenerse a leer, no se lee." },
           { titulo: "Olvidar el permiso de la tienda", texto: "cadenas y supermercados tienen sus propias reglas de formato, materiales y fechas. Consultarlas primero ahorra una producción completa." },
-          { titulo: "Producir sin prueba", texto: "una unidad de muestra colocada en el punto real revela en cinco minutos lo que un render no muestra." },
+          { titulo: "Producir sin prueba", texto: "una unidad de muestra colocada en el punto real revela en cinco minutos lo que una vista previa no muestra." },
         ],
       },
     ],
@@ -2359,23 +2473,23 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Displays de mostrador", texto: "Exhibidores compactos para el punto de venta." },
       { titulo: "Displays de piso", texto: "Estructuras autoportantes de gran visibilidad." },
       { titulo: "Cabeceras de góndola", texto: "Espacios premium en supermercados." },
-      { titulo: "Islas y shop-in-shop", texto: "Espacios de marca dedicados dentro de tiendas." },
-      { titulo: "Cartelería", texto: "Carteles, posters, wobblers y más material de punto de venta." },
-      { titulo: "Stoppers y stripers", texto: "Material colgante para lineales." },
-      { titulo: "Letras volumétricas", texto: "Marca con cuerpo y presencia, imposible de ignorar." },
+      { titulo: "Islas y espacios de marca", texto: "Espacios de marca dedicados dentro de tiendas." },
+      { titulo: "Cartelería", texto: "Carteles, afiches, colgantes de góndola y más material de punto de venta." },
+      { titulo: "Salientes y tiras de góndola", texto: "Material que sobresale o cuelga en el lineal." },
+      { titulo: "Letras volumétricas", texto: "Letras con volumen para mostradores, vitrinas y espacios de marca." },
       { titulo: "Señalética", texto: "Letreros y señalización para tiendas." },
       { titulo: "Mobiliario", texto: "Mostradores, kioscos y mobiliario temporal." },
     ],
     beneficios: [
-      { titulo: "Impacto en el momento clave", texto: "Tu producto brilla justo cuando el consumidor decide." },
+      { titulo: "Presente en el momento clave", texto: "Tu producto se ve justo cuando el consumidor decide." },
       { titulo: "Más rotación", texto: "Un POP bien ejecutado mueve el producto en el lineal." },
       { titulo: "Visibilidad competitiva", texto: "Destaca entre decenas de productos similares." },
       { titulo: "Versatilidad de formatos", texto: "Soluciones para cualquier espacio y presupuesto." },
     ],
     proceso: [
-      { paso: "01", titulo: "Brief", texto: "Objetivos, puntos de venta y productos a exhibir." },
-      { paso: "02", titulo: "Diseño", texto: "Concepto, renders y aprobación visual." },
-      { paso: "03", titulo: "Producción", texto: "Fabricación con materiales de calidad." },
+      { paso: "01", titulo: "Pedido", texto: "Objetivos, puntos de venta y productos a exhibir." },
+      { paso: "02", titulo: "Diseño", texto: "Concepto, vistas previas y aprobación visual." },
+      { paso: "03", titulo: "Producción", texto: "Fabricación en el material acordado." },
       { paso: "04", titulo: "Instalación", texto: "Logística y colocación en tiendas." },
     ],
     faq: [
@@ -2420,13 +2534,16 @@ const SERVICIOS_BASE: Servicio[] = [
     cierre: { h2: "Gana el punto de venta", cta: "Pide tu cotización" },
   },
   {
+    // Piezas impresas del portafolio (antes enlazaba el caso de los autos
+    // vendidos en eventos, que no tiene relación con imprimir).
     pruebas: [
-      { label: "Portafolio de activaciones BTL", href: "/portafolio" },
-      { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
+      { label: "Una campaña impresa desplegada en todos los soportes de un local", href: "/portafolio#ahorra-o-nunca-despliegue" },
+      { label: "Banner de gran formato para una semana de cortatráfico en Nazca", href: "/portafolio#cortatrafico-entel-nazca" },
+      { label: "Todo el portafolio", href: "/portafolio" },
     ],
     slug: "imprenta",
     lecturas: [
-      { label: "Gigantografías: medidas, materiales y precios", href: "/blog/imprenta-btl/gigantografias-medidas-materiales-precios" },
+      { label: "Gigantografías: medidas, material y precio por m²", href: "/blog/imprenta-btl/gigantografias-medidas-materiales-precios" },
       { label: "Tarjetas de presentación: medidas y errores", href: "/blog/imprenta-btl/tarjetas-de-presentacion-medidas-y-errores" },
       { label: "Cuánto cuesta un millar de volantes en Perú", href: "/blog/imprenta-btl/cuanto-cuesta-un-millar-de-volantes-en-peru" },
       { label: "Letreros para negocio: cuál elegir", href: "/blog/imprenta-btl/letreros-para-negocio-cual-elegir" },
@@ -2448,7 +2565,9 @@ const SERVICIOS_BASE: Servicio[] = [
     cta: "Cotiza tu impresión",
     keyword: "imprenta ica",
     schema: "localbusiness",
-    especificaciones: ["Qué necesito imprimir", "Medida", "Material (si lo sabes)", "Cantidad", "Fecha y lugar de entrega"],
+    // Pieza propia del portafolio (ahorra-o-nunca-despliegue, junio 2025).
+    proof: `Una campaña impresa desplegada en todos los soportes de un concesionario: gigantografía de fachada, colgantes de techo, banderolas y roll-ups, en junio de 2025 · ${PRUEBA_PORTAFOLIO}`,
+    especificaciones: ["Qué necesito imprimir", "Medida", "Material (si lo sé)", "Cantidad", "Fecha y lugar de entrega"],
     secciones: [
       {
         h2: "Cuánto cuesta imprimir: qué necesitamos para cotizarte",
@@ -2469,7 +2588,7 @@ const SERVICIOS_BASE: Servicio[] = [
         sub: [
           {
             h3: "Impresión digital y láser",
-            texto: "Tirajes cortos o largos, color fiel y acabado limpio.",
+            texto: "Para tirajes cortos, con color fiel y acabado limpio.",
           },
           {
             h3: "Gran formato y gigantografías",
@@ -2501,13 +2620,13 @@ const SERVICIOS_BASE: Servicio[] = [
           "Lo que cambia de un pedido a otro es la máquina que conviene. Por debajo de unos cientos de ejemplares la impresión digital sale más barata y se entrega antes, porque no hay que preparar planchas. A partir de ahí el offset empieza a compensar y el costo por unidad baja cuanto más subes. Si no sabes en qué punto está tu pedido, dinos cuántos necesitas y te decimos cuál de las dos te conviene —incluso cuando la respuesta es la que factura menos.",
         bullets: [
           { titulo: "Tirajes cortos", texto: "digital: sin costo de arranque, ideal para pruebas y piezas personalizadas." },
-          { titulo: "Tirajes largos", texto: "offset: el costo por unidad cae con el volumen y el color se mantiene idéntico de la primera hoja a la última." },
+          { titulo: "Tirajes largos", texto: "offset: el costo por unidad cae con el volumen y el color se mantiene parejo en todo el tiraje." },
         ],
       },
       {
         h2: "Gigantografías y gran formato para exteriores",
         parrafo:
-          "Una gigantografía se juzga a diez metros y bajo el sol de Ica, no en la pantalla. Por eso importa tanto el material como la tinta: una lona con tinta que no es UV se destiñe en un par de meses de verano, y un vinilo mal elegido se levanta con el viento. Elegimos el soporte según dónde va a estar la pieza y cuánto tiene que durar, y te decimos qué esperar de cada opción antes de imprimir.",
+          "Una gigantografía se juzga a diez metros y bajo el sol de Ica, no en la pantalla. Por eso importa tanto el material como la tinta: una lona con tinta que no es para exterior se destiñe rápido con el sol del verano, y un vinilo mal elegido se levanta con el viento. Elegimos el soporte según dónde va a estar la pieza y cuánto tiene que durar, y te decimos qué esperar de cada opción antes de imprimir.",
         sub: [
           {
             h3: "Banners y lonas",
@@ -2523,7 +2642,7 @@ const SERVICIOS_BASE: Servicio[] = [
           },
           {
             h3: "Textil y DTF",
-            texto: "Impresión sobre tela para banderolas, roll ups y prendas, con lavado resistente.",
+            texto: "Impresión sobre tela para banderolas, roll-ups y prendas, resistente al lavado.",
           },
         ],
       },
@@ -2541,6 +2660,8 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Dónde entregamos",
         parrafo:
+          // FALTA DATO DEL DUEÑO: confirmar el nombre «Salas Guadalupe» (el distrito
+          // se llama Salas y Guadalupe es su capital). Sale también en gigantografías.
           "El taller trabaja para toda la región de Ica. En la ciudad y en los distritos cercanos —Parcona, Subtanjalla, La Tinguiña, Los Aquijes, Salas Guadalupe— coordinamos la entrega, o el recojo si lo acordamos antes. Para las provincias —Chincha, Pisco, Nazca y Palpa— y para zonas como Ocucaje o Villacurí trabajamos con fecha de envío comprometida desde el momento en que apruebas la prueba. Fuera de la región coordinamos envío a cualquier punto del país; en ese caso el plazo de transporte se suma al de producción y te lo decimos junto con la cotización.",
       },
     ],
@@ -2549,21 +2670,21 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Papelería corporativa", texto: "Hojas membretadas, sobres y carpetas." },
       { titulo: "Folletos y afiches", texto: "Dípticos, trípticos, volantes y afiches publicitarios." },
       { titulo: "Catálogos", texto: "Encuadernación profesional de alta gama." },
-      { titulo: "Revistas y boletines", texto: "Publicaciones periódicas y newsletters." },
+      { titulo: "Revistas y boletines", texto: "Publicaciones periódicas impresas." },
       { titulo: "Libros y manuales", texto: "Impresión de libros, manuales y anuarios." },
       { titulo: "Etiquetas y stickers", texto: "Stickers personalizados, adhesivos y etiquetas de producto." },
       { titulo: "Empaques", texto: "Cajas, bolsas y packaging personalizado." },
-      { titulo: "Gran formato", texto: "Posters, banners, gigantografías y displays." },
+      { titulo: "Gran formato", texto: "Afiches, banners, gigantografías y displays." },
     ],
     beneficios: [
-      { titulo: "Calidad premium", texto: "Papeles, tintas y acabados de primera." },
-      { titulo: "Asesoría técnica", texto: "Te guiamos en formatos, papeles y acabados óptimos." },
+      { titulo: "Material según el uso", texto: "Te decimos qué papel, tinta y acabado conviene según dónde va la pieza y cuánto tiene que durar." },
+      { titulo: "Asesoría técnica", texto: "Te guiamos en formatos, papeles y acabados." },
       { titulo: "Plazos claros", texto: "La fecha depende de la cantidad y la dificultad, y la conoces antes de empezar." },
-      { titulo: "Precios justos", texto: "Cotización transparente, sin sorpresas." },
+      { titulo: "Cotización clara", texto: "El precio sale de tus especificaciones y lo conoces antes de empezar." },
     ],
     proceso: [
       { paso: "01", titulo: "Cotización", texto: "Especificaciones técnicas y presupuesto detallado." },
-      { paso: "02", titulo: "Pre-prensa", texto: "Revisión de archivos y pruebas de color." },
+      { paso: "02", titulo: "Preprensa", texto: "Revisión de archivos y pruebas de color." },
       { paso: "03", titulo: "Impresión", texto: "Producción con control de calidad." },
       { paso: "04", titulo: "Entrega", texto: "Empacado y logística de envío." },
     ],
@@ -2581,7 +2702,6 @@ const SERVICIOS_BASE: Servicio[] = [
         a: "Varía según la cantidad y la dificultad del pedido. Te damos la fecha al cotizar, antes de empezar.",
       },
       { q: "¿Diseñan el material?", a: "Sí, ofrecemos diseño además de la impresión." },
-      { q: "¿Atienden fuera de Ica?", a: "Sí, coordinamos envíos a otras regiones." },
       {
         q: "¿Qué formatos de archivo aceptan?",
         a: "PDF, AI o PSD. Preferimos PDF de alta resolución con sangrado incluido.",
@@ -2600,7 +2720,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
       {
         q: "¿Qué pasa si mi archivo no está listo para imprenta?",
-        a: "Lo revisamos en pre-prensa y te decimos qué falta: resolución, sangrado, color o tipografías sin convertir. Si prefieres no lidiar con eso, diseñamos la pieza nosotros.",
+        a: "Lo revisamos en preprensa y te decimos qué falta: resolución, sangrado, color o tipografías sin convertir. Si prefieres no lidiar con eso, diseñamos la pieza nosotros.",
       },
       {
         q: "¿Trabajan con empresas de fuera de la ciudad de Ica?",
@@ -2615,9 +2735,11 @@ const SERVICIOS_BASE: Servicio[] = [
     cierre: { h2: "Tu material listo y a tiempo", cta: "Cotiza tu impresión" },
   },
   {
+    // Pieza del portafolio con obsequio corporativo (antes enlazaba el caso de
+    // los autos vendidos en eventos, que no es de merchandising).
     pruebas: [
-      { label: "Portafolio de activaciones BTL", href: "/portafolio" },
-      { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
+      { label: "Obsequio corporativo para una gala: caja de madera con pisco y piezas de la marca", href: "/portafolio#gala-oficiales-la-reserva" },
+      { label: "Todo el portafolio", href: "/portafolio" },
     ],
     slug: "merchandising",
     lecturas: [
@@ -2641,7 +2763,9 @@ const SERVICIOS_BASE: Servicio[] = [
     ],
     cta: "Pide tu cotización",
     keyword: "merchandising publicitario",
-    especificaciones: ["Qué producto necesito", "Cantidad", "Cómo va la marca (si lo sabes)", "Para qué es", "Fecha y lugar de entrega"],
+    // Pieza propia del portafolio (gala-oficiales-la-reserva, agosto 2024).
+    proof: `Obsequio corporativo para una gala con ochenta oficiales en sala, en agosto de 2024: una caja de madera con un pisco y piezas de la marca · ${PRUEBA_PORTAFOLIO}`,
+    especificaciones: ["Qué producto necesito", "Cantidad", "Cómo va la marca (si lo sé)", "Para qué es", "Fecha y lugar de entrega"],
     secciones: [
       {
         h2: "Cuánto cuesta tu merchandising: qué necesitamos para cotizarte",
@@ -2680,14 +2804,14 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Regalos corporativos para fechas clave",
         parrafo:
-          "Día del padre, navidad, aniversarios. Llegamos a tiempo y con stock —porque un regalo tarde no es regalo.",
+          "Día del Padre, Navidad, aniversarios. Conviene pedirlos con tiempo, cuando todavía hay stock: un regalo que llega tarde no es regalo.",
       },
       {
-        h2: "Merch para empresas: por qué con Suggestion",
+        h2: "Merchandising para empresas: por qué con Suggestion",
         parrafo:
-          "Diseño + producción + logística en un solo lugar. No solo imprimimos: pensamos qué pieza refuerza tu marca y cuál es plata tirada.",
+          "Diseño, producción y logística en un solo lugar. No solo imprimimos: pensamos qué pieza refuerza tu marca y cuál es plata tirada.",
       },
-          {
+      {
         h2: "Souvenirs corporativos para eventos y ferias",
         parrafo:
           "El souvenir corporativo tiene un trabajo concreto: que la persona se lleve tu marca a casa después de un evento, una feria o una activación. Funciona cuando es útil o bonito de verdad; si no, acaba en el cajón el mismo día. Elegimos la pieza según el momento —no es lo mismo un stand de feria, donde la gente carga cosas todo el día, que una cena de cierre de año— y la producimos con tu marca aplicada como debe verse.",
@@ -2706,23 +2830,26 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Ropa corporativa", texto: "Polos con logo de empresa, camisetas, casacas y uniformes." },
       { titulo: "Artículos de oficina", texto: "Agendas, lapiceros, libretas y accesorios de escritorio." },
-      { titulo: "Tecnología", texto: "USBs, power banks, audífonos y gadgets." },
+      { titulo: "Tecnología", texto: "Memorias USB, baterías portátiles, audífonos y accesorios." },
       { titulo: "Hogar y estilo de vida", texto: "Termos, tazas, paraguas y bolsas." },
       { titulo: "Kits corporativos", texto: "De bienvenida, navideños y especiales." },
-      { titulo: "Regalos premium", texto: "Regalos premium corporativos para clientes y directivos." },
-      { titulo: "Eco-friendly", texto: "Productos sostenibles y reciclados." },
-      { titulo: "Producción express", texto: "Entregas urgentes cuando lo necesitas." },
-      { titulo: "Diseño de empaque", texto: "Presentación premium para cada producto." },
+      { titulo: "Regalos de mayor valor", texto: "Para clientes clave y directivos." },
+      { titulo: "Ecológicos", texto: "Productos sostenibles y reciclados." },
+      // Antes: «Producción express: Entregas urgentes cuando lo necesitas». La
+      // propia página dice que la entrega depende del producto y la cantidad.
+      // FALTA DATO DEL DUEÑO: si existe un servicio de entrega urgente y con qué plazo.
+      { titulo: "Fecha comprometida", texto: "La fecha de entrega se compromete desde la cotización." },
+      { titulo: "Diseño de empaque", texto: "Caja o empaque con tu marca para cada producto." },
     ],
     beneficios: [
       { titulo: "Recordación de marca", texto: "Artículos útiles que mantienen tu marca visible día a día." },
       { titulo: "Fidelización", texto: "Regalos que crean vínculo con clientes y equipo." },
-      { titulo: "Calidad garantizada", texto: "Productos duraderos que no terminan en la basura." },
-      { titulo: "Personalización total", texto: "Diseño, materiales y técnicas adaptados a tu marca." },
+      { titulo: "Piezas que se usan", texto: "Elegimos productos útiles y duraderos, para que no terminen en el cajón." },
+      { titulo: "A tu marca", texto: "Diseño, materiales y técnicas adaptados a tu marca." },
     ],
     proceso: [
-      { paso: "01", titulo: "Briefing", texto: "Definimos objetivos, presupuesto y productos ideales." },
-      { paso: "02", titulo: "Propuesta", texto: "Catálogo curado con opciones y cotización detallada." },
+      { paso: "01", titulo: "Pedido", texto: "Definimos objetivos, presupuesto y productos ideales." },
+      { paso: "02", titulo: "Propuesta", texto: "Selección de opciones y cotización detallada." },
       { paso: "03", titulo: "Aprobación", texto: "Muestras físicas y diseño final para aprobación." },
       { paso: "04", titulo: "Entrega", texto: "Producción y logística hasta tu puerta." },
     ],
@@ -2736,7 +2863,7 @@ const SERVICIOS_BASE: Servicio[] = [
         q: "¿Pueden crear productos personalizados?",
         a: "Sí: desarrollamos productos a medida desde cero si ningún catálogo cubre tu necesidad.",
       },
-          {
+      {
         q: "¿Cuánto demora la entrega de merchandising?",
         a: "Depende del producto y de la cantidad, pero lo que más retrasa un pedido casi nunca es la producción: es la aprobación del arte. Con el diseño cerrado y el arte aprobado, los tiempos se acortan mucho. Te damos una fecha comprometida desde la cotización para que puedas planificar tu evento o tu campaña.",
       },
@@ -2758,10 +2885,10 @@ const SERVICIOS_BASE: Servicio[] = [
   },
 ];
 
-/** Los 16 servicios originales más los 6 del keyword research de nov-2026 (servicios-nuevos.ts). */
+/** Los 16 servicios originales más los 8 de servicios-nuevos.ts (keyword research de nov-2026 y las dos páginas de CRM de dic-2026). */
 const SERVICIOS_LIST: Servicio[] = [...SERVICIOS_BASE, ...SERVICIOS_NUEVOS];
 
-/** Todos los nodos de /servicios/[slug]: 5 categorías + 22 servicios. */
+/** Todos los nodos de /servicios/[slug]: 5 categorías + 24 servicios. */
 export const SERVICIOS: Servicio[] = [...CATEGORIAS, ...SERVICIOS_LIST];
 
 export const getServicio = (slug: string): Servicio | undefined =>

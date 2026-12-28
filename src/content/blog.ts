@@ -311,7 +311,7 @@ export const BLOG_CATEGORIAS: BlogCategoria[] = [
     faq: [
       {
         q: "¿La IA puede reemplazar a mi equipo de marketing?",
-        a: "No hoy. Acelera tareas —redactar borradores, generar variantes, ordenar datos— pero no decide la estrategia ni conoce tu mercado ni asume responsabilidad por un error. Lo que sí hace es que un equipo pequeño rinda como uno más grande.",
+        a: "Hoy no. Acelera tareas —redactar borradores, generar variantes, ordenar datos— pero no decide la estrategia ni conoce tu mercado ni asume responsabilidad por un error. Lo que sí hace es que un equipo pequeño rinda como uno más grande.",
       },
       {
         q: "¿Qué debería automatizar primero?",
@@ -384,10 +384,10 @@ export const BLOG_CATEGORIAS: BlogCategoria[] = [
     // inmobiliario en Ica" es de /marketing-inmobiliario, no de esta categoría.
     metaTitle: "Guías y Artículos de Marketing Inmobiliario | Suggestion",
     metaDescription:
-      "Cómo se vende un proyecto hoy: captación de citas, drone y mensajes que mueven la decisión. Ideas y casos de marketing inmobiliario.",
+      "Cómo se vende un proyecto hoy: captación de citas, dron y mensajes que mueven la decisión. Ideas y casos de marketing inmobiliario.",
     h1: "Marketing inmobiliario: ideas y casos",
     intro:
-      "Cómo se vende un proyecto hoy: captación de citas, drone y mensajes que mueven la decisión.",
+      "Cómo se vende un proyecto hoy: captación de citas, dron y mensajes que mueven la decisión.",
     secciones: [
       {
         h2: "Qué encontrarás en esta sección",
@@ -466,7 +466,7 @@ export const BLOG_CATEGORIAS: BlogCategoria[] = [
       {
         h2: "Livianos, camiones y línea amarilla no se venden igual",
         parrafo:
-          "El comprador de un vehículo liviano decide en semanas y muchas veces en familia. El de un camión o de maquinaria decide en meses, es una empresa y suele haber un comité de por medio, con criterios de rentabilidad, disponibilidad de repuestos y servicio postventa. Tratar ambos con la misma campaña y el mismo plazo de expectativa lleva a conclusiones equivocadas.",
+          "El comprador de un vehículo liviano decide en semanas y muchas veces en familia. El de un camión o de maquinaria decide en meses, es una empresa y suele haber un comité de por medio, con criterios de rentabilidad, disponibilidad de repuestos y servicio posventa. Tratar ambos con la misma campaña y el mismo plazo de expectativa lleva a conclusiones equivocadas.",
       },
       {
         h2: "La posventa es la mina olvidada",
@@ -581,7 +581,7 @@ export const BLOG_CATEGORIAS: BlogCategoria[] = [
       {
         h2: "Lo que casi nadie te dice antes de cotizar",
         parrafo:
-          "Dos datos cambian por completo si una pieza es viable para tu negocio, y rara vez aparecen en la publicidad del proveedor.",
+          "Cuatro datos cambian por completo si una pieza es viable para tu negocio, y rara vez aparecen en la publicidad del proveedor.",
         bullets: [
           { titulo: "La cantidad mínima", texto: "muchos productos promocionales no se fabrican por debajo de 50 o 100 unidades. Enamorarte de una pieza que no puedes pedir en tu volumen es perder una semana." },
           { titulo: "El costo de arranque", texto: "bordados, troqueles y matrices se pagan una sola vez pero se pagan. En tirajes cortos pesan más que el producto." },
@@ -624,7 +624,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-crear-un-logo.webp", alt: "Logo de Aura Andina aplicado en el empaque negro y cobre de Black Maca Reserve", w: 1200, h: 750 },
     date: "2026-01-14",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Los 3 caminos para crear un logo",
@@ -641,7 +641,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Negocio que quiere crecer y verse serio", texto: "profesional. Un logo barato que tienes que rehacer en seis meses termina costando más." },
         ],
         parrafo:
-          "También conviene preguntarse cuánto te cuesta una marca que no te diferencia.",
+          "Antes de elegir, conviene preguntarse cuánto te cuesta una marca que no te diferencia.",
       },
       {
         h2: "De un logo a una marca que vende",
@@ -720,8 +720,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Idealmente casi nunca. Un logo bien resuelto aguanta años y solo pide ajustes menores. Cambiarlo con frecuencia destruye el reconocimiento que tanto cuesta construir; si te dan ganas de cambiarlo cada temporada, el problema suele estar en el posicionamiento, no en el dibujo.",
       },
     ],
-    cierre: "En Suggestion construimos branding estratégico: del nombre al manual de marca.",
-    moneyPage: { label: "Construyamos tu marca", href: "/servicios/branding" },
+    cierre: "En Suggestion el logo se entrega con su concepto, su paleta, sus tipografías y un manual básico: es el plan Inicial de branding, S/1,800, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["crear-logo-con-ia", "mejores-ia-para-crear-logos", "cuanto-cuesta-registrar-una-marca-en-indecopi"],
   },
   {
@@ -738,7 +738,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-crear-logo-con-ia.webp", alt: "Prompt para crear un logo con IA y cuatro variantes del logo de una panadería de ejemplo, del PNG de la IA al vector para imprimir", w: 1200, h: 750 },
     date: "2026-01-21",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Antes de abrir la IA: tu brief en tres líneas",
@@ -832,7 +832,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo: "ChatGPT y Gemini generan desde la conversación, así que son cómodas para explorar y corregir sobre la marcha; las dos entregan PNG. Canva parte de plantillas y te deja ajustar texto, colores y tipografía a mano, aunque el SVG y el fondo transparente están en Canva Pro. Si necesitas el vector desde el principio, hay herramientas que lo generan directamente: las comparamos en la guía de las mejores IA para crear logos.",
         enlaces: [
           {
-            label: "Las mejores IA para crear logos en 2026",
+            label: "Las mejores IA para crear logos en 2027",
             href: "/blog/ia-automatizacion/mejores-ia-para-crear-logos",
           },
         ],
@@ -920,8 +920,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Existen vectorizadores automáticos y funcionan razonablemente con trazos simples. Con dibujos complejos, degradados o texturas el resultado queda sucio y con cientos de puntos imposibles de editar. En la práctica, lo que se hace es redibujarlo tomando el archivo de IA como referencia.",
       },
     ],
-    cierre: "En Suggestion combinamos lo mejor de ambos mundos: velocidad de exploración y criterio estratégico.",
-    moneyPage: { label: "Construyamos tu marca", href: "/servicios/branding" },
+    cierre: "En Suggestion usamos la IA para explorar rumbos y un diseñador cierra el logo, con sus archivos vectoriales y su manual básico. Es el plan Inicial de branding: S/1,800, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["mejores-ia-para-crear-logos", "como-crear-un-logo", "cuanto-cuesta-un-logotipo-en-peru"],
   },
   {
@@ -940,7 +940,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-que-es-rebranding.webp", alt: "Diferencia entre un refresh, que actualiza el logo y conserva el nombre, y un rebranding total, que cambia el nombre y la identidad", w: 1200, h: 750 },
     date: "2026-01-28",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es un rebranding",
@@ -1021,7 +1021,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Puedes, y a veces es lo correcto: si el posicionamiento sigue siendo válido y solo la ejecución envejeció, un refresh visual resuelve. Pero si lo que falla es qué representas, el logo nuevo no va a arreglarlo.",
       },
       {
-        q: "¿Cómo le explico el cambio a mis clientes?",
+        q: "¿Cómo les explico el cambio a mis clientes?",
         a: "Contando el porqué, no el resultado. A nadie le interesa que estrenaste tipografía; sí le interesa saber que ampliaste servicios o cambiaste de enfoque. El cambio visual es solo la consecuencia.",
       },
       {
@@ -1029,8 +1029,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Lo digital cambia en días; lo físico y el recuerdo del cliente, meses. Conviene planificar una convivencia de varios meses entre la identidad antigua y la nueva, sobre todo si tu marca tiene años de reconocimiento local.",
       },
     ],
-    cierre: "¿Tu marca ya no te representa? En Suggestion hacemos rebranding con estrategia.",
-    moneyPage: { label: "Evaluemos tu marca", href: "/servicios/branding" },
+    cierre: "¿Tu marca ya no te representa? En Suggestion el rebranding empieza por revisar qué conviene conservar antes de cambiar nada. Los planes de branding cuestan S/1,800, S/3,500 y S/6,500, pago único más IGV. Si quieres contarnos tu caso primero, la consultoría cero es una reunión de 30 minutos, gratis, para ver tu caso.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["posicionamiento-de-marca", "como-crear-un-logo", "cuanto-cuesta-registrar-una-marca-en-indecopi"],
   },
   {
@@ -1038,7 +1038,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Qué es el Marketing Digital y Cómo Funciona | Suggestion",
     description:
-      "Qué es el marketing digital, cómo funciona y qué canales lo componen. Guía 2026 para que dejes de medir likes y empieces a medir ventas.",
+      "Qué es el marketing digital, cómo funciona y qué canales lo componen. Guía 2027 para que dejes de medir likes y empieces a medir ventas.",
     h1: "Qué es el marketing digital y cómo funciona",
     excerpt:
       "El marketing digital es usar canales digitales —buscador, redes, web, WhatsApp, correo— para atraer clientes, convertirlos y fidelizarlos. Suena simple, pero la mayoría lo hace mal por una razón: mide likes en vez de ventas. Aquí va lo que cuesta empezar en Perú y lo que puedes esperar.",
@@ -1049,7 +1049,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-que-es-el-marketing-digital.webp", alt: "Las tres etapas del marketing digital, atraer, convertir y fidelizar, con sus canales y las métricas con que se mide", w: 1200, h: 750 },
     date: "2026-02-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "¿Qué es el marketing digital, en una frase?",
@@ -1107,7 +1107,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "¿Cuánto cuesta empezar en Perú?",
         parrafo:
-          "Son dos bolsillos distintos y conviene no mezclarlos: lo que le pagas a quien ejecuta el trabajo y lo que le pagas a la plataforma. Lo segundo es la pauta, y se va completo en anuncios. La cifra correcta no sale de una tabla: sale de tu margen por venta y de cuántos clientes nuevos puedes atender sin que se te caiga la calidad. Empieza por ahí y hacia atrás. Como referencia de lo que rinde una inversión modesta bien dirigida: una inmobiliaria de Ica llegó a S/350K en ventas con S/3,000 en Meta Ads, y una marca de consumo cerró 15 contratos con S/2,500. No es promesa —cada mercado es distinto—, pero sirve para dimensionar.",
+          "Son dos bolsillos distintos y conviene no mezclarlos: lo que le pagas a quien ejecuta el trabajo y lo que le pagas a la plataforma. Lo segundo es la pauta, y se va completo en anuncios. La cifra correcta no sale de una tabla: sale de tu margen por venta y de cuántos clientes nuevos puedes atender sin que se te caiga la calidad. Empieza por ahí y calcula hacia atrás. Lo que le pagas a quien ejecuta tiene precio publicado: los planes de marketing digital de Suggestion cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV, y la pauta va aparte. Como referencia de lo que rinde una inversión modesta bien dirigida: una marca de consumo cerró 15 contratos con S/2,500 de pauta (S/167 por contrato), y en dos eventos de un concesionario se vendieron 8 autos (3 el 22 de mayo y 5 el 25 de junio de 2026). No es promesa —cada mercado es distinto—, pero sirve para dimensionar.",
       },
       {
         h2: "Qué esperar en los primeros 90 días",
@@ -1145,8 +1145,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Posicionamiento en buscadores (SEO), publicidad pagada en Google y Meta, redes sociales, contenidos, correo y WhatsApp. Casi ningún negocio necesita todos: se eligen dos o tres según dónde está tu cliente y cuánto cuesta tu producto.",
       },
       {
-        q: "¿Sirve para un negocio pequeño en Ica?",
-        a: "Sí. Con presupuestos moderados hemos visto resultados concretos en agro, inmobiliaria y hotelería desde Ica. Lo que no perdona es la falta de seguimiento: si nadie contesta el WhatsApp, no hay campaña que lo salve.",
+        q: "¿Sirve para un negocio pequeño?",
+        a: "Sí. Con presupuestos moderados hemos medido resultados concretos en consumo, inmobiliaria, hotelería y autos: contratos, lotes, reservas y autos vendidos, cada caso con su período. Lo que no perdona es la falta de seguimiento: si nadie contesta el WhatsApp, no hay campaña que lo salve.",
       },
       {
         q: "¿En cuánto tiempo veo resultados?",
@@ -1154,15 +1154,15 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Necesito página web o me basta con redes?",
-        a: "Puedes empezar con redes, pero vas a topar techo. Sin página propia no mides bien, no apareces en el buscador y dependes de una cuenta ajena. Una landing simple resuelve lo básico.",
+        a: "Puedes empezar con redes, pero vas a tocar techo. Sin página propia no mides bien, no apareces en el buscador y dependes de una cuenta ajena. Una landing simple resuelve lo básico.",
       },
       {
         q: "¿Cuál es la diferencia entre marketing digital y publicidad digital?",
         a: "La publicidad digital es una parte del todo: el tramo que se paga por aparecer. El marketing digital suma la estrategia, el contenido, la web, la medición y el seguimiento posventa.",
       },
     ],
-    cierre: "Ya sabes qué es el marketing digital; falta saber qué aplica en tu caso. Esa conversación la tenemos gratis: revisamos tus números y te decimos qué canal te conviene primero —y qué todavía no vale la pena pagar.",
-    moneyPage: { label: "Marketing digital para tu negocio", href: "/servicios/marketing-digital" },
+    cierre: "Ya sabes qué es el marketing digital; falta saber qué aplica en tu caso. Para eso está la consultoría cero: una reunión de 30 minutos, gratis, en la que revisamos tus números y te decimos qué canal te conviene primero —y qué todavía no vale la pena pagar.",
+    moneyPage: { label: "Ver planes y precios de marketing digital", href: "/servicios/marketing-digital" },
     relacionados: ["cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru", "que-es-un-embudo-de-ventas", "que-es-un-lead"],
   },
   {
@@ -1170,19 +1170,20 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Cuánto Invertir en Google y Meta Ads en Perú | Suggestion",
     description:
-      "Cómo calcular tu presupuesto de Google Ads y Meta Ads en Perú a partir de tu meta de ventas, no de una cifra mágica: el método, la tabla y los errores. 2026.",
+      "Cómo calcular tu presupuesto de Google Ads y Meta Ads en Perú a partir de tu meta de ventas, no de una cifra mágica: el método, la tabla y los errores.",
     h1: "¿Cuánto invertir en Google Ads y Meta Ads en Perú?",
     excerpt:
-      "La respuesta honesta es «depende», y aquí está de qué. Cualquiera que te dé un número sin conocer tu negocio te está vendiendo humo. Esto es lo que sí determina tu presupuesto.",
+      "La respuesta es «depende», y aquí está de qué. Un número dado sin conocer tu negocio no te sirve. Esto es lo que sí determina tu presupuesto.",
     enCorto: [
       "No hay una cifra que sirva para todos: el presupuesto se calcula al revés, desde tu meta de ventas.",
       "La cuenta es ventas que quieres, entre tu tasa de cierre, por tu costo por lead. Con 10 ventas al mes, 1 cierre de cada 5 leads y S/15 por lead, la pauta base es S/750.",
       "Meta necesita unos 50 eventos de optimización por semana en cada conjunto de anuncios para salir de la fase de aprendizaje. Si tu presupuesto no llega, optimiza por un evento más frecuente.",
       "En Perú el costo por lead va de S/3 a S/40 según el rubro (rangos de mercado de octubre de 2026, sin la gestión).",
+      "La gestión se paga aparte de la inversión en anuncios: en Suggestion cuesta S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-invertir-en-ads-peru.webp", alt: "Cálculo del presupuesto de publicidad desde la meta: 10 ventas, 20 % de cierre, 50 leads a S/15 cada uno, S/750 de pauta al mes", w: 1200, h: 750 },
     date: "2026-02-11",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "El presupuesto no se adivina, se calcula al revés",
@@ -1194,7 +1195,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Tu objetivo", texto: "¿reconocimiento, leads o ventas directas? Cada uno cuesta distinto." },
           { titulo: "Tu sector y competencia", texto: "un rubro muy competido sube el costo por clic." },
-          { titulo: "Tu ticket", texto: "un producto de S/50 no soporta el mismo CPL que un proyecto inmobiliario." },
+          { titulo: "Tu precio de venta", texto: "un producto de S/50 no soporta el mismo costo por lead que un auto o un tratamiento dental." },
           { titulo: "Tu embudo", texto: "si tu landing y tu seguimiento convierten bien, cada sol rinde más." },
         ],
       },
@@ -1204,20 +1205,24 @@ export const BLOG_POSTS: BlogPost[] = [
           "Google Ads captura demanda existente (gente que ya busca lo que vendes): ideal para servicios e intención alta. Meta Ads genera demanda (interrumpe con una oferta atractiva): ideal para productos y captación masiva. La mayoría de negocios necesita ambos, en proporciones según su caso.",
       },
       {
-        h2: "La métrica que importa: el ROAS",
+        h2: "La métrica que importa: cuánto te cuesta cada venta",
         parrafo:
-          "No preguntes “¿cuánto gasto?” sino “¿cuánto me devuelve cada sol?”. Como referencia, una inmobiliaria de Ica llegó a S/350K en ventas con S/3,000 bien invertidos. El monto importa menos que la estrategia detrás.",
+          "No preguntes «¿cuánto gasto?» sino «¿cuánto me cuesta cada venta y cuánto me deja?». Dos referencias medidas, de rubros distintos: en venta de lotes, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026); en consumo, 15 contratos con S/2,500 de pauta, S/167 por contrato. El monto importa menos que saber qué devolvió.",
+        enlaces: [
+          { label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" },
+          { label: "Caso Granjas Bonanza: 15 contratos con S/2,500 de pauta", href: "/casos/granjas-bonanza" },
+        ],
       },
       {
         h2: "El método, paso a paso",
         parrafo:
-          "Este es el cálculo completo. Se hace al revés, desde la meta hacia el monto, y funciona igual para un consultorio que para un proyecto inmobiliario. Si te falta algún dato, el propio ejercicio te dice cuál tienes que empezar a medir.",
+          "Este es el cálculo completo. Se hace al revés, desde la meta hacia el monto, y sirve igual para un consultorio que para un concesionario o un proyecto inmobiliario. Lo que cambia mucho de un rubro a otro es la tasa de cierre: en ventas de precio alto y decisión lenta compra una parte bastante menor de los contactos, así que usa tu número real y no el del ejemplo. Si te falta algún dato, el propio ejercicio te dice cuál tienes que empezar a medir.",
         pasos: [
           { titulo: "Define la meta en ventas, no en leads", texto: "«quiero 10 ventas este mes». Una meta en leads es una meta a medias: puedes cumplirla y no facturar nada." },
           { titulo: "Aplica tu tasa de cierre real", texto: "si cierras 1 de cada 5, esas 10 ventas necesitan 50 leads. Usa tu número, no el que te gustaría tener." },
           { titulo: "Multiplica por tu costo por lead", texto: "si tu CPL histórico es S/15, la pauta base son S/750. Si nunca lo has medido, este es el dato que te falta." },
           { titulo: "Comprueba que el volumen da para aprender", texto: "las plataformas necesitan un mínimo de conversiones semanales para optimizar. Si tu presupuesto no llega, sube el objetivo de conversión a algo más frecuente." },
-          { titulo: "Contrasta con tu margen", texto: "si cada venta te deja S/300 y captarla cuesta S/375, el problema está en la oferta o en el proceso de cierre." },
+          { titulo: "Contrasta con tu margen", texto: "en este ejemplo, captar cada venta cuesta S/75 (S/750 entre 10 ventas). Si cada venta te deja menos que eso, el problema está en la oferta o en el proceso de cierre." },
         ],
       },
       {
@@ -1259,19 +1264,19 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Métrica", "Rango en Perú", "Qué significa"],
           filas: [
-            ["CPM, costo por mil impresiones", "desde S/8, hasta S/25", "Lo que cuesta que tu anuncio se vea mil veces"],
-            ["CPC en campañas de tráfico", "desde S/0.20, hasta S/0.70", "Lo que cuesta cada clic hacia tu web"],
-            ["CPC general", "desde S/0.30, hasta S/1.50", "Varía mucho con el objetivo de campaña"],
-            ["Costo por lead", "desde S/3, hasta S/40", "Lo que cuesta un contacto registrado"],
-            ["CPM en rubros competidos (educación, seguros)", "desde S/15, hasta S/25", "Ticket alto y mucha competencia por el mismo público"],
-            ["CPM en consumo masivo (restaurantes, ropa)", "desde S/5, hasta S/12", "Público amplio y menos pujas por el mismo espacio"],
+            ["CPM, costo por mil impresiones (rango habitual)", "de S/8 a S/25", "Lo que cuesta que tu anuncio se vea mil veces"],
+            ["CPC en campañas de tráfico", "de S/0.20 a S/0.70", "Lo que cuesta cada clic hacia tu web"],
+            ["CPC general", "de S/0.30 a S/1.50", "Varía mucho con el objetivo de campaña"],
+            ["Costo por lead", "de S/3 a S/40", "Lo que cuesta un contacto registrado"],
+            ["CPM en rubros competidos (educación, seguros)", "de S/15 a S/25", "Precio alto y mucha competencia por el mismo público"],
+            ["CPM en consumo masivo (restaurantes, ropa)", "de S/5 a S/12", "Público amplio y menos pujas por el mismo espacio: por eso puede quedar por debajo del rango habitual"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026 en los benchmarks que publican las agencias 3rcore.com, adsacademy.pe y flamacreators.com. Son costos de medios —lo que se le paga a la plataforma—, sin incluir la gestión. No son tarifas de Suggestion.",
+          nota: "Rangos publicados por otras agencias del Perú, consultados el 4 de octubre de 2026. Son costos de medios —lo que se le paga a la plataforma—, sin incluir la gestión. La gestión de Suggestion se cobra aparte: S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas.",
         },
         nota: {
           tipo: "aviso",
           titulo: "El costo por lead del panel no es tu costo por lead",
-          texto: "Esas cifras cuentan lo que la plataforma registra. Tu costo real sale de dividir la inversión entre los leads que tu equipo pudo trabajar, y casi siempre es más alto. Es la diferencia que decide si una campaña rentable lo parece o no.",
+          texto: "Esas cifras cuentan lo que la plataforma registra. Tu costo real sale de dividir la inversión entre los leads que tu equipo pudo trabajar, y casi siempre es más alto. Es la diferencia entre una campaña que parece rentable y una que lo es.",
         },
       },
       {
@@ -1280,7 +1285,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Antes de decidir el monto conviene saber el tamaño del terreno. Perú es un mercado digital maduro, no emergente: eso significa que tu cliente está online, pero también que tu competencia ya está pujando por él. En mercados así, la ventaja rara vez viene de pagar más por clic; viene de convertir mejor lo que ya estás pagando.",
         dato: {
           cifra: "82%",
-          texto: "de la población peruana usa internet —28,4 millones de personas—, y el 99,5% de quienes usan internet está en al menos una red social. TikTok ya es la segunda plataforma del país por número de usuarios.",
+          texto: "de la población peruana usa internet —28.4 millones de personas—, y el 99.5 % de quienes usan internet está en al menos una red social. TikTok ya es la segunda plataforma del país por número de usuarios.",
           fuente: "Digital 2026 Report — Perú",
         },
       },
@@ -1320,8 +1325,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Empezar por medirlo. Se puede reservar un presupuesto pequeño durante unas semanas con el único objetivo de averiguarlo: cuánto cuesta traer un contacto y qué porcentaje termina comprando. Ese dato convierte cualquier decisión posterior de presupuesto en un cálculo en vez de una apuesta.",
       },
     ],
-    cierre: "¿Quieres saber cuánto necesitas invertir para tu objetivo? Te damos un número honesto.",
-    moneyPage: { label: "Publicidad en Google Ads", href: "/servicios/publicidad-digital" },
+    cierre: "¿Quieres saber cuánto necesitas invertir para tu objetivo? Escríbenos por WhatsApp con tu rubro y tu meta de ventas y hacemos la cuenta contigo. La gestión de Google Ads y Meta Ads parte de S/800 al mes más IGV, aparte de la inversión en anuncios.",
+    moneyPage: { label: "Ver planes y precios de publicidad digital", href: "/servicios/publicidad-digital" },
     relacionados: ["cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru", "cpl-vs-roas", "que-es-el-remarketing"],
   },
   {
@@ -1340,7 +1345,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-crear-una-pagina-web.webp", alt: "Página web de ejemplo con una sola acción principal y las tres Core Web Vitals con sus umbrales: LCP, INP y CLS", w: 1200, h: 750 },
     date: "2026-02-18",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Opción 1: hacerla tú (Wix, WordPress, etc.)",
@@ -1370,7 +1375,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Registra el dominio a tu nombre", texto: "no al de la agencia ni al del sobrino que te la hace. Es el activo que no puedes perder y el paso donde más gente se equivoca." },
           { titulo: "Escribe la estructura antes que el diseño", texto: "qué páginas hay, cómo se llaman sus URLs y cómo se enlazan entre sí. Este esqueleto es el que define si Google te entiende." },
           { titulo: "Redacta pensando en la pregunta del cliente", texto: "cada página responde a una duda concreta. El texto se escribe antes del diseño, no se rellena después." },
-          { titulo: "Diseña sobre el móvil primero", texto: "porque es donde va a entrar la mayoría. Lo que funciona en 375 px funciona en escritorio; al revés casi nunca." },
+          { titulo: "Diseña sobre el celular primero", texto: "porque es donde va a entrar la mayoría. Lo que funciona en 375 px funciona en escritorio; al revés casi nunca." },
           { titulo: "Monta la medición desde el día uno", texto: "analítica y eventos de contacto. Una web sin medir es una web sobre la que solo puedes opinar." },
           { titulo: "Publica y corrige con datos", texto: "ninguna web nace terminada. Lo que la mejora es ver dónde abandona la gente." },
         ],
@@ -1390,7 +1395,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         dato: {
           cifra: "2,5 s",
-          texto: "es el límite del LCP para que Google considere buena la carga de tu página. Por encima, no solo baja la experiencia: es una señal que compite con la del competidor que sí lo cumple.",
+          texto: "es el límite del LCP para que Google considere buena la carga de tu página. Por encima, no solo baja la experiencia: Google prefiere al competidor que sí lo cumple.",
           fuente: "Google — umbrales de Core Web Vitals",
         },
       },
@@ -1433,8 +1438,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Solo si vas a mantenerlo. Un blog abandonado con tres entradas de hace dos años resta credibilidad. Si no hay quien escriba con regularidad, es mejor invertir ese esfuerzo en que las páginas de servicio respondan bien las dudas reales de tus clientes.",
       },
     ],
-    cierre: "En Suggestion diseñamos webs rápidas y pensadas para una sola cosa: convertir visitas en clientes.",
-    moneyPage: { label: "Quiero una web que venda", href: "/servicios/desarrollo-web" },
+    cierre: "En Suggestion diseñamos webs para una sola cosa: que la visita se convierta en contacto. La landing page cuesta S/1,500 y la web corporativa S/4,000, por proyecto y más IGV.",
+    moneyPage: { label: "Ver planes y precios de desarrollo web", href: "/servicios/desarrollo-web" },
     relacionados: ["crear-pagina-web-wix-vs-profesional", "que-es-un-lead", "posicionamiento-web-como-aparecer-en-google"],
   },
   {
@@ -1453,7 +1458,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-posicionamiento-web-como-aparecer-en-google.webp", alt: "Cuatro búsquedas con intenciones distintas y la página que le corresponde a cada una: artículo, guía, servicio y ficha local", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Lo primero: ¿Google tiene tu página o ni la conoce?",
@@ -1461,13 +1466,13 @@ export const BLOG_POSTS: BlogPost[] = [
           "Hay dos problemas distintos que se confunden todo el tiempo. Uno es no estar posicionado: Google te conoce pero te pone detrás de otros. El otro es no estar indexado: Google no tiene tu página en absoluto, y entonces no hay posición que mejorar porque no estás jugando. El segundo es más común de lo que parece y se arregla antes, así que conviene descartarlo primero.",
         nota: {
           titulo: "Cómo comprobarlo en dos minutos",
-          texto: "Copia una frase literal y poco común de tu página —media línea basta— y búscala en Google entre comillas. Si tu página aparece, está indexada. Si no aparece ninguna, Google no la tiene. Es más fiable que el truco de buscar «site:» con la ruta completa, que devuelve falsos negativos con bastante frecuencia.",
+          texto: "Copia una frase literal y poco común de tu página —media línea basta— y búscala en Google entre comillas. Si tu página aparece, está indexada. Si no aparece, Google no la tiene. Es más fiable que el truco de buscar «site:» con la ruta completa, que devuelve falsos negativos con bastante frecuencia.",
         },
       },
       {
         h2: "Estar indexado tampoco es estar posicionado",
         parrafo:
-          "Que Google tenga tu página significa que puede mostrarla, no que vaya a hacerlo. Para que la muestre tiene que considerar que responde mejor que las demás a lo que alguien escribió. Y ahí entran tres cosas, en este orden: que la página trate a fondo el tema, que el sitio tenga algo de credibilidad en ese tema, y que la experiencia no espante —velocidad, móvil, que se lea—.",
+          "Que Google tenga tu página significa que puede mostrarla, no que vaya a hacerlo. Para que la muestre tiene que considerar que responde mejor que las demás a lo que alguien escribió. Y ahí entran tres cosas, en este orden: que la página trate a fondo el tema, que el sitio tenga algo de credibilidad en ese tema, y que la experiencia no espante —velocidad, celular, que se lea—.",
         bullets: [
           { titulo: "Una página por intención", texto: "una sola página intentando posicionar para diez cosas distintas no posiciona para ninguna. Es el error más repetido en webs de servicios." },
           { titulo: "El texto que nadie lee sí cuenta", texto: "el título que sale en el buscador y la descripción deciden si te hacen clic. Dos páginas con el mismo título compiten entre ellas." },
@@ -1545,23 +1550,23 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cómo hago para que mi página web aparezca en Google?",
-        a: "Primero confirma que Google la tiene: busca site:tudominio.com. Si no sale, envíala desde Google Search Console. Después revisa que cada página tenga en su título lo que tu cliente escribe y, si atiendes en una ciudad, que tu ficha de Google esté verificada y completa.",
+        a: "Primero confirma que Google la tiene: copia una frase literal de tu página y búscala entre comillas, o mírala en Google Search Console. Si no sale, envíala desde Search Console. Después revisa que cada página tenga en su título lo que tu cliente escribe y, si atiendes en una ciudad, que tu ficha de Google esté verificada y completa.",
       },
       {
         q: "¿En qué página de Google aparece mi web?",
         a: "Search Console te lo dice: en Rendimiento ves la posición promedio de cada búsqueda. Buscarte a mano engaña, porque Google personaliza los resultados según quién busca y desde dónde.",
       },
     ],
-    cierre: "En Suggestion empezamos cada proyecto de posicionamiento por lo mismo: comprobar qué tiene Google de ti hoy, antes de proponer nada.",
-    moneyPage: { label: "Posicionamiento web (SEO)", href: "/servicios/seo" },
+    cierre: "En Suggestion empezamos cada proyecto de posicionamiento por lo mismo: comprobar qué tiene Google de ti hoy, antes de proponer nada. Los planes de SEO cuestan S/1,200, S/2,500 y S/5,000 al mes más IGV. Para empezar sin costo, la auditoría gratis en 48 horas revisa lo público de tu negocio —web, redes y anuncios visibles— y te entrega 3 mejoras.",
+    moneyPage: { label: "Ver planes y precios de SEO", href: "/servicios/seo" },
     relacionados: ["como-crear-una-pagina-web", "crear-pagina-web-wix-vs-profesional", "que-es-un-lead"],
   },
   {
     slug: "mejores-ia-para-crear-logos",
     categoria: "ia-automatizacion",
-    title: "Mejores IA para Crear Logos en 2026: 7 Opciones | Suggestion",
+    title: "Mejores IA para Crear Logos en 2027: 7 Opciones | Suggestion",
     description: "7 IA para crear logos revisadas en noviembre de 2026: ChatGPT, Gemini, Ideogram, Recraft, Illustrator, Canva y Looka. Cuáles son gratis y cuáles dan vector.",
-    h1: "Las mejores IA para crear logos en 2026 y qué entrega cada una",
+    h1: "Las mejores IA para crear logos en 2027 y qué entrega cada una",
     excerpt: "Hay decenas de IA que prometen un logo en segundos. Estas son siete que vale la pena conocer: qué hace bien cada una, cuáles tienen plan gratis y cuáles entregan el archivo vectorial que vas a necesitar el día que imprimas.",
     enCorto: [
       "Para explorar ideas gratis, ChatGPT y Gemini; si el logo lleva el nombre escrito, Ideogram; si necesitas el archivo en vector, Recraft o Illustrator; y para algo listo en una tarde, Canva o Looka.",
@@ -1570,7 +1575,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-mejores-ia-para-crear-logos.webp", alt: "Comparación de siete IA para crear logos: ChatGPT, Gemini, Ideogram, Recraft, Illustrator, Canva y Looka, con lo que mejor hace y el formato que entrega cada una", w: 1200, h: 750 },
     date: "2026-02-25",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Las 7 IA para crear logos, en una tabla",
@@ -1727,8 +1732,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Es posible, sobre todo con plantillas y con estilos muy pedidos dentro de un mismo rubro. Estas herramientas se entrenan con lo que ya existe y tienden a repetir patrones. Una búsqueda inversa por imagen antes de adoptarlo cuesta dos minutos y evita un problema caro.",
       },
     ],
-    cierre: "En Suggestion usamos IA para acelerar, pero diseñamos con estrategia para que tu marca venda.",
-    moneyPage: { label: "Construyamos tu marca", href: "/servicios/branding" },
+    cierre: "En Suggestion usamos la IA para explorar y un diseñador cierra el logo, con el archivo vectorial que vas a necesitar el día que imprimas. Es el plan Inicial de branding: S/1,800, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["crear-logo-con-ia", "cuanto-cuesta-un-logotipo-en-peru", "como-crear-un-logo"],
   },
   {
@@ -1753,7 +1758,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-que-es-un-lead.webp", alt: "Un formulario con nombre y teléfono convertido en un lead con origen, interés, plazo, responsable y calificación A", w: 1200, h: 750 },
     date: "2026-03-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "¿Qué es un lead, en palabras simples?",
@@ -1768,7 +1773,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Visita", texto: "vio tu contenido o tu anuncio. No sabes quién es y no puedes contactarla." },
           { titulo: "Lead", texto: "te dejó un dato. Ya puedes escribirle." },
           { titulo: "Prospecto", texto: "además de dejarte el dato, encaja con lo que vendes y tiene una necesidad real." },
-          { titulo: "Cliente", texto: "compró. Y aquí no termina: es el más barato de volver a vender." },
+          { titulo: "Cliente", texto: "compró. Y aquí no termina: es a quien más barato resulta volver a venderle." },
         ],
       },
       {
@@ -1846,7 +1851,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Son etiquetas para saber en qué momento va cada contacto. MQL es el lead que marketing considera listo para que ventas lo revise; SQL es el que ventas ya aceptó como oportunidad real porque pidió precio, cita o disponibilidad. Si tu equipo es pequeño, basta con llamarlos tibio y caliente.",
       },
       {
-        q: "¿En cuánto tiempo debería responder un lead?",
+        q: "¿En cuánto tiempo debería responderle a un lead?",
         a: "Lo antes posible, y en WhatsApp eso significa minutos. El interés se enfría rápido y quien pregunta suele estar consultando a varios a la vez. Si no puedes sostener esa velocidad todo el día, al menos ten un primer mensaje automático que confirme la recepción y diga cuándo responderá una persona.",
       },
       {
@@ -1862,8 +1867,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Ninguno de los dos por sí solo. Lo que importa es cuántos terminan comprando. Un lead más caro que cierra con frecuencia sale más barato que diez que solo consumen el tiempo de tu equipo. Mide el costo por venta.",
       },
     ],
-    cierre: "Si tus leads se están enfriando entre WhatsApp, correos y cuadernos, el problema está en el proceso. Eso se ordena.",
-    moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
+    cierre: "Si tus leads se están enfriando entre WhatsApp, correos y cuadernos, el problema está en el proceso. Eso se ordena: en Suggestion implementamos el CRM y el seguimiento con tu equipo. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-embudo-de-ventas", "como-automatizar-whatsapp", "que-es-el-marketing-digital"],
   },
   {
@@ -1871,7 +1876,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "psicologia-de-mercado",
     title: "Qué es el Neuromarketing y Cómo Aplicarlo | Suggestion",
     description:
-      "Qué es el neuromarketing, cómo funciona y 5 técnicas para aplicarlo en tu negocio sin manipular. La ciencia detrás de por qué la gente compra.",
+      "Qué es el neuromarketing, cómo funciona y 6 sesgos para aplicarlo en tu negocio sin manipular. La ciencia detrás de por qué la gente compra.",
     h1: "Qué es el neuromarketing y cómo usarlo para vender más",
     excerpt:
       "El neuromarketing estudia cómo decide el cerebro de tu cliente: no lo que dice que decide, sino lo que realmente hace. Es un campo con mucha evidencia útil y también con mucho charlatán, así que aquí va la versión honesta: qué sirve, qué no, y qué puedes aplicar sin un laboratorio.",
@@ -1882,7 +1887,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-que-es-neuromarketing.webp", alt: "Ficha de un producto de ejemplo con mapa de calor de la mirada, precio ancla tachado y reseñas como prueba social", w: 1200, h: 750 },
     date: "2026-03-11",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "¿Qué es el neuromarketing?",
@@ -1905,9 +1910,9 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "Casi todo lo aplicable se reduce a estos tres. Tu comunicación primero tiene que ser vista, luego sentida y por último recordada. Si falla el primero, los otros dos no llegan a ocurrir.",
         sub: [
-          { h3: "Atención", texto: "el cerebro descarta casi todo lo que ve para ahorrar energía. Compite el contraste, el movimiento, las caras y lo inesperado; pierde lo genérico." },
-          { h3: "Emoción", texto: "lo que no genera ninguna reacción no se procesa a fondo. No hace falta drama: basta con que sea relevante para la situación de esa persona." },
-          { h3: "Memoria", texto: "recordamos historias, no listas de características. Por eso un caso concreto pesa más que cinco viñetas de beneficios." },
+          { h3: "Atención", texto: "El cerebro descarta casi todo lo que ve para ahorrar energía. Ganan el contraste, el movimiento, las caras y lo inesperado; pierde lo genérico." },
+          { h3: "Emoción", texto: "Lo que no genera ninguna reacción no se procesa a fondo. No hace falta drama: basta con que sea relevante para la situación de esa persona." },
+          { h3: "Memoria", texto: "Recordamos historias, no listas de características. Por eso un caso concreto pesa más que cinco viñetas de beneficios." },
         ],
       },
       {
@@ -1918,7 +1923,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Ancla de precio", texto: "la primera cifra que ve condiciona todo lo demás. Mostrar primero el plan completo hace que el intermedio se lea como razonable." },
           { titulo: "Prueba social", texto: "confiamos en lo que otros ya validaron. Una reseña con nombre y foto pesa más que diez frases anónimas." },
           { titulo: "Escasez real", texto: "las últimas unidades o el precio de lanzamiento mueven la decisión, pero solo si es verdad. La escasez inventada se descubre y quema la marca." },
-          { titulo: "Aversión a la pérdida", texto: "duele más perder algo que ilusiona ganarlo. 'No pierdas el precio de preventa' suele mover más que 'aprovecha el precio de preventa'." },
+          { titulo: "Aversión a la pérdida", texto: "perder algo duele más de lo que ilusiona ganarlo. «No pierdas tu descuento» suele mover más que «aprovecha tu descuento»." },
           { titulo: "Menos opciones", texto: "demasiadas alternativas paralizan. Tres opciones bien explicadas venden más que doce." },
           { titulo: "Historias antes que datos", texto: "el dato respalda, el relato convence. Cuenta el caso y después pon la cifra." },
         ],
@@ -1931,7 +1936,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Qué puedes medir sin un laboratorio",
         parrafo:
-          "El neuromarketing de manual usa seguimiento ocular o lectura de actividad cerebral, cosas fuera del alcance de casi cualquier negocio. La buena noticia es que el 90% del beneficio se consigue con herramientas simples.",
+          "El neuromarketing de manual usa seguimiento ocular o lectura de actividad cerebral, cosas fuera del alcance de casi cualquier negocio. La buena noticia es que la mayor parte del beneficio se consigue con herramientas simples.",
         bullets: [
           { titulo: "Pruebas comparativas", texto: "dos versiones del mismo anuncio o de la misma página, y que decida lo que hace la gente." },
           { titulo: "Mapas de calor", texto: "muestran dónde miran y dónde hacen clic los visitantes. Suelen revelar que nadie ve eso que tanto discutieron." },
@@ -1972,8 +1977,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Se solapan bastante. La psicología del consumidor estudia el comportamiento de compra en general; el neuromarketing se apoya además en lo que sabemos del funcionamiento del cerebro y en mediciones de respuesta no consciente. En la práctica del día a día, se usan juntas.",
       },
     ],
-    cierre: "Entender cómo decide tu cliente sirve poco si tu marca y tus mensajes no lo reflejan. Ahí es donde este conocimiento se vuelve ventas.",
-    moneyPage: { label: "Hablemos de tu marca", href: "/servicios/branding" },
+    cierre: "Entender cómo decide tu cliente sirve poco si tu marca y tus mensajes no lo reflejan. Ahí es donde este conocimiento se vuelve ventas. Los planes de branding cuestan S/1,800, S/3,500 y S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["psicologia-de-ventas", "comportamiento-del-consumidor-peruano"],
   },
   {
@@ -1982,7 +1987,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "CPL vs ROAS: Las Métricas de Pauta que Importan | Suggestion",
     description:
       "Qué es el CPL, qué es el ROAS, en qué se diferencian y cuál mirar según tu objetivo, con un ejemplo en soles.",
-    h1: "CPL vs ROAS: las únicas métricas de pauta que importan",
+    h1: "CPL vs ROAS: las métricas de pauta que importan",
     excerpt:
       "Si tu reporte de campañas habla de alcance y likes, te están distrayendo. Las dos métricas que dicen si tu inversión funciona son CPL y ROAS. Aquí, sin tecnicismos.",
     enCorto: [
@@ -1992,7 +1997,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-cpl-vs-roas.webp", alt: "CPL y ROAS con ejemplo: S/1,000 entre 50 leads da un CPL de S/20; S/5,000 en ventas entre S/1,000 invertidos da un ROAS de 5", w: 1200, h: 750 },
     date: "2026-03-18",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es el CPL (costo por lead)",
@@ -2046,7 +2051,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Por qué tus números no cuadran con los de la plataforma",
         parrafo:
-          "Es normal que Meta o Google reporten más conversiones que tu sistema interno, y no siempre es que mientan. Cada plataforma se atribuye las ventas de personas que vieron o tocaron su anuncio dentro de una ventana de tiempo, así que si alguien ve un anuncio en Instagram y luego busca tu marca en Google, las dos se apuntan la misma venta. A eso se suman los bloqueadores de anuncios, que impiden que parte de los datos vuelva, y las conversiones contadas dos veces cuando hay más de una etiqueta midiendo lo mismo. La salida es tener una fuente propia (el CRM o la hoja donde registras las ventas reales) y usar las plataformas para decidir dónde mover el presupuesto.",
+          "Es normal que Meta o Google reporten más conversiones que tu sistema interno, y no siempre es que mientan. Cada plataforma se atribuye las ventas de personas que vieron o tocaron su anuncio dentro de una ventana de tiempo, así que si alguien ve un anuncio en Instagram y luego busca tu marca en Google, las dos se atribuyen la misma venta. A eso se suman los bloqueadores de anuncios, que impiden que parte de los datos vuelva, y las conversiones contadas dos veces cuando hay más de una etiqueta midiendo lo mismo. La salida es tener una fuente propia (el CRM o la hoja donde registras las ventas reales) y usar las plataformas para decidir dónde mover el presupuesto.",
       },
     ],
     faq: [
@@ -2071,8 +2076,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Porque el ROAS mide ingresos, no beneficio. No descuenta el costo del producto, la comisión de la plataforma de pago, la logística ni el trabajo de tu equipo. Un ROAS por encima de tu punto de equilibrio —1 dividido entre tu margen bruto— es lo que indica rentabilidad real.",
       },
     ],
-    cierre: "En Suggestion reportamos CPL, ROAS y cierres con transparencia. Sin humo.",
-    moneyPage: { label: "Publicidad en Google Ads", href: "/servicios/publicidad-digital" },
+    cierre: "En Suggestion el reporte trae costo por lead, retorno y ventas cerradas, cruzados con tu registro de ventas. La gestión de anuncios cuesta S/800, S/1,500 o S/3,000 al mes más IGV, aparte de la inversión en anuncios.",
+    moneyPage: { label: "Ver planes y precios de publicidad digital", href: "/servicios/publicidad-digital" },
     relacionados: ["cuanto-invertir-en-ads-peru", "cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru", "que-es-un-embudo-de-ventas"],
   },
   {
@@ -2080,10 +2085,10 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "conversion",
     title: "Wix vs Web Profesional: ¿Cuál te Conviene? | Suggestion",
     description:
-      "Wix o desarrollo profesional: comparativa honesta de costo, velocidad, SEO, control y qué cuesta migrar después. Cuándo gana cada uno, sin vender humo.",
+      "Wix o desarrollo profesional: comparativa de costo, velocidad, SEO, control y qué cuesta migrar después, y cuándo gana cada uno.",
     h1: "Crear una página web con Wix vs profesional: qué te conviene",
     excerpt:
-      "Wix y similares democratizaron las webs: cualquiera arma una. La duda real es si esa web te va a traer clientes o solo a “estar online”. Comparemos honesto.",
+      "Wix y similares democratizaron las webs: cualquiera arma una. La duda real es si esa web te va a traer clientes o solo a «estar en internet». Comparemos con calma.",
     enCorto: [
       "Wix y los constructores parecidos son baratos y rápidos, y los manejas sin saber código. Sirven para validar una idea, un negocio muy simple o empezar con poco.",
       "El desarrollo profesional cuesta más y tarda semanas, pero permite optimizar la velocidad, el SEO técnico y la conversión: es la opción cuando la web es tu canal de ventas.",
@@ -2091,7 +2096,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-crear-pagina-web-wix-vs-profesional.webp", alt: "Comparación entre un constructor como Wix y el desarrollo profesional en tiempo, costo, velocidad, SEO y diseño", w: 1200, h: 750 },
     date: "2026-03-25",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Wix (y constructores similares)",
@@ -2157,7 +2162,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "Tres preguntas, en este orden. Si las tres se responden con honestidad, la decisión se toma sola y no hace falta comparar funcionalidades.",
         pasos: [
-          { titulo: "¿Qué papel juega la web en tus ventas?", texto: "si es un folleto que la gente mira después de conocerte, el constructor sobra. Si es donde llega el desconocido que va a comprarte, no." },
+          { titulo: "¿Qué papel juega la web en tus ventas?", texto: "si es un folleto que la gente mira después de conocerte, con el constructor te basta. Si es donde llega el desconocido que va a comprarte, no." },
           { titulo: "¿De dónde va a venir el tráfico?", texto: "si viene de tu red de contactos o de redes sociales, la plataforma importa poco. Si tiene que venir de Google, importa mucho." },
           { titulo: "¿Quién la va a mantener?", texto: "una web profesional abandonada envejece igual que una plantilla. Si no hay nadie que la actualice, elige la opción que puedas tocar tú." },
         ],
@@ -2185,8 +2190,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "No, si te la entregan con un gestor de contenidos y te enseñan a usarlo. Es una condición razonable que pedir antes de contratar: que puedas cambiar textos, fotos y precios sin depender de nadie.",
       },
     ],
-    cierre: "En Suggestion hacemos webs rápidas y pensadas para convertir.",
-    moneyPage: { label: "Quiero una web que venda", href: "/servicios/desarrollo-web" },
+    cierre: "En Suggestion la landing page cuesta S/1,500 y la web corporativa S/4,000, por proyecto y más IGV. Si aún no sabes cuál te conviene, cuéntanos por WhatsApp qué papel juega la web en tus ventas.",
+    moneyPage: { label: "Ver planes y precios de desarrollo web", href: "/servicios/desarrollo-web" },
     relacionados: ["como-crear-una-pagina-web", "que-es-un-lead"],
   },
   {
@@ -2205,7 +2210,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-automatizar-whatsapp.webp", alt: "Conversación de WhatsApp con una respuesta automática que deriva un lead caliente a una asesora, y los cinco pasos para automatizar", w: 1200, h: 750 },
     date: "2026-04-01",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué se puede automatizar (y conviene)",
@@ -2220,10 +2225,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Cómo empezar, paso a paso",
         bullets: [
-          { titulo: "WhatsApp Business API", texto: "no el WhatsApp normal: habilita la automatización seria." },
-          { titulo: "Un chatbot o flujo conversacional", texto: "que responda y derive según la respuesta." },
+          { titulo: "Quién contesta y cuándo se pasa a una persona", texto: "es lo primero: las reglas de derivación a humano, sobre todo cuando el lead está caliente." },
+          { titulo: "La versión de WhatsApp que te corresponde", texto: "la app gratuita de WhatsApp Business basta si atiende una persona; la API es para equipos con varios asesores y volumen alto." },
           { titulo: "Integración con tu CRM", texto: "para que cada conversación quede registrada." },
-          { titulo: "Reglas de derivación a humano", texto: "cuando el lead está caliente." },
+          { titulo: "Un chatbot o flujo conversacional", texto: "al final, cuando lo anterior ya funciona: que responda y derive según la respuesta." },
         ],
       },
       {
@@ -2234,10 +2239,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Por qué los minutos deciden la venta",
         parrafo:
-          "La urgencia de responder rápido no es una intuición de vendedores: está medida. El estudio de referencia sobre tiempo de respuesta analizó más de 15.000 contactos y 100.000 intentos de llamada, y encontró que las probabilidades de calificar un lead se desploman al pasar de cinco a treinta minutos. Y sin embargo la mayoría de empresas tarda muchísimo más: una auditoría de más de dos mil compañías midió una media de primera respuesta de 42 horas. Ahí está la oportunidad completa —contestar rápido es una ventaja competitiva porque casi nadie lo hace—, y es exactamente lo que resuelve automatizar el primer contacto.",
+          "La urgencia de responder rápido no es una intuición de vendedores: está medida. El estudio de referencia sobre tiempo de respuesta analizó más de 15,000 contactos y 100,000 intentos de llamada, y encontró que las probabilidades de calificar un lead se desploman al pasar de cinco a treinta minutos. Y sin embargo la mayoría de empresas tarda muchísimo más: una auditoría de más de dos mil compañías midió un promedio de primera respuesta de 42 horas. Ahí está la oportunidad completa —contestar rápido es una ventaja competitiva porque casi nadie lo hace—, y es exactamente lo que resuelve automatizar el primer contacto.",
         dato: {
           cifra: "21×",
-          texto: "menos probabilidades de calificar un lead si lo contactas a los 30 minutos en vez de a los 5. Y la media de primera respuesta medida en 2.241 empresas fue de 42 horas.",
+          texto: "menos probabilidades de calificar un lead si lo contactas a los 30 minutos en vez de a los 5. Y la media de primera respuesta medida en 2,241 empresas fue de 42 horas.",
           fuente: "Lead Response Management Study (MIT / InsideSales.com) y Oldroyd, McElheran y Elkington, Harvard Business Review",
         },
       },
@@ -2252,7 +2257,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Usuarios a la vez", "Limitado y atado a un teléfono", "Varios agentes sobre el mismo número"],
             ["Automatización", "Respuestas rápidas y mensaje de ausencia", "Flujos completos, calificación y derivación"],
             ["Integración con CRM", "No", "Sí, es su razón de ser"],
-            ["Costo", "Gratis", "Por conversación, más la plataforma"],
+            ["Costo", "Gratis", "Por mensaje de plantilla, más la plataforma"],
             ["Cuándo dar el salto", "—", "Cuando se pierden mensajes o no sabes quién respondió qué"],
           ],
         },
@@ -2280,7 +2285,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "La automatización tiene un límite claro y cruzarlo cuesta clientes. Todo lo que sea repetitivo, previsible y sin carga emocional es candidato. Todo lo que implique negociar, disculparse o decidir algo fuera de lo estándar, no.",
         bullets: [
-          { titulo: "Un reclamo", texto: "quien escribe molesto y recibe un menú de opciones se va más molesto. Detectar el enfado y pasarlo a una persona es más valioso que cualquier respuesta automática." },
+          { titulo: "Un reclamo", texto: "quien escribe molesto y recibe un menú de opciones se va más molesto. Detectar la molestia y pasarlo a una persona es más valioso que cualquier respuesta automática." },
           { titulo: "Una negociación de precio o condiciones", texto: "un bot no puede ceder ni leer el margen que hay disponible." },
           { titulo: "El cierre", texto: "la automatización acerca al cliente hasta la puerta; el que la abre es alguien del equipo." },
           { titulo: "Preguntas que no estaban previstas", texto: "es mejor un «te paso con alguien del equipo» inmediato que una respuesta genérica que no resuelve nada." },
@@ -2309,8 +2314,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Tres números: cuánto tardas en dar el primer contacto, qué porcentaje de conversaciones llega hasta el final del flujo y cuántas terminan en cita o venta. Si el tiempo de respuesta baja pero las citas no suben, el problema está en el traspaso a la persona, no en el bot.",
       },
     ],
-    cierre: "En Suggestion montamos tu automatización de WhatsApp conectada al CRM, para que ningún lead se enfríe.",
-    moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
+    cierre: "En Suggestion montamos la automatización de WhatsApp conectada al CRM, con las reglas para pasar a una persona definidas primero. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-lead", "ia-en-el-marketing", "como-vender-por-whatsapp-paso-a-paso"],
   },
   {
@@ -2329,7 +2334,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-comportamiento-del-consumidor-peruano.webp", alt: "Promotora con catálogos junto a visitantes que se registran desde su celular durante una exhibición en Ica", w: 1100, h: 688 },
     date: "2026-04-08",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué motiva la decisión de compra en Perú",
@@ -2348,15 +2353,15 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Cómo aplicarlo a tu marketing",
         parrafo:
-          "Define a quién le vendes, qué teme y qué aspira, y construye el mensaje desde ahí. No le hables a “todos”: háblale a tu cliente real, en su idioma.",
+          "Define a quién le vendes, qué teme y a qué aspira, y construye el mensaje desde ahí. No le hables a «todos»: háblale a tu cliente real, en su idioma.",
       },
       {
         h2: "El terreno real: un país conectado",
         parrafo:
-          "Conviene empezar por descartar una idea vieja: que el cliente peruano «todavía no está online». Lo está, de forma masiva y sobre todo desde el móvil. Eso cambia la conversación: la ventaja está en hacerlo mejor que el competidor que también está ahí. Y un negocio sin presencia digital ordenada genera sospecha.",
+          "Conviene empezar por descartar una idea vieja: que el cliente peruano «todavía no está online». Lo está, de forma masiva y sobre todo desde el celular. Eso cambia la conversación: la ventaja está en hacerlo mejor que el competidor que también está ahí. Y un negocio sin presencia digital ordenada genera sospecha.",
         dato: {
           cifra: "82%",
-          texto: "de la población peruana usa internet —28,4 millones de personas—, y el 99,5% de quienes usan internet está en al menos una red social. TikTok ya es la segunda plataforma del país.",
+          texto: "de la población peruana usa internet —28.4 millones de personas—, y el 99.5 % de quienes usan internet está en al menos una red social. TikTok ya es la segunda plataforma del país.",
           fuente: "Digital 2026 Report — Perú",
         },
       },
@@ -2368,7 +2373,7 @@ export const BLOG_POSTS: BlogPost[] = [
           cabeceras: ["Lo que el cliente teme", "Lo que lo desactiva"],
           filas: [
             ["Que no exista el negocio de verdad", "Dirección, fotos reales del local, RUC visible, perfil de empresa verificado"],
-            ["Que paguen y no llegue", "Pago contra entrega, adelanto parcial, comprobante formal"],
+            ["Pagar y que no llegue", "Pago contra entrega, adelanto parcial, comprobante formal"],
             ["Que no le respondan después", "Tiempo de respuesta corto y un canal donde ya te escribió antes"],
             ["Que le vendan humo", "Casos con cifras, reseñas recientes, hablar también de lo que no haces"],
             ["Que sea peor de lo que parece", "Fotos sin retoque, video del producto real, política de cambios clara"],
@@ -2387,7 +2392,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Segmentar por momento, no solo por perfil",
         parrafo:
-          "Edad, distrito y nivel socioeconómico describen a la persona, pero no explican por qué compra hoy y no el mes pasado. Lo que suele explicarlo es el momento: un cambio de trabajo, un hijo que entra al colegio, una campaña escolar, una fiesta patronal, el aguinaldo. Construir el calendario de esos momentos para tu categoría rinde más que afinar el rango de edad, y es información que sale de tus propias ventas del año pasado.",
+          "Edad, distrito y nivel socioeconómico describen a la persona, pero no explican por qué compra hoy y no el mes pasado. Lo que suele explicarlo es el momento: un cambio de trabajo, un hijo que entra al colegio, una campaña escolar, una fiesta patronal, la gratificación. Construir el calendario de esos momentos para tu categoría rinde más que afinar el rango de edad, y es información que sale de tus propias ventas del año pasado.",
         bullets: [
           { titulo: "Momentos del calendario", texto: "campaña escolar, Fiestas Patrias, Navidad, vendimia. Marcan picos previsibles que se pueden preparar con semanas de anticipación." },
           { titulo: "Momentos de la vida", texto: "mudanza, negocio nuevo, ascenso, boda. No se pueden predecir uno a uno, pero sí estar presente cuando alguien los busca." },
@@ -2417,8 +2422,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Los frenos de fondo —desconfianza, aversión al riesgo, preferencia por la conversación directa— son bastante estables. Lo que cambia rápido son las plataformas donde ocurre: la migración de atención hacia el video corto de los últimos años es el ejemplo más claro.",
       },
     ],
-    cierre: "En Suggestion construimos estrategias con el consumidor peruano en el centro.",
-    moneyPage: { label: "Marketing digital para tu negocio", href: "/servicios/marketing-digital" },
+    cierre: "En Suggestion empezamos por cómo decide tu cliente y recién después elegimos canales. Los planes de marketing digital cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV; la consultoría cero es una reunión de 30 minutos, gratis, para ver tu caso.",
+    moneyPage: { label: "Ver planes y precios de marketing digital", href: "/servicios/marketing-digital" },
     relacionados: ["psicologia-de-ventas", "que-es-neuromarketing"],
   },
   {
@@ -2437,7 +2442,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-psicologia-de-ventas.webp", alt: "Exhibición nocturna de una camioneta Mitsubishi en la Plaza de Armas de Ica, con visitantes pidiendo información", w: 1200, h: 750 },
     date: "2026-04-15",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Los 6 gatillos",
@@ -2476,22 +2481,22 @@ export const BLOG_POSTS: BlogPost[] = [
           "El error habitual es dejar el gatillo en abstracto. Estos son los mismos seis, escritos como aparecerían en una pieza concreta.",
         bullets: [
           { titulo: "Reciprocidad", texto: "en vez de «contáctanos», entregar algo aprovechable sin condiciones: un diagnóstico, una plantilla, una respuesta útil. La deuda de gratitud es real y no hace falta forzarla." },
-          { titulo: "Prueba social", texto: "«8 lotes vendidos con S/3,000» dice más que «somos líderes». Un número verificable pesa más que cualquier adjetivo." },
+          { titulo: "Prueba social", texto: "«8 autos vendidos en 2 eventos» dice más que «somos líderes». Un número verificable pesa más que cualquier adjetivo." },
           { titulo: "Autoridad", texto: "mostrar el método, no el título. Explicar cómo se hace algo demuestra que sabes hacerlo mejor que declararlo." },
-          { titulo: "Escasez", texto: "solo si el límite existe: quedan tres unidades de esa etapa, la promoción termina el viernes de verdad. Si el «último día» se repite cada semana, deja de funcionar y ensucia la marca." },
+          { titulo: "Escasez", texto: "solo si el límite existe: quedan tres cupos este mes, la promoción termina el viernes de verdad. Si el «último día» se repite cada semana, deja de funcionar y ensucia la marca." },
           { titulo: "Compromiso y coherencia", texto: "pedir un paso pequeño antes del grande. Una pregunta respondida por WhatsApp acerca más a la cita que un botón de «comprar»." },
-          { titulo: "Aversión a la pérdida", texto: "contar qué cuesta no decidir —el precio de la etapa siguiente, el mes de agenda vacía— en vez de repetir lo bueno que es tu producto." },
+          { titulo: "Aversión a la pérdida", texto: "contar qué cuesta no decidir —el precio que sube el próximo mes, el mes de agenda vacía— en vez de repetir lo bueno que es tu producto." },
         ],
       },
       {
         h2: "Los que NO deberías usar",
         parrafo:
-          "Hay técnicas que funcionan en el corto plazo y que se pagan después. Todas comparten el mismo problema: le enseñan al cliente que tus mensajes no son fiables. Y en un mercado local, donde la gente se conoce y se pregunta entre sí, esa reputación se propaga mucho más rápido de lo que cualquier campaña puede reparar.",
+          "Hay técnicas que funcionan en el corto plazo y que se pagan después. Todas comparten el mismo problema: le enseñan al cliente que tus mensajes no son fiables. Y en cualquier mercado donde la gente se conoce y se pregunta entre sí, esa reputación se propaga mucho más rápido de lo que cualquier campaña puede reparar.",
         tabla: {
           cabeceras: ["Gatillo", "Uso honesto", "Uso que quema la marca"],
           filas: [
-            ["Escasez", "Quedan tres unidades de esa etapa y es verdad", "«Últimas unidades» permanente"],
-            ["Urgencia", "La promoción termina el viernes y termina", "Cuenta atrás que se reinicia al recargar"],
+            ["Escasez", "Quedan tres cupos este mes y es verdad", "«Últimas unidades» permanente"],
+            ["Urgencia", "La promoción termina el viernes y termina", "Cuenta regresiva que se reinicia al recargar"],
             ["Prueba social", "Casos reales con cifras verificables", "Testimonios comprados o inventados"],
             ["Autoridad", "Mostrar el método y los resultados", "Premios y sellos que nadie puede comprobar"],
             ["Anclaje de precio", "Comparar con la alternativa real", "Tachar un precio que nunca existió"],
@@ -2499,7 +2504,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         nota: {
           tipo: "aviso",
-          titulo: "La prueba de los cinco segundos",
+          titulo: "La prueba de la transparencia",
           texto: "Si te incomodaría que el cliente supiera exactamente cómo montaste ese mensaje, no lo uses.",
         },
       },
@@ -2536,8 +2541,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Sirven, pero cambia el peso. En B2B la decisión es más lenta, hay más de una persona implicada y el riesgo personal de equivocarse pesa mucho: la autoridad y la prueba social —casos de empresas parecidas— rinden bastante más que la urgencia.",
       },
     ],
-    cierre: "En Suggestion escribimos campañas que persuaden con argumentos verdaderos.",
-    moneyPage: { label: "Publicidad en Google Ads", href: "/servicios/publicidad-digital" },
+    cierre: "En Suggestion escribimos campañas que persuaden con argumentos verdaderos y las medimos en ventas cerradas, no en clics. La gestión de anuncios cuesta S/800, S/1,500 o S/3,000 al mes más IGV, aparte de la inversión en anuncios.",
+    moneyPage: { label: "Ver planes y precios de publicidad digital", href: "/servicios/publicidad-digital" },
     relacionados: ["que-es-neuromarketing", "comportamiento-del-consumidor-peruano"],
   },
   {
@@ -2545,24 +2550,24 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "inmobiliario",
     title: "Publicidad Inmobiliaria en Redes: Qué Funciona | Suggestion",
     description:
-      "Cómo hacer publicidad inmobiliaria en redes que genera citas. Formatos, mensajes y errores a evitar en Meta Ads para proyectos. 2026.",
+      "Cómo hacer publicidad inmobiliaria en redes que genera citas. Formatos, mensajes y errores a evitar en Meta Ads para proyectos.",
     h1: "Publicidad inmobiliaria en redes: qué funciona en Perú",
     excerpt:
       "Vender un lote o departamento por redes no es subir fotos bonitas y esperar. Es atraer al comprador correcto, filtrar curiosos y llevarlo a una cita. Esto es lo que funciona.",
     enCorto: [
-      "Lo que funciona: video y recorridos con drone, mensajes de valorización como «precio de lanzamiento», segmentación por intención y zona, y formularios conectados a WhatsApp.",
+      "Lo que funciona: video y recorridos con dron, mensajes de valorización como «precio de lanzamiento», segmentación por intención y zona, y formularios conectados a WhatsApp.",
       "El formulario instantáneo da más leads y más baratos, pero con más ruido; una landing propia da menos volumen y mejor intención.",
       "La publicidad genera el interés y el seguimiento lo convierte en cita: sin respuesta rápida, pagas por leads que se enfrían.",
     ],
     imagen: { src: "/assets/blog/hero-publicidad-inmobiliaria-en-redes.webp", alt: "Vista de dron de las áreas comunes de Paso Alto: losa deportiva techada, veredas y áreas verdes", w: 1200, h: 750 },
     date: "2026-04-22",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Lo que funciona",
         foto: propia("/assets/blog/post-inmobiliario-mirador.webp", 1000, 1000, "Publicación de La Reserva que invita a conocer su mirador panorámico, con una pareja bajo la pérgola mirando el paisaje", "Post para La Reserva sobre su mirador panorámico."),
         bullets: [
-          { titulo: "Video y recorridos (incluido drone)", texto: "el inmueble se vende mostrándolo bien; la toma aérea vende ubicación y avance de obra." },
+          { titulo: "Video y recorridos (incluido dron)", texto: "el inmueble se vende mostrándolo bien; la toma aérea vende ubicación y avance de obra." },
           { titulo: "Mensajes de valorización", texto: "“precio de lanzamiento”, “etapa inicial”, “antes que suba” mueven al inversor." },
           { titulo: "Segmentación por intención y zona", texto: "llegar a quien puede comprar." },
           { titulo: "Formularios + WhatsApp", texto: "captura el dato y responde al instante." },
@@ -2579,7 +2584,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Del lead a la cita",
         parrafo:
-          "La publicidad genera el interés; el seguimiento lo convierte en cita. Sin un CRM y respuesta rápida, pagas por leads que se enfrían. Es lo que explica el caso de una inmobiliaria de Ica que vendió 8 lotes con S/3,000 de pauta.",
+          "La publicidad genera el interés; el seguimiento lo convierte en cita. Sin un CRM y respuesta rápida, pagas por leads que se enfrían. Es lo que explica un caso medido de venta de lotes: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026).",
+        enlaces: [{ label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" }],
       },
       {
         h2: "Cómo segmentar sin tirar el presupuesto",
@@ -2595,7 +2601,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Formulario instantáneo o landing: cuál conviene",
         parrafo:
-          "Es la decisión que más cambia la calidad del lead y casi siempre se toma sin pensar. El formulario instantáneo de la plataforma se rellena solo con los datos de la cuenta: consigue muchísimos más contactos y bastante más baratos, pero también más gente que dio un toque sin querer. La landing obliga a salir de la red y escribir los datos, así que trae menos leads, más caros y mucho mejor informados. Depende de dónde tengas el cuello de botella. Si tu equipo comercial está ocioso, formulario instantáneo. Si está saturado llamando a gente que no contesta, landing.",
+          "Es la decisión que más cambia la calidad del lead y casi siempre se toma sin pensar. El formulario instantáneo de la plataforma se llena solo con los datos de la cuenta: consigue muchísimos más contactos y bastante más baratos, pero también más gente que dio un toque sin querer. La landing obliga a salir de la red y escribir los datos, así que trae menos leads, más caros y mucho mejor informados. Depende de dónde tengas el cuello de botella. Si tu equipo comercial está ocioso, formulario instantáneo. Si está saturado llamando a gente que no contesta, landing.",
         bullets: [
           { titulo: "Formulario instantáneo", texto: "volumen y bajo costo por lead, a cambio de más ruido. Añadir una pregunta abierta reduce el relleno accidental." },
           { titulo: "Landing propia", texto: "menos volumen, mejor intención, y te deja medir todo lo que pasa después con tus propias herramientas." },
@@ -2606,7 +2612,7 @@ export const BLOG_POSTS: BlogPost[] = [
           filas: [
             ["Volumen de leads", "Alto", "Bajo"],
             ["Costo por lead", "Bajo", "Más alto"],
-            ["Calidad del contacto", "Variable: hay relleno accidental", "Mejor: hubo intención de escribir"],
+            ["Calidad del contacto", "Variable: hay formularios llenados por accidente", "Mejor: hubo intención de escribir"],
             ["Datos que puedes pedir", "Los de la cuenta, poco más", "Los que necesites"],
             ["Qué puedes medir después", "Poco: pasa dentro de la red", "Todo: es tu web"],
             ["Cuándo conviene", "Equipo comercial con capacidad libre", "Equipo saturado de leads que no califican"],
@@ -2626,7 +2632,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Por qué sube tu costo por lead con el tiempo",
         parrafo:
-          "Casi todas las campañas inmobiliarias empiezan bien y se van encareciendo, y la explicación rara vez es que «el algoritmo cambió». En un mercado local el público disponible es finito: cuando llevas semanas mostrando el mismo anuncio a la misma gente, los que iban a responder ya respondieron y el resto lo ignora. Eso se ve en la frecuencia —cuántas veces ve tu anuncio la misma persona— antes de que se note en el costo. La solución es cambiar el creativo o abrir público nuevo. Subir el presupuesto sin cambiar nada solo acelera el desgaste.",
+          "Casi todas las campañas inmobiliarias empiezan bien y se van encareciendo, y la explicación rara vez es que «el algoritmo cambió». En una ciudad el público disponible es finito: cuando llevas semanas mostrando el mismo anuncio a la misma gente, los que iban a responder ya respondieron y el resto lo ignora. Eso se ve en la frecuencia —cuántas veces ve tu anuncio la misma persona— antes de que se note en el costo. La solución es cambiar el creativo o abrir público nuevo. Subir el presupuesto sin cambiar nada solo acelera el desgaste.",
       },
     ],
     faq: [
@@ -2648,11 +2654,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Por qué recibo muchos leads y ninguna visita?",
-        a: "Suele ser una de tres: el anuncio promete algo que el proyecto no es, el formulario es tan fácil que se rellena sin intención, o el primer contacto tarda demasiado. Antes de tocar la campaña vale la pena medir cuánto se tarda en llamar al primer lead del día: si la respuesta se cuenta en horas, el problema no está en la pauta.",
+        a: "Suele ser una de tres: el anuncio promete algo que el proyecto no es, el formulario es tan fácil que se llena sin intención, o el primer contacto tarda demasiado. Antes de tocar la campaña vale la pena medir cuánto se tarda en llamar al primer lead del día: si la respuesta se cuenta en horas, el problema no está en la pauta.",
       },
     ],
-    cierre: "En Suggestion conectamos pauta, landing, drone y CRM para llenar tu sala de ventas.",
-    moneyPage: { label: "Llenemos tu sala de ventas", href: "/marketing-inmobiliario" },
+    cierre: "En Suggestion conectamos pauta, página del proyecto, dron y CRM, y medimos en lotes vendidos: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026).",
+    moneyPage: { label: "Ver marketing inmobiliario: servicios y casos", href: "/marketing-inmobiliario" },
     relacionados: ["marketing-inmobiliario-ejemplos", "vender-proyecto-en-preventa"],
   },
   {
@@ -2671,7 +2677,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-marketing-para-restaurantes.webp", alt: "Tarjeta de mesa con QR para pedir reseñas, la semana con martes a jueves destacados y los números que mide un restaurante", w: 1200, h: 750 },
     date: "2026-04-29",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Estrategias que funcionan",
@@ -2755,7 +2761,7 @@ export const BLOG_POSTS: BlogPost[] = [
           filas: [
             ["Reservas y pedidos por día", "Qué días están flojos", "Tu propio registro"],
             ["Ticket promedio", "Si las promociones suman o restan margen", "Caja"],
-            ["Reseñas nuevas y nota media", "Si el sistema de pedirlas funciona", "Tu perfil de empresa"],
+            ["Reseñas nuevas y calificación promedio", "Si el sistema de pedirlas funciona", "Tu perfil de empresa"],
             ["Clientes que vuelven", "Si el problema es atraer o retener", "Reservas o programa de fidelización"],
           ],
         },
@@ -2768,7 +2774,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cómo lleno el restaurante los días de semana?",
-        a: "Con una propuesta que solo exista esos días, para no canalizar hacia ella a los clientes del fin de semana. Funciona mejor cambiar el comportamiento —un menú de mediodía, una noche temática— que rebajar el precio de lo que ya vendes.",
+        a: "Con una propuesta que solo exista esos días, para que no se pasen a ella los clientes que igual iban a venir el fin de semana. Funciona mejor cambiar el comportamiento —un menú de mediodía, una noche temática— que rebajar el precio de lo que ya vendes.",
       },
       {
         q: "¿Cuántas reseñas necesito?",
@@ -2783,8 +2789,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Publicar por publicar, no. Lo que mueve la aguja es el contenido que provoca una acción concreta —reservar, pedir, venir hoy— y que muestre comida real bien grabada. Tres publicaciones que dan hambre valen más que treinta de relleno.",
       },
     ],
-    cierre: "En Suggestion hacemos marketing para restaurantes y turismo enfocado en llenar mesas y habitaciones.",
-    moneyPage: { label: "Llena tus mesas", href: "/marketing-turismo" },
+    cierre: "En Suggestion trabajamos el marketing de restaurantes y hoteles para llenar mesas y habitaciones en los días flojos. En turismo, una sola campaña de un hotel generó 75 reservas.",
+    moneyPage: { label: "Ver marketing para turismo y restaurantes", href: "/marketing-turismo" },
     relacionados: ["como-conseguir-mas-pacientes", "como-promocionar-un-hotel"],
   },
   {
@@ -2792,7 +2798,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "sectores",
     title: "Cómo Conseguir Más Pacientes para tu Clínica | Suggestion",
     description:
-      "Cómo conseguir más pacientes para tu clínica o consultorio sin quemar presupuesto: publicidad segmentada, web de confianza y seguimiento. 2026.",
+      "Cómo conseguir más pacientes para tu clínica o consultorio sin quemar presupuesto: publicidad segmentada, web de confianza y seguimiento.",
     h1: "Cómo conseguir más pacientes para tu clínica o consultorio",
     excerpt:
       "Conseguir más pacientes depende de captar al correcto y no perderlo en el camino. Esto es lo que funciona en salud.",
@@ -2803,7 +2809,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-conseguir-mas-pacientes.webp", alt: "Recordatorio de cita por WhatsApp confirmado por la paciente y la agenda del día siguiente con citas confirmadas", w: 1200, h: 750 },
     date: "2026-05-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Las claves para captar pacientes",
@@ -2841,13 +2847,13 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Confirmación el día anterior", texto: "un recordatorio por WhatsApp reduce las ausencias de forma notable y cuesta prácticamente nada." },
           { titulo: "Cancelación fácil", texto: "parece contraintuitivo, pero permitir cancelar libera el espacio a tiempo para otro paciente en vez de perderlo." },
-          { titulo: "Lista de espera", texto: "tener a quién llamar cuando se libera un hueco convierte una cancelación en una consulta." },
+          { titulo: "Lista de espera", texto: "tener a quién llamar cuando se libera un turno convierte una cancelación en una consulta." },
         ],
       },
       {
         h2: "Las reseñas y el perfil local pesan más que la pauta",
         parrafo:
-          "Cuando alguien busca un profesional de salud cerca, lo que decide muchas veces no es un anuncio sino lo que ve en el mapa: cuántas reseñas hay, de qué fecha son y cómo responde el consultorio a las críticas. Un perfil verificado, con horarios correctos, fotos reales del local y reseñas recientes convierte mejor que la mayoría de campañas, y no tiene costo por clic. Pedir la reseña en el momento adecuado —justo después de una consulta que fue bien, no por mensaje masivo semanas después— es lo que marca la diferencia entre tener tres reseñas y tener cincuenta.",
+          "Cuando alguien busca un profesional de salud cerca, lo que decide muchas veces no es un anuncio sino lo que ve en el mapa: cuántas reseñas hay, de qué fecha son y cómo responde el consultorio a las críticas. Un perfil verificado, con horarios correctos, fotos reales del local y reseñas recientes convierte mejor que la mayoría de campañas, y no tiene costo por clic. Pedir la reseña en el momento adecuado —justo después de una consulta que salió bien, no por mensaje masivo semanas después— es lo que marca la diferencia entre tener tres reseñas y tener cincuenta.",
       },
       {
         h2: "El paciente que ya tienes vale más que el que persigues",
@@ -2866,19 +2872,19 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Por qué me rechazan los anuncios de salud?",
-        a: "Casi siempre por interpelar directamente al usuario sobre su estado de salud, prometer resultados o usar imágenes de antes y después como reclamo. Reescribir el mismo mensaje en tercera persona y sin promesa de resultado suele resolverlo.",
+        a: "Casi siempre por interpelar directamente al usuario sobre su estado de salud, prometer resultados o usar imágenes de antes y después como gancho. Reescribir el mismo mensaje en tercera persona y sin promesa de resultado suele resolverlo.",
       },
       {
         q: "¿Sirven las reseñas para conseguir más pacientes?",
-        a: "Mucho, y más que en otros sectores: en salud la decisión se toma por confianza. Lo que pesa no es solo la nota media, sino la cantidad, lo recientes que sean y cómo responde el consultorio a las reseñas negativas.",
+        a: "Mucho, y más que en otros sectores: en salud la decisión se toma por confianza. Lo que pesa no es solo la calificación promedio, sino la cantidad, lo recientes que sean y cómo responde el consultorio a las reseñas negativas.",
       },
       {
         q: "¿Cómo reduzco las citas a las que el paciente no llega?",
-        a: "Con confirmación el día anterior, cancelación fácil y una lista de espera para cubrir los huecos. Es la mejora de rentabilidad más rápida en una agenda de salud, porque no requiere aumentar la captación.",
+        a: "Con confirmación el día anterior, cancelación fácil y una lista de espera para cubrir los turnos libres. Es la mejora de rentabilidad más rápida en una agenda de salud, porque no requiere aumentar la captación.",
       },
     ],
-    cierre: "En Suggestion captamos pacientes con publicidad segmentada, web de confianza y seguimiento.",
-    moneyPage: { label: "Llena tu agenda", href: "/marketing-salud" },
+    cierre: "En Suggestion la captación de pacientes se arma con publicidad segmentada, una web que dé confianza y seguimiento de cada consulta. Para empezar sin costo, la auditoría gratis en 48 horas revisa lo público de tu negocio —web, redes y anuncios visibles— y te entrega 3 mejoras.",
+    moneyPage: { label: "Ver marketing para salud", href: "/marketing-salud" },
     relacionados: ["marketing-para-restaurantes", "marketing-para-clinicas-dentales"],
   },
   {
@@ -2886,7 +2892,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "marca",
     title: "Posicionamiento de Marca: Guía Práctica | Suggestion",
     description:
-      "Qué es el posicionamiento de marca, por qué define tu precio y tu cliente, y cómo lograrlo paso a paso. La base de toda marca que vende. 2026.",
+      "Qué es el posicionamiento de marca, por qué define tu precio y tu cliente, y cómo lograrlo paso a paso. La base de toda marca que vende.",
     h1: "Posicionamiento de marca: qué es y cómo lograrlo",
     excerpt:
       "El posicionamiento es el lugar que tu marca ocupa en la mente de tu cliente. No es tu logo ni tu eslogan: es lo que la gente piensa y siente cuando te nombran. Y define cuánto puedes cobrar.",
@@ -2897,12 +2903,12 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-posicionamiento-de-marca.webp", alt: "Gorra de El Charcutero junto a un pack de cerveza y una caja de chorizo artesanal", w: 1200, h: 750 },
     date: "2026-05-13",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es el posicionamiento de marca",
         parrafo:
-          "Es la percepción que tu cliente tiene de ti frente a la competencia. Una marca bien posicionada no compite por precio: compite por significado. Por eso unas pagan más que otras por lo mismo.",
+          "Es la percepción que tu cliente tiene de ti frente a la competencia. Una marca bien posicionada no compite por precio: compite por significado. Por eso unas cobran más que otras por lo mismo.",
       },
       {
         h2: "Cómo lograrlo (paso a paso)",
@@ -2926,7 +2932,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Para quién", texto: "el cliente concreto al que le sirves mejor que nadie. Si la respuesta es «cualquiera que necesite lo que vendo», todavía no hay posicionamiento." },
           { titulo: "En qué categoría", texto: "con qué te comparan en la cabeza del cliente. A veces la mejor decisión estratégica es cambiar de categoría en vez de competir mejor dentro de la actual." },
-          { titulo: "Qué prometes", texto: "el beneficio principal, uno solo. Dos beneficios es cero beneficios." },
+          { titulo: "Qué prometes", texto: "el beneficio principal, uno solo. Dos beneficios son cero beneficios." },
           { titulo: "Por qué te creen", texto: "la razón para creer: un dato, un método, una trayectoria, algo verificable. Sin esto, la promesa es publicidad." },
         ],
       },
@@ -2974,17 +2980,17 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Se revisa cuando cambia el negocio —nuevo público, nueva oferta, nuevo mercado— o cuando la evidencia dice que los clientes te perciben de una forma que ya no te sirve. Cambiarlo por calendario o por cansancio interno es la forma más rápida de no llegar nunca a ocupar un lugar.",
       },
     ],
-    cierre: "En Suggestion definimos tu posicionamiento antes de diseñar nada. Estrategia primero.",
-    moneyPage: { label: "Construyamos tu marca", href: "/servicios/branding" },
+    cierre: "En Suggestion definimos el posicionamiento antes de diseñar nada. Los planes de branding cuestan S/1,800, S/3,500 y S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["que-es-rebranding", "que-es-neuromarketing", "cuanto-cuesta-registrar-una-marca-en-indecopi"],
   },
   {
     slug: "ia-en-el-marketing",
     categoria: "ia-automatizacion",
-    title: "IA en el Marketing: Qué Sí Funciona en 2026 | Suggestion",
+    title: "IA en el Marketing: Qué Sí Funciona en 2027 | Suggestion",
     description:
-      "Qué usos de la IA en marketing dan resultados reales y cuáles son ruido, por dónde empezar y qué cuidar con los datos de tus clientes. Guía honesta 2026.",
-    h1: "IA en el marketing: qué sí funciona en 2026 (y qué es ruido)",
+      "Qué usos de la IA en marketing dan resultados reales y cuáles son ruido, por dónde empezar y qué cuidar con los datos de tus clientes. Guía 2027.",
+    h1: "IA en el marketing: qué sí funciona en 2027 (y qué es ruido)",
     excerpt:
       "La IA está en todos los discursos de marketing, pero no todo lo que brilla vende. Aquí separamos lo que mueve resultados de lo que solo suena moderno.",
     enCorto: [
@@ -2994,7 +3000,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-ia-en-el-marketing.webp", alt: "Lo que la IA sí hace bien en marketing y lo que necesita siempre a una persona", w: 1200, h: 750 },
     date: "2026-05-20",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Lo que sí funciona",
@@ -3080,8 +3086,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Con cuidado y sabiendo qué hace el servicio con esa información: algunos la usan para entrenar sus modelos. En Perú los datos personales están protegidos por la Ley 29733, así que lo prudente es anonimizar antes de subir cualquier base o conversación.",
       },
     ],
-    cierre: "En Suggestion integramos IA en flujos de trabajo y automatización, con estrategia humana al mando.",
-    moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
+    cierre: "En Suggestion integramos IA en flujos de trabajo y automatización, con una persona al mando. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["como-automatizar-whatsapp", "que-es-un-lead"],
   },
   {
@@ -3089,10 +3095,10 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "inmobiliario",
     title: "Marketing Inmobiliario: Ejemplos que Venden | Suggestion",
     description:
-      "Ejemplos reales de marketing inmobiliario que generan citas y ventas: mensajes, formatos y un caso de 8 lotes vendidos con S/3,000. 2026.",
+      "Ejemplos de marketing inmobiliario y un caso medido: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote.",
     h1: "Marketing inmobiliario: ejemplos de campañas que sí venden lotes",
     excerpt:
-      "Los mejores ejemplos de marketing inmobiliario tienen algo en común: venden valorización, oportunidad y futuro. Aquí ejemplos que funcionan y uno real.",
+      "Los mejores ejemplos de marketing inmobiliario tienen algo en común: venden valorización, oportunidad y futuro. Aquí van los ángulos que funcionan y un caso real con sus cifras.",
     enCorto: [
       "Los ejemplos de marketing inmobiliario que venden no hablan de metros y precio: venden valorización, oportunidad con fecha y proyección de vida.",
       "El formato decide si te creen: un recorrido en video vertical por el terreno real trae menos leads que un anuncio bonito, pero mejor informados.",
@@ -3100,7 +3106,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-marketing-inmobiliario-ejemplos.webp", alt: "Video vertical de recorrido por un terreno y los tres ángulos que venden un lote: valorización, oportunidad con fecha y proyección de vida", w: 1200, h: 750 },
     date: "2026-05-27",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Ejemplos de ángulos que venden",
@@ -3108,13 +3114,17 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Valorización", texto: "“compra en etapa inicial, antes que suba”. Activa al inversor." },
           { titulo: "Oportunidad con tiempo", texto: "“precio de lanzamiento por tiempo limitado”. Urgencia real." },
           { titulo: "Proyección de vida", texto: "mostrar el estilo de vida, no solo el terreno. Activa al comprador de hogar." },
-          { titulo: "Recorrido con drone", texto: "ubicación, avance de obra y entorno en video. Vende lo que una foto no puede." },
+          { titulo: "Recorrido con dron", texto: "ubicación, avance de obra y entorno en video. Vende lo que una foto no puede." },
         ],
       },
       {
         h2: "Un caso real",
         parrafo:
-          "Inmobiliaria Ceinys: con S/3,000 en Meta Ads, la campaña trajo 350 leads, 20 visitas y 8 lotes vendidos. La clave no fue solo el anuncio: fue segmentar bien, una landing que agenda y un seguimiento que no dejó enfriar al interesado.",
+          "Grupo Inmobiliario Ceinys, del 26 de agosto al 29 de septiembre de 2026: con S/4,149.21 en Meta Ads, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). En esos 35 días se cerraron 25 lotes en total; 7 venían de cartera anterior y no se cuentan. En una campaña anterior del mismo cliente, S/3,000 en Meta Ads trajeron 350 leads, 20 visitas y 8 lotes vendidos. En las dos, la clave no fue solo el anuncio: fue segmentar bien, registrar de dónde vino cada contacto y un seguimiento que no dejó enfriar al interesado.",
+        enlaces: [
+          { label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" },
+          { label: "Caso Ceinys: 350 leads, 20 visitas y 8 lotes con S/3,000", href: "/casos/inmobiliaria-ceinys" },
+        ],
       },
       {
         h2: "El patrón detrás de todo ejemplo que vende",
@@ -3136,7 +3146,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Dónde se cae la venta: entre el lead y la visita",
         parrafo:
-          "Los ejemplos que se comparten suelen ser del anuncio, pero el punto donde se pierde el dinero casi siempre está después. En el caso de arriba, de 350 leads llegaron 20 a la visita: eso es menos de 1 de cada 15, y aun así fue suficiente para vender 8 lotes. La diferencia entre una campaña rentable y una que no lo es rara vez está en el creativo; está en cuánto tarda alguien en llamar, en si la visita se agenda con día y hora concretos o queda en «cuando puedas», y en si hay alguien esperando cuando el interesado llega.",
+          "Los ejemplos que se comparten suelen ser del anuncio, pero el punto donde se pierde el dinero casi siempre está después. En la campaña de S/3,000 del caso de arriba, de 350 leads llegaron 20 a la visita: eso es menos de 1 de cada 17, y aun así fue suficiente para vender 8 lotes. La diferencia entre una campaña rentable y una que no lo es rara vez está en el creativo; está en cuánto tarda alguien en llamar, en si la visita se agenda con día y hora concretos o queda en «cuando puedas», y en si hay alguien esperando cuando el interesado llega.",
         bullets: [
           { titulo: "Agenda cerrada, no abierta", texto: "«el sábado a las 10» convierte mucho más que «avísame cuando quieras venir»." },
           { titulo: "Recordatorio antes de la visita", texto: "con la ubicación exacta y el nombre de quien lo va a recibir." },
@@ -3168,7 +3178,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Varía enormemente según el proyecto y el precio. Lo útil es tu propia cadena: cuántos leads llegan a visita y cuántas visitas cierran. Con esos dos porcentajes puedes calcular exactamente cuántos contactos necesitas para la meta del mes.",
       },
       {
-        q: "¿Sirve el video con drone en marketing inmobiliario?",
+        q: "¿Sirve el video con dron en marketing inmobiliario?",
         a: "Sirve cuando responde una pregunta real del comprador: dónde está, qué hay alrededor y en qué estado está la obra. Cuando es solo una toma aérea bonita sin contexto, se ve mucho y decide poco.",
       },
       {
@@ -3176,8 +3186,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Depende de qué problema tengas. Ponerlo reduce el número de leads y sube su calidad, porque filtra a quien no puede pagarlo. No ponerlo genera más volumen y más trabajo de calificación. Si tu equipo comercial está saturado de contactos que no califican, ponerlo suele ser la mejor decisión.",
       },
     ],
-    cierre: "En Suggestion hacemos marketing inmobiliario que llena salas de ventas.",
-    moneyPage: { label: "Llenemos tu sala de ventas", href: "/marketing-inmobiliario" },
+    cierre: "En Suggestion medimos el marketing inmobiliario en lotes vendidos, no en formularios: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026).",
+    moneyPage: { label: "Ver marketing inmobiliario: servicios y casos", href: "/marketing-inmobiliario" },
     relacionados: ["publicidad-inmobiliaria-en-redes", "vender-proyecto-en-preventa"],
   },
   {
@@ -3196,7 +3206,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-vender-proyecto-en-preventa.webp", alt: "Vista aérea de una lotización trazada en terreno desértico", w: 990, h: 619 },
     date: "2026-06-03",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "¿Por qué la preventa es la etapa donde más se vende un proyecto inmobiliario?",
@@ -3229,7 +3239,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "Lanzar sin material es la forma más rápida de quemar presupuesto. Antes del primer sol en pauta:",
         bullets: [
-          { titulo: "Render y recorrido", texto: "imágenes del proyecto terminado y video del terreno. El drone vende ubicación y entorno como ninguna foto." },
+          { titulo: "Render y recorrido", texto: "imágenes del proyecto terminado y video del terreno. El dron vende ubicación y entorno como ninguna foto." },
           { titulo: "Precio de lanzamiento por etapas", texto: "el precio de hoy solo convence si se ve cuánto costará en la siguiente etapa." },
           { titulo: "Plan de pagos escrito", texto: "inicial, número de cuotas y tipo de financiamiento. La primera pregunta real es “¿cómo pago?”." },
           { titulo: "Sala de ventas o punto de atención", texto: "un lugar físico, aunque sea un módulo en el terreno. La preventa se cierra cara a cara." },
@@ -3259,7 +3269,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        h2: "¿Qué medir en una preventa (y qué puedes ignorar)?",
+        h2: "¿Qué medir en una preventa?",
         parrafo:
           "Mide el embudo completo —el camino del interesado desde el anuncio hasta la firma—. Cinco números te dicen dónde se rompe la venta:",
         bullets: [
@@ -3271,14 +3281,15 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        h2: "Caso real: 8 lotes vendidos con S/3,000 de pauta",
+        h2: "Caso real: 18 lotes cerrados a S/230.51 de publicidad por lote",
         parrafo:
-          "Inmobiliaria Ceinys tenía buen producto y un proceso desordenado: interesados sí, citas pocas. La campaña separó los dos públicos, con piezas centradas en la etapa inicial y el precio de lanzamiento, captura por formulario y WhatsApp con respuesta inmediata, y seguimiento hasta la visita. Con S/3,000 en Meta Ads: 350 leads, 20 visitas a sala de ventas y 8 lotes vendidos, equivalentes a S/350K. De 350 interesados, solo 20 se sentaron: lo que cuenta es lo que haces con los contactos.",
+          "Grupo Inmobiliario Ceinys, venta de lotes, del 26 de agosto al 29 de septiembre de 2026: con S/4,149.21 en Meta Ads, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). En el período se cerraron 25 lotes en total; 7 los cerró gente que ya estaba en cartera y por eso no entran en la cuenta. La campaña en Meta y el CRM usaron el mismo nombre de campaña, así que el origen de cada contacto quedó escrito al crearlo, y el reporte cruzó lo que dice Meta con lo que dice el CRM. En una campaña anterior del mismo cliente, de 350 interesados solo 20 llegaron a la visita y se vendieron 8 lotes con S/3,000: lo que cuenta es lo que haces con los contactos.",
+        enlaces: [{ label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" }],
       },
       {
-        h2: "¿Cambia algo vender en preventa en un mercado como Ica?",
+        h2: "¿Cambia algo vender en preventa fuera de Lima?",
         parrafo:
-          "Sí, y a favor. En una plaza regional el boca a boca pesa más: el comprador pregunta por quién está detrás del proyecto antes de ir a verlo, así que la reputación es parte del plan de ventas. Y las distancias son cortas: en Ica, del centro al terreno hay minutos. Puedes agendar la visita para el mismo fin de semana en que el interesado escribió, y esa velocidad vende.",
+          "Sí, y a favor. En una ciudad de provincia el boca a boca pesa más: el comprador pregunta por quién está detrás del proyecto antes de ir a verlo, así que la reputación es parte del plan de ventas. Y las distancias son cortas: en una ciudad como Ica, del centro al terreno hay minutos. Puedes agendar la visita para el mismo fin de semana en que el interesado escribió, y esa velocidad vende.",
       },
     ],
     faq: [
@@ -3292,7 +3303,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cuánto hay que invertir para vender en preventa?",
-        a: "No hay cifra estándar: depende del precio de la unidad, de la competencia en tu zona y de cuántas necesitas colocar. Como referencia real, con Inmobiliaria Ceinys S/3,000 en Meta Ads dieron 350 leads, 20 visitas y 8 lotes vendidos. No es promesa; es prueba de que se puede empezar medido.",
+        a: "No hay cifra estándar: depende del precio de la unidad, de la competencia en tu zona y de cuántas necesitas colocar. Como referencia real, con Grupo Inmobiliario Ceinys S/4,149.21 en Meta Ads dieron 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). No es promesa; es prueba de que se puede empezar medido.",
       },
       {
         q: "¿Cómo logro que el interesado sí llegue a la visita?",
@@ -3304,7 +3315,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre: "En Suggestion armamos la preventa completa: mensaje de lanzamiento, campañas separadas por tipo de comprador, página del proyecto y seguimiento hasta que el interesado se sienta en tu sala de ventas. Si vas a vender un proyecto inmobiliario en preventa, conversemos antes del lanzamiento.",
-    moneyPage: { label: "Hablemos de tu proyecto", href: "/marketing-inmobiliario" },
+    moneyPage: { label: "Ver marketing inmobiliario: servicios y casos", href: "/marketing-inmobiliario" },
     relacionados: ["marketing-inmobiliario-ejemplos", "publicidad-inmobiliaria-en-redes", "como-vender-un-terreno-rapido-en-peru"],
   },
   {
@@ -3323,7 +3334,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-marketing-automotriz-ejemplos.webp", alt: "Activación en la tienda de AutoPlan: camioneta en exhibición, ruleta de premios y la mascota de la marca", w: 1100, h: 688 },
     date: "2026-06-08",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "¿Qué tienen en común los ejemplos de marketing automotriz que sí venden?",
@@ -3352,10 +3363,10 @@ export const BLOG_POSTS: BlogPost[] = [
         enlaces: [{ label: "Qué poner en el anuncio para vender autos", href: "/blog/automotriz/publicidad-para-venta-de-autos" }],
       },
       {
-        h2: "Ejemplo 3: el evento de fin de semana que sale con autos firmados",
+        h2: "Ejemplo 3: el evento que sale con autos firmados",
         foto: propia("/assets/blog/exhibicion-camioneta-plaza-ica.webp", 1100, 825, "Camioneta Mitsubishi L200 exhibida de noche en la Plaza de Armas de Ica, con público y el escenario del aniversario de la ciudad al fondo", "Exhibición de Autoniza en la Plaza de Armas de Ica, durante el aniversario de la ciudad (junio de 2026)."),
         parrafo:
-          "Un sábado de puertas abiertas no vende solo. Vende la convocatoria previa: dos semanas de pauta dirigida a un perfil con intención y capacidad, más una condición que solo existe ese día. Con Autoniza, en Ica, así salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio.",
+          "Un día de puertas abiertas no vende solo. Vende la convocatoria previa: dos semanas de pauta dirigida a un perfil con intención y capacidad, más una condición que solo existe ese día. Con Autoniza, en Ica, así salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio.",
         bullets: [
           { titulo: "Qué se hace", texto: "invitación pagada con registro previo, recordatorio el día anterior y la oferta del día por escrito." },
           { titulo: "Por qué funciona", texto: "la fecha límite es verdadera y el cliente ya está frente al auto. Del interés a la firma queda una tarde." },
@@ -3366,7 +3377,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Ejemplo 4: posventa y taller, la mina olvidada del marketing automotriz",
         parrafo:
-          "Casi nadie invierte en el taller y es el ingreso más predecible de un concesionario: cada unidad vendida vuelve por mantenimiento. La posventa te adelanta a que el cliente termine en el taller de la esquina.",
+          "Casi nadie invierte en el taller y es el ingreso más predecible de un concesionario: cada unidad vendida vuelve por mantenimiento. Con la posventa te adelantas a que el cliente termine en el taller de la esquina.",
         bullets: [
           { titulo: "Qué se hace", texto: "mensajes a tu propia base según fecha de compra o kilometraje, con precio y horarios. Paquetes por temporada: revisión antes del feriado largo." },
           { titulo: "Por qué funciona", texto: "le hablas a gente que ya te compró y ya confía. Y quien mantiene su vehículo contigo vuelve cuando toca cambiarlo." },
@@ -3407,7 +3418,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "¿Por dónde empiezas si solo puedes hacer una cosa?",
         parrafo:
-          "Ordena tu base y activa posventa y remarketing: es lo más barato y lo que responde más rápido, porque le hablas a gente que ya te conoce. Recién después mete plata en captación nueva. En marketing automotriz, el error que más presupuesto quema es hacerlo al revés.",
+          "Ordena tu base y activa posventa y remarketing: es lo más barato y lo que responde más rápido, porque le hablas a gente que ya te conoce. Recién después mete plata en captación nueva. En marketing automotriz, el error que más presupuesto quema es hacerlo al revés. Otros tres errores que también queman presupuesto:",
         bullets: [
           { titulo: "Repartir el presupuesto en todo el catálogo", texto: "seis campañas chicas rinden menos que una bien hecha." },
           { titulo: "Prometer una condición y cambiarla en el piso", texto: "el cliente lo cuenta, y eso cuesta más que el descuento." },
@@ -3437,8 +3448,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "En livianos, las primeras citas suelen aparecer en los primeros días de campaña; el cierre depende de tu ciclo y de tu equipo. En camiones y línea amarilla se habla de meses, porque decide un comité. Nadie honesto te garantiza un plazo.",
       },
     ],
-    cierre: "En Suggestion aterrizamos estos ejemplos de marketing automotriz para concesionarios de Ica y del resto del Perú: convocatoria, piso, posventa y base de datos, medidos en unidades vendidas.",
-    moneyPage: { label: "Llena tu piso", href: "/marketing-automotriz" },
+    cierre: "En Suggestion aplicamos estos ejemplos de marketing automotriz con concesionarios de todo el Perú: convocatoria, piso, posventa y base de datos, medidos en unidades vendidas. En dos eventos se vendieron 8 autos: 3 el 22 de mayo y 5 el 25 de junio de 2026.",
+    moneyPage: { label: "Ver marketing automotriz: servicios y casos", href: "/marketing-automotriz" },
     relacionados: ["leads-para-concesionarios", "publicidad-para-venta-de-autos"],
   },
   {
@@ -3459,11 +3470,11 @@ export const BLOG_POSTS: BlogPost[] = [
     // Solo botones y enlaces: «actualizado» no cambia.
     cierralead: {
       texto:
-        "CierraLead, el CRM que hicimos en Suggestion para concesionarios, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, con su campaña de origen, y avisa al jefe de ventas si en 15 minutos nadie lo llamó.",
+        "CierraLead, el CRM que hicimos en Suggestion para equipos de venta, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, con su campaña de origen, y avisa al jefe de ventas si en 15 minutos nadie lo llamó.",
     },
     imagen: { src: fotoPortafolio("relanzamiento-mitsubishi-autoniza", 10), alt: "Asesor mostrando el motor de una camioneta Mitsubishi a un grupo de interesados durante un evento de Autoniza en Ica", w: 1173, h: 880 },
     date: "2026-06-13",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "El problema de los leads “basura”",
@@ -3497,7 +3508,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
         dato: {
           cifra: "21×",
-          texto: "menos probabilidades de calificar un lead si lo contactas a los 30 minutos en vez de a los 5. La media de primera respuesta medida en 2.241 empresas fue de 42 horas: por eso llegar primero sigue siendo una ventaja disponible.",
+          texto: "menos probabilidades de calificar un lead si lo contactas a los 30 minutos en vez de a los 5. La media de primera respuesta medida en 2,241 empresas fue de 42 horas: por eso llegar primero sigue siendo una ventaja disponible.",
           fuente: "Lead Response Management Study (MIT / InsideSales.com) y Oldroyd, McElheran y Elkington, Harvard Business Review",
         },
         // 10-dic-2026: salida al CRM de Suggestion (CierraLead). Solo enlace:
@@ -3507,7 +3518,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Qué preguntar para calificar sin espantar",
         parrafo:
-          "Calificar no es interrogar. Tres preguntas bien puestas separan al comprador real del que está mirando, y ninguna necesita sonar a filtro: se pueden hacer dentro de una conversación normal. Que respondan a lo que cambia la venta: cuándo compra, cómo paga y qué maneja hoy.",
+          "Calificar no es interrogar. Tres preguntas bien puestas separan al comprador real del que está mirando, y ninguna necesita sonar a filtro: se pueden hacer dentro de una conversación normal. Las tres apuntan a lo que cambia la venta: cuándo compra, cómo paga y qué maneja hoy.",
         bullets: [
           { titulo: "Plazo", texto: "«¿para cuándo lo necesitas?» ordena la agenda mejor que cualquier puntaje. Quien responde «este mes» va primero." },
           { titulo: "Forma de pago", texto: "contado o financiado cambia el proceso completo. Si es financiado, saberlo temprano evita ilusionar a quien no va a calificar." },
@@ -3537,19 +3548,19 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Sirve pedir muchos datos en el formulario para filtrar?",
-        a: "Filtra, pero también espanta. Cada campo extra reduce el número de personas que lo completan, y entre las que abandonan hay compradores reales que simplemente tenían prisa. Suele funcionar mejor un formulario corto y una calificación en el primer contacto.",
+        a: "Filtra, pero también espanta. Cada campo extra reduce el número de personas que lo completan, y entre las que abandonan hay compradores reales que simplemente estaban apurados. Suele funcionar mejor un formulario corto y una calificación en el primer contacto.",
       },
       {
         q: "¿Por qué llegan leads que dicen que nunca dejaron sus datos?",
-        a: "Casi siempre son formularios rellenados por error desde el móvil o campañas segmentadas por interés genérico en autos, no por intención de compra. Se corrige apuntando a señales de intención —búsquedas de modelo, financiamiento, comparativas— en vez de a quien «le gustan los autos».",
+        a: "Casi siempre son formularios llenados por error desde el celular o campañas segmentadas por interés genérico en autos, no por intención de compra. Se corrige apuntando a señales de intención —búsquedas de modelo, financiamiento, comparativas— en vez de a quien «le gustan los autos».",
       },
       {
         q: "¿Cuántas veces conviene insistir con un lead que no responde?",
         a: "Más de lo que la mayoría hace y de forma más espaciada. Varios intentos repartidos en semanas, por canales distintos y con un motivo nuevo cada vez, rinden mucho más que tres llamadas el mismo día. Lo que quema al contacto es repetir el mismo mensaje.",
       },
     ],
-    cierre: "En Suggestion generamos y calificamos leads conectados a tu equipo comercial, para que ninguno se pierda.",
-    moneyPage: { label: "Quiero leads que cierren", href: "/marketing-automotriz" },
+    cierre: "En Suggestion generamos y calificamos leads conectados a tu equipo comercial, con aviso al asesor y al jefe de ventas para que cada contacto tenga respuesta a tiempo. Hemos atendido 19 marcas de vehículos.",
+    moneyPage: { label: "Ver marketing automotriz: servicios y casos", href: "/marketing-automotriz" },
     relacionados: ["marketing-automotriz-ejemplos", "publicidad-para-venta-de-autos"],
   },
   {
@@ -3568,7 +3579,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-publicidad-para-venta-de-autos.webp", alt: "Prueba de manejo de Changan en la vía pública de Ica, con interesados junto a la unidad", w: 1169, h: 731 },
     date: "2026-06-17",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "¿Qué mensaje mueve la decisión de comprar un auto?",
@@ -3598,7 +3609,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "La diferencia está en el filtro. Un anuncio que le habla a todos junta clics baratos y quema al equipo comercial. Uno que filtra dice la cuota, nombra el modelo y pide una cita.",
         sub: [
-          { h3: "Menciona la condición, aunque descarte gente", texto: "Si el financiamiento exige un inicial del 20%, dilo. El que no califica te ahorra dos llamadas." },
+          { h3: "Menciona la condición, aunque descarte gente", texto: "Si el financiamiento exige una inicial del 20 %, dilo. El que no califica te ahorra dos llamadas." },
           { h3: "Pide una cita, no un “me interesa”", texto: "“Agenda tu prueba” trae menos leads que “más información”, pero una parte real de ellos aparece." },
           { h3: "Muestra la unidad que sí tienes", texto: "El render de catálogo genera desconfianza cuando el comprador llega y ve otra cosa." },
         ],
@@ -3606,7 +3617,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "¿Se vende igual un liviano que un camión o una máquina de línea amarilla?",
         parrafo:
-          "No, y confundirlos sale caro. Desde Ica hemos atendido 19 marcas de vehículos —livianos, camiones y línea amarilla (maquinaria pesada de construcción y movimiento de tierra)— y el comprador no se parece en nada.",
+          "No, y confundirlos sale caro. Hemos atendido 19 marcas de vehículos —livianos, camiones y línea amarilla (maquinaria pesada de construcción y movimiento de tierra)— y el comprador no se parece en nada.",
         sub: [
           { h3: "Liviano: decisión personal y rápida", texto: "Semanas, a veces días. Decide una familia, pesa la cuota y la emoción cuenta." },
           { h3: "Camión y línea amarilla: decisión empresarial y larga", texto: "Meses, y no decide una sola persona. El argumento es el costo de operación, los repuestos, el respaldo del taller y el leasing (arrendamiento con opción de compra)." },
@@ -3627,14 +3638,14 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Qué hacer con el lead en los primeros minutos",
         parrafo:
-          "El mejor anuncio sin seguimiento es plata a medias. La ventana es corta: el interesado consulta a tres o cuatro concesionarios la misma tarde, y quien contesta primero se queda con la visita. Lo mínimo que tiene que estar resuelto antes de prender la pauta: alguien que conteste por WhatsApp antes de cinco minutos y un primer mensaje que proponga dos horarios concretos para la prueba de manejo. Cómo calificar sin espantar, cuántas veces insistir y por qué el seguimiento vale más que el volumen lo contamos en el artículo de leads para concesionarios.",
+          "El mejor anuncio sin seguimiento rinde la mitad. La ventana es corta: el interesado consulta a tres o cuatro concesionarios la misma tarde, y quien contesta primero se queda con la visita. Lo mínimo que tiene que estar resuelto antes de prender la pauta: alguien que conteste por WhatsApp antes de cinco minutos y un primer mensaje que proponga dos horarios concretos para la prueba de manejo. Cómo calificar sin espantar, cuántas veces insistir y por qué el seguimiento vale más que el volumen lo contamos en el artículo de leads para concesionarios.",
         enlaces: [{ label: "Leads para concesionarios que sí cierran", href: "/blog/automotriz/leads-para-concesionarios" }],
       },
       {
         h2: "Eventos y activaciones: la pauta que se cierra el mismo día",
         parrafo:
           "Un evento en el concesionario convierte la publicidad en una fecha, y una fecha le pone plazo al indeciso. La clave está en la convocatoria: si llenas el local de paseantes, gastaste en gaseosa. Con Autoniza, en Ica, trabajamos convocatoria segmentada previa, activación en el punto y cierre en piso: 8 autos vendidos en 2 eventos —3 el 22 de mayo y 5 el 25 de junio—, firmados el mismo día.",
-        enlaces: [{ label: "El evento de fin de semana que sale con autos firmados, paso a paso", href: "/blog/automotriz/marketing-automotriz-ejemplos" }, { label: "Caso Autoniza: 8 autos vendidos en 2 eventos", href: "/casos/autoniza-eventos" }],
+        enlaces: [{ label: "El evento que sale con autos firmados, paso a paso", href: "/blog/automotriz/marketing-automotriz-ejemplos" }, { label: "Caso Autoniza: 8 autos vendidos en 2 eventos", href: "/casos/autoniza-eventos" }],
       },
       {
         h2: "Cómo medir si la publicidad para venta de autos funcionó",
@@ -3655,7 +3666,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Conviene poner el precio o la cuota en el anuncio?",
-        a: "En la mayoría de casos, sí. Ocultarlo trae más formularios, pero muchos se caen en la primera llamada al escuchar la cifra. Publicar la cuota o el inicial te deja un lead más caro por unidad y mucho más barato por venta.",
+        a: "En la mayoría de casos, sí. Ocultarlo trae más formularios, pero muchos se caen en la primera llamada al escuchar la cifra. Publicar la cuota o la inicial hace que cada lead te salga más caro, pero cada venta te sale mucho más barata.",
       },
       {
         q: "¿Cuántos leads necesito para vender un auto?",
@@ -3675,7 +3686,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre: "En Suggestion hemos atendido 19 marcas de vehículos, de livianos a línea amarilla. Armamos tu publicidad para venta de autos con una sola meta: pruebas de manejo agendadas y unidades saliendo del piso.",
-    moneyPage: { label: "Pongamos a vender tu concesionario", href: "/marketing-automotriz" },
+    moneyPage: { label: "Ver marketing automotriz: servicios y casos", href: "/marketing-automotriz" },
     relacionados: ["marketing-automotriz-ejemplos", "leads-para-concesionarios"],
   },
   {
@@ -3683,7 +3694,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "sectores",
     title: "Cómo Vender Pisco y Vino por Internet | Suggestion",
     description:
-      "Cómo vender pisco y vino por internet desde tu bodega de Ica: marca, tienda, campañas por ocasión y enoturismo, con las cifras reales del sector. 2026.",
+      "Cómo vender pisco y vino por internet desde tu bodega: marca, tienda, campañas por ocasión y enoturismo, con las cifras de la denominación de origen.",
     h1: "Cómo vender pisco y vino por internet (sin perder la tradición)",
     excerpt:
       "Tu pisco gana medallas pero se vende casi solo en la puerta de la bodega. Internet puede llevarlo a todo el Perú si lo haces con marca y estrategia. Esto es lo que funciona.",
@@ -3694,7 +3705,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-vender-pisco-y-vino-por-internet.webp", alt: "Botella de pisco y las fechas que concentran la venta: Día del Pisco Sour, Vendimia, Fiestas Patrias y regalo corporativo", w: 1200, h: 750 },
     date: "2026-06-20",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Primero la marca, después el carrito",
@@ -3718,10 +3729,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Con quién compites",
         parrafo:
-          "Antes de decidir el mensaje conviene mirar el tamaño del vecindario. La denominación de origen no es un club pequeño: hay cientos de productores autorizados, y casi la mitad están en Ica. Eso significa que «pisco de Ica con DO» no te diferencia de nada —lo dice también el de al lado—. Lo que diferencia es todo lo que viene después: el valle concreto, la uva, el método, la familia, el premio verificable.",
+          "Antes de decidir el mensaje conviene mirar el tamaño del vecindario. La denominación de origen no es un club pequeño: hay cientos de productores autorizados, y más de cuatro de cada diez están en Ica. Eso significa que «pisco de Ica con DO» no te diferencia de nada —lo dice también el de al lado—. Lo que diferencia es todo lo que viene después: el valle concreto, la uva, el método, la familia, el premio verificable.",
         dato: {
           cifra: "235",
-          texto: "productores de Ica autorizados a usar la denominación de origen Pisco, de 533 en todo el país: casi la mitad. La región concentra además el 57% de los despachos de exportación.",
+          texto: "productores de Ica autorizados a usar la denominación de origen Pisco, de 533 en todo el país: el 44 %. La región concentra además el 57% de los despachos de exportación.",
           fuente: "Registro de productores autorizados de la DO Pisco (julio de 2025)",
         },
       },
@@ -3741,12 +3752,12 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       },
       {
-        h2: "Las tres ocasiones que concentran la venta",
+        h2: "Las ocasiones que concentran la venta",
         parrafo:
           "El pisco y el vino no se compran de forma pareja durante el año: se concentran en fechas. Preparar esas fechas con antelación —producción, fotografía, campaña y stock— rinde mucho más que publicar de forma constante sin picos.",
         pasos: [
-          { titulo: "Fiestas Patrias y Día del Pisco Sour", texto: "el momento de mayor intención del año para el consumidor nacional. La campaña se prepara semanas antes, no la semana de." },
-          { titulo: "Regalo corporativo de fin de año", texto: "es venta B2B con ticket alto y decisión temprana: las empresas cierran proveedores mucho antes de diciembre. Necesita catálogo, opciones de personalizado y plazos claros." },
+          { titulo: "Fiestas Patrias y Día Nacional del Pisco", texto: "el Día Nacional del Pisco es el cuarto domingo de julio, pegado a Fiestas Patrias: es el momento de mayor intención del año para el consumidor nacional. La campaña se prepara semanas antes, no esa misma semana. El Día del Pisco Sour es otra fecha, el primer sábado de febrero, y pide su propia campaña." },
+          { titulo: "Regalo corporativo de fin de año", texto: "es venta de empresa a empresa (B2B), con montos altos y decisión temprana: las empresas cierran proveedores mucho antes de diciembre. Necesita catálogo, opciones de personalización y plazos claros." },
           { titulo: "Vendimia y temporada de visitas", texto: "aquí el producto no es la botella sino la experiencia. Reservas abiertas y contenido del viñedo con antelación." },
         ],
         nota: {
@@ -3766,7 +3777,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Conviene vender en marketplaces o en tienda propia?",
-        a: "Los marketplaces dan volumen y visibilidad inmediata, pero se quedan comisión y no te dejan construir marca ni base de clientes. La tienda propia cuesta más de arrancar y es donde acumulas valor. Muchas bodegas empiezan en marketplace y van moviendo al comprador recurrente a su propia tienda.",
+        a: "Los marketplaces dan volumen y visibilidad inmediata, pero se quedan comisión y no te dejan construir marca ni base de clientes. La tienda propia cuesta más al arrancar y es donde acumulas valor. Muchas bodegas empiezan en marketplace y van moviendo al comprador recurrente a su propia tienda.",
       },
       {
         q: "¿Vale la pena apostar por la exportación?",
@@ -3777,8 +3788,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "El que muestra lo que no se puede copiar: el viñedo, la destilación, la cata, las manos que trabajan. En una categoría donde el producto se juzga por confianza y tradición, el detrás de escena vale más que cualquier foto de estudio de la botella.",
       },
     ],
-    cierre: "En Suggestion unimos branding premium, e-commerce y enoturismo para que tu bodega venda dentro y fuera de Ica.",
-    moneyPage: { label: "Hagamos crecer tu bodega", href: "/marketing-pisco-vino" },
+    cierre: "En Suggestion trabajamos marca, tienda en línea y enoturismo para bodegas de pisco y vino de cualquier región con denominación de origen. Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período.",
+    moneyPage: { label: "Ver marketing para pisco y vino", href: "/marketing-pisco-vino" },
     relacionados: ["posicionamiento-de-marca", "marketing-para-restaurantes"],
   },
   {
@@ -3786,23 +3797,23 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "sectores",
     title: "Marketing para Agroexportadoras: Abrir Mercados | Suggestion",
     description:
-      "Marketing B2B para agroexportadoras de Ica: web en inglés, certificaciones a la vista, material de feria y seguimiento. Con las cifras reales de la región.",
+      "Marketing para agroexportadoras del Perú: web en inglés, certificaciones a la vista, material de feria y seguimiento. Con las cifras de Ica como ejemplo.",
     h1: "Marketing para agroexportadoras: cómo abrir mercados internacionales",
     excerpt:
-      "En agroexportación, la calidad te mantiene; la confianza te abre puertas. El importador investiga antes de escribir, y lo que encuentra (o no encuentra) define si te considera. Esto es lo que mueve la aguja.",
+      "En agroexportación, la calidad te mantiene; la confianza te abre puertas. El importador investiga antes de escribir, y lo que encuentra (o no encuentra) define si te considera. Esto es lo que pesa en esa decisión.",
     enCorto: [
       "El importador revisa tu web antes de escribirte: tiene que encontrarla en inglés y español, con certificaciones, fichas técnicas, capacidad y trazabilidad.",
-      "Ica es la segunda región agroexportadora del país, detrás de La Libertad, y la uva pesa el 32,8 % de su valor agroexportado (referencia de 2024).",
+      "Ica es la segunda región agroexportadora del país, detrás de La Libertad, y la uva pesa el 32.8 % de su valor agroexportado (referencia de 2024).",
       "Una oportunidad de exportación no se cierra en la feria, se abre ahí: entre el primer contacto y la primera orden pueden pasar meses, y el seguimiento es la mitad del trabajo.",
     ],
     imagen: { src: "/assets/blog/hero-marketing-para-agroexportadoras.webp", alt: "Peso de la uva, la palta, el arándano y el espárrago en el valor agroexportado de Ica, y lo que revisa un importador en la web", w: 1200, h: 750 },
     date: "2026-06-24",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "El importador te googlea antes de escribirte",
         parrafo:
-          "Antes de una ronda o una feria, el comprador internacional revisa tu web. Si encuentra una página profesional —en inglés y español—, con tus certificaciones, fichas técnicas, capacidad y trazabilidad, avanzas. Si encuentra un Facebook desactualizado, no. La presencia digital B2B es hoy parte de tu carta de presentación.",
+          "Antes de una ronda o una feria, el comprador internacional revisa tu web. Si encuentra una página profesional —en inglés y español—, con tus certificaciones, fichas técnicas, capacidad y trazabilidad, avanzas. Si encuentra un Facebook desactualizado, no. La presencia digital ante otras empresas (B2B) es hoy parte de tu carta de presentación.",
       },
       {
         h2: "Lo que necesita tu marca para exportar",
@@ -3814,26 +3825,26 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        h2: "Ica tiene el producto; falta contar la historia",
+        h2: "El producto ya está; falta contar la historia",
         parrafo:
-          "Palta, uva, espárragos: la región exporta de los mejores del mundo, pero muchas empresas compiten solo por precio. Una marca que comunica su calidad, su gente y su responsabilidad se diferencia y negocia mejor. El marketing no reemplaza al producto; lo posiciona para que valga lo que cuesta.",
+          "Palta, uva, espárragos, arándanos: el Perú exporta productos que se venden en decenas de mercados, pero muchas empresas compiten solo por precio. Una marca que comunica su calidad, su gente y su responsabilidad se diferencia y negocia mejor. El marketing no reemplaza al producto; lo posiciona para que valga lo que cuesta.",
       },
       {
-        h2: "El dato que define tu marketing",
+        h2: "La pregunta que define tu marketing: a dónde va tu producción",
         parrafo:
-          "Hay un dato que ordena todas las decisiones de comunicación de una agroexportadora iqueña, y es a dónde va la producción. Cuando prácticamente todo se va afuera, tu público es un comprador profesional al otro lado del mundo que evalúa proveedores. Eso descarta de golpe media estrategia habitual —contenido de recetas, promociones, campañas de temporada local— y pone el foco en otra cosa: credibilidad verificable.",
+          "Hay una pregunta que ordena todas las decisiones de comunicación de una agroexportadora, y es a dónde va la producción. Cuando prácticamente todo se va afuera, tu público es un comprador profesional al otro lado del mundo que evalúa proveedores. Eso descarta de golpe media estrategia habitual —contenido de recetas, promociones, campañas de temporada local— y pone el foco en otra cosa: credibilidad verificable.",
       },
       {
-        h2: "Dónde está Ica hoy",
+        h2: "Un ejemplo regional: dónde está Ica hoy",
         parrafo:
           "Conviene tener el mapa claro, aunque no siempre halague. Ica es la segunda región agroexportadora del país —por detrás de La Libertad— y concentra alrededor de la quinta parte de las exportaciones agrícolas peruanas, con más de setecientas mil toneladas colocadas en unos setenta y cinco mercados. Ser el segundo en un país que lidera varias categorías a nivel mundial sigue siendo una posición muy fuerte, y es un argumento mucho más creíble frente a un importador que cualquier superlativo sin respaldo.",
         tabla: {
           cabeceras: ["Producto", "Peso en el valor agroexportado de Ica"],
           filas: [
-            ["Uva", "32,8%"],
-            ["Palta", "12,5%"],
-            ["Arándano", "10,2%"],
-            ["Espárrago", "5,9%"],
+            ["Uva", "32.8 %"],
+            ["Palta", "12.5 %"],
+            ["Arándano", "10.2 %"],
+            ["Espárrago", "5.9 %"],
           ],
           nota: "Referencia de 2024. La concentración en uva explica por qué muchas empresas de la región compiten en la misma ventana y con el mismo argumento.",
         },
@@ -3841,7 +3852,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Qué mira un importador antes de responderte",
         parrafo:
-          "El comprador internacional hace una criba antes de contestar un solo correo, y la hace con lo que encuentra online. No busca inspiración: busca motivos para descartarte rápido y quedarse con una lista corta. Esto es lo que revisa, más o menos en este orden.",
+          "El comprador internacional hace un filtro antes de contestar un solo correo, y la hace con lo que encuentra online. No busca inspiración: busca motivos para descartarte rápido y quedarse con una lista corta. Esto es lo que revisa, más o menos en este orden.",
         pasos: [
           { titulo: "Que la empresa exista y sea seria", texto: "web propia con dominio corporativo, correos que no sean gratuitos, datos formales y presencia coherente. Un correo de Gmail y un Facebook desactualizado bastan para quedar fuera." },
           { titulo: "Certificaciones vigentes y a la vista", texto: "Global G.A.P., HACCP, BRC, orgánico, comercio justo. No en un PDF que hay que pedir: visibles en la web, con su fecha." },
@@ -3883,8 +3894,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Se mide en campañas, no en semanas. El ciclo va de la feria a la muestra, de la muestra a la auditoría y de ahí a la primera orden, y puede ocupar más de una temporada. Por eso el indicador útil es cuántas oportunidades avanzan de etapa.",
       },
     ],
-    cierre: "En Suggestion construimos tu presencia B2B —web, contenido y marca— para abrir mercados desde Ica al mundo.",
-    moneyPage: { label: "Abramos nuevos mercados", href: "/marketing-agroexportacion" },
+    cierre: "En Suggestion armamos la presencia de la agroexportadora ante compradores de otros países —web, contenido y marca—, para que el importador pueda verificarte antes de contestar. Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período.",
+    moneyPage: { label: "Ver marketing para agroexportación", href: "/marketing-agroexportacion" },
     relacionados: ["como-vender-pisco-y-vino-por-internet", "posicionamiento-de-marca", "como-conseguir-clientes-para-exportar"],
   },
   {
@@ -3898,7 +3909,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La mitad de los problemas con una gigantografía se deciden antes de imprimir: en el material que elegiste y en una medida que desperdicia medio rollo sin que nadie te avise.",
     imagen: { src: "/assets/blog/hero-gigantografias-medidas-materiales-precios.webp", alt: "Banner de gran formato de una tienda Entel sostenido como cortatráfico en un cruce del centro de Nazca", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Medidas, material y precio: la respuesta corta",
@@ -3907,7 +3918,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Medidas más pedidas", texto: "1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m. El rollo más común mide 3.20 m de ancho, y ajustar la pieza a ese ancho evita pagar recorte." },
           { titulo: "Material", texto: "se llama lona o banner: una lona de PVC que se mide en onzas. La de 8 onzas es para interior, la de 11 para exterior de campaña corta y la de 13 o frontlit para exterior permanente. En zonas con mucho viento, malla (mesh), que deja pasar el aire." },
-          { titulo: "Precio", texto: "en el mercado peruano va desde S/18 el m² en lona de interior hasta S/120 en acabados premium (rangos consultados el 4 de octubre de 2026; las fuentes van en la tabla de precios). El diseño y la instalación suelen ir aparte." },
+          { titulo: "Precio", texto: "Suggestion no publica una lista de precios de gigantografías: cotiza cada pedido por WhatsApp con medidas, material, cantidad y fecha. Como referencia, los rangos publicados por otras imprentas del Perú van desde S/18 el m² en lona de interior hasta S/120 en acabados premium (consultados el 4 de octubre de 2026). El diseño y la instalación suelen ir aparte." },
         ],
       },
       {
@@ -3935,36 +3946,39 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Cuánto cuesta una gigantografía en Perú",
         parrafo:
-          "El precio se cotiza por metro cuadrado y baja cuanto más metros pidas: imprimir dos metros sueltos sale bastante más caro por metro que imprimir treinta del mismo material. Estos son los rangos del mercado peruano.",
+          "El precio se cotiza por metro cuadrado y baja cuanto más metros pidas: imprimir dos metros sueltos sale bastante más caro por metro que imprimir treinta del mismo material. En Suggestion no hay una lista de precios publicada: cada pedido se cotiza por WhatsApp con medidas, material, cantidad y fecha de entrega. Estos son los rangos que publican otras imprentas del Perú, para que sepas en qué orden de cifras te mueves.",
         tabla: {
           cabeceras: ["Material", "Precio por m²"],
           filas: [
             ["Lona 8 onzas (interior)", "desde S/18"],
             ["Banner 11 onzas calidad media", "desde S/19.50"],
-            ["Lona 13 onzas / frontlit", "desde S/25, hasta S/50"],
-            ["Vinil adhesivo", "desde S/40, hasta S/70"],
-            ["Tela sublimada", "desde S/60, hasta S/100"],
+            ["Lona 13 onzas / frontlit", "de S/25 a S/50"],
+            ["Vinil adhesivo", "de S/40 a S/70"],
+            ["Tela sublimada", "de S/60 a S/100"],
             ["Acabado premium, cualquier material", "hasta S/120"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026. El extremo bajo sale de la ficha de producto con precio listado de imagoimpresiones.com; el alto, de las referencias que publican imprentaperuana.com y publisistemas.pe. No son tarifas de Suggestion ni una cotización: el precio final depende del material, los metros y los acabados.",
+          // FALTA DATO DEL DUEÑO: precio propio de gigantografías por m² (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otras imprentas del Perú, consultados el 4 de octubre de 2026: el extremo bajo sale de fichas de producto con precio listado; el alto, de referencias publicadas por proveedores del rubro. Son referencias de mercado, no una cotización: el precio final depende del material, los metros y los acabados, y en Suggestion se cotiza por WhatsApp.",
         },
-        dato: {
-          cifra: "S/100 a S/400",
-          texto: "es lo que suelen sumar aparte el diseño y la instalación, y es la partida que más sorprende a quien solo pidió precio por metro cuadrado.",
+        // FALTA DATO DEL DUEÑO: cuánto suman el diseño y la instalación (había «S/100 a S/400» sin fuente; se quitó la cifra).
+        nota: {
+          tipo: "aviso",
+          titulo: "El diseño y la instalación van aparte",
+          texto: "Es la partida que más sorprende a quien solo pidió precio por metro cuadrado. Antes de comparar dos cotizaciones, pregunta si incluyen el diseño y la instalación.",
         },
       },
       {
         h2: "Tamaños y medidas de gigantografía que no te cobran de más",
         parrafo:
-          "Aquí está el ahorro que nadie te ofrece. El material viene en rollos —el más común mide 3.20 metros de ancho— y se cobra lo que se consume del rollo, no lo que mide tu arte. Una pieza de 1.70 metros de alto obliga a cortar un rollo de 3.20 por la mitad y deja 1.50 metros de recorte que alguien paga, y ese alguien eres tú.",
+          "Aquí está el ahorro que nadie te ofrece. El material viene en rollos —el más común mide 3.20 metros de ancho— y el precio se calcula por metro cuadrado de pieza, pero el recorte que deja una medida mal elegida suele terminar en la cotización. Una pieza de 1.70 metros de alto obliga a partir el rollo de 3.20 y deja 1.50 metros de recorte que alguien paga, y ese alguien eres tú.",
         bullets: [
-          { titulo: "Pregunta el ancho del rollo antes de definir la medida", texto: "y ajusta tu diseño a una fracción limpia de ese ancho. Es una conversación de dos minutos que puede bajar bastante el total." },
+          { titulo: "Pregunta el ancho del rollo antes de definir la medida", texto: "y ajusta tu diseño para que entre en ese ancho con el menor recorte posible. Es una conversación de dos minutos que puede bajar el total." },
           { titulo: "Las medidas de banner más pedidas", texto: "1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m. No es casualidad: aprovechan bien el rollo." },
           { titulo: "Suma el ruedo y los ojales", texto: "el dobladillo perimetral consume entre 3 y 5 cm por lado. Si tu medida es exacta por una restricción de la pared, avísalo al cotizar." },
           { titulo: "Para fachadas, mide dos veces", texto: "y toma la medida del espacio disponible, no la del muro completo. Las tuberías, los medidores y los avisos municipales están ahí y no se mueven." },
         ],
         tabla: {
-          cabeceras: ["Medida", "En centímetros", "Área que se cobra"],
+          cabeceras: ["Medida", "En centímetros", "Área de la pieza"],
           filas: [
             ["1 × 2 m", "100 × 200 cm", "2 m²"],
             ["2 × 1 m", "200 × 100 cm", "2 m²"],
@@ -3997,7 +4011,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "No hay una medida estándar: se imprime al tamaño que necesites. Las más pedidas son 1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m, porque aprovechan bien el rollo, que suele medir 3.20 m de ancho.",
       },
       {
-        q: "¿Banner y gigantografía es lo mismo?",
+        q: "¿Banner y gigantografía son lo mismo?",
         a: "En el uso diario, sí: gigantografía, banner y lona nombran la misma pieza impresa en gran formato. Lo que cambia es el material y el acabado según dónde va a estar.",
       },
       {
@@ -4010,7 +4024,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuesta una gigantografía en Perú?",
-        a: "Se cotiza por metro cuadrado. En octubre de 2026 el mercado peruano va desde unos S/18 por m² en lona de interior y S/19.50 en banner de 11 onzas, hasta S/120 por m² en acabados premium. El diseño y la instalación suelen sumar entre S/100 y S/400 aparte. El precio por metro baja cuanto más metros pidas.",
+        a: "Se cotiza por metro cuadrado. En octubre de 2026 los rangos publicados por otras imprentas del Perú iban desde unos S/18 por m² en lona de interior y S/19.50 en banner de 11 onzas, hasta S/120 por m² en acabados premium. El diseño y la instalación suelen ir aparte. El precio por metro baja cuanto más metros pidas. Suggestion cotiza cada pedido por WhatsApp con medidas, material, cantidad y fecha.",
       },
       {
         q: "¿Qué significan las onzas de una lona?",
@@ -4030,7 +4044,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cuánto está una gigantografía por metro?",
-        a: "Se cobra por metro cuadrado: el precio de una gigantografía es su área, ancho por alto, por la tarifa del material. En octubre de 2026 el mercado peruano iba desde unos S/18 por m² en lona de interior hasta S/120 en acabados premium, según fichas de producto con precio listado y referencias publicadas por proveedores del rubro; no son tarifas de Suggestion. Una de 3 × 1 m se cobra como 3 m².",
+        a: "Se cobra por metro cuadrado: el precio de una gigantografía es su área, ancho por alto, por la tarifa del material. En octubre de 2026 el mercado peruano iba desde unos S/18 por m² en lona de interior hasta S/120 en acabados premium, según fichas de producto con precio listado y referencias publicadas por proveedores del rubro. Una de 3 × 1 m tiene 3 m². En Suggestion el precio sale de la cotización por WhatsApp.",
       },
       {
         q: "¿Cuáles son los tamaños de gigantografías más pedidos?",
@@ -4041,7 +4055,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "La que entra en el espacio donde va: mide la pared o el soporte del fondo de fotos y elige la medida de la tabla que más se acerque. Si tiene que cubrir todo el ancho, el rollo da hasta 3.20 m sin uniones.",
       },
     ],
-    cierre: "En Suggestion imprimimos gran formato y lo instalamos, con la pieza pensada para el sitio donde va a estar. Cotizamos según medida, material y cantidad.",
+    cierre: "En Suggestion imprimimos gran formato y lo instalamos, con la pieza pensada para el sitio donde va a estar. Cotizamos por WhatsApp: dinos medidas, material, cantidad y para qué fecha la necesitas.",
     // La página comercial de gigantografías existe desde el 2026-11-14: este
     // artículo tiene 3,441 apariciones en top 10 y no tenía dónde cotizar.
     moneyPage: { label: "Gigantografías en Ica: cotiza la tuya", href: "/servicios/gigantografias" },
@@ -4062,11 +4076,12 @@ export const BLOG_POSTS: BlogPost[] = [
     enCorto: [
       "En Perú lo más pedido es 9 × 5 cm; el estándar internacional es 8.5 × 5.5 cm. Los dos entran en billeteras y tarjeteros; una medida inventada, no.",
       "El estándar profesional es couché de 350 g, y el acabado más elegido, el plastificado mate: no deja huellas y se puede escribir encima.",
-      "En octubre de 2026, el millar a full color por ambas caras con plastificado mate va desde unos S/60 (rangos de mercado). Medio millar no cuesta la mitad: casi todo el costo es preparar la máquina.",
+      "En octubre de 2026, el millar a full color por ambas caras con plastificado mate iba desde unos S/60 (rangos publicados por otras imprentas del Perú). Medio millar no cuesta la mitad: casi todo el costo es preparar la máquina.",
+      "Suggestion no publica una lista de precios de imprenta: cotiza cada pedido por WhatsApp con medida, papel, acabado, cantidad y fecha.",
     ],
     imagen: { src: "/assets/blog/hero-tarjetas-de-presentacion-medidas-y-errores.webp", alt: "Tarjetas de presentación de 9 × 5 cm y de 8.5 × 5.5 cm con sus medidas, en couché de 350 g con plastificado mate", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Las medidas estándar, y por qué conviene respetarlas",
@@ -4107,7 +4122,8 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Bordes redondeados o troquel", "desde S/89, según el troquel"],
             ["Stamping metálico, letterpress o papeles especiales", "hasta S/450"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026: el extremo bajo, de fichas de producto con precio listado de imagoimpresiones.com; el alto, de las referencias que publica imprentaperuana.com. No son tarifas de Suggestion ni una cotización.",
+          // FALTA DATO DEL DUEÑO: precio propio del millar de tarjetas (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otras imprentas del Perú, consultados el 4 de octubre de 2026: el extremo bajo, de fichas de producto con precio listado; el alto, de referencias publicadas por proveedores del rubro. Son referencias de mercado, no una cotización: Suggestion cotiza cada pedido por WhatsApp con medida, papel, acabado, cantidad y fecha.",
         },
       },
       {
@@ -4130,7 +4146,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuesta un millar de tarjetas de presentación en Perú?",
-        a: "En octubre de 2026 el mercado va desde unos S/60 el millar en couché de 350 gramos a full color por ambas caras con plastificado mate, y sube hasta unos S/450 cuando entran acabados especiales como UV sectorizado, stamping metálico o letterpress. El millar es la unidad de venta habitual.",
+        a: "En octubre de 2026 el mercado iba desde unos S/60 el millar en couché de 350 gramos a full color por ambas caras con plastificado mate; con UV sectorizado (un barniz brillante solo en una parte de la tarjeta), desde S/120; y hasta unos S/450 con stamping metálico, letterpress o papeles especiales. El millar es la unidad de venta habitual. Suggestion cotiza cada pedido por WhatsApp.",
       },
       {
         q: "¿Cuál es la medida de una tarjeta de presentación?",
@@ -4149,8 +4165,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "En PDF con el modo de color en CMYK, con sangrado de unos milímetros por lado y las tipografías convertidas a curvas. Pide las especificaciones exactas a tu imprenta antes de diseñar: cada taller tiene sus tolerancias.",
       },
     ],
-    cierre: "En Suggestion diseñamos e imprimimos la papelería de la marca, con el archivo revisado antes de que entre a máquina.",
-    moneyPage: { label: "Imprenta y papelería", href: "/servicios/imprenta" },
+    cierre: "En Suggestion diseñamos e imprimimos la papelería de la marca, con el archivo revisado antes de que entre a máquina. Cotizamos por WhatsApp: dinos medida, papel, acabado, cantidad y para qué fecha las necesitas.",
+    moneyPage: { label: "Ver el servicio de imprenta", href: "/servicios/imprenta" },
     relacionados: ["gigantografias-medidas-materiales-precios", "letreros-para-negocio-cual-elegir", "cuanto-cuesta-un-millar-de-volantes-en-peru"],
   },
   {
@@ -4158,22 +4174,23 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "imprenta-btl",
     title: "Letreros para Negocio: Tipos y Precios | Suggestion",
     description:
-      "Letrero luminoso, letras corpóreas o panel simple: cuál conviene a tu local, qué cuesta en Perú desde S/1,200 y qué permisos municipales necesitas.",
+      "Letrero luminoso, letras corpóreas o panel simple: cuál conviene a tu local, precio de las letras iluminadas en Perú (desde S/1,200) y permisos municipales.",
     h1: "Letreros para negocio: cuál elegir y cuánto cuesta en Perú",
     excerpt:
       "Es la inversión publicitaria que más tiempo va a estar trabajando para ti, y la única que no puedes apagar. Conviene acertar a la primera.",
     enCorto: [
       "El tipo de letrero depende de tu local, no del presupuesto: desde dónde te ven, a qué velocidad pasa quien mira y si necesitas que te vean de noche.",
-      "En octubre de 2026, las letras corpóreas iluminadas van de unos S/1,200 a S/5,000 en formato pequeño o mediano y hasta S/15,000 en gran formato (rangos de mercado). La instalación casi nunca viene en el primer precio.",
+      "En octubre de 2026, las letras corpóreas iluminadas iban de unos S/1,200 a S/5,000 en formato pequeño o mediano y hasta S/15,000 en gran formato (rangos publicados por otros fabricantes del Perú). La instalación casi nunca viene en el primer precio.",
       "Pregunta en tu municipalidad antes de fabricar: la autorización la tramita el negocio y las medidas máximas cambian según el distrito y la vía.",
+      "Suggestion no publica una lista de precios de letreros: cotiza por WhatsApp con el tipo de letrero, las medidas, el lugar y la fecha.",
     ],
     imagen: { src: "/assets/blog/hero-letreros-para-negocio-cual-elegir.webp", alt: "Fachada de un negocio de ejemplo con letras corpóreas iluminadas y letrero de bandera, junto a los tipos de letrero según el local", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué tipo de letrero necesita tu local",
-        foto: foto("xcmg-linea-amarilla-ica", 12, "Letras corpóreas iluminadas montadas sobre la fachada de un local comercial", "Letras corpóreas retroiluminadas sobre fachada. Es el formato que se sigue leyendo de noche sin depender del alumbrado de la calle, y el que más encarece el mantenimiento."),
+        foto: foto("xcmg-linea-amarilla-ica", 4, "Fachada de un local comercial con letreros de marca sobre el ingreso y banderas a los lados", "Letreros de fachada sobre el ingreso de un local, de día. El letrero es lo primero que se lee desde la pista: por eso el tipo se elige según desde dónde te ven."),
         parrafo:
           "Lo decide la situación: desde dónde te van a ver, a qué velocidad pasa quien te mira y si necesitas que te vean de noche. Un local de avenida y uno de galería no tienen el mismo problema.",
         tabla: {
@@ -4195,16 +4212,17 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Concepto", "Rango"],
           filas: [
-            ["Letras corpóreas iluminadas, formato pequeño o mediano", "desde S/1,200, hasta S/5,000"],
-            ["Letras corpóreas iluminadas, gran formato", "desde S/3,000, hasta S/15,000"],
-            ["Transporte e instalación", "desde S/200, hasta S/1,000 o más"],
+            ["Letras corpóreas iluminadas, formato pequeño o mediano", "de S/1,200 a S/5,000"],
+            ["Letras corpóreas iluminadas, gran formato", "de S/3,000 a S/15,000"],
+            ["Transporte e instalación", "de S/200 a S/1,000 o más"],
             ["Mantenimiento preventivo anual", "entre 8 % y 12 % del valor de instalación"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, según las referencias que publican publisistemas.pe y ccimasenalizaciones.pe. No son tarifas de Suggestion ni una cotización: el tamaño, el material y el tipo de iluminación mueven mucho el total.",
+          // FALTA DATO DEL DUEÑO: precio propio de letreros (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otros fabricantes de letreros del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización: el tamaño, el material y el tipo de iluminación mueven mucho el total, y en Suggestion se cotiza por WhatsApp.",
         },
         dato: {
           cifra: "40 % a 60 %",
-          texto: "es lo que baja el costo un letrero de menor tamaño en acrílico con LED básico frente a un proyecto de gran formato. Para un negocio de barrio con tránsito peatonal, suele ser la decisión correcta.",
+          texto: "es lo que baja el costo con un letrero de menor tamaño en acrílico con LED básico frente a un proyecto de gran formato. Para un negocio de barrio con tránsito peatonal, suele ser la decisión correcta.",
         },
       },
       {
@@ -4223,7 +4241,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "La publicidad exterior está regulada por cada municipalidad y la autorización no va incluida en el letrero. Hay municipios que exigen el trámite antes de instalar, con medidas máximas según la vía, y los operativos de retiro existen: en Ica se han retirado paneles colocados sin autorización, con multas de por medio.",
         bullets: [
-          { titulo: "Pregunta en tu municipalidad antes de fabricar", texto: "las medidas máximas y las restricciones por tipo de vía cambian de distrito a distrito, y fabricar primero es cómo se pierde el dinero." },
+          { titulo: "Pregunta en tu municipalidad antes de fabricar", texto: "las medidas máximas y las restricciones por tipo de vía cambian de distrito a distrito, y fabricar primero es como se pierde el dinero." },
           { titulo: "Si alquilas el local, revisa el contrato", texto: "muchos arrendamientos regulan qué se puede instalar en fachada y quién se queda con la estructura al salir." },
           { titulo: "Pide la garantía por escrito", texto: "sobre todo de la parte eléctrica. Un LED que falla a los seis meses en una fachada alta cuesta más desmontar que reparar." },
           { titulo: "Guarda el archivo del diseño", texto: "el día que haya que reponer una letra o rehacer la pieza, tener el arte original te ahorra empezar de cero." },
@@ -4257,8 +4275,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Puedes, pero solo funciona si tu marca ya es conocida en la zona. Para un negocio que está empezando, la línea que dice a qué te dedicas suele traer más clientes nuevos que el logo más grande.",
       },
     ],
-    cierre: "En Suggestion diseñamos, fabricamos e instalamos letreros y estructuras, pensados para el punto exacto desde el que te tienen que ver.",
-    moneyPage: { label: "Estructuras y letreros", href: "/servicios/estructuras-publicitarias" },
+    cierre: "En Suggestion diseñamos, fabricamos e instalamos letreros y estructuras, pensados para el punto exacto desde el que te tienen que ver. Cotizamos por WhatsApp: dinos qué tipo de letrero, las medidas, dónde va y para qué fecha.",
+    moneyPage: { label: "Ver el servicio de letreros luminosos", href: "/servicios/letreros-luminosos" },
     relacionados: ["gigantografias-medidas-materiales-precios", "panel-valla-bicivalla-o-vehiculo-rotulado"],
   },
   {
@@ -4266,22 +4284,22 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "imprenta-btl",
     title: "Polos Personalizados para Empresa y Precios | Suggestion",
     description:
-      "Bordado, serigrafía, DTF o sublimado: cuál conviene según tu cantidad. Precios del mercado peruano desde S/8 por prenda y las cantidades mínimas reales.",
+      "Bordado, serigrafía, DTF o sublimado: cuál conviene según tu cantidad. Precios del mercado peruano del marcado, desde S/8 por prenda, y las cantidades mínimas.",
     h1: "Polos personalizados para empresa: qué técnica pedir y cuánto cuesta",
     excerpt:
       "La técnica correcta es la que corresponde a tu cantidad. Pedir serigrafía para doce polos o bordado para quinientos son dos formas distintas de pagar de más.",
     enCorto: [
       "La técnica depende de la cantidad: DTF o vinil textil desde una unidad, bordado desde 12 y serigrafía cuando pasas de unas 50 prendas del mismo diseño.",
-      "En octubre de 2026, el bordado en pecho va desde unos S/8 por prenda a partir de 12 unidades, y el DTF baja de unos S/25 por una sola prenda a unos S/12 por prenda en 50 (rangos de mercado).",
+      "En octubre de 2026, el bordado en pecho iba desde unos S/8 por prenda a partir de 12 unidades, y el DTF (estampado que se imprime en una lámina y se transfiere a la tela con calor) bajaba de unos S/25 por una sola prenda a unos S/12 por prenda en 50. Son precios del marcado, sin la prenda (rangos publicados por otros talleres del Perú).",
       "Hay costos que se pagan una sola vez, como la digitalización del logo para bordado, de S/30 a S/80: pide que te entreguen ese archivo.",
+      "Suggestion no publica una lista de precios de uniformes: cotiza por WhatsApp con la prenda, la técnica, la cantidad y la fecha.",
     ],
     imagen: { src: "/assets/blog/hero-polos-personalizados-para-empresa.webp", alt: "Polo con el logo en el pecho y las tres técnicas de personalización: bordado, DTF y serigrafía, con la cantidad mínima de cada una", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
-        h2: "Las cuatro técnicas, y cuándo usa cada una",
-        foto: foto("mercado-santo-domingo-dfsk", 1, "Equipo de campo con uniforme de marca atendiendo un módulo en la calle", "Uniforme de campo en una activación a pie de calle. Aquí manda que resista el lavado y el sol, no el acabado más fino: la prenda sale a trabajar todos los días."),
+        h2: "Las cuatro técnicas, y cuándo usar cada una",
         parrafo:
           "Casi todo el precio de un polo personalizado lo deciden dos cosas: cuántos pides y qué técnica usas para marcarlos. Y las dos están relacionadas, porque cada técnica tiene un costo de arranque distinto que se reparte entre las prendas del pedido.",
         tabla: {
@@ -4305,9 +4323,10 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Bordado en pecho, desde 12 unidades", "desde S/8"],
             ["DTF en pecho, una sola unidad", "hasta S/25"],
             ["DTF en pecho, 50 prendas del mismo diseño", "desde S/12"],
-            ["Digitalización del logo para bordado, pago único", "desde S/30, hasta S/80"],
+            ["Digitalización del logo para bordado, pago único", "de S/30 a S/80"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, tomados de la lista de precios por tramos que publica chromaestampados.com. Son solo la marca: el costo de la prenda va aparte si no la pones tú. No son tarifas de Suggestion ni una cotización.",
+          // FALTA DATO DEL DUEÑO: precio propio de polos y uniformes (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otro taller de estampados del Perú en su lista de precios por tramos, consultados el 4 de octubre de 2026. Son solo el marcado: el costo de la prenda va aparte si no la pones tú. Son referencias de mercado, no una cotización: Suggestion cotiza cada pedido por WhatsApp.",
         },
         dato: {
           cifra: "De S/25 a S/12",
@@ -4326,13 +4345,13 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        h2: "Elegir la prenda, no solo la marca",
+        h2: "Elegir la prenda, no solo el marcado",
         parrafo:
           "Un polo que nadie se pone no hace publicidad. En clima costero y de trabajo, la tela decide si la prenda vive en el cuerpo del equipo o en el fondo de un cajón.",
         bullets: [
-          { titulo: "Algodón para uso diario", texto: "más cómodo con calor y mejor percibido. Encoge algo al lavarse, así que conviene pedir la talla justa arriba." },
+          { titulo: "Algodón para uso diario", texto: "más cómodo con calor y mejor percibido. Encoge algo al lavarse, así que conviene pedir una talla más." },
           { titulo: "Poliéster o mezcla para campo y deporte", texto: "seca rápido y aguanta mejor los lavados seguidos. Es la opción obvia para cuadrillas y activaciones." },
-          { titulo: "Pique para la camiseta tipo polo con cuello", texto: "es lo que da aspecto de uniforme formal. El cuello se deforma con el uso: ahí el gramaje importa." },
+          { titulo: "Piqué para el polo con cuello", texto: "es lo que da aspecto de uniforme formal. El cuello se deforma con el uso: ahí el gramaje importa." },
           { titulo: "Cuidado con la talla única", texto: "no existe. Un pedido sin curva de tallas termina con prendas que no se pone nadie y con gente usando la de otro." },
         ],
         nota: {
@@ -4344,7 +4363,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuesta personalizar un polo en Perú?",
-        a: "En octubre de 2026 el bordado en pecho va desde unos S/8 por prenda a partir de 12 unidades, más la digitalización del logo, que se paga una vez y cuesta entre S/30 y S/80. El estampado DTF está en unos S/25 si pides una sola unidad y baja a unos S/12 por prenda a partir de 50. Esos montos son por la marca; la prenda va aparte si no la pones tú.",
+        a: "En octubre de 2026 el bordado en pecho iba desde unos S/8 por prenda a partir de 12 unidades, más la digitalización del logo, que se paga una vez y cuesta entre S/30 y S/80. El estampado DTF está en unos S/25 si pides una sola unidad y baja a unos S/12 por prenda a partir de 50. Esos montos son por el marcado; la prenda va aparte si no la pones tú.",
       },
       {
         q: "¿Cuál es la cantidad mínima?",
@@ -4356,15 +4375,15 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Puedo llevar mis propios polos?",
-        a: "Casi siempre sí, y baja bastante el precio final porque pagas solo la marca. Consúltalo antes: algunos talleres no asumen responsabilidad si la prenda que llevas se daña en el proceso, y conviene saberlo de entrada.",
+        a: "Casi siempre sí, y baja bastante el precio final porque pagas solo el marcado. Consúltalo antes: algunos talleres no asumen responsabilidad si la prenda que llevas se daña en el proceso, y conviene saberlo de entrada.",
       },
       {
         q: "¿Cuánto tarda un pedido?",
         a: "Un pedido corto con DTF puede salir en días; bordado y serigrafía en volumen se miden en semanas, sobre todo si hay que conseguir la prenda en todas las tallas. Si tienes una fecha de evento, cuéntala hacia atrás e incluye tiempo para aprobar una muestra.",
       },
     ],
-    cierre: "En Suggestion producimos uniformes y merchandising con la técnica que corresponde a tu cantidad.",
-    moneyPage: { label: "Merchandising y uniformes", href: "/servicios/merchandising" },
+    cierre: "En Suggestion producimos uniformes y merchandising con la técnica que corresponde a tu cantidad. Cotizamos por WhatsApp: dinos qué prenda, cuántas, cómo va el logo y para qué fecha.",
+    moneyPage: { label: "Ver el servicio de merchandising y uniformes", href: "/servicios/merchandising" },
     relacionados: ["merchandising-corporativo-que-regalar", "material-pop-punto-de-venta"],
   },
   {
@@ -4372,22 +4391,23 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "imprenta-btl",
     title: "Merchandising Corporativo: Qué Regalar, Precios | Suggestion",
     description:
-      "Qué artículos promocionales se quedan en el escritorio y cuáles acaban en un cajón. Precios del mercado peruano desde S/0.60 y cantidades mínimas reales.",
+      "Qué artículos promocionales se quedan en el escritorio y cuáles acaban en un cajón. Precios del mercado peruano desde S/0.60 y cantidades mínimas.",
     h1: "Merchandising corporativo: qué regalar para que no acabe en un cajón",
     excerpt:
-      "Un buen regalo corporativo sigue encima del escritorio seis meses después. Son dos cosas muy distintas.",
+      "Un regalo corporativo cualquiera acaba en un cajón esa misma semana. Uno bueno sigue encima del escritorio seis meses después. Son dos cosas muy distintas.",
     enCorto: [
       "Un regalo corporativo funciona cuando se queda a la vista donde tu cliente trabaja o vive: un objeto de uso diario supera a uno espectacular que se guarda.",
       "La cantidad mínima decide si una pieza es viable para un negocio pequeño: la mayoría arranca en 50 unidades y los lapiceros suelen pedir 100.",
       "Cuanto más discreto el logo, más se usa el objeto. Y no pidas de más lo que caduca, como agendas y calendarios.",
+      "Suggestion no publica una lista de precios de merchandising: cotiza por WhatsApp con el artículo, la cantidad, cómo va la marca y la fecha.",
     ],
     imagen: { src: "/assets/blog/hero-merchandising-corporativo-que-regalar.webp", alt: "Gorra azul bordada con los logos de Renault y Alpine", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "La única pregunta que importa",
-        foto: foto("xcmg-linea-amarilla-ica", 2, "Entrega de una réplica a escala de una máquina como obsequio corporativo", "Una réplica a escala del propio producto como obsequio. Funciona porque se queda en el escritorio de quien decide, que es exactamente donde un regalo corporativo tiene que durar."),
+        foto: foto("xcmg-linea-amarilla-ica", 9, "Entrega de réplicas a escala de una excavadora como obsequio corporativo en un lanzamiento de maquinaria", "Una réplica a escala del propio producto como obsequio. Funciona porque se queda en el escritorio de quien decide, que es exactamente donde un regalo corporativo tiene que durar."),
         parrafo:
           "No es qué regalar, es dónde va a terminar. Un artículo promocional funciona cuando se queda a la vista en el espacio donde tu cliente trabaja o vive, porque ahí es donde hace su trabajo: recordarte sin que tú estés. Todo lo demás —que sea original, que guste en el momento, que se vea caro— es secundario a eso.",
         bullets: [
@@ -4410,7 +4430,8 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Llavero, línea premium", "hasta S/14.62", "50 unidades"],
             ["USB grabado con láser y caja de regalo", "según capacidad", "50 unidades"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, tomados de fichas de producto con precio listado de zumomerchandising.com y publiventa.pe. No son tarifas de Suggestion ni una cotización.",
+          // FALTA DATO DEL DUEÑO: precio propio de merchandising (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otros proveedores de merchandising del Perú en fichas de producto con precio listado, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización: Suggestion cotiza cada pedido por WhatsApp.",
         },
       },
       {
@@ -4464,11 +4485,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Con cuánta anticipación hay que pedirlo?",
-        a: "Para campañas de fin de año, con meses. Es la temporada en la que todos los proveedores están saturados, los plazos se estiran y el stock de los artículos más pedidos se agota. Pedir en noviembre para diciembre es cómo se termina regalando lo que quedaba.",
+        a: "Para campañas de fin de año, con meses. Es la temporada en la que todos los proveedores están saturados, los plazos se estiran y el stock de los artículos más pedidos se agota. Pedir en noviembre para diciembre es como se termina regalando lo que quedaba.",
       },
     ],
-    cierre: "En Suggestion producimos merchandising elegido según dónde va a terminar.",
-    moneyPage: { label: "Merchandising corporativo", href: "/servicios/merchandising" },
+    cierre: "En Suggestion producimos merchandising elegido según dónde va a terminar. Cotizamos por WhatsApp: dinos qué artículo, cuántas unidades, cómo va tu marca y para qué fecha.",
+    moneyPage: { label: "Ver el servicio de merchandising", href: "/servicios/merchandising" },
     relacionados: ["regalos-corporativos-de-navidad", "polos-personalizados-para-empresa", "material-pop-punto-de-venta"],
   },
   {
@@ -4480,7 +4501,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "imprenta-btl",
     title: "Regalos Corporativos de Navidad para Clientes | Suggestion",
     description:
-      "Qué regalar a clientes y a tu equipo esta Navidad, cómo repartir el presupuesto en dos niveles y qué todavía llegas a personalizar si pides en noviembre.",
+      "Qué regalar a clientes y a tu equipo en Navidad, cómo repartir el presupuesto en dos niveles y qué todavía llegas a personalizar si pides en noviembre.",
     h1: "Regalos corporativos de Navidad: qué regalar y cómo llegar a tiempo",
     excerpt:
       "En diciembre tu regalo no compite con nada del resto del año: compite con todos los demás regalos que tu cliente recibe esa misma semana. Gana el que llega antes, se usa y dice algo de quien lo manda.",
@@ -4488,10 +4509,11 @@ export const BLOG_POSTS: BlogPost[] = [
       "Reparte el presupuesto en dos niveles: pocos regalos buenos para los clientes que más pesan y uno útil y sencillo para el resto.",
       "A mediados de noviembre conviene elegir artículos que el proveedor ya tiene en stock y personalizarlos con grabado o impresión, no fabricar desde cero ni importar.",
       "Lo que más se recuerda es un objeto de uso diario con la marca discreta, una tarjeta escrita a mano y una entrega antes de la última semana del año.",
+      "Suggestion no publica una lista de precios de regalos corporativos: cotiza por WhatsApp con el artículo, la cantidad y la fecha de entrega.",
     ],
     imagen: { src: "/assets/blog/hero-regalos-corporativos-de-navidad.webp", alt: "Entrega de obsequios corporativos en el lanzamiento de XCMG, en Ica", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Por qué diciembre es distinto",
@@ -4516,13 +4538,13 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Tu propio equipo", "Polo, casaca o mochila de buena calidad, o la canasta navideña", "Lo que tu equipo usa fuera de la oficina también es tu marca"],
             ["Proveedores y aliados", "Algo para compartir en su oficina", "Agradece la relación sin parecer un pago"],
           ],
-          nota: "Si tu empresa es de Ica, un detalle de la región —pisco, vino o tejas— junto al objeto con tu marca suele recordarse más que cualquier artículo de catálogo. Con el alcohol, mejor confirmar antes que la persona lo recibe sin problema.",
+          nota: "Un detalle de tu región —en Ica, por ejemplo, pisco, vino o tejas— junto al objeto con tu marca suele recordarse más que cualquier artículo de catálogo. Con el alcohol, mejor confirmar antes que la persona lo recibe sin problema.",
         },
       },
       {
         h2: "Si pides en noviembre: qué todavía llegas a hacer",
         parrafo:
-          "A estas alturas del año los proveedores están saturados y lo más pedido empieza a agotarse. Todavía se llega, pero cambiando el enfoque: se elige entre lo que hay en stock y se personaliza, en lugar de fabricar algo desde cero.",
+          "En noviembre los proveedores están saturados y lo más pedido empieza a agotarse. Todavía se llega, pero cambiando el enfoque: se elige entre lo que hay en stock y se personaliza, en lugar de fabricar algo desde cero.",
         pasos: [
           { titulo: "Decide hoy la lista y el presupuesto", texto: "cuántas personas, en qué nivel va cada una y cuánto por persona. Sin esa lista nadie te puede cotizar en serio." },
           { titulo: "Elige de lo que hay en stock", texto: "pregunta qué artículos tiene el proveedor disponibles en la cantidad que necesitas. Lo importado a pedido y los empaques fabricados a medida ya no llegan." },
@@ -4533,7 +4555,7 @@ export const BLOG_POSTS: BlogPost[] = [
         nota: {
           tipo: "aviso",
           titulo: "Para el próximo año",
-          texto: "La Navidad sale mejor cuando se decide en septiembre: hay más opciones, se puede fabricar algo propio y los precios todavía no son de temporada alta. Anota la fecha en el calendario de este año.",
+          texto: "La Navidad sale mejor cuando se decide en septiembre: hay más opciones, se puede fabricar algo propio y los precios todavía no son de temporada alta. Anótalo ya en el calendario del próximo año.",
         },
       },
       {
@@ -4548,7 +4570,8 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Llavero, línea estándar", "desde S/1.59", "50 unidades"],
             ["Llavero, línea premium", "hasta S/14.62", "50 unidades"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, tomados de fichas de producto con precio listado de zumomerchandising.com y publiventa.pe. En temporada alta pueden subir. No son tarifas de Suggestion ni una cotización.",
+          // FALTA DATO DEL DUEÑO: precio propio de regalos corporativos (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otros proveedores de merchandising del Perú en fichas de producto con precio listado, consultados el 4 de octubre de 2026. En temporada alta pueden subir. Son referencias de mercado, no una cotización: Suggestion cotiza cada pedido por WhatsApp.",
         },
       },
       {
@@ -4556,9 +4579,9 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "No todos los regalos se tratan igual en el Impuesto a la Renta, y la diferencia se decide al comprar, no al declarar.",
         bullets: [
-          { titulo: "Regalos a clientes concretos", texto: "suelen tratarse como gastos de representación, que solo se deducen hasta el 0.5% de los ingresos brutos del año, con un tope de 40 UIT. Hay que poder demostrar a quién se entregó cada uno." },
+          { titulo: "Regalos a clientes concretos", texto: "suelen tratarse como gastos de representación, que solo se deducen hasta el 0.5 % de los ingresos brutos del año, con un tope de 40 UIT. Hay que poder demostrar a quién se entregó cada uno." },
           { titulo: "Artículos con tu marca repartidos en volumen", texto: "pueden calificar como gasto de publicidad, que no tiene ese tope. La cantidad, el valor y a quién se reparte inclinan la balanza." },
-          { titulo: "Canasta o agasajo para tu equipo", texto: "va por otra regla: los gastos recreativos del personal tienen su propio límite del 0.5% de los ingresos netos, también con tope de 40 UIT." },
+          { titulo: "Canasta o agasajo para tu equipo", texto: "va por otra regla: los gastos recreativos del personal tienen su propio límite del 0.5 % de los ingresos netos, también con tope de 40 UIT." },
         ],
         nota: {
           tipo: "info",
@@ -4592,7 +4615,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Los regalos a clientes se pueden deducir del Impuesto a la Renta?",
-        a: "En general sí, como gastos de representación, hasta el 0.5% de los ingresos brutos del año y con un tope de 40 UIT, siempre que puedas demostrar a quién se entregaron. Los artículos con tu marca repartidos en volumen pueden calificar como publicidad. Confírmalo con tu contador antes de comprar.",
+        a: "En general sí, como gastos de representación, hasta el 0.5 % de los ingresos brutos del año y con un tope de 40 UIT, siempre que puedas demostrar a quién se entregaron. Los artículos con tu marca repartidos en volumen pueden calificar como publicidad. Confírmalo con tu contador antes de comprar.",
       },
       {
         q: "¿Conviene regalar canastas navideñas a los clientes?",
@@ -4601,7 +4624,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cierre:
       "En Suggestion producimos regalos corporativos con tu marca para clientes y equipo. Cuéntanos cuántos necesitas y para cuándo, y confirmamos la fecha de entrega al cotizar.",
-    moneyPage: { label: "Merchandising y regalos corporativos", href: "/servicios/merchandising" },
+    moneyPage: { label: "Ver el servicio de merchandising y regalos corporativos", href: "/servicios/merchandising" },
     relacionados: ["merchandising-corporativo-que-regalar", "polos-personalizados-para-empresa"],
   },
   {
@@ -4617,16 +4640,17 @@ export const BLOG_POSTS: BlogPost[] = [
       "El material POP son las piezas que trabajan dentro de la tienda: jalavistas, rompetráficos, stoppers, exhibidores de mostrador y tótems de piso. Su trabajo es ganar la comparación frente al estante.",
       "Una pieza se entiende en tres segundos o no funciona: una sola idea y, si hay promoción, el número grande.",
       "El fracaso más común es que la pieza nunca salga del almacén: acuerda el espacio con la tienda antes de fabricar y diseña algo que se arme sin instrucciones.",
+      "Suggestion no publica una lista de precios de material POP: cotiza por WhatsApp con la pieza, la medida, el material, la cantidad y la fecha.",
     ],
     imagen: { src: "/assets/blog/hero-material-pop-punto-de-venta.webp", alt: "Stand en un centro comercial con banners de la campaña Conduce tu Rumbo de Pacífico Motors y su código QR", w: 1171, h: 732 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Material POP en punto de venta: qué es y qué hace cada pieza",
-        foto: foto("gira-conduce-tu-rumbo", 6, "Tótem impreso con código QR instalado en un punto de venta durante una campaña", "Un tótem con QR en punto de venta. La pieza no vende sola: lo que hace es dar una razón para escanear, y ahí el que pasaba se vuelve un contacto."),
+        foto: foto("gira-conduce-tu-rumbo", 6, "Banner enrollable con código QR colocado en una estación de servicio durante una campaña", "Un banner enrollable con QR en el punto de venta. La pieza no vende sola: lo que hace es dar una razón para escanear, y ahí el que pasaba se vuelve un contacto."),
         parrafo:
-          "POP viene de «punto de venta»: son las piezas que trabajan dentro de la tienda, donde el cliente ya está y tiene el producto al alcance. A diferencia de la publicidad que convence antes de salir de casa, esta solo tiene que ganar la comparación contra lo que está al lado.",
+          "POP viene del inglés «point of purchase», punto de compra: son las piezas que trabajan dentro de la tienda, donde el cliente ya está y tiene el producto al alcance. A diferencia de la publicidad que convence antes de salir de casa, esta solo tiene que ganar la comparación contra lo que está al lado.",
         tabla: {
           cabeceras: ["Pieza", "Qué hace", "Dónde va"],
           filas: [
@@ -4650,11 +4674,12 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Display de mostrador en cartón", "desde S/8.50", "100 unidades"],
             ["Tótem o display de piso", "desde S/35", "50 unidades"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, según los precios por tramos que publica imprentaperuana.com. No son tarifas de Suggestion ni una cotización: el troquel, el material y la cantidad mueven mucho el precio por pieza.",
+          // FALTA DATO DEL DUEÑO: precio propio de material POP (hoy se cotiza) y confirmar el mínimo del stopper (la tabla dice «según tiraje» y la pregunta frecuente, 100 unidades).
+          nota: "Rangos publicados por otra imprenta del Perú en sus precios por tramos, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización: el troquel, el material y la cantidad mueven mucho el precio por pieza, y en Suggestion se cotiza por WhatsApp.",
         },
         dato: {
           cifra: "El troquel",
-          texto: "es el costo de arranque que explica por qué un tiraje corto parece caro. Se paga una vez y sirve para las reposiciones siguientes: si prevés repetir la pieza, pídelo por escrito y guárdalo.",
+          texto: "es el costo de arranque que explica por qué un tiraje corto parece caro. Se paga una vez y sirve para las reposiciones siguientes: si prevés repetir la pieza, pide por escrito que el troquel queda a tu nombre y dónde se guarda.",
         },
       },
       {
@@ -4707,8 +4732,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Lo más común es cartón corrugado o caple para piezas de campaña, que son económicos y reciclables. Para exhibidores que van a durar meses se usa PVC, acrílico o metal, que cuestan más pero aguantan el trato diario de una tienda.",
       },
     ],
-    cierre: "En Suggestion diseñamos y producimos material POP pensado para la altura y el ángulo desde el que lo van a ver.",
-    moneyPage: { label: "Material POP", href: "/servicios/material-pop" },
+    cierre: "En Suggestion diseñamos y producimos material POP pensado para la altura y el ángulo desde el que lo van a ver. Cotizamos por WhatsApp: dinos qué pieza, la medida, el material, la cantidad y para qué fecha.",
+    moneyPage: { label: "Ver el servicio de material POP", href: "/servicios/material-pop" },
     relacionados: ["merchandising-corporativo-que-regalar", "panel-valla-bicivalla-o-vehiculo-rotulado", "cuanto-cuesta-un-millar-de-volantes-en-peru"],
   },
   {
@@ -4724,14 +4749,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "El panel o la valla dan notoriedad en una vía concreta a quien pasa en auto y se alquilan por mes; la bicivalla llega al peatón, por el recorrido que tú elijas, y se contrata por días.",
       "A la velocidad de una avenida solo se lee la marca y una idea: pocas palabras, muy grandes, y una sola cosa que hacer.",
       "Antes de firmar un alquiler, pregunta si incluye la impresión y el cambio de lona, si tiene iluminación y si el operador tiene autorización municipal.",
+      "Suggestion no publica una lista de precios de publicidad exterior ni de bicivallas: cotiza por WhatsApp con el formato, la zona, los días y la fecha.",
     ],
     imagen: { src: "/assets/blog/hero-panel-valla-bicivalla-o-vehiculo-rotulado.webp", alt: "Bicivalla de Little Caesars con el mensaje «¡Hola Ica!» circulando entre mototaxis por una avenida de Ica", w: 1200, h: 750 },
     date: "2026-10-04",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué hace cada formato",
-        foto: foto("xcmg-linea-amarilla-nazca", 3, "Banderolas de marca instaladas junto a maquinaria en una demostración al aire libre", "Banderolas en el perímetro de una demostración al aire libre. Es el exterior más barato de la lista y el único que se monta y se retira el mismo día."),
+        foto: foto("xcmg-linea-amarilla-nazca", 3, "Banderolas de marca instaladas junto a maquinaria en una demostración al aire libre", "Banderolas en el perímetro de una demostración al aire libre. No están en la tabla de abajo, pero son un quinto formato: se montan y se retiran el mismo día."),
         parrafo:
           "La publicidad exterior se compra de dos maneras distintas: alquilando un espacio que ya existe o fabricando algo que se mueve. Cambia el precio y también el tipo de atención que consigues.",
         tabla: {
@@ -4753,11 +4779,12 @@ export const BLOG_POSTS: BlogPost[] = [
           cabeceras: ["Concepto", "Rango mensual"],
           filas: [
             ["Alquiler de valla en Perú, referencia general", "desde S/2,000, hasta más de S/10,000"],
-            ["Lima, 20 a 24 m²", "desde US$500, hasta US$2,000"],
+            ["Lima, 20 a 24 m²", "de US$500 a US$2,000"],
             ["Lima, ubicaciones premium", "más de US$3,000"],
-            ["Provincias, 24 m²", "desde US$500, hasta US$1,200"],
+            ["Provincias, 24 m²", "de US$500 a US$1,200"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, según las referencias que publican publisistemas.pe y panelespublicitarios.net. La impresión de la lona y la instalación suelen ir aparte. No son tarifas de Suggestion ni una cotización.",
+          // FALTA DATO DEL DUEÑO: precio propio de bicivalla, vehículo rotulado y paneles (hoy se cotiza; el artículo solo trae alquiler de paneles de terceros).
+          nota: "Rangos publicados por otros operadores de paneles del Perú, consultados el 4 de octubre de 2026. La impresión de la lona y la instalación suelen ir aparte. Son referencias de mercado, no una cotización: la bicivalla y el vehículo rotulado se cotizan por WhatsApp según la zona y los días.",
         },
         dato: {
           cifra: "Trimestral o semestral",
@@ -4772,7 +4799,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Pocas palabras, muy grandes", texto: "el mensaje tiene que entenderse sin detenerse. Si hay que leerlo dos veces, ya se pasó de largo." },
           { titulo: "Una sola cosa que hacer", texto: "un panel con teléfono, dirección, web, redes y tres servicios no se llega a leer." },
           { titulo: "Contraste alto", texto: "lo que se lee de lejos es la diferencia de luminosidad entre texto y fondo, no el color de moda." },
-          { titulo: "El ángulo cambia cuánto texto admite", texto: "un panel perpendicular a la marcha se ve durante más tiempo que uno de frente, y eso permite algo más de mensaje." },
+          { titulo: "El ángulo cambia cuánto texto admite", texto: "un panel de frente a la marcha se ve durante más tiempo que uno paralelo a la vía, y eso permite algo más de mensaje." },
         ],
       },
       {
@@ -4813,42 +4840,62 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Sirve para que te reconozcan, no para que te compren en ese momento. Funciona bien combinada con pauta digital: la gente que vio tu marca en la calle responde mejor al anuncio que le aparece después. Medirla sola y esperar ventas directas es pedirle algo que no hace.",
       },
     ],
-    cierre: "En Suggestion producimos publicidad exterior y la elegimos según a quién tienes que llegar.",
-    moneyPage: { label: "Estructuras y publicidad exterior", href: "/servicios/estructuras-publicitarias" },
+    cierre: "En Suggestion producimos publicidad exterior y la elegimos según a quién tienes que llegar. Cotizamos por WhatsApp: dinos qué formato, en qué zona, cuántos días y para qué fecha.",
+    moneyPage: { label: "Ver el servicio de estructuras y publicidad exterior", href: "/servicios/estructuras-publicitarias" },
     relacionados: ["letreros-para-negocio-cual-elegir", "gigantografias-medidas-materiales-precios"],
   },
   {
     slug: "cuanto-cuesta-una-pagina-web-en-peru",
     categoria: "conversion",
-    title: "Cuánto Cuesta una Página Web en Perú 2026 | Suggestion",
+    title: "Cuánto Cuesta una Página Web en Perú 2027 | Suggestion",
     description:
-      "Rangos reales por tipo de web: landing desde S/300, corporativa desde S/2,000, e-commerce desde S/2,500. Qué mueve el precio y qué no viene incluido.",
+      "En Suggestion: landing page S/1,500, web corporativa S/4,000 y tienda en línea S/8,000, más IGV. Los rangos del mercado y lo que se paga aparte.",
     h1: "Cuánto cuesta una página web en Perú",
     excerpt:
-      "La respuesta honesta es que depende, pero eso no sirve de nada. Estos son los rangos del mercado peruano, qué entra en cada uno y qué se paga aparte aunque nadie te lo diga al cotizar.",
+      "«Depende» es cierto, pero no sirve de nada. Estos son los precios de Suggestion, los rangos del mercado peruano, qué entra en cada uno y qué se paga aparte aunque nadie te lo diga al cotizar.",
     enCorto: [
-      "En octubre de 2026, una landing de una sola página va desde unos S/300 y una web informativa desde S/800; una corporativa llega a S/10,000 o más y una tienda virtual a S/15,000 (rangos de mercado).",
+      "En Suggestion una landing page cuesta S/1,500, una web corporativa S/4,000 y una tienda en línea S/8,000, por proyecto y más IGV.",
+      "En el mercado peruano, en octubre de 2026, una landing de una sola página iba desde unos S/300 y una web informativa desde S/800; una corporativa llegaba a S/10,000 y una tienda virtual a S/15,000 (rangos publicados por otras agencias).",
       "Lo que mueve el precio son las integraciones (pagos, CRM, reservas) y quién hace los textos y las fotos.",
       "Construir no es lo mismo que tener: el dominio y el hosting se pagan cada año, y tienen que quedar a nombre de tu empresa.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-una-pagina-web-en-peru.webp", alt: "Precios de una página web en Perú: landing desde S/300, web informativa desde S/800, corporativa desde S/2,000 y tienda virtual desde S/2,500", w: 1200, h: 750 },
     date: "2026-10-05",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
+    whatsappEnCorto: {
+      label: "¿Quieres saber cuánto costaría tu web? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cuesta una página web. Quiero saber cuánto costaría la mía. Rubro: … Qué tiene que hacer la web: …",
+    },
     secciones: [
+      {
+        h2: "Lo que cobra Suggestion por una página web",
+        parrafo:
+          "Son tres planes por proyecto, con precio publicado. El precio final depende del alcance y lo confirmamos antes de empezar.",
+        tabla: {
+          cabeceras: ["Plan", "Precio por proyecto", "Qué incluye"],
+          filas: [
+            ["Landing page", "S/1,500", "Diseño adaptado al celular, formulario de contacto, SEO básico y una revisión"],
+            ["Web corporativa", "S/4,000", "Diseño personalizado, gestor de contenidos, SEO técnico, formularios y capacitación"],
+            ["Tienda en línea", "S/8,000", "Catálogo, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte"],
+          ],
+          nota: "Precios de Suggestion, más IGV. El dominio y el hosting se pagan cada año, como se explica más abajo.",
+        },
+        enlaces: [{ label: "Planes y precios de desarrollo web", href: "/servicios/desarrollo-web" }],
+      },
       {
         h2: "Los rangos del mercado peruano",
         parrafo:
-          "El precio depende de lo que la web tiene que hacer. Una página que solo informa y una que vende y cobra son dos proyectos distintos aunque las dos se llamen «página web».",
+          "El precio depende de lo que la web tiene que hacer. Una página que solo informa y una que vende y cobra son dos proyectos distintos aunque las dos se llamen «página web». Estos son los rangos que publican otras agencias y estudios del Perú.",
         tabla: {
           cabeceras: ["Tipo de web", "Precio referencial", "Para qué sirve"],
           filas: [
-            ["Landing de una sola página", "desde S/300, hasta S/1,500", "Una campaña concreta con un solo objetivo"],
-            ["Web informativa de 5 a 10 páginas", "desde S/800, hasta S/5,000", "Presencia y credibilidad: quién eres y qué haces"],
-            ["Web corporativa", "desde S/2,000, hasta S/10,000", "Canal de venta serio, con medición y formularios que funcionan"],
-            ["Tienda virtual", "desde S/2,500, hasta S/15,000", "Vender en línea, con pagos, stock y envíos"],
-            ["Portal o plataforma a medida", "desde S/8,000, hasta S/50,000", "Sistema con usuarios, procesos o integraciones propias"],
+            ["Landing de una sola página", "de S/300 a S/1,500", "Una campaña concreta con un solo objetivo"],
+            ["Web informativa de 5 a 10 páginas", "de S/800 a S/5,000", "Presencia y credibilidad: quién eres y qué haces"],
+            ["Web corporativa", "de S/2,000 a S/10,000", "Canal de venta serio, con medición y formularios que funcionan"],
+            ["Tienda virtual", "de S/2,500 a S/15,000", "Vender en línea, con pagos, stock y envíos"],
+            ["Portal o plataforma a medida", "de S/8,000 a S/50,000", "Sistema con usuarios, procesos o integraciones propias"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, según los precios que publican hosting.com.pe, gredich.com, 3rcore.com y limadisenoweb.com. No son tarifas de Suggestion ni una cotización.",
+          nota: "Rangos publicados por otras agencias y estudios web del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización.",
         },
         enlaces: [{ label: "Cuánto cuesta una tienda virtual en Perú", href: "/blog/conversion/cuanto-cuesta-una-tienda-virtual-en-peru" }],
       },
@@ -4859,7 +4906,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Las integraciones", texto: "conectar la web con tu pasarela de pago, tu CRM, tu facturación o tu sistema de reservas es donde se va el tiempo. Una web aislada y una conectada no se parecen en nada." },
           { titulo: "El contenido", texto: "los textos y las fotos son trabajo, y alguien los hace. Si no los pones tú, van en el presupuesto; si los pones tú y nunca llegan, el proyecto se queda parado meses." },
-          { titulo: "La velocidad y lo técnico", texto: "que cargue rápido en un celular con señal regular no sale solo. Es trabajo específico, y es la diferencia entre aparecer en Google o no." },
+          { titulo: "La velocidad y lo técnico", texto: "que cargue rápido en un celular con señal regular no sale solo. Es trabajo específico, y es una de las cosas que Google mira para decidir a quién muestra primero." },
           { titulo: "Si está pensada para convertir", texto: "una plantilla bonita y una página diseñada para que el visitante haga algo cuestan distinto porque son oficios distintos." },
         ],
       },
@@ -4900,7 +4947,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuesta una página web en Perú?",
-        a: "En octubre de 2026 el mercado va desde unos S/300 por una landing de una sola página y desde S/800 por una web informativa, hasta S/10,000 o más en una corporativa y S/15,000 en una tienda virtual. Los portales a medida pueden llegar a S/50,000. El rango es amplio por las integraciones y el contenido.",
+        a: "En octubre de 2026 el mercado iba desde unos S/300 por una landing de una sola página y desde S/800 por una web informativa, hasta S/10,000 en una corporativa y S/15,000 en una tienda virtual. Los portales a medida pueden llegar a S/50,000. El rango es amplio por las integraciones y el contenido. En Suggestion, la landing page cuesta S/1,500, la web corporativa S/4,000 y la tienda en línea S/8,000, por proyecto y más IGV.",
       },
       {
         q: "¿El precio incluye el dominio y el hosting?",
@@ -4919,8 +4966,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Sí, y para validar una idea o un negocio muy simple es una opción razonable. El límite aparece cuando necesitas velocidad, control técnico o integraciones: ahí los constructores se quedan cortos y migrar significa rehacer, con el riesgo de perder el posicionamiento que ya tenías.",
       },
     ],
-    cierre: "En Suggestion diseñamos webs rápidas y medidas, pensadas para que el visitante haga algo y para que tú puedas verlo.",
-    moneyPage: { label: "Diseño de páginas web profesionales", href: "/servicios/desarrollo-web" },
+    cierre: "En Suggestion la landing page cuesta S/1,500, la web corporativa S/4,000 y la tienda en línea S/8,000, por proyecto y más IGV. En la página del servicio está lo que incluye cada plan; por WhatsApp te decimos cuál corresponde a lo que necesitas.",
+    moneyPage: { label: "Ver planes y precios de desarrollo web", href: "/servicios/desarrollo-web" },
     relacionados: ["crear-pagina-web-wix-vs-profesional", "como-crear-una-pagina-web", "posicionamiento-web-como-aparecer-en-google"],
   },
   {
@@ -4928,19 +4975,39 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Cuánto Cobra una Agencia de Marketing en Perú | Suggestion",
     description:
-      "Modelos de cobro, rangos reales del mercado peruano desde S/1,500 al mes y la confusión más cara del rubro: el fee no incluye la inversión en pauta.",
+      "Suggestion cobra S/1,500, S/2,500 o S/4,500 al mes más IGV por marketing digital. Los modelos de cobro, los rangos del mercado y por qué la pauta va aparte.",
     h1: "Cuánto cobra una agencia de marketing digital en Perú",
     excerpt:
-      "Hay una confusión que arruina más relaciones entre cliente y agencia que ninguna otra, y aparece en la primera reunión: creer que lo que pagas de fee es lo que se va a invertir en publicidad.",
+      "Hay una confusión que arruina más relaciones entre cliente y agencia que ninguna otra, y aparece en la primera reunión: creer que el honorario que le pagas a la agencia es lo que se va a invertir en publicidad.",
     enCorto: [
-      "En octubre de 2026, el mercado formal peruano va de unos S/1,500 al mes por un community manager junior con una red a S/60,000 en un retainer amplio de agencia full-service, antes de IGV.",
+      "Los planes de marketing digital de Suggestion cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV, con el alcance escrito; la inversión en anuncios va aparte.",
+      "En octubre de 2026, el mercado formal peruano iba de unos S/1,500 al mes por un community manager júnior con una red a S/60,000 en un servicio integral amplio de agencia, antes de IGV.",
       "Cuando la agencia cobra un porcentaje de la inversión en pauta, la comisión habitual va de 12 % a 18 %, según el monto invertido.",
-      "El fee no incluye la publicidad: pide el fee y la inversión en anuncios en líneas separadas, y el alcance mensual por escrito para comparar propuestas.",
+      "El honorario de la agencia no incluye la publicidad: pide el honorario y la inversión en anuncios en líneas separadas, y el alcance mensual por escrito para comparar propuestas.",
     ],
+    whatsappEnCorto: {
+      label: "¿Quieres saber qué plan corresponde a tu negocio? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cobra una agencia de marketing digital. Quiero saber qué plan corresponde a mi negocio. Rubro: … Qué necesito: …",
+    },
     imagen: { src: "/assets/blog/hero-cuanto-cobra-una-agencia-de-marketing-digital-en-peru.webp", alt: "Lo que cobra al mes un community manager o una agencia de marketing en Perú, de S/1,500 a S/60,000, y la comisión de 12 a 18 % sobre la pauta", w: 1200, h: 750 },
     date: "2026-10-05",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
+      {
+        h2: "Lo que cobra Suggestion",
+        parrafo:
+          "Suggestion cobra un monto fijo al mes por un alcance escrito: cuántas redes, cuántas publicaciones y cuántas campañas. La inversión en anuncios va aparte y se le paga a la plataforma.",
+        tabla: {
+          cabeceras: ["Plan de marketing digital", "Precio al mes", "Alcance"],
+          filas: [
+            ["Inicial", "S/1,500", "2 redes sociales, 8 publicaciones al mes y reporte mensual"],
+            ["Profesional", "S/2,500", "4 redes sociales, 15 publicaciones al mes, una campaña publicitaria y reporte quincenal"],
+            ["Empresa", "S/4,500", "Varias campañas, SEO avanzado y reunión semanal"],
+          ],
+          nota: "Precios de Suggestion, más IGV, sin la inversión en anuncios. Son planes de alcance cerrado, no un equipo completo a disposición: por eso cuestan menos que el servicio integral de agencia que aparece más abajo en la tabla del mercado.",
+        },
+        enlaces: [{ label: "Planes y precios de marketing digital", href: "/servicios/marketing-digital" }],
+      },
       {
         h2: "Los tres modelos de cobro",
         parrafo:
@@ -4948,7 +5015,7 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Modelo", "Cómo funciona", "A quién le conviene"],
           filas: [
-            ["Fee mensual fijo", "Un monto acordado por un alcance definido", "Quien quiere previsibilidad y un equipo disponible"],
+            ["Honorario mensual fijo", "Un monto acordado por un alcance definido", "Quien quiere previsibilidad y un equipo disponible"],
             ["Porcentaje sobre la inversión", "La agencia cobra un porcentaje de lo que se gasta en pauta", "Cuentas con inversión alta y estable"],
             ["Por proyecto", "Un monto cerrado por un entregable concreto", "Trabajos acotados: una web, una campaña, un plan"],
           ],
@@ -4963,14 +5030,14 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Servicio", "Mensual"],
           filas: [
-            ["Community manager junior, una red", "desde S/1,500, hasta S/2,500"],
-            ["Community manager sénior, varias redes y pauta básica", "desde S/2,500, hasta S/4,500"],
-            ["Community manager líder con equipo", "desde S/4,500, hasta S/8,000"],
-            ["Agencia full-service, retainer mínimo", "desde S/8,000, hasta S/15,000"],
-            ["Agencia full-service, servicio estándar", "desde S/15,000, hasta S/25,000"],
-            ["Agencia full-service, servicio amplio", "desde S/25,000, hasta S/60,000"],
+            ["Community manager júnior, una red", "de S/1,500 a S/2,500"],
+            ["Community manager sénior, varias redes y pauta básica", "de S/2,500 a S/4,500"],
+            ["Community manager líder con equipo", "de S/4,500 a S/8,000"],
+            ["Agencia de servicio integral, contrato mensual mínimo", "de S/8,000 a S/15,000"],
+            ["Agencia de servicio integral, servicio estándar", "de S/15,000 a S/25,000"],
+            ["Agencia de servicio integral, servicio amplio", "de S/25,000 a S/60,000"],
           ],
-          nota: "Rangos del mercado peruano formal consultados el 4 de octubre de 2026, antes de IGV, según el tarifario 2026 que publica la agencia La Cura (lacura.pe/cifras). No son tarifas de Suggestion ni una cotización.",
+          nota: "Rangos del mercado formal peruano publicados por otra agencia del Perú en su tarifario de 2026, consultados el 4 de octubre de 2026, antes de IGV. Son referencias de mercado, no una cotización.",
         },
         dato: {
           cifra: "12 % a 18 %",
@@ -4978,14 +5045,14 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       },
       {
-        h2: "El fee no incluye la pauta",
+        h2: "El honorario no incluye la pauta",
         parrafo:
           "Es la confusión más cara del rubro y conviene desmontarla antes de firmar nada. Lo que le pagas a la agencia es por el trabajo: estrategia, creatividades, configuración, optimización y reportes. Lo que se gasta en Meta o en Google es dinero que va directo a la plataforma y que no entra en el bolsillo de nadie más. Son dos partidas distintas y las dos salen de tu presupuesto.",
         bullets: [
           { titulo: "Pregúntalo literalmente", texto: "«¿este monto incluye lo que se va a invertir en anuncios?». Si la respuesta no es un sí o un no claro, ya sabes algo importante del proveedor." },
-          { titulo: "Pide las dos cifras separadas", texto: "fee y medios, en líneas distintas de la propuesta. Un presupuesto que las junta es un presupuesto que no vas a poder auditar." },
-          { titulo: "La cuenta publicitaria debe ser tuya", texto: "tú pagas la pauta, tú ves el gasto. Invertir desde la cuenta de la agencia es cómo se pierde la trazabilidad y la cuenta el día que cambias de proveedor." },
-          { titulo: "Cuidado con el fee que se come la pauta", texto: "si pagas S/2,000 de gestión y quedan S/500 para anuncios, no vas a tener campaña: vas a tener un informe mensual sobre casi nada." },
+          { titulo: "Pide las dos cifras separadas", texto: "honorario y medios, en líneas distintas de la propuesta. Un presupuesto que las junta es un presupuesto que no vas a poder auditar." },
+          { titulo: "La cuenta publicitaria debe ser tuya", texto: "tú pagas la pauta, tú ves el gasto. Invertir desde la cuenta de la agencia es como se pierde la trazabilidad y la cuenta el día que cambias de proveedor." },
+          { titulo: "Cuidado con el honorario que se come la pauta", texto: "si pagas S/2,000 de gestión y quedan S/500 para anuncios, no vas a tener campaña: vas a tener un informe mensual sobre casi nada." },
         ],
       },
       {
@@ -5001,18 +5068,18 @@ export const BLOG_POSTS: BlogPost[] = [
         nota: {
           tipo: "aviso",
           titulo: "Una cuenta que ordena la decisión",
-          texto: "Divide el fee mensual entre lo que vale un cliente nuevo para ti. Si la agencia necesita traerte quince clientes al mes solo para pagarse, y tu negocio nunca ha cerrado quince al mes, ese nivel de servicio todavía no te corresponde.",
+          texto: "Divide el honorario mensual entre lo que vale un cliente nuevo para ti. Si la agencia necesita traerte quince clientes al mes solo para pagarse, y tu negocio nunca ha cerrado quince al mes, ese nivel de servicio todavía no te corresponde.",
         },
       },
     ],
     faq: [
       {
         q: "¿Cuánto cobra una agencia de marketing digital en Perú?",
-        a: "En octubre de 2026, el mercado formal va desde unos S/1,500 mensuales por un community manager junior llevando una red, hasta S/60,000 en un retainer amplio de agencia full-service. El rango habitual de una agencia completa para mediana empresa arranca entre S/8,000 y S/15,000 mensuales, antes de IGV y sin contar la inversión en pauta.",
+        a: "En octubre de 2026, el mercado formal iba desde unos S/1,500 mensuales por un community manager júnior llevando una red, hasta S/60,000 en un servicio integral amplio de agencia. El rango habitual de un servicio integral de agencia para mediana empresa arrancaba entre S/8,000 y S/15,000 mensuales, antes de IGV y sin contar la inversión en pauta. Los planes de marketing digital de Suggestion, de alcance cerrado, cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV.",
       },
       {
-        q: "¿El fee incluye el presupuesto de publicidad?",
-        a: "Normalmente no, y es la confusión más cara del rubro. El fee paga el trabajo de la agencia; la inversión en anuncios va directo a Meta o a Google y sale aparte de tu bolsillo. Pide siempre las dos cifras en líneas separadas de la propuesta.",
+        q: "¿El honorario de la agencia incluye el presupuesto de publicidad?",
+        a: "Normalmente no, y es la confusión más cara del rubro. El honorario paga el trabajo de la agencia; la inversión en anuncios va directo a Meta o a Google y sale aparte de tu bolsillo. Pide siempre las dos cifras en líneas separadas de la propuesta.",
       },
       {
         q: "¿Es mejor una agencia o un freelance?",
@@ -5027,28 +5094,48 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Lo suficiente para que haya datos: en pauta, unas semanas para salir del aprendizaje de la plataforma y un par de meses para optimizar con fundamento. Lo que sí se puede exigir desde el primer mes es orden: medición instalada, campañas bien nombradas y un reporte que diga qué se cambia el mes siguiente.",
       },
     ],
-    cierre: "En Suggestion separamos siempre el fee de la inversión en medios, y el reporte mensual termina en qué se cambia.",
-    moneyPage: { label: "Agencia de marketing digital en Perú", href: "/servicios/marketing-digital" },
+    cierre: "En Suggestion el honorario va siempre separado de la inversión en anuncios, y el reporte mensual termina en qué se cambia. Los planes de marketing digital cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV. En la página del servicio está el alcance de cada uno; por WhatsApp te decimos cuál corresponde a tu caso.",
+    moneyPage: { label: "Ver planes y precios de marketing digital", href: "/servicios/marketing-digital" },
     relacionados: ["cuanto-invertir-en-ads-peru", "que-es-el-marketing-digital", "cpl-vs-roas"],
   },
   {
     slug: "cuanto-cuesta-un-logotipo-en-peru",
     categoria: "marca",
-    title: "Cuánto Cuesta un Logotipo en Perú 2026 | Suggestion",
+    title: "Cuánto Cuesta un Logotipo en Perú 2027 | Suggestion",
     description:
-      "Tres rangos reales, desde S/800 hasta S/25,000, y qué entra en cada uno. La diferencia entre un logo y una identidad de marca, y qué archivos exigir.",
+      "En Suggestion, el logo con paleta, tipografías y manual básico cuesta S/1,800 más IGV. Los rangos del mercado, de S/800 a S/25,000, y qué archivos exigir.",
     h1: "Cuánto cuesta un logotipo en Perú",
     excerpt:
-      "Entre una cotización de S/300 y una de S/15,000 no hay un estafador y un honesto: hay dos trabajos completamente distintos que se llaman igual.",
+      "Entre una cotización de S/800 y una de S/25,000 no hay un estafador y un honesto: hay dos trabajos completamente distintos que se llaman igual.",
     enCorto: [
-      "En octubre de 2026, un logo en Perú va de S/800 a S/2,500 con un freelance o estudio pequeño, y de S/3,500 a S/9,000 en un estudio o agencia pequeña con investigación y manual básico (rangos de mercado).",
+      "En Suggestion el logotipo va dentro del plan Inicial de branding: S/1,800, pago único más IGV, con concepto de marca, paleta de colores, tipografías y manual básico.",
+      "En noviembre de 2026, un logo en Perú iba de S/800 a S/2,500 con un freelance o estudio pequeño, y de S/3,500 a S/9,000 en un estudio o agencia pequeña con investigación y manual básico (rangos publicados por otras agencias).",
       "La diferencia de precio no está en el dibujo: está en la investigación previa y en el sistema con el que vas a aplicar el logo. Un logo suelto no es una identidad de marca.",
       "En cualquier rango tienes que recibir el vectorial editable y las versiones horizontal, vertical, a un color y en negativo, con los derechos a tu nombre por escrito.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-logotipo-en-peru.webp", alt: "Precios de un logo en Perú: de S/800 a S/2,500 con un freelance, de S/3,500 a S/9,000 con un estudio y de S/10,000 a S/25,000 con una agencia", w: 1200, h: 750 },
     date: "2026-10-05",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
+    whatsappEnCorto: {
+      label: "¿Quieres saber qué plan corresponde a tu marca? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cuesta un logotipo. Quiero saber qué plan de branding corresponde a mi marca. Rubro: … ¿Ya tengo logo?: …",
+    },
     secciones: [
+      {
+        h2: "Lo que cobra Suggestion por un logo y una marca",
+        parrafo:
+          "Suggestion no vende el logo suelto: lo entrega con lo mínimo que necesita para usarse igual en todas partes. Son tres planes de pago único.",
+        tabla: {
+          cabeceras: ["Plan de branding", "Precio, pago único", "Qué incluye"],
+          filas: [
+            ["Inicial", "S/1,800", "Diagnóstico de la marca actual, propuesta de valor, concepto, logotipo principal, paleta de colores, tipografías y manual básico"],
+            ["Negocio", "S/3,500", "Lo del plan Inicial, más nombre si hace falta, identidad y personalidad de marca, sistema visual completo, aplicaciones para redes y papelería, y manual intermedio"],
+            ["Empresa", "S/6,500", "Lo del plan Negocio, más estrategia de marca completa, tono y voz, arquitectura de marca, aplicaciones para campañas y manual de marca profesional"],
+          ],
+          nota: "Precios de Suggestion, más IGV.",
+        },
+        enlaces: [{ label: "Planes y precios de branding", href: "/servicios/branding" }],
+      },
       {
         h2: "Tres rangos, y qué entra en cada uno",
         parrafo:
@@ -5056,25 +5143,26 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Rango", "Quién lo hace", "Qué incluye"],
           filas: [
-            ["desde S/800, hasta S/2,500", "Freelance o estudio pequeño", "Una o dos rondas de cambios y los archivos editables. Sin estudio de competencia ni manual"],
-            ["desde S/3,500, hasta S/9,000", "Estudio de diseño o agencia pequeña", "Investigación inicial, dos o tres propuestas, tres rondas de ajuste y un manual básico"],
-            ["desde S/10,000, hasta S/25,000", "Agencia con equipo estratégico", "Diagnóstico de marca, definición del ADN, varias rutas conceptuales, manual completo y sistema visual extendido"],
+            ["de S/800 a S/2,500", "Freelance o estudio pequeño", "Una o dos rondas de cambios y los archivos editables. Sin estudio de competencia ni manual"],
+            ["de S/3,500 a S/9,000", "Estudio de diseño o agencia pequeña", "Investigación inicial, dos o tres propuestas, tres rondas de ajuste y un manual básico"],
+            ["de S/10,000 a S/25,000", "Agencia con equipo estratégico", "Diagnóstico de marca, definición del ADN, varias rutas conceptuales, manual completo y sistema visual extendido"],
           ],
-          nota: "Rangos que publica la agencia La Cura en su guía de precios de logos de 2026 (lacura.pe), consultada el 21 de noviembre de 2026. Otras fuentes ponen el piso del freelance más abajo: kom.pe habla de S/200 a S/500 por un logo básico. No son tarifas de Suggestion ni una cotización.",
+          nota: "Rangos publicados por otra agencia del Perú en su guía de precios de logos de 2026, consultada el 21 de noviembre de 2026. Otras fuentes ponen el piso del freelance más abajo, de S/200 a S/500 por un logo básico. Son referencias de mercado, no una cotización.",
         },
       },
       {
         h2: "Un logo no es una identidad de marca",
-        foto: propia("/assets/blog/logo-aura-andina.webp", 1080, 1080, "Logo de Aura Andina: una cordillera dibujada con líneas sobre el nombre de la marca", "El logo de Aura Andina. Un logo suelto se entrega con sus archivos; los empaques se cotizan aparte."),
+        foto: propia("/assets/blog/logo-aura-andina.webp", 1080, 1080, "Logo de Aura Andina: una cordillera dibujada con líneas sobre el nombre de la marca", "El logo de Aura Andina. Un logo suelto se entrega con sus archivos editables."),
         parrafo:
           "Se piden como si fueran lo mismo y son cosas distintas, y de ahí vienen la mitad de las sorpresas al cotizar. El logo es una pieza; la identidad es el sistema que hace que todo lo demás se vea como tú.",
         tabla: {
-          cabeceras: ["Qué pides", "Qué recibes", "Desde"],
+          // FALTA DATO DEL DUEÑO: esta tabla tenía una columna «Desde» (S/800, S/3,500, S/6,500 y S/12,000) sin fuente; se quitó. Falta saber si el rebranding tiene precio propio.
+          cabeceras: ["Qué pides", "Qué recibes"],
           filas: [
-            ["Logotipo suelto", "La marca gráfica y sus archivos", "S/800"],
-            ["Identidad visual completa", "Logo, colores, tipografías y aplicaciones básicas", "S/3,500"],
-            ["Branding integral con manual", "Lo anterior más el criterio escrito de cómo usarlo", "S/6,500"],
-            ["Rebranding de empresa", "Rehacer una marca que ya existe, con su transición", "S/12,000"],
+            ["Logotipo suelto", "La marca gráfica y sus archivos"],
+            ["Identidad visual completa", "Logo, colores, tipografías y aplicaciones básicas"],
+            ["Branding integral con manual", "Lo anterior más el criterio escrito de cómo usarlo"],
+            ["Rebranding de empresa", "Rehacer una marca que ya existe, con su transición"],
           ],
           nota: "Si solo tienes el logo, cada pieza nueva —un volante, un polo, una publicación— es una decisión improvisada. El manual existe para que esas decisiones ya estén tomadas y la marca se vea igual la haga quien la haga.",
         },
@@ -5086,7 +5174,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Cuánto se investiga antes de dibujar", texto: "mirar a la competencia, entender a quién le hablas y decidir qué quieres parecer es trabajo que no se ve en el resultado pero lo determina." },
           { titulo: "Cuántas rutas distintas te muestran", texto: "una propuesta única es una apuesta; tres rutas conceptuales son un proceso. Cuestan distinto porque son horas distintas." },
-          { titulo: "Cuántas rondas de cambios entran", texto: "es la letra que más discusiones provoca. Que esté por escrito y que diga qué pasa con la ronda número cuatro." },
+          { titulo: "Cuántas rondas de cambios entran", texto: "es la cláusula que más discusiones provoca. Que esté por escrito y que diga qué pasa con la ronda número cuatro." },
           { titulo: "Si te entregan el sistema o solo la pieza", texto: "colores, tipografías, versiones y reglas de uso son lo que hace que tu marca aguante fuera de la pantalla donde la aprobaste." },
         ],
       },
@@ -5110,7 +5198,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuesta un logotipo en Perú?",
-        a: "En octubre de 2026 el mercado va desde unos S/800 con un freelance o estudio pequeño, pasa por un rango de S/3,500 a S/9,000 en estudios y agencias pequeñas con investigación y manual básico, y llega hasta S/25,000 en agencias con equipo estratégico. Entre un extremo y otro cambia cuánto criterio y cuánto sistema vienen con el dibujo.",
+        a: "En noviembre de 2026 el mercado iba desde unos S/800 con un freelance o estudio pequeño, pasaba por un rango de S/3,500 a S/9,000 en estudios y agencias pequeñas con investigación y manual básico, y llegaba hasta S/25,000 en agencias con equipo estratégico. Entre un extremo y otro cambia cuánto criterio y cuánto sistema vienen con el dibujo. En Suggestion el logotipo va dentro del plan Inicial de branding: S/1,800, pago único más IGV.",
       },
       {
         q: "¿Cuál es la diferencia entre un logo y una identidad de marca?",
@@ -5129,8 +5217,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Casi nunca por aburrimiento. Un rebranding tiene sentido cuando el negocio cambió —otro público, otra oferta, una fusión— o cuando la marca arrastra un problema real. Cambiarlo cada pocos años destruye el reconocimiento que tanto cuesta construir.",
       },
     ],
-    cierre: "En Suggestion trabajamos la marca como sistema, no como un dibujo: lo que te llevas es el criterio para aplicarla en todo lo demás.",
-    moneyPage: { label: "Branding e identidad de marca", href: "/servicios/branding" },
+    cierre: "En Suggestion trabajamos la marca como sistema, no como un dibujo: lo que te llevas es el criterio para aplicarla en todo lo demás. Los planes de branding cuestan S/1,800, S/3,500 y S/6,500, pago único más IGV. En la página del servicio está lo que incluye cada uno; por WhatsApp te decimos cuál corresponde a tu marca.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["como-crear-un-logo", "cuanto-cuesta-registrar-una-marca-en-indecopi", "posicionamiento-de-marca"],
   },
   {
@@ -5138,31 +5226,33 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "imprenta-btl",
     title: "Cuánto Cuesta un Millar de Volantes en Perú | Suggestion",
     description:
-      "Precios reales desde S/100 el millar en A5 couché full color, por qué el IGV explica la mitad de las diferencias y el costo de repartirlos, que nadie suma.",
+      "Precios del mercado desde S/100 el millar en A5 couché full color, por qué el IGV explica buena parte de las diferencias y el costo de repartirlos.",
     h1: "Cuánto cuesta un millar de volantes en Perú",
     excerpt:
       "Pides tres cotizaciones por lo mismo y vuelven S/100, S/145 y S/260. La mayor parte de esa diferencia se explica con dos datos que casi nunca están en el precio que te mandan.",
     enCorto: [
-      "En octubre de 2026, un millar de volantes A5 a full color por ambas caras va desde unos S/100 en couché de 115 g y desde unos S/140 en couché de 150 g (rangos de mercado).",
+      "En octubre de 2026, un millar de volantes A5 a full color por ambas caras iba desde unos S/100 en couché de 115 g y desde unos S/140 en couché de 150 g (rangos publicados por otras imprentas del Perú).",
+      "Suggestion no publica una lista de precios de volantes: cotiza por WhatsApp con formato, papel, cantidad y fecha, y también hace el volanteo.",
       "Antes de comparar cotizaciones, pregunta si el precio incluye IGV: la diferencia es de 18 % y explica buena parte de los presupuestos que parecen distintos.",
       "Imprimir es lo barato; repartirlos bien es lo que decide si la campaña sirve. Un volante funciona con una sola oferta y un motivo para guardarlo.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-millar-de-volantes-en-peru.webp", alt: "Volante A5 de ejemplo y el precio por millar: desde S/100 en couché de 115 g y desde S/140 en couché de 150 g", w: 1200, h: 750 },
     date: "2026-10-05",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Cuánto cuesta el millar",
         parrafo:
-          "El volante se vende por millar y el formato más pedido en Perú es A5 —media hoja A4— impreso a full color por ambas caras. Esos son los rangos del mercado.",
+          "El volante se vende por millar y el formato más pedido en Perú es A5 —media hoja A4— impreso a full color por ambas caras. Estos son los rangos del mercado.",
         tabla: {
           cabeceras: ["Qué pides", "Precio por millar"],
           filas: [
             ["A5, couché 115 g, full color ambas caras", "desde S/100"],
             ["A5, couché 150 g, full color ambas caras", "desde S/140"],
-            ["A5 o medio oficio, según acabado y gramaje", "desde S/145, hasta S/260"],
+            ["A5 o medio oficio, según acabado y gramaje", "de S/145 a S/260"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, tomados de fichas de producto y referencias de asdisa.com, imprentaperuana.com, peruprint.com y tarjetaspersonalesdelivery.com. Algunas fuentes publican con IGV y otras sin IGV, y eso explica buena parte de la diferencia. No son tarifas de Suggestion ni una cotización.",
+          // FALTA DATO DEL DUEÑO: precio propio del millar de volantes (hoy se cotiza; no hay «desde» publicado).
+          nota: "Rangos publicados por otras imprentas del Perú en fichas de producto y referencias, consultados el 4 de octubre de 2026. Algunas fuentes publican con IGV y otras sin IGV, y eso explica buena parte de la diferencia. Son referencias de mercado, no una cotización: Suggestion cotiza cada pedido por WhatsApp.",
         },
         dato: {
           cifra: "2 a 3 días",
@@ -5199,8 +5289,8 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Una sola oferta", texto: "un volante con ocho servicios no comunica ocho cosas. Si necesitas comunicar todo tu catálogo, eso es un folleto, no un volante." },
           { titulo: "Un motivo para guardarlo", texto: "un descuento con fecha, un cupón recortable o algo útil al reverso. Lo que no da motivo se suelta." },
-          { titulo: "Dirección y referencia, no solo la calle", texto: "en ciudad peruana la referencia vale más que el número: «frente al mercado», «a media cuadra de la plaza»." },
-          { titulo: "Fecha de vencimiento visible", texto: "crea urgencia y además te sirve para medir: todo lo que llegue después de esa fecha ya sabes de dónde no vino." },
+          { titulo: "Dirección y referencia, no solo la calle", texto: "en una ciudad peruana la referencia vale más que el número: «frente al mercado», «a media cuadra de la plaza»." },
+          { titulo: "Fecha de vencimiento visible", texto: "crea urgencia y además te sirve para medir: quien llegue con el volante antes de esa fecha, sabes que vino por él." },
         ],
         nota: {
           tipo: "aviso",
@@ -5231,8 +5321,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Funcionan donde hay tránsito peatonal y una oferta clara y local: un restaurante, una promoción de apertura, un servicio de barrio. Dejan de funcionar cuando se reparten sin criterio o cuando el mensaje intenta explicar todo el negocio. Lo que decide es la medición.",
       },
     ],
-    cierre: "En Suggestion imprimimos volantes y además ayudamos a decidir dónde repartirlos, que es la parte donde se gana o se pierde la campaña.",
-    moneyPage: { label: "Imprenta y volantes", href: "/servicios/imprenta" },
+    cierre: "En Suggestion imprimimos volantes y además ayudamos a decidir dónde repartirlos, que es la parte donde se gana o se pierde la campaña. Cotizamos por WhatsApp: dinos formato, papel, cantidad y para qué fecha.",
+    moneyPage: { label: "Ver el servicio de imprenta", href: "/servicios/imprenta" },
     relacionados: ["gigantografias-medidas-materiales-precios", "tarjetas-de-presentacion-medidas-y-errores", "material-pop-punto-de-venta"],
   },
   {
@@ -5251,7 +5341,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-registrar-una-marca-en-indecopi.webp", alt: "Tasas de Indecopi para registrar una marca: S/534.90 la primera clase, S/533.30 cada clase adicional y S/401.20 para MYPE", w: 1200, h: 750 },
     date: "2026-10-05",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Las tasas publicadas",
@@ -5267,7 +5357,8 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Búsqueda figurativa previa, opcional", "S/38.46 por clase"],
             ["Oposición presentada por un tercero", "S/378.70"],
           ],
-          nota: "Montos recogidos el 4 de octubre de 2026 de seis fuentes peruanas especializadas que coinciden entre sí y en el código de arancel: tramitesperu.com, perugestiona.pe, estudiotarazona.com, abogadosycontadores.pe, modelo.pe y emprendedorperuano.pe. No pudimos confirmarlos en el portal oficial del Estado, que bloquea la consulta automatizada, así que verifica el monto vigente en el canal oficial de Indecopi antes de pagar: las tasas se actualizan por decreto.",
+          // FALTA DATO DEL DUEÑO: confirmar a mano en Indecopi la tasa vigente. Las fuentes del artículo dan S/534.90 y S/401.20; El Peruano (7-nov-2024) publicó S/534.99 y S/401.24.
+          nota: "Montos recogidos el 4 de octubre de 2026 de seis guías peruanas de trámites y estudios legales que coinciden entre sí y en el código de arancel. El diario oficial El Peruano publicó en noviembre de 2024 S/534.99 por la tasa regular y S/401.24 para las MYPE: la diferencia es de céntimos, pero confirma el monto vigente en el canal oficial de Indecopi antes de pagar, porque las tasas se actualizan por decreto.",
         },
         nota: {
           tipo: "aviso",
@@ -5304,7 +5395,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "El honorario de quien lo tramita", texto: "puedes presentarlo tú mismo o encargarlo a un estudio o gestor. Ese honorario va aparte y varía mucho." },
           { titulo: "Las oposiciones", texto: "si un tercero se opone a tu solicitud, el procedimiento se alarga y puede requerir defensa legal." },
-          { titulo: "La renovación", texto: "el registro no es para siempre: vence y hay que renovarlo. Anótalo el día que te lo concedan, porque nadie te va a recordar." },
+          { titulo: "La renovación", texto: "el registro no es para siempre: vence y hay que renovarlo. Anótalo el día que te lo concedan, porque nadie te lo va a recordar." },
           { titulo: "El rediseño, si sale mal", texto: "es el costo oculto más caro. Una marca que no se puede registrar y ya está en la fachada, los uniformes y la papelería se rehace entera." },
         ],
         nota: {
@@ -5339,8 +5430,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "No es obligatorio y se puede presentar por cuenta propia. Encargarlo a un estudio o gestor tiene sentido sobre todo si la búsqueda previa arroja marcas parecidas o si aparece una oposición, que es cuando el trámite deja de ser un formulario y pasa a ser un procedimiento.",
       },
     ],
-    cierre: "En Suggestion diseñamos marcas pensando desde el primer boceto en que se puedan registrar, que es el detalle que evita rehacerlo todo después.",
-    moneyPage: { label: "Branding e identidad de marca", href: "/servicios/branding" },
+    cierre: "En Suggestion diseñamos marcas pensando desde el primer boceto en que se puedan registrar, que es el detalle que evita rehacerlo todo después. Los planes de branding cuestan S/1,800, S/3,500 y S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["cuanto-cuesta-un-logotipo-en-peru", "como-crear-un-logo", "que-es-rebranding"],
   },
   {
@@ -5348,19 +5439,42 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Cuánto Cuesta un Plan de Marketing en Perú | Suggestion",
     description:
-      "Desde S/300 una sesión estratégica hasta S/15,000 un plan completo. Qué estás comprando en cada rango y cómo saber si el plan vale lo que cuesta.",
+      "En Suggestion: Diagnóstico S/1,500 y Plan completo S/3,500, más IGV. En el mercado, de S/300 a S/15,000. Qué compras en cada rango y cómo saber si lo vale.",
     h1: "Cuánto cuesta un plan de marketing en Perú",
     excerpt:
       "Un plan de marketing puede costar S/300 o S/15,000, y los dos pueden ser precios justos. La diferencia está en quién lo ejecuta después.",
     enCorto: [
+      "En Suggestion la consultoría tiene tres planes, más IGV: Diagnóstico, S/1,500 pago único; Plan completo, S/3,500 por proyecto; y Acompañamiento mensual, S/2,000 al mes.",
       "«Plan de marketing» se usa para cuatro cosas distintas: sesión estratégica, diagnóstico, plan como proyecto y acompañamiento mensual. Por eso las cotizaciones no se parecen.",
-      "En octubre de 2026, una sesión estratégica de unas dos horas va desde unos S/300 y un plan estratégico completo, entre S/5,000 y S/15,000 (rangos de mercado).",
+      "En octubre de 2026, una sesión estratégica de unas dos horas iba desde unos S/300 y un plan estratégico completo, entre S/5,000 y S/15,000 (rangos publicados por otras agencias y consultores del Perú).",
       "Vale lo que cuesta si trae un objetivo en número y con fecha, a quién le hablas y quién ejecuta cada cosa. La mayoría de planes fracasa porque nadie los ejecutó.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-plan-de-marketing-en-peru.webp", alt: "Cuatro formas de comprar un plan de marketing y su precio: sesión estratégica, diagnóstico, plan estratégico y acompañamiento mensual", w: 1200, h: 750 },
     date: "2026-10-05",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
+    whatsappEnCorto: {
+      label: "¿Quieres saber qué plan corresponde a tu caso? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cuesta un plan de marketing. Quiero saber qué plan de consultoría corresponde a mi caso. Rubro: … Qué quiero resolver: …",
+    },
     secciones: [
+      {
+        h2: "Lo que cobra Suggestion por un plan de marketing",
+        parrafo:
+          "La consultoría de Suggestion tiene tres planes con precio publicado. Antes de cualquiera de ellos está la consultoría cero: una reunión de 30 minutos, gratis, en la que cuentas tu caso y te llevas qué conviene hacer, en qué orden y con qué servicios.",
+        tabla: {
+          cabeceras: ["Plan de consultoría", "Precio", "Qué incluye"],
+          filas: [
+            ["Diagnóstico", "S/1,500, pago único", "Análisis completo, informe de diagnóstico, recomendaciones y una sesión de presentación"],
+            ["Plan completo", "S/3,500 por proyecto", "Lo del Diagnóstico, más el plan de marketing, 2 meses de seguimiento y sesiones quincenales"],
+            ["Acompañamiento mensual", "S/2,000 al mes", "Consultor dedicado, reuniones semanales y ajustes continuos"],
+          ],
+          nota: "Precios de Suggestion, más IGV.",
+        },
+        enlaces: [
+          { label: "Planes y precios de consultoría", href: "/servicios/consultoria" },
+          { label: "Consultoría cero: 30 minutos, gratis", href: "/consultoria-cero" },
+        ],
+      },
       {
         h2: "Primero: qué estás comprando exactamente",
         parrafo:
@@ -5385,11 +5499,11 @@ export const BLOG_POSTS: BlogPost[] = [
           filas: [
             ["Sesión estratégica de unas dos horas", "desde S/300"],
             ["Diagnóstico con entregables completos", "hasta S/2,500"],
-            ["Plan estratégico como proyecto", "desde S/5,000, hasta S/15,000"],
-            ["Acompañamiento mensual de consultor", "desde S/1,200, hasta S/4,000 al mes"],
-            ["Dirección estratégica externa continuada", "desde S/8,000, hasta S/15,000 al mes"],
+            ["Plan estratégico como proyecto", "de S/5,000 a S/15,000"],
+            ["Acompañamiento mensual de consultor", "de S/1,200 a S/4,000 al mes"],
+            ["Dirección estratégica externa continuada", "de S/8,000 a S/15,000 al mes"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, según los tarifarios que publican robertoargandona.com, flamacreators.com y limarank.pe. No son tarifas de Suggestion ni una cotización.",
+          nota: "Rangos publicados por otras agencias y consultores del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización.",
         },
       },
       {
@@ -5444,8 +5558,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Ningún plan sobrevive intacto al contacto con el mercado; por eso se revisa. Lo que sí es un fracaso es descubrirlo en diciembre. Un plan serio incluye desde el inicio cuándo se revisa y qué señales obligan a cambiar de rumbo.",
       },
     ],
-    cierre: "En Suggestion el plan no termina en un documento: incluye quién ejecuta, qué se mide y cuándo se corrige.",
-    moneyPage: { label: "Consultoría de marketing", href: "/servicios/consultoria" },
+    cierre: "En Suggestion el plan no termina en un documento: incluye quién ejecuta, qué se mide y cuándo se corrige. El Diagnóstico cuesta S/1,500 y el Plan completo S/3,500, más IGV. Si primero quieres saber qué conviene, la consultoría cero es una reunión de 30 minutos, gratis.",
+    moneyPage: { label: "Ver planes y precios de consultoría", href: "/servicios/consultoria" },
     relacionados: ["cuanto-cobra-una-agencia-de-marketing-digital-en-peru", "que-es-el-marketing-digital", "cuanto-invertir-en-ads-peru"],
   },
   {
@@ -5464,7 +5578,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-elegir-una-agencia-de-marketing-digital.webp", alt: "Lista de lo que hay que pedir a una agencia de marketing antes de firmar y señales para desconfiar", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Lo que se evalúa no es la presentación",
@@ -5508,7 +5622,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Lo que tienes que acordar antes de firmar",
         parrafo:
-          "Esto se conversa al empezar, cuando todo el mundo está contento. Dejarlo para el final es cómo se pierden cuentas, públicos y creatividades.",
+          "Esto se conversa al empezar, cuando todo el mundo está contento. Dejarlo para el final es como se pierden cuentas, públicos y creatividades.",
         pasos: [
           { titulo: "A nombre de quién quedan las cuentas", texto: "cuenta publicitaria, perfil de empresa, píxel, analítica y dominio tienen que estar a nombre de tu empresa, con tu correo como administrador." },
           { titulo: "Qué se entrega y con qué frecuencia", texto: "por escrito, con cantidades. «Contenido suficiente» no es una cantidad." },
@@ -5544,8 +5658,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Si están a nombre de tu empresa, no pasa nada: quitas un acceso y sigues. Si están a nombre de la agencia, puedes perder el histórico, los públicos y hasta el perfil de tu negocio. Por eso se acuerda al empezar y no al terminar.",
       },
     ],
-    cierre: "En Suggestion las cuentas quedan siempre a tu nombre y el reporte mensual termina en qué se cambia.",
-    moneyPage: { label: "Agencia de marketing digital en Perú", href: "/servicios/marketing-digital" },
+    cierre: "En Suggestion las cuentas quedan siempre a tu nombre y el reporte mensual termina en qué se cambia. Hay casos publicados con su inversión, su período y su resultado, y los planes tienen el precio a la vista: marketing digital desde S/1,500 al mes más IGV.",
+    moneyPage: { label: "Ver planes y precios de marketing digital", href: "/servicios/marketing-digital" },
     relacionados: ["cuanto-cobra-una-agencia-de-marketing-digital-en-peru", "cuanto-cuesta-un-plan-de-marketing-en-peru", "que-es-el-marketing-digital"],
   },
   {
@@ -5564,7 +5678,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-aparecer-primero-en-google-maps.webp", alt: "Mapa con un negocio de ejemplo destacado y los tres factores con que Google ordena el mapa: relevancia, distancia y prominencia", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-22",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Los tres factores, y cuál puedes mover",
@@ -5644,8 +5758,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Sí, pero con otra configuración: existen los perfiles de área de servicio, para negocios que atienden a domicilio sin que el cliente vaya a una dirección. Se declara la zona que cubres y la dirección no se muestra públicamente.",
       },
     ],
-    cierre: "En Suggestion trabajamos el perfil de empresa junto con la web, porque el posicionamiento local se gana en los dos a la vez.",
-    moneyPage: { label: "Posicionamiento web (SEO)", href: "/servicios/seo" },
+    cierre: "En Suggestion trabajamos el perfil de empresa junto con la web, porque el posicionamiento local se gana en los dos a la vez. Los planes de SEO cuestan S/1,200, S/2,500 y S/5,000 al mes más IGV. Para empezar sin costo, la auditoría gratis en 48 horas revisa lo público de tu negocio —web, redes y anuncios visibles— y te entrega 3 mejoras.",
+    moneyPage: { label: "Ver planes y precios de SEO", href: "/servicios/seo" },
     relacionados: ["ficha-de-empresa-en-google-crear-y-verificar", "posicionamiento-web-como-aparecer-en-google", "como-crear-una-pagina-web"],
   },
   {
@@ -5664,12 +5778,12 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-ficha-de-empresa-en-google-crear-y-verificar.webp", alt: "Ficha de empresa verificada de un negocio de ejemplo y los métodos de verificación de Google con su tiempo", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es y por qué no es opcional",
         parrafo:
-          "El perfil de empresa en Google —lo que mucha gente sigue llamando Google My Business— es la ficha que aparece a la derecha cuando alguien busca tu negocio y la que te pone en el mapa. Para un negocio con local, suele traer más contactos que la propia web, porque llega a la persona en el momento exacto en que está decidiendo a dónde ir.",
+          "El perfil de empresa en Google —lo que mucha gente sigue llamando Google My Business— es la ficha que aparece destacada cuando alguien busca tu negocio y la que te pone en el mapa. Para un negocio con local, suele traer más contactos que la propia web, porque llega a la persona en el momento exacto en que está decidiendo a dónde ir.",
         bullets: [
           { titulo: "Es gratis", texto: "crear y mantener el perfil no cuesta nada. Si alguien te cobra por «aparecer en Google Maps», te está cobrando por el trabajo, no por el espacio." },
           { titulo: "Ya puede existir sin que lo hayas creado tú", texto: "Google genera fichas automáticamente a partir de información pública. Es habitual descubrir que tu negocio ya está ahí, con datos incompletos o equivocados." },
@@ -5686,16 +5800,16 @@ export const BLOG_POSTS: BlogPost[] = [
           filas: [
             ["Teléfono o SMS", "Recibes un código en el número del negocio", "Minutos"],
             ["Correo electrónico", "Código a un correo corporativo ligado a tu web", "Minutos"],
-            ["Grabación de vídeo", "Grabas un recorrido con calle, letrero e interior", "Hasta 5 días hábiles de revisión"],
+            ["Grabación de video", "Grabas un recorrido con calle, letrero e interior", "Hasta 5 días hábiles de revisión"],
             ["Videollamada", "Un agente te pide mostrar fachada, letreros y zonas internas", "En tu horario comercial"],
-            ["Correo postal", "Google envía una postal con el código a la dirección", "La mayoría llega en hasta 14 días"],
+            ["Correo postal", "Google envía una postal con el código a la dirección", "La mayoría llega en un máximo de 14 días"],
           ],
           nota: "Si te ofrecen videollamada, suele ser la vía más rápida y la que menos se atasca. Un sistema de respuesta automática en el teléfono impide recibir el código por voz: ten a alguien que conteste.",
         },
         nota: {
           tipo: "aviso",
           titulo: "Prepara la grabación antes de empezar",
-          texto: "Para el vídeo necesitas mostrar la calle con algo que identifique la ubicación, el letrero del negocio y el interior con el equipo de trabajo, todo en una sola toma continua. Si lo cortas o te falta el letrero, suelen rechazarlo y hay que repetir.",
+          texto: "Para el video necesitas mostrar la calle con algo que identifique la ubicación, el letrero del negocio y el interior con el equipo de trabajo, todo en una sola toma continua. Si lo cortas o te falta el letrero, suelen rechazarlo y hay que repetir.",
         },
       },
       {
@@ -5705,15 +5819,15 @@ export const BLOG_POSTS: BlogPost[] = [
         pasos: [
           { titulo: "Categoría principal", texto: "el campo que más decide en qué búsquedas apareces. Elige la que describe exactamente lo que haces." },
           { titulo: "Nombre, dirección y teléfono", texto: "escritos exactamente igual que en tu web y en cualquier directorio donde figures. Las variaciones dividen tu señal." },
-          { titulo: "Horario, incluido feriados", texto: "y actualízalo. Un cliente que llega y encuentra cerrado deja una reseña de una estrella." },
+          { titulo: "Horario, incluidos los feriados", texto: "y actualízalo. Un cliente que llega y encuentra cerrado deja una reseña de una estrella." },
           { titulo: "Servicios y productos", texto: "listados uno por uno, con su descripción. Cada uno abre una puerta de entrada distinta." },
           { titulo: "Fotos reales y recientes", texto: "fachada, interior, equipo y trabajos terminados. Las de banco de imágenes se notan y restan." },
         ],
       },
       {
-        h2: "Los dos problemas más comunes",
+        h2: "Los cuatro problemas más comunes",
         parrafo:
-          "Casi todo lo que sale mal con un perfil cae en uno de estos dos casos, y los dos tienen solución aunque ninguna sea inmediata.",
+          "Casi todo lo que sale mal con un perfil cae en uno de estos cuatro casos, y los cuatro tienen solución aunque ninguna sea inmediata.",
         bullets: [
           { titulo: "Alguien más reclamó tu negocio", texto: "pasa cuando una agencia anterior o un exempleado verificó el perfil con su correo. Google tiene un proceso para solicitar el acceso: se pide desde el propio perfil y el administrador actual tiene un plazo para responder. Si no responde, puedes quedarte con el control." },
           { titulo: "Te suspendieron el perfil", texto: "suele deberse a palabras clave en el nombre, una dirección donde no se atiende al público o cambios bruscos de datos. Se corrige lo que lo causó y se solicita el restablecimiento; conviene no hacer más ediciones mientras se revisa." },
@@ -5729,7 +5843,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cuánto tarda la verificación?",
-        a: "Depende del método que Google te ofrezca. Por teléfono, SMS o correo electrónico es cuestión de minutos; la grabación de vídeo se revisa en hasta cinco días hábiles; la postal es la más lenta, y la mayoría de códigos llega en un plazo de hasta catorce días.",
+        a: "Depende del método que Google te ofrezca. Por teléfono, SMS o correo electrónico es cuestión de minutos; la grabación de video se revisa en hasta cinco días hábiles; la postal es la más lenta, y la mayoría de códigos llega en un plazo de hasta catorce días.",
       },
       {
         q: "¿Puedo elegir cómo verificar mi negocio?",
@@ -5744,8 +5858,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "No. El perfil es gratuito y también lo es mantenerlo. Lo que sí tiene costo es el trabajo de configurarlo bien, conseguir reseñas de forma constante y mantenerlo actualizado, que es donde está la diferencia entre tener ficha y aparecer en el mapa.",
       },
     ],
-    cierre: "En Suggestion configuramos y verificamos el perfil de empresa, y lo dejamos a nombre del negocio, nunca del nuestro.",
-    moneyPage: { label: "Posicionamiento web (SEO)", href: "/servicios/seo" },
+    cierre: "En Suggestion configuramos y verificamos el perfil de empresa, y lo dejamos a nombre de tu negocio, nunca a nombre nuestro. Los planes de SEO cuestan S/1,200, S/2,500 y S/5,000 al mes más IGV.",
+    moneyPage: { label: "Ver planes y precios de SEO", href: "/servicios/seo" },
     relacionados: ["como-aparecer-primero-en-google-maps", "posicionamiento-web-como-aparecer-en-google", "como-crear-una-pagina-web"],
   },
   {
@@ -5771,7 +5885,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     // 13-dic-2026: reescrito para «qué es un embudo», «embudo de ventas»,
     // «funnel de ventas» y «embudo de conversión» (Search Console y Planificador).
-    actualizado: "2026-12-13",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es un embudo de ventas y para qué sirve",
@@ -5786,9 +5900,9 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Ejemplo de embudo de ventas, con sus caídas",
         parrafo:
-          "Este ejemplo usa números inventados, con la forma que suelen tener los embudos reales. La tasa de cada escalón se calcula dividiendo las personas que llegaron a esa etapa entre las de la etapa anterior: 260 ÷ 400 = 65 %. Lo que hay que buscar es el escalón que más se encoge.",
+          "Este ejemplo usa números inventados, con la forma que suelen tener los embudos reales. La tasa de cada escalón se calcula dividiendo las personas que llegaron a esa etapa entre las de la etapa anterior: 260 ÷ 400 = 65 %. Lo que hay que buscar es el escalón que más se encoge y, entre los que se encogen, el que sale más barato arreglar.",
         tabla: {
-          cabeceras: ["Etapa", "Personas", "Pasa a la siguiente"],
+          cabeceras: ["Etapa", "Personas", "Llegó desde la etapa anterior"],
           filas: [
             ["Vieron el anuncio", "20,000", "—"],
             ["Escribieron o dejaron su dato", "400", "2 %"],
@@ -5797,7 +5911,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Agendaron una cita", "35", "39 %"],
             ["Compraron", "12", "34 %"],
           ],
-          nota: "Cifras de ejemplo. La caída que salta a la vista es la segunda: de 400 personas que escribieron, 140 no recibieron una respuesta efectiva. Recuperar la mitad de ellas suma unas 3 ventas con la misma inversión; conseguir esas 3 ventas comprando más publicidad exigiría subir el presupuesto en alrededor de un 25 %.",
+          nota: "Cifras de ejemplo. Los escalones que más se encogen son el paso a interés real (35 %) y la compra (34 %), pero el más barato de arreglar es el segundo: de 400 personas que escribieron, 140 no recibieron una respuesta efectiva, y eso se corrige contestando a tiempo. Recuperar la mitad de ellas suma unas 3 ventas con la misma inversión; conseguir esas 3 ventas comprando más publicidad exigiría subir el presupuesto en alrededor de un 25 %.",
         },
       },
       {
@@ -5888,8 +6002,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Depende tanto del rubro y del ticket que compararte con un promedio ajeno sirve de poco. El punto de referencia útil es tu propio mes anterior: si el paso entre dos etapas mejora, lo que hiciste funcionó.",
       },
     ],
-    cierre: "En Suggestion montamos el embudo con las etapas de tu operación y dejamos el seguimiento automatizado, para que la caída se vea sola.",
-    moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
+    cierre: "En Suggestion montamos el embudo con las etapas de tu operación y dejamos el seguimiento automatizado, para que la caída se vea sola. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["pipeline-de-ventas", "gestion-de-leads", "que-es-un-lead"],
   },
   {
@@ -5915,7 +6029,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-10-06",
     // 13-dic-2026: reescrito para «crm», «qué es un crm», «sistema crm» y
     // «gestión de crm» (Search Console: «crm» en posición 52).
-    actualizado: "2026-12-13",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es un CRM",
@@ -5980,7 +6094,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Zoho CRM", "CRM general muy configurable", "necesitas adaptar campos, procesos y reportes a tu operación"],
             ["Pipedrive", "Pipeline de ventas visual", "tu equipo trabaja oportunidades de venta consultiva, una por una"],
             ["Kommo", "CRM centrado en los chats de WhatsApp, Instagram y Facebook", "casi todas tus ventas se conversan por mensajes"],
-            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con aviso al celular del asesor", "eres inmobiliaria o concesionario, pautas con formularios y tus asesores están en campo"],
+            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con aviso al celular del asesor", "pautas con formularios y tus asesores están en campo, como en una inmobiliaria o un concesionario"],
           ],
           nota: "CierraLead es el CRM que desarrollamos en Suggestion. Está en la lista porque resuelve un caso puntual: los leads de formularios que se enfrían si nadie los llama a tiempo.",
         },
@@ -6016,7 +6130,7 @@ export const BLOG_POSTS: BlogPost[] = [
         nota: {
           tipo: "aviso",
           titulo: "La regla que salva implementaciones",
-          texto: "Tres campos obligatorios y bien llenados valen más que veinte opcionales a medias. Si registrar un contacto toma más de treinta segundos, el equipo deja de hacerlo y los reportes salen con huecos que nadie ve.",
+          texto: "Cuatro campos obligatorios y bien llenados valen más que treinta opcionales a medias. Si registrar un contacto toma más de treinta segundos, el equipo deja de hacerlo y los reportes salen con huecos que nadie ve.",
         },
       },
       {
@@ -6029,7 +6143,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Que puedas sacar tus datos", texto: "pregunta cómo se exporta todo antes de entrar. Es la pregunta que nadie hace y la que duele cuando quieres cambiar." },
           { titulo: "Que empiece simple", texto: "es preferible arrancar con lo mínimo y crecer, que configurar un sistema completo que el equipo abandona la segunda semana." },
         ],
-        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" }, { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" }],
+        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }, { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" }, { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" }],
       },
     ],
     faq: [
@@ -6066,8 +6180,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Una configuración básica con los campos esenciales y un pipeline simple puede estar lista en semanas. Lo que toma meses es acordar las etapas, decidir qué se registra y conseguir que el equipo lo haga todos los días.",
       },
     ],
-    cierre: "En Suggestion implementamos el CRM con los campos mínimos que el equipo sí llena, y conectado a WhatsApp, que es por donde entra casi todo.",
-    moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
+    cierre: "En Suggestion implementamos el CRM con los campos mínimos que el equipo sí llena, y conectado a WhatsApp y a tus formularios. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["crm-para-whatsapp", "gestion-de-leads", "kommo-crm-precios"],
   },
   {
@@ -6086,7 +6200,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-que-es-el-remarketing.webp", alt: "Remarketing: cinco audiencias según lo que hizo cada persona y el anuncio que le corresponde a cada una", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es y por qué rinde tanto",
@@ -6102,7 +6216,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Con qué se arma una audiencia",
         parrafo:
-          "Una audiencia de remarketing se construye con una señal: algo que la persona hizo. Cuanto más cerca de la compra esté esa señal, más valiosa es la audiencia y distinto debe ser el mensaje.",
+          "Una audiencia de remarketing se construye con una señal: algo que la persona hizo. Cuanto más cerca de la compra esté esa señal, más valiosa es la audiencia y más concreto debe ser el mensaje.",
         tabla: {
           cabeceras: ["Audiencia", "Qué hizo esa persona", "Qué mensaje corresponde"],
           filas: [
@@ -6134,7 +6248,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "No poner tope de frecuencia", texto: "si la misma persona ve tu anuncio diez veces al día, no la estás convenciendo: la estás agotando, y además pagas por cada impresión." },
           { titulo: "No poner fecha de caducidad a la audiencia", texto: "alguien que visitó hace seis meses ya no está decidiendo. Ventanas de días o pocas semanas suelen rendir mucho mejor que una de un año." },
           { titulo: "No excluir a quien ya compró", texto: "es el error que más molesta a los clientes y el que más presupuesto desperdicia. Quien compró sale de la campaña de captación el mismo día." },
-          { titulo: "Repetir el mismo anuncio", texto: "si la persona no reaccionó al primero, el segundo igual tampoco va a funcionar. Cambia el ángulo, no la frecuencia." },
+          { titulo: "Repetir el mismo anuncio", texto: "si la persona no reaccionó al primero, repetirle el mismo anuncio tampoco va a funcionar. Cambia el ángulo, no la frecuencia." },
           { titulo: "Hacer remarketing sin tráfico", texto: "con cien visitas al mes no hay audiencia que armar. Primero hay que llenar la parte de arriba." },
         ],
         nota: {
@@ -6166,8 +6280,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Porque esa cuenta no está excluyendo a sus compradores de la campaña de captación. Es un error de configuración muy común, y en tu propia cuenta se arregla en minutos: se carga la lista de clientes como exclusión y se separa la campaña de recompra.",
       },
     ],
-    cierre: "En Suggestion el remarketing se arma por audiencia y con tope de frecuencia, para que recuerde sin perseguir.",
-    moneyPage: { label: "Agencia de Google Ads", href: "/servicios/publicidad-digital" },
+    cierre: "En Suggestion el remarketing se arma por audiencia y con tope de frecuencia, para que recuerde sin perseguir. La gestión de anuncios cuesta S/800, S/1,500 o S/3,000 al mes más IGV, aparte de la inversión en anuncios.",
+    moneyPage: { label: "Ver planes y precios de publicidad digital", href: "/servicios/publicidad-digital" },
     relacionados: ["cuanto-invertir-en-ads-peru", "cpl-vs-roas", "que-es-un-lead"],
   },
   {
@@ -6175,10 +6289,10 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "sectores",
     title: "Marketing para Clínicas Dentales en Perú | Suggestion",
     description:
-      "Cómo capta pacientes una clínica dental: qué tratamiento se busca, cuánto cuesta traer cada uno y por qué la ficha de Google decide más que la campaña.",
+      "Cómo capta pacientes una clínica dental: qué tratamiento se busca, cómo llega cada paciente y por qué la ficha de Google decide más que la campaña.",
     h1: "Marketing para clínicas dentales: cómo llenar la silla",
     excerpt:
-      "El problema de casi ninguna clínica dental es que no llegan pacientes. Es que llegan, preguntan el precio y desaparecen. Eso no se arregla con más publicidad.",
+      "En casi ninguna clínica dental el problema es que falten pacientes. Es que llegan, preguntan el precio y desaparecen. Eso no se arregla con más publicidad.",
     enCorto: [
       "El paciente dental busca el tratamiento, no al dentista, y escribe a varios consultorios el mismo día: gana el que responde antes y explica mejor lo que cobra.",
       "Esconder el precio no sube la conversión, la baja. Un precio de referencia o la cuota mensual ayuda, sobre todo en tratamientos de monto alto.",
@@ -6186,23 +6300,23 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-marketing-para-clinicas-dentales.webp", alt: "Línea de tiempo de recordatorios y seguimientos de una clínica dental y las tres fugas que dejan la silla vacía", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "El paciente dental no se capta como cualquier otro",
         parrafo:
           "En odontología, la persona casi nunca busca «dentista»: busca el tratamiento que necesita, y llega con un precio en la cabeza antes de escribirte. Eso cambia todo el planteamiento. No estás compitiendo por atención como una marca de consumo: estás compitiendo por confianza contra tres consultorios que ya le dieron un número por WhatsApp. Quien gana no suele ser el más barato, sino el que responde antes y explica mejor en qué se diferencia lo que cobra.",
         bullets: [
-          { titulo: "Busca por tratamiento, no por profesional", texto: "«cuánto cuesta una ortodoncia», «implante dental precio», «muela del juicio». La campaña se arma por tratamiento o no se entera de nada." },
+          { titulo: "Busca por tratamiento, no por profesional", texto: "«cuánto cuesta una ortodoncia», «implante dental precio», «muela del juicio». La campaña se arma por tratamiento o no aparece en ninguna de esas búsquedas." },
           { titulo: "Compara en paralelo", texto: "escribe a varios el mismo día. El tiempo de respuesta decide quién se queda con el paciente." },
           { titulo: "El precio es la primera pregunta, no la última", texto: "esconderlo no sube la conversión, la baja: el que pregunta y no recibe respuesta se va con el que sí la dio." },
           { titulo: "La decisión es a plazos", texto: "en tratamientos de monto alto, la facilidad de pago decide más que el descuento. Es información que debería estar visible antes de que pregunten." },
         ],
       },
       {
-        h2: "Qué tratamiento traer, y qué cuesta traerlo",
+        h2: "Qué tratamiento traer, y cómo llega cada uno",
         parrafo:
-          "No todos los tratamientos se captan igual ni valen lo mismo para la clínica. Esta es la lógica que usamos para decidir en cuál se invierte primero, porque poner todo el presupuesto en el más buscado suele ser el peor negocio.",
+          "No todos los tratamientos se captan igual ni valen lo mismo para la clínica. Esta es la lógica para decidir en cuál se invierte primero, porque poner todo el presupuesto en el más buscado suele ser el peor negocio.",
         tabla: {
           cabeceras: ["Tratamiento", "Cómo llega", "Qué lo decide"],
           filas: [
@@ -6222,7 +6336,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Categoría correcta y servicios listados uno por uno", texto: "si no está «ortodoncista» o «implantes dentales» entre tus servicios, no apareces cuando alguien lo busca." },
           { titulo: "Reseñas pedidas con rutina", texto: "al terminar la consulta, con el enlace directo y de parte de quien atendió. Un paciente contento rara vez reseña solo." },
-          { titulo: "Fotos del consultorio real", texto: "la sala, el equipo, el equipamiento. En salud, ver el lugar baja la ansiedad de la primera visita más que cualquier texto." },
+          { titulo: "Fotos del consultorio real", texto: "la sala, el personal y los equipos. En salud, ver el lugar baja la ansiedad de la primera visita más que cualquier texto." },
           { titulo: "Horario exacto, incluidos feriados", texto: "el paciente con dolor que llega y encuentra cerrado deja una reseña de una estrella que cuesta meses compensar." },
           { titulo: "Responder todas las reseñas", texto: "sobre todo las malas, y sin entrar en detalles clínicos. Lo que el siguiente paciente evalúa es cómo tratas un problema." },
         ],
@@ -6230,7 +6344,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "El problema real es la silla vacía",
         parrafo:
-          "Casi todas las clínicas que nos escriben piden más pacientes, y en la mayoría la primera auditoría encuentra el dinero en otro lado: citas que se agendan y no se cumplen, presupuestos entregados que nadie volvió a tocar y pacientes antiguos que no regresan. Esas tres fugas se arreglan sin gastar un sol más en publicidad, y ninguna necesita una campaña.",
+          "Lo habitual es pedir más pacientes cuando el dinero está en otro lado: citas que se agendan y no se cumplen, presupuestos entregados que nadie volvió a tocar, pacientes antiguos que no regresan y mensajes que se quedan sin responder. Esas fugas se arreglan sin gastar un sol más en publicidad, y ninguna necesita una campaña.",
         tabla: {
           cabeceras: ["Fuga", "Qué la causa", "Cómo se tapa"],
           filas: [
@@ -6274,7 +6388,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Qué funciona mejor para una clínica dental, Google o redes sociales?",
-        a: "Dependen de la etapa. La búsqueda y el mapa captan a quien ya tiene el problema y busca solución ahora, que es lo más rentable. Las redes construyen confianza y funcionan para tratamientos de decisión lenta como ortodoncia y estética. Si hay que elegir uno para empezar, el mapa.",
+        a: "Depende de la etapa. La búsqueda y el mapa captan a quien ya tiene el problema y busca solución ahora, que es lo más rentable. Las redes construyen confianza y funcionan para tratamientos de decisión lenta como ortodoncia y estética. Si hay que elegir uno para empezar, el mapa.",
       },
       {
         q: "¿Puedo publicar fotos de antes y después?",
@@ -6289,8 +6403,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Sirve para confianza y para tratamientos que se deciden despacio, no para captar urgencias. Si el consultorio no tiene quien lo mantenga con constancia, es mejor invertir ese esfuerzo en la ficha de Google y en responder los mensajes a tiempo, que traen más pacientes por hora de trabajo.",
       },
     ],
-    cierre: "En Suggestion montamos la captación dental empezando por la ficha y la agenda, y recién después por la campaña.",
-    moneyPage: { label: "Agencia de marketing para clínicas", href: "/marketing-salud" },
+    cierre: "En Suggestion la captación dental empieza por la ficha y la agenda, y recién después por la campaña. Para empezar sin costo, la auditoría gratis en 48 horas revisa lo público de tu negocio —web, redes y anuncios visibles— y te entrega 3 mejoras.",
+    moneyPage: { label: "Ver marketing para salud", href: "/marketing-salud" },
     relacionados: ["como-conseguir-mas-pacientes", "como-aparecer-primero-en-google-maps", "ficha-de-empresa-en-google-crear-y-verificar"],
   },
   {
@@ -6309,7 +6423,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-conseguir-clientes-para-vender-terrenos.webp", alt: "Tres compradores de terrenos, qué busca cada uno y qué le da miedo", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Primero: quién compra un terreno",
@@ -6322,14 +6436,14 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Quien invierte para revender", "Plusvalía y precio por metro", "Que el terreno no suba o no se pueda revender"],
             ["Quien compra para su familia a futuro", "Seguridad jurídica y facilidades de pago", "Perder el dinero en un papel mal hecho"],
           ],
-          nota: "El miedo que comparten los tres es el mismo y rara vez se aborda en la publicidad: que el terreno tenga un problema legal. La campaña que lo enfrenta de frente —partida registral en orden, independización, propietario identificado— convierte mejor que la que solo muestra el precio.",
+          nota: "El miedo que comparten los tres es el mismo y rara vez se aborda en la publicidad: que el terreno tenga un problema legal. La campaña que lo aborda de frente —partida registral en orden, independización, propietario identificado— convierte mejor que la que solo muestra el precio.",
         },
       },
       {
         h2: "De dónde salen los compradores",
         foto: propia("/assets/blog/fondo-de-marca-inmobiliaria-evento.webp", 825, 1100, "Fondo fotográfico de la urbanización La Reserva en un concurso de caballos de paso", "El fondo de marca de La Reserva en un concurso de caballos de paso, donde se reúne el público del proyecto."),
         parrafo:
-          "Casi todos los proyectos de lotes gastan en un solo canal y culpan al canal cuando no vende. Estos son los cuatro que funcionan en Perú, con lo que cada uno hace bien y lo que no.",
+          "Casi todos los proyectos de lotes gastan en un solo canal y culpan al canal cuando no vende. Estos son los cinco que funcionan en Perú, con lo que cada uno hace bien y lo que no.",
         tabla: {
           cabeceras: ["Canal", "Qué trae", "Qué cuidar"],
           filas: [
@@ -6339,7 +6453,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Referidos y base de clientes anterior", "La mejor tasa de cierre de todas", "Hay que pedirlos: no llegan solos"],
             ["Activación en el terreno o feria", "Gente que ya fue hasta el lugar", "Caro por contacto, pero el que llega va en serio"],
           ],
-          nota: "El error más caro es medir los cuatro con la misma vara. Un contacto de redes y uno de un portal no valen lo mismo y no deberían costar lo mismo: lo que hay que comparar no es el costo por lead sino el costo por visita que llega a la sala.",
+          nota: "El error más caro es medir los cinco con la misma vara. Un contacto de redes y uno de un portal no valen lo mismo y no deberían costar lo mismo: lo que hay que comparar no es el costo por lead sino el costo por visita que llega a la sala.",
         },
       },
       {
@@ -6349,7 +6463,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "En lotes, la publicidad que funciona es la que llena la agenda de visitas con personas que pueden pagar. Eso se decide en cuatro piezas de la campaña.",
         pasos: [
-          { titulo: "Un anuncio que muestre el lugar", texto: "video recorriendo el terreno, el plano de la lotización y lo que hay alrededor. El precio desde y la inicial, escritos en la pieza." },
+          { titulo: "Un anuncio que muestre el lugar", texto: "video recorriendo el terreno, el plano de la lotización y lo que hay alrededor. El precio de partida y la inicial, escritos en la pieza." },
           { titulo: "Un formulario que califique", texto: "dos o tres preguntas antes de enviar: para cuándo lo necesita, si paga al contado o en cuotas, desde qué ciudad escribe. Llegan menos contactos y mejores." },
           { titulo: "Un público por zona", texto: "personas que viven o trabajan cerca del proyecto, y ciudades de donde suelen venir los compradores. El interés por «bienes raíces» filtra mucho menos que la ubicación." },
           { titulo: "Una respuesta en minutos", texto: "el lead que escribe un sábado por la noche también está mirando otros proyectos. Quien contesta primero suele quedarse con la visita." },
@@ -6389,7 +6503,7 @@ export const BLOG_POSTS: BlogPost[] = [
         nota: {
           tipo: "aviso",
           titulo: "Dónde se pierde la mayoría de las ventas",
-          texto: "No en la visita: en los días siguientes. El interesado se va a pensarlo, nadie lo vuelve a llamar con un motivo concreto y a las tres semanas ya compró en otro proyecto. El seguimiento con fecha y responsable escrito es lo que recupera esas ventas, y no cuesta un sol de publicidad.",
+          texto: "No en la visita: en los días siguientes. El interesado se va a pensarlo, nadie lo vuelve a llamar con un motivo concreto y a las tres semanas ya compró en otro proyecto. El seguimiento con fecha y responsable por escrito es lo que recupera esas ventas, y no cuesta un sol de publicidad.",
         },
       },
       {
@@ -6426,8 +6540,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Por tres motivos, en este orden: llegó mal informada y el lugar no era lo que esperaba, no puede pagarlo en las condiciones ofrecidas, o se fue a pensarlo y nadie la volvió a buscar. Los tres se corrigen antes y después de la visita, no durante.",
       },
     ],
-    cierre: "En Suggestion montamos la captación de lotes con el origen de cada contacto escrito desde el primer mensaje, que es lo que después permite saber qué funcionó.",
-    moneyPage: { label: "Agencia de marketing inmobiliario", href: "/marketing-inmobiliario" },
+    cierre: "En Suggestion montamos la captación de lotes con el origen de cada contacto escrito desde el primer mensaje, que es lo que después permite saber qué funcionó. En la página de marketing inmobiliario están los servicios y los casos medidos.",
+    moneyPage: { label: "Ver marketing inmobiliario: servicios y casos", href: "/marketing-inmobiliario" },
     relacionados: ["marketing-inmobiliario-ejemplos", "vender-proyecto-en-preventa", "publicidad-inmobiliaria-en-redes"],
   },
   {
@@ -6446,14 +6560,14 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-vender-un-terreno-rapido-en-peru.webp", alt: "Vista de dron del avance de obra de La Reserva: áreas verdes ya sembradas y maquinaria abriendo vías en el arenal", w: 992, h: 620 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Lo que frena una venta",
         parrafo:
           "Cuando un terreno lleva meses publicado y no se vende, la reacción habitual es cambiar la foto o bajar el precio. Antes de eso conviene revisar lo que un comprador serio va a mirar en los primeros diez minutos, porque si algo de eso falla el interesado desaparece sin decirte por qué.",
         bullets: [
-          { titulo: "El terreno no está inscrito o la partida no está clara", texto: "es el frenazo más común. Si el comprador o su abogado no pueden verificar quién es el dueño, la conversación se acaba ahí." },
+          { titulo: "El terreno no está inscrito o la partida no está clara", texto: "es el freno más común entre los papeles. Si el comprador o su abogado no pueden verificar quién es el dueño, la conversación se acaba ahí." },
           { titulo: "Hay más de un propietario y no todos están de acuerdo", texto: "herencias sin repartir y copropiedades paralizan ventas durante años. Se resuelve antes de publicar, no cuando aparece el comprador." },
           { titulo: "Hay cargas o gravámenes", texto: "una hipoteca o una anotación pendiente no impide vender, pero hay que saberlo y decirlo. Que lo descubra el comprador es perder la venta." },
           { titulo: "Los linderos no coinciden con la realidad", texto: "el plano dice una cosa y el cerco está en otra. Es el problema que más negociaciones rompe en la recta final." },
@@ -6472,7 +6586,7 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Documento", "Para qué lo pide", "Dónde se consigue"],
           filas: [
-            ["Partida registral actualizada", "Confirmar quién es el dueño y si hay cargas", "Registros públicos"],
+            ["Partida registral actualizada", "Confirmar quién es el dueño y si hay cargas", "Registros Públicos (Sunarp)"],
             ["Documento de identidad del propietario", "Que coincida con quien figura inscrito", "El propietario"],
             ["Planos y memoria descriptiva", "Verificar área, linderos y medidas", "El propietario o un ingeniero"],
             ["Impuesto predial y arbitrios al día", "Que no se arrastren deudas a la transferencia", "La municipalidad"],
@@ -6522,7 +6636,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Si los papeles están enredados", "Te toca resolverlo solo", "Suele saber cómo destrabarlo"],
             ["Precio final", "Puedes ceder más por no saber negociar", "Negocia a diario, pero quiere cerrar rápido"],
           ],
-          nota: "Si decides ir con corredor, acuerda por escrito la comisión, si es exclusiva y por cuánto tiempo, y qué pasa si el comprador lo traes tú. Son las tres cosas que después generan discusiones.",
+          nota: "Si decides ir con corredor, acuerda por escrito la comisión, si el encargo es exclusivo y por cuánto tiempo, y qué pasa si el comprador lo traes tú. Son las tres cosas que después generan discusiones.",
         },
       },
     ],
@@ -6533,7 +6647,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Qué documentos necesito para vender un terreno?",
-        a: "Como mínimo, la partida registral actualizada, tu documento de identidad coincidiendo con quien figura inscrito, los planos con el área y los linderos, y los tributos municipales al día. Según el caso puede pedirse más, así que conviene confirmarlo con una notaría antes de publicar.",
+        a: "Como mínimo, la partida registral actualizada, tu documento de identidad, que debe coincidir con quien figura inscrito, los planos con el área y los linderos, y los tributos municipales al día. Según el caso puede pedirse más, así que conviene confirmarlo con una notaría antes de publicar.",
       },
       {
         q: "¿Puedo vender un terreno que no está inscrito?",
@@ -6552,14 +6666,14 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Se trabaja con una comisión sobre el precio de venta que se acuerda caso por caso. Además del porcentaje, deja por escrito si el encargo es exclusivo, por cuánto tiempo y qué pasa si el comprador lo consigues tú. Esos tres puntos son los que generan discusiones después.",
       },
     ],
-    cierre: "En Suggestion trabajamos con proyectos e inmobiliarias que necesitan vender lotes con el expediente y la medición en orden desde el primer día.",
-    moneyPage: { label: "Agencia de marketing inmobiliario", href: "/marketing-inmobiliario" },
+    cierre: "En Suggestion trabajamos con proyectos e inmobiliarias que venden lotes, no con propietarios de un solo terreno: si ese es tu caso, esta guía es lo que podemos darte. Si vendes un proyecto, en la página de marketing inmobiliario están los servicios y los casos medidos.",
+    moneyPage: { label: "Ver marketing inmobiliario: servicios y casos", href: "/marketing-inmobiliario" },
     relacionados: ["como-conseguir-clientes-para-vender-terrenos", "publicidad-inmobiliaria-en-redes", "marketing-inmobiliario-ejemplos"],
   },
   {
     slug: "como-promocionar-un-hotel",
     categoria: "sectores",
-    title: "Cómo Promocionar un Hotel y Reducir Booking | Suggestion",
+    title: "Cómo Promocionar un Hotel y Depender Menos de Booking",
     description:
       "Cuánto te cuesta cada canal, por qué Booking no es el enemigo sino un escaparate caro, y cómo pasar reservas a canal directo sin romper la paridad de precios.",
     h1: "Cómo promocionar un hotel sin regalar el margen",
@@ -6572,7 +6686,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-promocionar-un-hotel.webp", alt: "Terraza de un beach club frente al mar, al atardecer", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "La cuenta que decide todo lo demás",
@@ -6595,7 +6709,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "El error de muchos hoteles pequeños es plantearlo como una guerra. Las agencias en línea hacen algo que tú no puedes hacer solo: ponerte delante de alguien en Lima, en Santiago o en Madrid que no sabe que existes. Lo que no tiene sentido es pagar esa comisión por el huésped que ya te conocía y que habría reservado igual.",
         bullets: [
           { titulo: "Úsalas para captar al que no te conoce", texto: "es exactamente lo que estás comprando con la comisión: descubrimiento." },
-          { titulo: "Deja de pagarlas por el que ya te conoce", texto: "el que repite, el referido y el que buscó tu nombre en Google no deberían entrar por ahí." },
+          { titulo: "Deja de pagarles comisión por el que ya te conoce", texto: "el que repite, el referido y el que buscó tu nombre en Google no deberían entrar por ahí." },
           { titulo: "Cuida tu ficha como si fuera tu web", texto: "fotos reales, descripción completa, política clara. Una ficha a medias desperdicia una comisión que igual vas a pagar." },
           { titulo: "Mira qué programas tienes activados", texto: "las opciones de mayor visibilidad suben la comisión. Vale la pena revisar si lo que ganas en volumen compensa lo que pierdes en margen." },
         ],
@@ -6607,7 +6721,7 @@ export const BLOG_POSTS: BlogPost[] = [
         pasos: [
           { titulo: "Dale valor a reservar directo, no descuento", texto: "late checkout, desayuno incluido, upgrade según disponibilidad, traslado o una botella de pisco de la zona. Es valor percibido alto y costo real bajo." },
           { titulo: "Pon un motor de reservas que funcione en celular", texto: "si el huésped tiene que escribir para consultar disponibilidad, va a volver a Booking, donde reserva en dos toques." },
-          { titulo: "Gana tu propio nombre en Google", texto: "mucha gente busca el hotel por su nombre después de verlo en una plataforma. Si ahí arriba aparece la agencia y no tú, estás pagando comisión por tu propia marca." },
+          { titulo: "Gana tu propio nombre en Google", texto: "mucha gente busca el hotel por su nombre después de verlo en una plataforma. Si ahí arriba aparece la plataforma de reservas y no tú, estás pagando comisión por tu propia marca." },
           { titulo: "Captura el correo del huésped", texto: "en el check-in, con permiso. Es el activo que la plataforma no te da y el que hace que el segundo viaje sea directo." },
           { titulo: "Pídele la reserva directa al que ya se fue contento", texto: "un mensaje con un código para la próxima estadía, enviado días después de la salida, convierte mejor que cualquier anuncio." },
         ],
@@ -6672,8 +6786,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Cambiar de público y de mensaje. En alta le hablas a quien ya decidió viajar; en baja tienes que crear el motivo del viaje, con anticipación de meses y mirando al público regional, que puede decidir una escapada con pocos días de margen. Repetir el mensaje de temporada alta en baja es gastar sin resultado.",
       },
     ],
-    cierre: "En Suggestion trabajamos el canal directo del hotel junto con la ficha y las reseñas, que es donde se recupera el margen que se va en comisiones.",
-    moneyPage: { label: "Agencia de marketing para hoteles", href: "/marketing-turismo" },
+    cierre: "En Suggestion trabajamos el canal directo del hotel junto con la ficha y las reseñas, que es donde se recupera el margen que se va en comisiones. En una sola campaña, un hotel generó 75 reservas.",
+    moneyPage: { label: "Ver marketing para turismo: servicios y casos", href: "/marketing-turismo" },
     relacionados: ["marketing-para-restaurantes", "como-aparecer-primero-en-google-maps", "ficha-de-empresa-en-google-crear-y-verificar"],
   },
   {
@@ -6684,7 +6798,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Qué versión de WhatsApp usar, el montaje mínimo que sí sirve, la estructura de conversación que cierra y los errores que terminan con la cuenta bloqueada.",
     h1: "Cómo vender por WhatsApp paso a paso",
     excerpt:
-      "En Perú casi toda la venta pasa por WhatsApp, y casi nadie lo tiene montado. La diferencia entre un negocio que vende ahí y uno que solo conversa son cuatro cosas, y ninguna es un bot.",
+      "En Perú casi toda la venta pasa por WhatsApp, y casi nadie lo tiene montado. La diferencia entre un negocio que vende ahí y uno que solo conversa son unas pocas configuraciones de la propia app, y ninguna es un bot.",
     enCorto: [
       "Para vender, usa WhatsApp Business y no el personal: perfil completo, catálogo con precios, respuestas rápidas y etiquetas que funcionen como embudo.",
       "La venta suele morir cuando el cliente pregunta el precio y recibe solo la cifra: responde la cifra, qué incluye y una pregunta de vuelta.",
@@ -6692,7 +6806,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-vender-por-whatsapp-paso-a-paso.webp", alt: "Conversación de venta por WhatsApp Business con precio, qué incluye y una pregunta de vuelta, junto a etiquetas y respuestas rápidas", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-22",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Primero: qué versión necesitas",
@@ -6716,7 +6830,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "El montaje mínimo, en una tarde",
         parrafo:
-          "No hace falta un sistema complejo para multiplicar lo que vendes por este canal. Estas cinco configuraciones están en la propia app y casi ningún negocio las tiene puestas.",
+          "No hace falta un sistema complejo para vender mejor por este canal. Estas cinco configuraciones están en la propia app y casi ningún negocio las tiene puestas.",
         pasos: [
           { titulo: "El perfil completo", texto: "nombre del negocio, rubro, dirección, horario, web y descripción. Es lo primero que mira alguien que no te conoce antes de escribirte." },
           { titulo: "El catálogo cargado", texto: "con foto, nombre, precio y descripción. Mandar un PDF o una foto de la lista es perder la venta de quien quería ver algo rápido." },
@@ -6758,7 +6872,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "WhatsApp restringe cuentas que se comportan como spam, y perder el número con el que vendes es un golpe del que cuesta recuperarse. Estas son las prácticas que más bloqueos provocan.",
         bullets: [
           { titulo: "Escribir primero a quien no te dio su número", texto: "listas compradas y números sacados de otro lado. Es la vía rápida al bloqueo y además no vende." },
-          { titulo: "Difusiones masivas a gente que no te tiene agendado", texto: "la lista de difusión solo llega a quien te tiene guardado. A los demás, no les llega y además marca tu número." },
+          { titulo: "Difusiones masivas a gente que no te tiene agendado", texto: "la lista de difusión solo llega a quien te tiene guardado. A los demás no les llega, y si te reportan, tu número queda marcado." },
           { titulo: "Muchos mensajes iguales en poco tiempo", texto: "el patrón de envío importa tanto como el contenido." },
           { titulo: "Ignorar los bloqueos de los usuarios", texto: "si mucha gente te bloquea o te reporta, la cuenta se restringe. Es la señal de que lo que mandas no se pidió." },
         ],
@@ -6794,8 +6908,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Con información nueva, no con un «¿sigues interesado?». Un mensaje a las 48 horas que aporte algo —disponibilidad, una opción distinta, una facilidad de pago— reabre conversaciones. El recordatorio vacío suele conseguir el efecto contrario.",
       },
     ],
-    cierre: "En Suggestion conectamos WhatsApp con el CRM para que la conversación quede registrada en la empresa y nadie se quede sin respuesta.",
-    moneyPage: { label: "CRM para ventas y WhatsApp", href: "/servicios/crm-automatizacion" },
+    cierre: "En Suggestion conectamos WhatsApp con el CRM para que la conversación quede registrada en la empresa y cada mensaje tenga un responsable. Si atiende una sola persona, la app gratuita alcanza; el CRM rinde cuando son varios. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["como-automatizar-whatsapp", "que-es-un-crm", "que-es-un-embudo-de-ventas"],
   },
   {
@@ -6803,18 +6917,18 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "sectores",
     title: "Cómo Conseguir Clientes para Exportar | Suggestion",
     description:
-      "Cómo encuentra un importador a su proveedor, las tres vías que funcionan desde Perú (ferias, Promperú y prospección directa) y qué te pedirán primero.",
+      "Cómo encuentra un importador a su proveedor, las tres vías principales desde Perú (ferias, Promperú y prospección directa) y qué te pedirán primero.",
     h1: "Cómo conseguir clientes para exportar",
     excerpt:
       "El importador no busca proveedores como un consumidor busca un producto. Y por eso la mayoría de agroexportadoras pequeñas invierte en marketing que a su cliente real no le llega nunca.",
     enCorto: [
       "El importador no te busca en redes: llega por una feria, una institución que lo conecta o una búsqueda muy específica, y evalúa si puedes cumplir volumen, ventana y calidad.",
-      "Las tres vías que funcionan desde Perú son las ferias internacionales, los programas de Promperú, como la Ruta Exportadora, y la prospección propia.",
+      "Las tres vías principales desde Perú son las ferias internacionales, los programas de Promperú, como la Ruta Exportadora, y la prospección propia.",
       "Ten lista la documentación antes de la primera feria, con la ficha técnica en inglés y las certificaciones vigentes, y escribe a cada contacto en 48 horas con algo concreto.",
     ],
     imagen: { src: "/assets/blog/hero-como-conseguir-clientes-para-exportar.webp", alt: "Las tres vías para conseguir clientes de exportación desde Perú y los documentos que pide el importador", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Tu cliente no te busca como un consumidor",
@@ -6828,9 +6942,9 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        h2: "Las tres vías que funcionan desde Perú",
+        h2: "Las tres vías principales desde Perú, y un complemento",
         parrafo:
-          "No son excluyentes y conviene trabajarlas en este orden, porque cada una alimenta a la siguiente: lo que consigues en una feria se sostiene con la prospección, y lo que te abre una institución se cierra con tu propio material.",
+          "Las tres primeras filas de la tabla son las vías que traen clientes; la cuarta, las plataformas y directorios, es un complemento que te hace visible. No son excluyentes y conviene trabajarlas en este orden, porque cada una alimenta a la siguiente: lo que consigues en una feria se sostiene con la prospección, y lo que te abre una institución se cierra con tu propio material.",
         tabla: {
           cabeceras: ["Vía", "Qué consigue", "Qué exige de ti"],
           filas: [
@@ -6870,8 +6984,8 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "En inglés, completa, no traducida a medias", texto: "una web mitad en español es una señal de que la operación de exportación también está a medias." },
           { titulo: "Fichas de producto descargables", texto: "una por producto, con especificaciones. Es lo que el comprador reenvía dentro de su empresa, y esa es la pieza que decide." },
           { titulo: "Certificaciones visibles y con vigencia", texto: "no en una imagen pequeña en el pie de página: en una sección propia y verificable." },
-          { titulo: "Fotos reales del fundo y la planta", texto: "el vídeo de dron del campo y la línea de proceso valen más que cualquier texto. Lo que no se puede ver, se duda." },
-          { titulo: "Un contacto que responda en horario de su huso", texto: "si el importador escribe a su mañana y recibe respuesta al día siguiente, se enfría. Es un detalle operativo que cuesta clientes." },
+          { titulo: "Fotos reales del fundo y la planta", texto: "el video de dron del campo y de la línea de proceso vale más que cualquier texto. Lo que no se puede ver, se duda." },
+          { titulo: "Un contacto que responda en horario de su huso", texto: "si el importador escribe en su mañana y recibe respuesta al día siguiente, se enfría. Es un detalle operativo que cuesta clientes." },
         ],
       },
       {
@@ -6906,7 +7020,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Necesito la web en inglés?",
-        a: "Sí, y completa. Una web a medias traducida transmite que la operación de exportación también está a medias. Lo más importante son las fichas técnicas descargables por producto: es la pieza que el comprador reenvía dentro de su propia empresa, y ahí se decide.",
+        a: "Sí, y completa. Una web traducida a medias transmite que la operación de exportación también está a medias. Lo más importante son las fichas técnicas descargables por producto: es la pieza que el comprador reenvía dentro de su propia empresa, y ahí se decide.",
       },
       {
         q: "¿Sirven las redes sociales para una agroexportadora?",
@@ -6918,7 +7032,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre: "En Suggestion armamos la web técnica, el material de feria y el seguimiento comercial de agroexportadoras que necesitan que el importador pueda verificarlas.",
-    moneyPage: { label: "Marketing para agroexportadoras", href: "/marketing-agroexportacion" },
+    moneyPage: { label: "Ver marketing para agroexportación", href: "/marketing-agroexportacion" },
     relacionados: ["marketing-para-agroexportadoras", "que-es-un-crm", "cuanto-cuesta-una-pagina-web-en-peru"],
   },
   // ------------------------------------------------------------------
@@ -6938,7 +7052,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Una inmobiliaria no pierde ventas por falta de interesados. Las pierde en el WhatsApp personal de un asesor, en un cuaderno o en un lead que entró un sábado a las once de la noche y nadie vio hasta el lunes.",
     enCorto: [
-      "Un CRM inmobiliario tiene que hacer cinco cosas: recibir los leads solo, repartirlos a los asesores, registrar cada contacto, saber qué lotes quedan y decir de qué campaña vino cada venta.",
+      "Un CRM inmobiliario tiene que hacer seis cosas: recibir los leads solo, repartirlos a los asesores, registrar cada contacto, saber qué lotes quedan, mostrar en qué etapa está cada uno y decir de qué campaña vino cada venta.",
       "Las etapas mínimas son: lead, contactado, visita agendada, visita realizada, separación y venta. Sin ellas no hay embudo, hay una lista de nombres.",
       "Antes de elegir, pregunta si se conecta solo con tus formularios de Meta y con WhatsApp, si tu asesor lo usa desde el celular y si los datos se pueden exportar.",
     ],
@@ -6946,16 +7060,16 @@ export const BLOG_POSTS: BlogPost[] = [
     // Solo botones y enlaces: «actualizado» no cambia.
     cierralead: {
       texto:
-        "CierraLead, el CRM que hicimos en Suggestion para inmobiliarias, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, aunque esté en el proyecto, y avisa al supervisor si en 15 minutos nadie lo llamó.",
+        "CierraLead, el CRM que hicimos en Suggestion para equipos de venta, hace sonar cada lead de Meta o TikTok en el celular del asesor en segundos, aunque esté en el proyecto, y avisa al supervisor si en 15 minutos nadie lo llamó.",
     },
     imagen: { src: "/assets/servicios/crm-cierralead-aviso-celular.webp", alt: "Celular con el aviso de CierraLead «Nuevo lead · Meta» de una persona que pide el precio de un lote de 120 m²", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Por qué un CRM genérico se queda corto en inmobiliaria",
         parrafo:
-          "Un CRM de ventas genérico sirve para ordenar contactos. La venta inmobiliaria tiene tres cosas que lo complican: vendes unidades que se agotan, la decisión tarda semanas y el cierre pasa por una visita al proyecto.",
+          "Un CRM de ventas genérico sirve para ordenar contactos. La venta inmobiliaria tiene cuatro cosas que lo complican: vendes unidades que se agotan, los contactos llegan a cualquier hora, hay varios asesores y la decisión tarda semanas.",
         bullets: [
           { titulo: "El inventario manda", texto: "el lote 14 de la manzana B no se puede ofrecer dos veces. El CRM tiene que saber qué está disponible, qué está separado y qué ya se vendió." },
           { titulo: "Los leads llegan a cualquier hora", texto: "los formularios de Meta y los mensajes de WhatsApp entran de noche y en fin de semana. Si nadie los ve hasta el lunes, ya los atendió otro proyecto." },
@@ -7045,8 +7159,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion configuramos el CRM de inmobiliarias con el origen de cada lead guardado desde el primer contacto, para que al cerrar el mes sepas qué campaña vendió.",
-    moneyPage: { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" },
+      "En Suggestion configuramos el CRM de inmobiliarias con el origen de cada lead guardado desde el primer contacto, para que al cerrar el mes sepas de qué campaña vino cada venta. Así se midió un caso de lotes: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026).",
+    moneyPage: { label: "Ver el servicio de CRM para inmobiliarias de Suggestion", href: "/servicios/crm-para-inmobiliarias" },
     relacionados: ["chatbot-whatsapp-inmobiliaria", "que-es-un-crm", "como-conseguir-clientes-para-vender-terrenos"],
   },
   {
@@ -7055,21 +7169,41 @@ export const BLOG_POSTS: BlogPost[] = [
     // sobre un sueldo de ejemplo con las reglas del régimen general.
     slug: "cuanto-cobra-un-community-manager-en-peru",
     categoria: "marca",
-    title: "Cuánto Cobra un Community Manager en Perú 2026 | Suggestion",
+    title: "Cuánto Cobra un Community Manager en Perú 2027 | Suggestion",
     description:
-      "Rangos del mercado peruano por nivel, cuánto cuesta tenerlo en planilla y qué debe incluir un plan de community manager para comparar bien.",
+      "En Suggestion la gestión de redes cuesta S/800, S/1,500 o S/2,800 al mes más IGV. Los rangos del mercado por nivel y lo que cuesta tenerlo en planilla.",
     h1: "Cuánto cobra un community manager en Perú",
     excerpt:
       "Hay avisos que piden planificar, diseñar, grabar y editar video por S/600 al mes, y hay equipos que cobran diez veces más. Las dos cosas se llaman community manager, y no son el mismo trabajo.",
     enCorto: [
-      "En el mercado formal peruano, en octubre de 2026, un community manager junior para una red cobraba de S/1,500 a S/2,500 al mes, y uno sénior con varias redes y pauta básica de S/2,500 a S/4,500, antes de IGV.",
+      "En Suggestion la gestión de redes cuesta S/800 al mes con 2 redes y 12 publicaciones, S/1,500 con 3 redes, 24 publicaciones y 4 reels, y S/2,800 con 4 redes o más y publicaciones diarias. Precios más IGV.",
+      "En el mercado formal peruano, en octubre de 2026, un community manager júnior para una red cobraba de S/1,500 a S/2,500 al mes, y uno sénior con varias redes y pauta básica de S/2,500 a S/4,500, antes de IGV.",
       "En planilla, en el régimen general, un sueldo de S/2,000 le cuesta a la empresa unos S/2,738 al mes, casi 37 % más, por gratificaciones, CTS y EsSalud.",
-      "La inversión en anuncios no va incluida en el fee: se paga aparte, directo a la plataforma.",
+      "La inversión en anuncios no va incluida en el pago mensual: se paga aparte, directo a la plataforma.",
     ],
+    whatsappEnCorto: {
+      label: "¿Quieres saber qué plan corresponde a tus redes? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cobra un community manager. Quiero saber qué plan de redes corresponde a mi negocio. Rubro: … Redes que uso: …",
+    },
     imagen: { src: "/assets/blog/hero-cuanto-cobra-un-community-manager-en-peru.webp", alt: "Lo que cobra un community manager en Perú, de S/1,500 a S/8,000 al mes, y el costo en planilla de un sueldo de S/2,000: S/2,738 para la empresa", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
+      {
+        h2: "Lo que cobra Suggestion por gestionar tus redes",
+        parrafo:
+          "Son tres planes mensuales con el alcance escrito: cuántas redes, cuántas publicaciones y cuántos videos. Así se sabe qué se paga antes de empezar.",
+        tabla: {
+          cabeceras: ["Plan de redes sociales", "Precio al mes", "Alcance"],
+          filas: [
+            ["Inicial", "S/800", "2 redes sociales y 12 publicaciones al mes"],
+            ["Negocio", "S/1,500", "3 redes sociales, 24 publicaciones y 4 reels al mes"],
+            ["Premium", "S/2,800", "4 redes o más y publicaciones diarias"],
+          ],
+          nota: "Precios de Suggestion, más IGV. La inversión en anuncios va aparte.",
+        },
+        enlaces: [{ label: "Planes y precios de gestión de redes sociales", href: "/servicios/redes-sociales" }],
+      },
       {
         h2: "Los rangos del mercado peruano",
         parrafo:
@@ -7077,22 +7211,22 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Nivel", "Mensual"],
           filas: [
-            ["Community manager junior, una red", "desde S/1,500, hasta S/2,500"],
-            ["Community manager sénior, varias redes y pauta básica", "desde S/2,500, hasta S/4,500"],
-            ["Community manager líder con equipo", "desde S/4,500, hasta S/8,000"],
+            ["Community manager júnior, una red", "de S/1,500 a S/2,500"],
+            ["Community manager sénior, varias redes y pauta básica", "de S/2,500 a S/4,500"],
+            ["Community manager líder con equipo", "de S/4,500 a S/8,000"],
           ],
-          nota: "Rangos del mercado peruano formal consultados el 4 de octubre de 2026, antes de IGV, según el tarifario 2026 que publica la agencia La Cura (lacura.pe/cifras). No son tarifas de Suggestion ni una cotización.",
+          nota: "Rangos del mercado formal peruano publicados por otra agencia del Perú en su tarifario de 2026, consultados el 4 de octubre de 2026, antes de IGV. Son referencias de mercado, no una cotización.",
         },
         nota: {
           tipo: "aviso",
           titulo: "Cuando el precio es demasiado bajo",
-          texto: "En mayo de 2026 un aviso freelance en Lima ofrecía S/600 al mes por planificar contenidos, grabar y editar video y diseñar piezas. A ese precio alguien está haciendo cuatro trabajos a medias, o ninguno con el tiempo que necesita.",
+          texto: "En mayo de 2026 un aviso freelance en Lima ofrecía S/600 al mes por planificar contenidos, grabar y editar video y diseñar piezas. A ese precio alguien está haciendo cuatro trabajos a medias, o ninguno con el tiempo que necesita. Un precio bajo solo se sostiene cuando el alcance es corto y está escrito: cuántas redes, cuántas publicaciones y quién produce el video.",
         },
       },
       {
         h2: "Lo que cuesta tenerlo en planilla",
         parrafo:
-          "Contratar a alguien en planilla parece más barato porque se compara el sueldo con el fee de una agencia. Pero el sueldo no es el costo. En el régimen laboral general, la empresa paga además dos gratificaciones al año, la CTS y el aporte a EsSalud. Así queda con un sueldo de ejemplo de S/2,000.",
+          "Contratar a alguien en planilla parece más barato porque se compara el sueldo con el pago mensual a una agencia. Pero el sueldo no es el costo. En el régimen laboral general, la empresa paga además dos gratificaciones al año, la CTS y el aporte a EsSalud. Así queda con un sueldo de ejemplo de S/2,000.",
         tabla: {
           cabeceras: ["Concepto", "Al año"],
           filas: [
@@ -7126,7 +7260,7 @@ export const BLOG_POSTS: BlogPost[] = [
           filas: [
             ["Freelance", "Un negocio con una o dos redes y contenido sencillo", "Que no dependa todo de una persona que puede irse o enfermarse"],
             ["En planilla", "Empresas con mucho volumen de contenido y de mensajes diarios", "El costo real y quién lo supervisa"],
-            ["Agencia", "Quien necesita estrategia, diseño, video y pauta juntos", "Que el fee no se coma lo que queda para anuncios"],
+            ["Agencia", "Quien necesita estrategia, diseño, video y pauta juntos", "Que el pago mensual no se coma lo que queda para anuncios"],
           ],
           nota: "Compara cuánto te cuesta cada cliente que llega por redes con cada opción.",
         },
@@ -7135,11 +7269,11 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cobra un community manager en Perú?",
-        a: "En octubre de 2026, en el mercado formal, un community manager junior para una red cobraba de S/1,500 a S/2,500 al mes; uno sénior con varias redes y pauta básica, de S/2,500 a S/4,500; y un líder con equipo, de S/4,500 a S/8,000. Son montos antes de IGV y sin la inversión en anuncios.",
+        a: "En octubre de 2026, en el mercado formal, un community manager júnior para una red cobraba de S/1,500 a S/2,500 al mes; uno sénior con varias redes y pauta básica, de S/2,500 a S/4,500; y un líder con equipo, de S/4,500 a S/8,000. Son montos antes de IGV y sin la inversión en anuncios. En Suggestion la gestión de redes cuesta S/800, S/1,500 o S/2,800 al mes más IGV, según el número de redes y de publicaciones.",
       },
       {
         q: "¿El precio incluye la publicidad pagada?",
-        a: "No. El fee paga el trabajo: planificar, diseñar, publicar, responder y optimizar. Lo que se invierte en anuncios se le paga directo a la plataforma y conviene que salga de una cuenta publicitaria a nombre de tu empresa.",
+        a: "No. El pago mensual cubre el trabajo: planificar, diseñar, publicar, responder y optimizar. Lo que se invierte en anuncios se le paga directo a la plataforma y conviene que salga de una cuenta publicitaria a nombre de tu empresa.",
       },
       {
         q: "¿Es más barato contratar un community manager en planilla?",
@@ -7147,7 +7281,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cuántas publicaciones debe hacer al mes?",
-        a: "No hay un número correcto: depende de tu rubro y de lo que tengas para mostrar. Es mejor pocas publicaciones constantes y buenas que muchas de relleno. Lo que sí conviene fijar por escrito es la cantidad, los formatos y quién produce las fotos y los videos.",
+        a: "No hay un número correcto: depende de tu rubro y de lo que tengas para mostrar. Son mejores pocas publicaciones constantes y buenas que muchas de relleno. Lo que sí conviene fijar por escrito es la cantidad, los formatos y quién produce las fotos y los videos.",
       },
       {
         q: "¿Qué diferencia hay entre un community manager y una agencia?",
@@ -7155,8 +7289,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion llevamos las redes de empresas con contenido, respuesta a mensajes y pauta en un mismo plan, medido en clientes y no en seguidores.",
-    moneyPage: { label: "Community manager para empresas", href: "/servicios/redes-sociales" },
+      "En Suggestion la gestión de redes se mide en clientes y no en seguidores. Cuesta S/800, S/1,500 o S/2,800 al mes más IGV, según el número de redes y de publicaciones; la inversión en anuncios va aparte. En la página del servicio está el alcance de cada plan; por WhatsApp te decimos cuál corresponde a tus redes.",
+    moneyPage: { label: "Ver planes y precios de redes sociales", href: "/servicios/redes-sociales" },
     relacionados: ["cuanto-cobra-una-agencia-de-marketing-digital-en-peru", "cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru"],
   },
   {
@@ -7173,20 +7307,36 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Meta no tiene una lista de precios. Tú decides cuánto gastar y una subasta decide cuánto te cuesta cada resultado. Por eso conviene preguntar cuánto necesitas invertir para que funcione.",
     enCorto: [
-      "No hay tarifa fija: cada anuncio entra en una subasta. En octubre de 2026 el costo de referencia en Perú iba de S/8 a S/25 por mil impresiones y de S/3 a S/40 por lead, según el rubro.",
+      "Son dos pagos distintos: la inversión en anuncios, que se le paga a Meta, y la gestión. En Suggestion la gestión de Meta Ads cuesta S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas; la inversión en anuncios va aparte.",
+      "Los anuncios no tienen tarifa fija: cada uno entra en una subasta. En octubre de 2026 el costo de referencia en Perú iba de S/8 a S/25 por mil impresiones y de S/3 a S/40 por lead, según el rubro.",
       "El presupuesto mínimo útil sale de multiplicar tu costo por resultado por 50, que son los resultados semanales que Meta necesita para aprender: con un lead de S/10, unos S/500 por semana.",
-      "Aparte de los anuncios se paga la gestión, la producción de las piezas y el IGV.",
+      "Aparte de los anuncios y la gestión se pagan la producción de las piezas y el IGV.",
     ],
     // 4-dic-2026: el 83 % de sus visitas llega desde ChatGPT y Gemini, lee el
     // «En corto» y se va (0 contactos en 28 días). Salida corta por WhatsApp.
     whatsappEnCorto: {
-      label: "¿Quieres el número para tu negocio? Escríbenos por WhatsApp",
+      label: "¿Quieres saber cuánto invertir en tu caso? Escríbenos por WhatsApp",
       mensaje: "Hola Suggestion, leí cuánto cuesta la publicidad en Facebook e Instagram. ¿Cuánto tendría que invertir para mi negocio? Rubro: … Ciudad: …",
     },
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-publicidad-en-facebook-e-instagram-en-peru.webp", alt: "Costo de la publicidad en Facebook e Instagram en Perú: CPM de S/8 a S/25, lead de S/3 a S/40, y el presupuesto mínimo de S/500 por semana con un lead de S/10", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
+      {
+        h2: "Los dos pagos: los anuncios y la gestión",
+        parrafo:
+          "Anunciar en Facebook e Instagram tiene dos costos que conviene no mezclar. La inversión en anuncios se le paga a Meta y la decides tú. La gestión es el trabajo de armar, medir y corregir las campañas. Esto es lo que cobra Suggestion por la gestión; la inversión en anuncios va aparte.",
+        tabla: {
+          cabeceras: ["Plan de gestión", "Precio al mes", "Plataformas"],
+          filas: [
+            ["Inicial", "S/800", "Una plataforma"],
+            ["Negocio", "S/1,500", "Dos plataformas"],
+            ["Empresa", "S/3,000", "Todas las plataformas"],
+          ],
+          nota: "Precios de Suggestion, más IGV. No incluyen la inversión en anuncios, que se paga directamente a la plataforma. El detalle de cada plan está en la página del servicio.",
+        },
+        enlaces: [{ label: "Planes y precios de gestión de Meta Ads", href: "/servicios/meta-ads" }],
+      },
       {
         h2: "No hay tarifa: hay subasta",
         parrafo:
@@ -7200,17 +7350,17 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         h2: "Los costos de referencia en Perú",
-        parrafo: "Estos son los costos de medios —lo que se le paga a la plataforma— que publican las agencias locales. Sirven para hacer números antes de empezar, no como promesa de lo que te va a costar a ti.",
+        parrafo: "Estos son los costos de medios —lo que se le paga a la plataforma— que publican otras agencias del Perú. Sirven para hacer números antes de empezar, no como promesa de lo que te va a costar a ti.",
         tabla: {
           cabeceras: ["Métrica", "Rango en Perú", "Qué significa"],
           filas: [
-            ["CPM, costo por mil impresiones", "desde S/8, hasta S/25", "Lo que cuesta que tu anuncio se vea mil veces"],
-            ["CPC en campañas de tráfico", "desde S/0.20, hasta S/0.70", "Lo que cuesta cada clic hacia tu web"],
-            ["Costo por lead", "desde S/3, hasta S/40", "Lo que cuesta un contacto registrado"],
-            ["CPM en rubros competidos (educación, seguros)", "desde S/15, hasta S/25", "Ticket alto y mucha competencia por el mismo público"],
-            ["CPM en consumo masivo (restaurantes, ropa)", "desde S/5, hasta S/12", "Público amplio y menos pujas por el mismo espacio"],
+            ["CPM, costo por mil impresiones (rango habitual)", "de S/8 a S/25", "Lo que cuesta que tu anuncio se vea mil veces"],
+            ["CPC en campañas de tráfico", "de S/0.20 a S/0.70", "Lo que cuesta cada clic hacia tu web"],
+            ["Costo por lead", "de S/3 a S/40", "Lo que cuesta un contacto registrado (un lead)"],
+            ["CPM en rubros competidos (educación, seguros)", "de S/15 a S/25", "Precio alto y mucha competencia por el mismo público"],
+            ["CPM en consumo masivo (restaurantes, ropa)", "de S/5 a S/12", "Público amplio y menos pujas por el mismo espacio: por eso puede quedar por debajo del rango habitual"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026 en los benchmarks que publican las agencias 3rcore.com, adsacademy.pe y flamacreators.com. Son costos de medios, sin la gestión. No son tarifas de Suggestion.",
+          nota: "Rangos publicados por otras agencias del Perú, consultados el 4 de octubre de 2026. Son costos de medios: lo que se le paga a la plataforma, sin la gestión.",
         },
       },
       {
@@ -7232,7 +7382,7 @@ export const BLOG_POSTS: BlogPost[] = [
         h2: "Lo que se paga además de los anuncios",
         parrafo: "El presupuesto de anuncios es la parte más visible, pero no la única. Conviene tener las cuatro cifras antes de decidir.",
         bullets: [
-          { titulo: "La gestión", texto: "si la lleva una agencia, se cobra aparte: un fee mensual o un porcentaje de la inversión, que en el mercado peruano suele ir del 12 % al 18 %." },
+          { titulo: "La gestión", texto: "si la lleva una agencia, se cobra aparte: un monto fijo al mes o un porcentaje de la inversión, que en el mercado peruano suele ir del 12 % al 18 %. En Suggestion es un monto fijo: S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas." },
           { titulo: "Las piezas", texto: "fotos, videos y diseños. Un buen video corto suele rendir más que subir el presupuesto." },
           { titulo: "El IGV", texto: "si compras con RUC, el IGV de un servicio que te presta una empresa extranjera lo declaras y pagas tú, y normalmente lo usas como crédito fiscal. Sin RUC, revisa tu factura de Meta: desde el 1 de diciembre de 2024 los servicios digitales que empresas extranjeras prestan a personas en el Perú pagan IGV." },
           { titulo: "El tipo de cambio", texto: "si la cuenta publicitaria está en dólares, tu banco convierte cada cobro. Una cuenta en soles evita esa diferencia." },
@@ -7255,8 +7405,12 @@ export const BLOG_POSTS: BlogPost[] = [
             ["Lotes cerrados por leads que entraron durante el período de pauta", "18"],
             ["Publicidad por lote vendido", "S/230.51"],
           ],
-          nota: "Resultado medido al 29 de septiembre de 2026, publicado con autorización del cliente. En el período se cerraron 25 lotes en total; 7 los cerró cartera anterior a la campaña y por eso no entran en esta cuenta.",
+          nota: "Resultado medido al 29 de septiembre de 2026, publicado con autorización del cliente. En el período se cerraron 25 lotes en total; 7 los cerró cartera anterior a la campaña y por eso no entran en esta cuenta. La misma cuenta se hace en cualquier rubro: una marca de consumo cerró 15 contratos con S/2,500 de pauta, S/167 por contrato.",
         },
+        enlaces: [
+          { label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" },
+          { label: "Caso Granjas Bonanza: 15 contratos con S/2,500 de pauta", href: "/casos/granjas-bonanza" },
+        ],
       },
       {
         h2: "Los errores que encarecen la publicidad",
@@ -7265,7 +7419,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "Usar el botón «Promocionar»", texto: "suele optimizar para interacciones, no para contactos. Es la forma más rápida de pagar por «me gusta»." },
           { titulo: "Dividir poco dinero en muchos conjuntos", texto: "ninguno llega a los resultados que necesita para aprender y todos se quedan caros." },
           { titulo: "Apagar a los tres días", texto: "los primeros días son de aprendizaje y el costo es inestable. Evaluar ahí es apagar lo que iba a funcionar." },
-          { titulo: "Medir solo el costo por lead", texto: "un lead barato que no contesta el teléfono es caro. Lo que hay que comparar es el costo por visita o por venta." },
+          { titulo: "Medir solo el costo por lead", texto: "un lead barato que no contesta el teléfono es caro. Lo que hay que comparar es el costo por venta." },
         ],
       },
     ],
@@ -7292,8 +7446,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion armamos campañas de Meta Ads medidas hasta la venta, con la campaña de origen guardada en cada lead desde el primer contacto.",
-    moneyPage: { label: "Agencia de Meta Ads", href: "/servicios/meta-ads" },
+      "En Suggestion armamos campañas de Meta Ads medidas hasta la venta, con la campaña de origen guardada en cada lead desde el primer contacto. La gestión parte de S/800 al mes más IGV, aparte de la inversión en anuncios. En la página del servicio está lo que incluye cada plan; por WhatsApp te decimos cuánto invertir según tu rubro.",
+    moneyPage: { label: "Ver planes y precios de Meta Ads", href: "/servicios/meta-ads" },
     relacionados: ["cuanto-invertir-en-ads-peru", "cpl-vs-roas", "cuanto-cobra-una-agencia-de-marketing-digital-en-peru"],
   },
   {
@@ -7302,21 +7456,32 @@ export const BLOG_POSTS: BlogPost[] = [
     // publicados en 2026 por guías y comparativas, sin nombrar tarifas de cada pasarela.
     slug: "cuanto-cuesta-una-tienda-virtual-en-peru",
     categoria: "conversion",
-    title: "Cuánto Cuesta una Tienda Virtual en Perú 2026 | Suggestion",
+    title: "Cuánto Cuesta una Tienda Virtual en Perú 2027 | Suggestion",
     description:
       "Cuánto cuesta hacer una tienda virtual en Perú y cuánto mantenerla: construcción, plataforma, comisiones por venta, facturación electrónica y lo que se olvida.",
     h1: "Cuánto cuesta una tienda virtual en Perú",
     excerpt:
       "El precio de construir una tienda virtual es la mitad de la cuenta. La otra mitad se paga cada mes y con cada venta, y casi nunca aparece en la primera cotización.",
     enCorto: [
-      "En octubre de 2026 construir una tienda virtual en Perú iba desde S/2,500 hasta S/15,000, según productos, integraciones y diseño.",
+      "En Suggestion la tienda en línea cuesta S/8,000 por proyecto más IGV, con catálogo, pasarela de pagos, inventario y 3 meses de soporte. Si vendes pocos productos, una landing page de S/1,500 más IGV puede bastar.",
+      "En octubre de 2026 construir una tienda virtual en Perú iba desde S/2,500 hasta S/15,000, según productos, integraciones y diseño (rangos publicados por otras agencias).",
       "Cada venta paga una comisión a la pasarela de pago: en Perú las guías publicadas en 2026 la ubican entre 2.99 % y 5.50 % más IGV, según proveedor y volumen.",
       "Si usas una plataforma de suscripción como Shopify, suma su cuota mensual y, con una pasarela externa, su propia comisión por venta.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-una-tienda-virtual-en-peru.webp", alt: "Tienda virtual de ejemplo y lo que cuesta: construirla de S/2,500 a S/15,000, la pasarela de 2.99 a 5.50 % por venta y Shopify Basic a US$39 al mes", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-11-21",
+    actualizado: "2026-12-28",
+    whatsappEnCorto: {
+      label: "¿Quieres saber cuánto costaría tu tienda? Escríbenos por WhatsApp",
+      mensaje: "Hola Suggestion, leí cuánto cuesta una tienda virtual. Quiero saber cuánto costaría la mía. Qué vendo: … Cuántos productos: …",
+    },
     secciones: [
+      {
+        h2: "Lo que cobra Suggestion por una tienda virtual",
+        parrafo:
+          "El plan Tienda en línea de Suggestion cuesta S/8,000 por proyecto, más IGV. Incluye catálogo, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte. Las integraciones especiales se cotizan aparte. Si vendes uno o pocos productos, o cierras conversando por WhatsApp, una landing page de S/1,500 más IGV suele bastar para empezar.",
+        enlaces: [{ label: "Tienda virtual: qué incluye el plan y su precio", href: "/servicios/tienda-virtual" }],
+      },
       {
         h2: "Lo que cuesta construirla",
         parrafo:
@@ -7324,11 +7489,11 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Tipo de web", "Precio referencial", "Para qué sirve"],
           filas: [
-            ["Landing de una sola página", "desde S/300, hasta S/1,500", "Vender un producto o captar pedidos por WhatsApp"],
-            ["Tienda virtual", "desde S/2,500, hasta S/15,000", "Vender en línea, con pagos, stock y envíos"],
-            ["Plataforma a medida", "desde S/8,000, hasta S/50,000", "Procesos propios, usuarios o integraciones complejas"],
+            ["Landing de una sola página", "de S/300 a S/1,500", "Vender un producto o captar pedidos por WhatsApp"],
+            ["Tienda virtual", "de S/2,500 a S/15,000", "Vender en línea, con pagos, stock y envíos"],
+            ["Plataforma a medida", "de S/8,000 a S/50,000", "Procesos propios, usuarios o integraciones complejas"],
           ],
-          nota: "Rangos del mercado peruano consultados el 4 de octubre de 2026, según los precios que publican hosting.com.pe, gredich.com, 3rcore.com y limadisenoweb.com. No son tarifas de Suggestion ni una cotización.",
+          nota: "Rangos publicados por otras agencias y estudios web del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización.",
         },
       },
       {
@@ -7358,7 +7523,7 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Opción", "Le conviene a", "Qué cuidar"],
           filas: [
-            ["Plataforma de suscripción (Shopify y similares)", "Quien quiere empezar rápido sin preocuparse del servidor", "La cuota en dólares y la comisión por venta suben con el tiempo"],
+            ["Plataforma de suscripción (Shopify y similares)", "Quien quiere empezar rápido sin preocuparse del servidor", "La cuota es en dólares y lo que pagas en comisiones crece con tus ventas"],
             ["WordPress con WooCommerce", "Quien quiere control y no pagar cuota de plataforma", "Hosting, seguridad y actualizaciones corren por tu cuenta"],
             ["A medida", "Negocios con procesos que ninguna plataforma resuelve", "Cuesta más al inicio y depende de quien la programó"],
           ],
@@ -7405,8 +7570,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion diseñamos tiendas virtuales listas para vender, con pagos, catálogo y medición configurados, y te decimos qué costos vas a tener cada mes antes de empezar.",
-    moneyPage: { label: "Diseño de tienda virtual", href: "/servicios/tienda-virtual" },
+      "En Suggestion la tienda en línea cuesta S/8,000 por proyecto más IGV, con pagos, catálogo y medición configurados, y te decimos qué costos vas a tener cada mes antes de empezar. Por WhatsApp te decimos si te conviene una tienda completa o una landing page.",
+    moneyPage: { label: "Ver el plan y el precio de tienda virtual", href: "/servicios/tienda-virtual" },
     relacionados: ["cuanto-cuesta-una-pagina-web-en-peru", "crear-pagina-web-wix-vs-profesional", "como-vender-por-whatsapp-paso-a-paso"],
   },
   {
@@ -7428,7 +7593,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-vender-maquinaria-pesada.webp", alt: "Línea de maquinaria XCMG exhibida en el patio del local, en Ica", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Quién compra y cómo decide",
@@ -7452,7 +7617,7 @@ export const BLOG_POSTS: BlogPost[] = [
         bullets: [
           { titulo: "Búsqueda en Google", texto: "quien busca «excavadora 20 toneladas precio» o «retroexcavadora en venta» ya está evaluando. Es el contacto más caliente que existe en este rubro." },
           { titulo: "Redes por zona y actividad", texto: "sirven para que las empresas de tu región te conozcan antes de necesitarte, y para volver a mostrarte a quien ya visitó tu web." },
-          { titulo: "Ferias y eventos del sector", texto: "ahí está el comprador que vino a comparar. Una máquina bien exhibida y un equipo que sabe de números vale más que cualquier volante." },
+          { titulo: "Ferias y eventos del sector", texto: "ahí está el comprador que vino a comparar. Una máquina bien exhibida y un equipo que sabe de números valen más que cualquier volante." },
           { titulo: "Visita directa a obra", texto: "para cuentas grandes, el vendedor que llega con la propuesta y la demostración agendada sigue siendo insustituible." },
           { titulo: "Tu base de clientes", texto: "quien ya te compró una máquina es el candidato más probable para la siguiente, y para recomendarte." },
         ],
@@ -7522,8 +7687,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla, incluido el lanzamiento de XCMG en Ica: campañas, eventos con la máquina presente y el seguimiento que los convierte en ventas.",
-    moneyPage: { label: "Marketing automotriz y de maquinaria", href: "/marketing-automotriz" },
+      "En Suggestion hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla (maquinaria pesada de construcción y movimiento de tierra), incluido el lanzamiento de XCMG en Ica y su demostración de tres días en Nazca: campañas, eventos con la máquina presente y el seguimiento que los convierte en ventas.",
+    moneyPage: { label: "Ver marketing automotriz: servicios y casos", href: "/marketing-automotriz" },
     relacionados: ["leads-para-concesionarios", "publicidad-para-venta-de-autos", "marketing-automotriz-ejemplos"],
   },
   // ------------------------------------------------------------------
@@ -7553,7 +7718,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-chatbot-whatsapp-inmobiliaria.webp", alt: "Agente de IA en WhatsApp que califica a un interesado en un lote y agenda la visita, con la ficha del lead calificado", w: 1200, h: 750 },
     date: "2026-11-16",
-    actualizado: "2026-11-20",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Por qué una inmobiliaria pierde leads en WhatsApp",
@@ -7627,7 +7792,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "La cantidad de mensajes respondidos no dice nada. Lo que importa es si más interesados llegan a la visita y si esas visitas terminan en ventas. Compara contra las semanas anteriores al agente, con el mismo presupuesto de publicidad.",
         bullets: [
-          { titulo: "Tiempo de primera respuesta", texto: "incluido el de noche y fin de semana, que es donde el agente cambia las cosas." },
+          { titulo: "Tiempo de primera respuesta", texto: "mídelo también de noche y en fin de semana, que es donde el agente cambia las cosas." },
           { titulo: "Conversaciones calificadas", texto: "cuántas terminan con las cinco respuestas y cuántas se cortan, y en qué pregunta." },
           { titulo: "Visitas agendadas y realizadas", texto: "las que agendó el agente, separadas de las que agendó el equipo." },
           { titulo: "Ventas por campaña", texto: "solo se pueden contar si el CRM guarda el origen de cada conversación desde el primer mensaje." },
@@ -7661,8 +7826,9 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion configuramos agentes de IA para WhatsApp —con uno atendemos nuestra propia línea las 24 horas— y los conectamos al CRM para que cada visita quede ligada a la campaña que la trajo.",
-    moneyPage: { label: "Agente de IA para WhatsApp", href: "/servicios/chatbot-whatsapp" },
+      // FALTA DATO DEL DUEÑO: confirmar si hoy un agente de IA atiende la línea de Suggestion (se quitó «con uno atendemos nuestra propia línea las 24 horas») y si el agente de IA tiene precio propio.
+      "En Suggestion configuramos agentes de IA para WhatsApp y los conectamos al CRM para que cada visita quede ligada a la campaña que la trajo.",
+    moneyPage: { label: "Ver el servicio de agente de IA para WhatsApp", href: "/servicios/chatbot-whatsapp" },
     relacionados: ["crm-inmobiliario", "como-automatizar-whatsapp", "como-conseguir-clientes-para-vender-terrenos"],
   },
   {
@@ -7688,6 +7854,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-crm-para-whatsapp.webp", alt: "Bandeja compartida de un CRM para WhatsApp con chats asignados a cada asesor y su etapa, y una conversación abierta con el origen del cliente", w: 1200, h: 750 },
     date: "2026-11-16",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es un CRM para WhatsApp",
@@ -7696,15 +7863,15 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         h2: "Cuándo lo necesitas",
-        parrafo: "No hace falta por tener muchos mensajes. Hace falta cuando empiezan a pasar estas cosas:",
+        parrafo: "No lo necesitas solo por tener muchos mensajes. Hace falta cuando empiezan a pasar estas cosas:",
         bullets: [
-          { titulo: "Más de una persona responde", texto: "y dos vendedores le contestan al mismo cliente, o ninguno porque cada uno creyó que lo hacía el otro." },
+          { titulo: "Más de una persona responde", texto: "dos vendedores le contestan al mismo cliente, o ninguno porque cada uno creyó que lo hacía el otro." },
           { titulo: "Los clientes viven en celulares personales", texto: "cuando un vendedor se va, se lleva sus conversaciones." },
           { titulo: "No sabes cuántos compraron", texto: "a fin de mes hay muchos chats y ningún número de ventas por canal." },
-          { titulo: "Pagas anuncios que abren WhatsApp", texto: "y no puedes decir cuál de ellos trajo a los clientes que compraron." },
-          { titulo: "Nadie vuelve a escribir", texto: "a quien preguntó precio y dejó de responder, que suele ser la venta más fácil de recuperar." },
+          { titulo: "Pagas anuncios que abren WhatsApp", texto: "pero no puedes decir cuál de ellos trajo a los clientes que compraron." },
+          { titulo: "Los que dejaron de responder", texto: "nadie le vuelve a escribir a quien preguntó precio y dejó de responder. Suele ser la venta más fácil de recuperar." },
         ],
-        enlaces: [{ label: "CRM para inmobiliarias que reciben leads de Meta y TikTok", href: "/servicios/crm-para-inmobiliarias" }, { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" }],
+        enlaces: [{ label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }, { label: "CRM para inmobiliarias que reciben leads de Meta y TikTok", href: "/servicios/crm-para-inmobiliarias" }, { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" }],
       },
       {
         h2: "Las funciones que importan",
@@ -7789,8 +7956,8 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion conectamos tu WhatsApp a un CRM con etapas, reparto entre vendedores y el anuncio de origen guardado en cada chat, para que la publicidad se mida en ventas y no en mensajes.",
-    moneyPage: { label: "CRM para WhatsApp", href: "/servicios/crm-automatizacion" },
+      "En Suggestion conectamos tu WhatsApp a un CRM con etapas, reparto entre vendedores y el anuncio de origen guardado en cada chat, para que la publicidad se mida en ventas y no en mensajes. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-crm", "como-vender-por-whatsapp-paso-a-paso", "como-automatizar-whatsapp"],
   },
   // CRM, gestión de leads, seguimiento, pipeline y Kommo → CierraLead (10-dic-2026).

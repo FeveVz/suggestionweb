@@ -4,14 +4,16 @@ import { useEffect, useState } from "react";
 import { Btn } from "@/components/brand/parts";
 import { track, leadDedup, getAttribution, metaServidor, esInterno, noMedir } from "@/lib/tracking";
 import { GUARDAR_EN_BASE, temaDeUrl } from "@/lib/cta";
-import { whatsappLink } from "@/lib/site";
+import { site, whatsappLink } from "@/lib/site";
 import { lineaRef } from "@/lib/whatsapp-ref";
 
 /**
  * Formulario calificador, para dos ofertas distintas:
  *
- * - "auditoria" (/auditoria-gratis): diagnóstico de 20 minutos con tres
- *   mejoras. Guarda el lead con tipo "auditoria".
+ * - "auditoria" (/auditoria-gratis): la auditoría gratis en 48 horas, con
+ *   tres mejoras (se cuentan en una llamada de 20 minutos o por WhatsApp).
+ *   Guarda el lead con tipo "auditoria". No se le llama «diagnóstico»: ese es
+ *   el nombre de un plan de pago.
  * - "consultoria" (home, /contacto y /consultoria-cero): 30 minutos en los que
  *   el cliente cuenta su problema o lo que quiere mejorar. Pide solo nombre,
  *   WhatsApp y eso, en texto libre, que es el insumo de la conversación; el
@@ -229,7 +231,7 @@ export default function AuditForm({ variante = "auditoria" }: { variante?: "audi
           {sent ? "¡Abriendo WhatsApp!" : consultoria ? "Agendar mi consultoría cero" : "Quiero mi auditoría gratis"}
         </Btn>
         <span id="ayuda-envio" style={{ font: "var(--fw-light) var(--fs-xs)/1.4 var(--font-body)", color: "var(--text-on-inverse-mut)" }}>
-          {consultoria ? "Gratis y sin compromiso. Se abre WhatsApp con tu mensaje listo: nuestro agente de IA te responde al momento y una persona te confirma de lunes a sábado, de 8:30 a 18:30." : "Sin compromiso · Diagnóstico en 48 h hábiles"}
+          {consultoria ? `Gratis y sin compromiso. Se abre WhatsApp con tu mensaje listo: nuestro agente de IA te responde al momento y una persona te confirma de ${site.horario}.` : "Sin compromiso · 3 mejoras en 48 horas hábiles"}
         </span>
         {/* Aviso junto al botón (auditoría MED-05, decisión 9): el nombre y el
             teléfono viajan a Meta en hash para medir los anuncios. Pestaña nueva

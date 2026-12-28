@@ -72,10 +72,11 @@ const PROBLEMAS: { problema: string; causa: string; Icono: typeof Car; lleva: { 
 /** La consultoría cero, en tres pasos. Definición del owner (2026-10-15):
  *  30 minutos en los que el cliente cuenta su problema o lo que quiere
  *  mejorar, para entender su necesidad y proponerle los caminos y servicios
- *  que encajan con su objetivo. No es la auditoría de /auditoria-gratis:
- *  aquí no hay revisión previa ni "tres mejoras", y no se promete. */
+ *  que encajan con su objetivo. No es la auditoría de /auditoria-gratis
+ *  (revisión de lo público y tres mejoras en 48 horas hábiles): aquí no hay
+ *  revisión previa ni "tres mejoras", y no se promete. */
 const PASOS_CONSULTORIA = [
-  { Icono: MessageCircle, t: "Nos escribes", d: "Por WhatsApp o con un formulario de dos minutos. Nuestro agente de IA te responde al momento, y una persona te confirma el día y la hora de lunes a sábado, de 8:30 a 18:30." },
+  { Icono: MessageCircle, t: "Nos escribes", d: `Por WhatsApp o con un formulario de dos minutos. Nuestro agente de IA te responde al momento, y una persona te confirma el día y la hora de ${site.horario}.` },
   { Icono: Video, t: "Nos cuentas tu caso en 30 minutos", d: "Tu problema o lo que quieres mejorar, con tus palabras." },
   { Icono: ClipboardCheck, t: "Te proponemos el camino", d: "Qué conviene hacer y con qué servicios, según tu objetivo." },
 ];
@@ -106,7 +107,11 @@ const SECTORES = [
 // frases van sin jerga: "leads", "Meta Ads" o "cierre en piso" se entienden en
 // una agencia, no en la cabeza de quien busca una.
 const CASOS: { tag: string; title: string; metric: string; metricLocale?: string; note: string; img?: string; alt?: string; href: string }[] = [
-  { tag: "Inmobiliario", title: "Inmobiliaria Ceinys", metric: "S/350,000", metricLocale: "es-ES", note: "en ventas: 350 personas interesadas y 8 lotes vendidos, con S/3,000 en anuncios de Facebook e Instagram.", img: "/assets/casos/ceinys-campana-2.webp", alt: "Anuncio del bono por WhatsApp de Ceinys, la pieza que captaba a los interesados de la campaña", href: "/casos/inmobiliaria-ceinys" },
+  // El caso inmobiliario que se cita fuera de su propia página es el de
+  // septiembre, con su frase exacta y su fecha de corte (reglas del caso). El
+  // de «S/350,000 en ventas» ya no se usa como prueba aquí: esa cifra está
+  // pendiente de confirmación del dueño (28-dic-2026).
+  { tag: "Inmobiliario", title: "Grupo Inmobiliario Ceinys", metric: "18", note: "lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote. Resultado medido al 29 de septiembre de 2026.", img: "/assets/casos/ceinys-campana-1.webp", alt: "Creatividad de la campaña de lotes de Grupo Inmobiliario Ceinys en Meta Ads", href: "/casos/ceinys-septiembre-2026" },
   { tag: "Consumo", title: "Granjas Bonanza", metric: "15", note: "contratos cerrados con S/2,500 invertidos en publicidad.", img: "/assets/casos/bonanza-granja.webp", alt: "Galpón de Granjas Bonanza en operación", href: "/casos/granjas-bonanza" },
   { tag: "Turismo", title: "Hoteles Señor de Luren", metric: "75", note: "reservas en una sola campaña, dentro y fuera de temporada.", href: "/casos/hoteles-senor-de-luren" },
   { tag: "Automotriz", title: "Autoniza", metric: "8", note: "autos vendidos en 2 eventos: invitamos a los compradores, montamos el evento y se vendió el mismo día.", img: fotoPortafolio("relanzamiento-mitsubishi-autoniza", 18), alt: "Unidad Mitsubishi con moño en el evento de Autoniza, en Ica", href: "/casos/autoniza-eventos" },
@@ -260,7 +265,7 @@ export default function Home() {
               </div>
               <div style={{ padding: "var(--space-6)", display: "flex", flexDirection: "column", gap: 14 }}>
                 <p style={{ margin: 0, font: "var(--fw-bold) var(--fs-sm)/1.3 var(--font-body)", color: "var(--text-strong)" }}>{c.title}</p>
-                {/* Las cifras largas (S/350.000) se salían de la tarjeta en escritorio. */}
+                {/* Las cifras largas se salían de la tarjeta en escritorio. */}
                 <div style={{ font: `var(--fw-bold) ${c.metric.length > 6 ? "clamp(1.9rem, 1.2rem + 1.6vw, 2.4rem)" : "var(--fs-4xl)"}/0.95 var(--font-display)`, letterSpacing: "var(--tracking-tight)", color: "var(--text-strong)" }}>
                   <CountUp to={c.metric} locale={c.metricLocale} />
                 </div>
@@ -311,6 +316,9 @@ export default function Home() {
               </Btn>
             </Magnetic>
             <Link href="/consultoria-cero#agendar" className="hk-ulink">Prefiero dejar mis datos en un formulario</Link>
+            {/* La otra oferta gratuita, con su nombre exacto. Solo se llegaba
+                a ella desde el pie de /consultoria-cero (auditoría del 27-dic-2026). */}
+            <Link href="/auditoria-gratis" className="hk-ulink">O que revisemos primero lo que ya tienes: auditoría gratis en 48 horas</Link>
           </div>
         </div>
       </Section>

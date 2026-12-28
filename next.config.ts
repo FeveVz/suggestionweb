@@ -125,6 +125,23 @@ const nextConfig: NextConfig = {
       // /equipo no tiene página propia: el equipo está en /nosotros. Antes lo
       // resolvía equipo/page.tsx con redirect(), que responde 307 (temporal).
       { source: "/equipo", destination: "/nosotros", permanent: true },
+      // Imágenes para compartir antiguas (28-dic-2026). La carpeta /assets/og
+      // ya no existe: los archivos viven en /assets/og2 con el mismo nombre.
+      // Googlebot-Image, Bing y Facebook las seguían pidiendo unas 240 veces
+      // al mes y recibían 404 (registros de Vercel, 26-nov a 27-dic).
+      { source: "/assets/og/:archivo*", destination: "/assets/og2/:archivo*", permanent: true },
+      // Los lectores de RSS prueban la ruta típica: 87 veces en un mes.
+      { source: "/feed", destination: "/blog/rss.xml", permanent: true },
+      // iPhone pide el icono en estas dos rutas; el que existe es /apple-icon.png.
+      { source: "/apple-touch-icon.png", destination: "/apple-icon.png", permanent: true },
+      { source: "/apple-touch-icon-precomposed.png", destination: "/apple-icon.png", permanent: true },
+      // Dos direcciones antiguas o mal escritas de artículos, vistas en los 404.
+      { source: "/blog/marca/como-crear-logo", destination: "/blog/marca/como-crear-un-logo", permanent: true },
+      {
+        source: "/blog/imprenta-btl/cuanto-cuesta-un-millar-de-volantes",
+        destination: "/blog/imprenta-btl/cuanto-cuesta-un-millar-de-volantes-en-peru",
+        permanent: true,
+      },
     ];
   },
 

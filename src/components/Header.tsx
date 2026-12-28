@@ -22,7 +22,7 @@ type OpenMenu = "servicios" | "sectores" | null;
 const CAT_DESC: Record<string, string> = {
   estrategia: "Pensar antes de gastar",
   "marketing-digital-publicidad": "Leads y ventas medibles",
-  "web-seo": "Tu activo digital 24/7",
+  "web-seo": "Que te encuentren y te escriban",
   "marca-contenido": "Que te elijan y paguen más",
   "btl-medios": "Presencia física que convence",
 };
@@ -125,7 +125,7 @@ export default function Header() {
               onClick={(e) => {
                 const abrir = open !== "servicios";
                 setOpen(abrir ? "servicios" : null);
-                if (abrir && e.detail === 0) enfocarPanel();
+                if (abrir && e.detail === 0) enfocarPanel("servicios");
               }}
               style={triggerStyle}
             >
@@ -143,7 +143,7 @@ export default function Header() {
               onClick={(e) => {
                 const abrir = open !== "sectores";
                 setOpen(abrir ? "sectores" : null);
-                if (abrir && e.detail === 0) enfocarPanel();
+                if (abrir && e.detail === 0) enfocarPanel("sectores");
               }}
               style={triggerStyle}
             >
@@ -189,9 +189,14 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Panel mega-menú Servicios (full-width) */}
-      {open === "servicios" && (
-        <MegaPanel onClose={() => setOpen(null)}>
+      {/* Panel mega-menú Servicios (full-width).
+          Los dos paneles van SIEMPRE en el HTML, ocultos con CSS cuando están
+          cerrados (28-dic-2026). Antes solo se pintaban al abrirlos, así que un
+          buscador o un asistente que lee la página no veía ningún enlace a los
+          24 servicios ni a los 7 rubros desde la cabecera: las páginas que
+          deben vender solo recibían enlaces desde el contenido. */}
+      {(
+        <MegaPanel nombre="servicios" abierto={open === "servicios"} onClose={() => setOpen(null)}>
           <div style={{ display: "flex", gap: "var(--space-7)", alignItems: "stretch" }}>
             <div style={{ flex: 1, display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: "var(--space-6)" }}>
               {SERVICE_CATEGORIES.map((cat) => (
@@ -246,8 +251,8 @@ export default function Header() {
       )}
 
       {/* Panel Sectores */}
-      {open === "sectores" && (
-        <MegaPanel onClose={() => setOpen(null)}>
+      {(
+        <MegaPanel nombre="sectores" abierto={open === "sectores"} onClose={() => setOpen(null)}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: "var(--space-5)" }}>
             {SECTORS.map((s) => (
               <Link
@@ -280,21 +285,28 @@ export default function Header() {
  * lleva el foco al primer enlace del panel, y el panel se cierra cuando el
  * foco sale de él.
  */
-function enfocarPanel() {
-  window.setTimeout(() => document.querySelector<HTMLElement>("[data-mega] a")?.focus(), 40);
+function enfocarPanel(nombre: "servicios" | "sectores") {
+  window.setTimeout(() => document.querySelector<HTMLElement>(`[data-mega="${nombre}"] a`)?.focus(), 40);
 }
 
-function MegaPanel({ children, onClose }: { children: React.ReactNode; onClose: () => void }) {
+/**
+ * Cerrado va con `display: none`: sale del orden de tabulación y del árbol de
+ * accesibilidad como antes, pero sus enlaces siguen en el HTML del servidor.
+ * Al pasar a `block` la animación de entrada vuelve a correr.
+ */
+function MegaPanel({ children, onClose, nombre, abierto }: { children: React.ReactNode; onClose: () => void; nombre: "servicios" | "sectores"; abierto: boolean }) {
   return (
     <div
       className="hk-nav"
-      data-mega=""
+      data-mega={nombre}
+      aria-hidden={!abierto}
       onMouseLeave={onClose}
       onBlur={(e) => {
         const siguiente = e.relatedTarget as Node | null;
         if (siguiente && !e.currentTarget.contains(siguiente)) onClose();
       }}
       style={{
+        display: abierto ? "block" : "none",
         position: "absolute",
         left: 0,
         right: 0,

@@ -20,12 +20,15 @@ import { collectionPageSchema } from "@/lib/schema";
 const GRAFICO_SEP = getCaso("ceinys-septiembre-2026")?.secciones?.find((s) => s.grafico)?.grafico;
 
 export const metadata: Metadata = buildMetadata({
-  title: "Casos de Éxito de Marketing en Ica | Suggestion",
+  // Sin «en Ica»: esta página no depende del lugar ni aparece en Search
+  // Console para búsquedas con «Ica» (1 sep–26 dic 2026). Regla del dueño del
+  // 27-dic-2026: lo que no depende del lugar es nacional.
+  title: "Casos de Marketing Medidos en Ventas | Suggestion",
   description:
-    // Sin las cifras de los cortes de Ceinys: en 155 caracteres no cabe su
-    // etiqueta ni su fecha de corte (docs-fuente/21), y «18 lotes» junto a
-    // «S/350K» invitaba a comparar dos casos medidos con criterios distintos.
-    "S/350K en ventas, 75 reservas, 15 contratos y autos vendidos en dos eventos. Los casos recientes, con período y fecha de corte.",
+    // Sin cifras de un caso suelto: en 155 caracteres no cabe la etiqueta ni la
+    // fecha de corte de cada una (docs-fuente/21). Tampoco la de «S/350K en
+    // ventas», que está pendiente de confirmación del dueño.
+    "Lotes, autos, reservas y contratos: casos contados en ventas cerradas, cada uno con su período, su inversión y su fecha de corte.",
   path: "/casos",
   ogImage: "/assets/og2/casos.png",
 });
@@ -75,7 +78,9 @@ const CASOS: {
     title: "Grupo Inmobiliario Ceinys",
     periodo: "Campa\u00f1a de agosto \u00b7 del 1 al 20 de agosto de 2026",
     metric: "14",
-    note: "lotes cerrados por leads que entraron durante el período de pauta, con S/3,152.43 en Meta Ads: S/225.17 de publicidad por lote. Resultado medido al 20 de agosto de 2026.",
+    // Agosto no se cuenta igual que septiembre: aquí la cifra son los lotes
+    // atribuidos a campañas pagadas del período (14 de 17), como dice su página.
+    note: "lotes cerrados por campañas pagadas del período, con S/3,152.43 en Meta Ads: S/225.17 de publicidad por lote. Resultado medido al 20 de agosto de 2026.",
     quote: "",
     author: "",
     shape: 3,
@@ -133,9 +138,11 @@ const CASOS: {
     href: "/casos/inmobiliaria-ceinys",
     title: "Inmobiliaria Ceinys",
     periodo: "Caso publicado en julio de 2026",
-    metric: "S/350,000",
-    metricLocale: "es-ES",
-    note: "en ventas: 350 leads y 8 lotes vendidos con S/3,000 en Meta Ads.",
+    // FALTA DATO DEL DUEÑO: confirmar la cifra de «S/350,000 en ventas» de este
+    // caso. Mientras tanto la tarjeta del índice muestra lo que sí está contado
+    // en la página del caso (8 lotes, 350 leads, 20 visitas, S/3,000).
+    metric: "8",
+    note: "lotes vendidos con S/3,000 en Meta Ads: 350 leads y 20 visitas a la sala de ventas.",
     quote: "Con S/3,000 en Meta Ads captamos 350 leads, concretamos 20 visitas y vendimos 8 lotes. La inversión se pagó sola.",
     author: "Rosario, Jefa de Ventas",
     shape: 1,
@@ -152,7 +159,10 @@ const GALERIA = [
   { src: "/assets/casos/ceinys-campana-1.webp", alt: "Campaña de lotes de Inmobiliaria Ceinys en Meta Ads", cap: "Ceinys — campaña de lotes (Meta Ads)" },
   { src: "/assets/casos/ceinys-campana-2.webp", alt: "Campaña de bono por WhatsApp de Ceinys", cap: "Ceinys — bono de cierre por WhatsApp" },
   { src: "/assets/casos/ceinys-render.webp", alt: "Render del proyecto inmobiliario de Ceinys", cap: "Ceinys — render del proyecto" },
-  { src: "/assets/casos/ceinys-campana-3.webp", alt: "Campaña del proyecto Casa de Playa de Ceinys", cap: "Ceinys — proyecto Casa de Playa" },
+  // Fuera de la galería (28-dic-2026): `ceinys-campana-3.webp` lleva el logo y
+  // el nombre de un proyecto del cliente, su precio y caras identificables. Las
+  // reglas del caso (docs-fuente/21) dicen que nunca se publican nombres de
+  // proyecto. El archivo sigue en /public por si el dueño decide otra cosa.
   // Aquí estaba una creatividad de Pacífico Motors, que no corresponde a
   // ninguno de los casos de esta página. La sección dice “las piezas que
   // hicieron el resultado”, así que solo entran piezas de esos resultados.
@@ -164,8 +174,8 @@ export default function Casos() {
     <>
       <JsonLd
         data={collectionPageSchema({
-          name: "Casos de Éxito de Marketing en Ica",
-          description: "Resultados de campañas de Suggestion para clientes de Ica y el Perú, con período y fecha de corte.",
+          name: "Casos de marketing medidos en ventas",
+          description: "Resultados de campañas de Suggestion para empresas del Perú, contados en ventas cerradas, con período y fecha de corte.",
           url: "/casos",
           items: CASOS_DETALLE.map((c) => ({ name: `${c.cliente}: ${c.h1}`, url: `/casos/${c.slug}` })),
         })}

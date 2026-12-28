@@ -36,7 +36,10 @@ const TITULO = {
   "/casos/autoniza-eventos": ["Caso automotriz", "Caso: eventos de Autoniza"],
   "/casos": ["Casos de éxito", "Resultados medidos en ventas"],
   // El h1 del inicio trae también la bajada; aquí va solo la frase.
-  "/": ["Marketing de performance · Ica, Perú", "Convertimos atención en ventas."],
+  // Rótulo elegido por el dueño el 27-dic-2026. La imagen publicada
+  // (public/assets/og2/inicio.png) aún trae el anterior: hay que volver a
+  // generarla en un equipo con las dependencias instaladas.
+  "/": ["Agencia de marketing · para marcas de todo el Perú", "Convertimos atención en ventas."],
 };
 
 /** Portadas para páginas que no tienen foto en la cabecera. Ceinys va sin foto (reglas del caso). */

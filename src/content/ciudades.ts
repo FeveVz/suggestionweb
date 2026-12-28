@@ -5,9 +5,12 @@ import { FOTOS_PORTAFOLIO, fotoPortafolio } from "./portafolio-fotos";
  * Páginas de cobertura por ciudad (/agencia-de-marketing-en-<slug>).
  *
  * REGLA DE HONESTIDAD: no afirmamos tener oficina ni clientes en estas
- * ciudades. Única excepción, confirmada por el dueño el 20-nov-2026: en Nazca
- * hay equipo propio de BTL (cortatráfico, volanteo, anfitrionas, impulsadoras,
- * animación y perifoneo) que cubre también Marcona, Palpa y Puquio. Lo que se afirma es real y verificable: operamos desde Ica para
+ * ciudades. Excepciones confirmadas por el dueño: en Nazca hay equipo propio
+ * de BTL (20-nov-2026: cortatráfico, volanteo, anfitrionas, impulsadoras,
+ * animación y perifoneo) que cubre también Marcona, Palpa y Puquio; y ya
+ * trabajamos con empresas de Ayacucho, sin nombrarlas (23-nov-2026, ver
+ * servicios-ciudad.ts). La oficina y el equipo están en Ica (primera entrada).
+ * Lo que se afirma es real y verificable: operamos desde Ica para
  * todo el Perú, y la red de concesionarios que atendemos ya opera en Ica y
  * Cusco. El copy de cada ciudad habla de SU economía (lo que sí conocemos del
  * mercado) y de cómo trabajamos a distancia, no de casos que no existen.
@@ -126,59 +129,66 @@ export const CIUDADES: Ciudad[] = [
     slug: "chincha",
     enCorto: [
       "Atendemos Chincha desde Ica, a menos de dos horas: reuniones presenciales cuando hacen falta y campañas operadas en remoto.",
-      "Rubros que trabajamos aquí: agroindustria y avícolas (venta B2B), concesionarios, bodegas de pisco y comercio local.",
+      "Rubros que pesan en Chincha: agroindustria y avícolas (venta entre empresas), concesionarios, bodegas de pisco y comercio local.",
       "Las campañas buscan al comprador local antes de que busque en Lima, y también al cliente de Lima que compra en Chincha.",
     ],
     nombre: "Chincha",
     metaTitle: "Agencia de Marketing en Chincha | Suggestion",
     metaDescription:
-      "Agencia de marketing para negocios de Chincha: agroindustria, avícolas, concesionarios y comercio. Campañas que se miden en ventas. Consultoría gratis.",
+      "Agencia de marketing para negocios de Chincha: agro, avícolas, concesionarios y comercio. Campañas medidas en ventas. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de marketing en Chincha",
     hero: "Chincha vende, pero compite con Lima, a unas tres horas de distancia. Armamos campañas que capturan al comprador local antes de que se le ocurra buscar afuera, y que le llegan también al cliente de Lima que compra aquí.",
     cta: "Agenda tu consultoría cero",
     proof:
       "Trabajamos desde Ica con más de 50 marcas y estamos en el mercado de la región desde 2019.",
     cobertura:
-      "Chincha está a menos de dos horas de nuestra oficina en Ica, así que es de las plazas que mejor conocemos fuera de casa. Reuniones presenciales cuando el proyecto lo pide, y el resto de la operación —campañas, reportes, seguimiento— funcionando a diario sin depender de que alguien viaje cada semana.",
+      "Chincha está a menos de dos horas de nuestra oficina en Ica. Reuniones presenciales cuando el proyecto lo pide, y el resto de la operación —campañas, reportes, seguimiento— funcionando a diario sin depender de que alguien viaje cada semana.",
     secciones: [
       {
         h2: "El problema de competir con Lima",
         parrafo:
-          "Es la particularidad comercial de Chincha: tu cliente puede resolver la compra en Lima el mismo día. Eso obliga a competir con argumentos que no sean solo el precio —cercanía, atención, entrega, postventa— y a que tu negocio aparezca antes de que la búsqueda derive a la capital. La otra cara es la oportunidad: hay demanda limeña que baja los fines de semana y en feriados largos, y casi nadie le habla.",
+          "Es la particularidad comercial de Chincha: tu cliente puede resolver la compra en Lima el mismo día. Eso obliga a competir con argumentos que no sean solo el precio —cercanía, atención, entrega, posventa— y a que tu negocio aparezca antes de que la búsqueda derive a la capital. La otra cara es la oportunidad: hay demanda limeña que baja los fines de semana y en feriados largos, y casi nadie le habla.",
       },
       {
         h2: "Agroindustria y avícolas: venta B2B",
+        // FALTA DATO DEL DUEÑO: qué vende Granjas Bonanza y a quién (empresas o
+        // consumidor final). Aquí salía como ejemplo de «consumo directo» dentro
+        // de una sección de venta entre empresas; mientras falte el dato, se cita
+        // solo como caso publicado, con su cifra tal cual.
         parrafo:
-          "El agro y la producción avícola de la zona venden a otras empresas, no al consumidor de la calle. Ahí el marketing útil es una web que sostiene una ficha técnica, contenido que genera confianza en el comprador industrial y un seguimiento ordenado de cada cotización. En consumo directo ya nos pasó con Granjas Bonanza: 15 contratos cerrados con S/2,500 en campañas de demanda directa.",
-        enlaces: [{ label: "Marketing para agroexportadoras", href: "/marketing-agroexportacion" }],
+          "El agro y la producción avícola de la zona venden a otras empresas, no al consumidor de la calle. Ahí el marketing útil es una web con fichas técnicas, contenido que genera confianza en el comprador industrial y un seguimiento ordenado de cada cotización. Un caso publicado: Granjas Bonanza cerró 15 contratos con S/2,500 en campañas de demanda directa.",
+        enlaces: [
+          { label: "Caso Granjas Bonanza · 15 contratos", href: "/casos/granjas-bonanza" },
+          { label: "Marketing para agroexportadoras", href: "/marketing-agroexportacion" },
+        ],
       },
       {
         h2: "Concesionarios y vehículos",
         parrafo:
-          "Atendemos 19 marcas de vehículos entre livianos, camiones y línea amarilla. Sabemos lo que cuesta un lead de auto que no llega al piso. Para un concesionario en Chincha el trabajo es doble: captar al comprador de la provincia y no perderlo contra la oferta de Lima, con campañas de financiamiento y modelo del mes que empujan a la prueba de manejo.",
+          "Hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla. Sabemos lo que cuesta un lead de auto que no llega al piso. Para un concesionario en Chincha el trabajo es doble: captar al comprador de la provincia y no perderlo contra la oferta de Lima, con campañas de financiamiento y modelo del mes que empujan a la prueba de manejo.",
         enlaces: [{ label: "Marketing automotriz para concesionarios", href: "/marketing-automotriz" }],
       },
       {
         h2: "Bodegas, pisco y comercio local",
         parrafo:
-          "Chincha comparte con Ica la tradición del pisco y suma su propia identidad afroperuana, que es un activo de marca que casi nadie está explotando bien. Para una bodega o un negocio con historia, el trabajo empieza por la marca —cómo se ve, qué cuenta— y sigue por venta directa y enoturismo, que es donde está el margen.",
+          "Chincha comparte con Ica la tradición del pisco y suma su propia identidad afroperuana, que es un activo de marca que casi nadie está aprovechando bien. Para una bodega o un negocio con historia, el trabajo empieza por la marca —cómo se ve, qué cuenta— y sigue por venta directa y enoturismo, que es donde está el margen.",
         enlaces: [{ label: "Marketing para bodegas de pisco y vino", href: "/marketing-pisco-vino" }],
       },
       {
         h2: "Qué medimos",
         parrafo:
-          "Leads, citas y cierres. El alcance y los seguidores no pagan planilla. Cada mes ves cuántos contactos entraron, cuántos se convirtieron en visita o cotización y cuánto costó cada uno. Si un canal no rinde, se corta; no se disfraza con un gráfico bonito.",
+          "Contactos, citas y ventas. El alcance y los seguidores no pagan planilla. Cada mes ves cuántos contactos entraron, cuántos se convirtieron en visita o cotización y cuánto costó cada uno. Si un canal no rinde, se corta; no se disfraza con un gráfico bonito.",
       },
     ],
     serviciosQueUsa: ["publicidad-digital", "redes-sociales", "desarrollo-web", "branding"],
     faq: [
       {
         q: "¿Atienden Chincha si su oficina está en Ica?",
-        a: "Sí. Chincha está a menos de dos horas de Ica y es una de las plazas que más trabajamos fuera de Ica. Coordinamos reuniones presenciales cuando hacen falta y la operación del día a día es remota, que es como funciona igual dentro de la misma ciudad.",
+        a: "Sí. Chincha está a menos de dos horas de Ica. Coordinamos reuniones presenciales cuando hacen falta y la operación del día a día es remota, igual que con clientes de la misma ciudad.",
       },
       {
         q: "¿Cuánto debo invertir al mes en publicidad?",
-        a: "Depende del margen de tu producto y de cuántos clientes puedes atender. Como referencia, con S/3,000 en Meta Ads una inmobiliaria que asesoramos generó S/350K en ventas. Lo honesto es empezar con un monto que puedas sostener tres meses y ajustar con datos reales.",
+        a: "Depende del margen de tu producto y de cuántos clientes puedes atender. Lo honesto es empezar con un monto que puedas sostener tres meses y ajustar con datos reales.",
       },
       {
         q: "¿En cuánto tiempo veo resultados?",
@@ -190,7 +200,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Puedo contratar solo la web o solo las redes?",
-        a: "Sí. No obligamos a contratar el paquete completo. Ahora bien, si haces una web y nadie la ve, o traes visitas a una web que no convierte, el dinero se va igual. En el diagnóstico te decimos por dónde conviene empezar según tu caso.",
+        a: "Sí. No obligamos a contratar el paquete completo. Ahora bien, si haces una web y nadie la ve, o traes visitas a una web que no convierte, el dinero se va igual. En la consultoría cero te decimos por dónde conviene empezar según tu caso.",
       },
     ],
     cierre: { h2: "Hagamos crecer tu negocio en Chincha", cta: "Agenda tu consultoría cero" },
@@ -205,19 +215,19 @@ export const CIUDADES: Ciudad[] = [
     nombre: "Pisco",
     metaTitle: "Agencia de Marketing en Pisco | Suggestion",
     metaDescription:
-      "Marketing para empresas de Pisco: industria portuaria, pesca, turismo en Paracas y bodegas. Campañas medibles en ventas. Consultoría gratis.",
+      "Marketing para empresas de Pisco: industria portuaria, pesca, turismo en Paracas y bodegas. Campañas medibles en ventas. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de marketing en Pisco",
     hero: "Pisco tiene dos economías distintas: la industrial del puerto y la turística de Paracas. Cada una necesita un marketing diferente, y meterlas en la misma campaña es la forma más rápida de quemar presupuesto.",
     cta: "Agenda tu consultoría cero",
     proof:
       "En turismo, Hoteles Señor de Luren generó 75 reservas en una sola campaña, dentro y fuera de temporada.",
     cobertura:
-      "Pisco está a menos de una hora de nuestra oficina en Ica: es prácticamente mercado de casa. Podemos estar presencialmente para una grabación, una activación o una reunión de arranque, y sostener la operación diaria en remoto.",
+      "Pisco está a cerca de una hora de nuestra oficina en Ica: es prácticamente mercado de casa. Podemos estar presencialmente para una grabación, una activación o una reunión de arranque, y sostener la operación diaria en remoto.",
     secciones: [
       {
         h2: "Turismo en Paracas: llenar también fuera de temporada",
         parrafo:
-          "Para un hotel, una agencia o un restaurante de la zona, el mes difícil es marzo. La salida es tener una oferta distinta para cada momento del año y un canal de reserva propio que no dependa solo de las plataformas y su comisión. Con Hoteles Señor de Luren logramos 75 reservas en una sola campaña que cubrió alta y baja temporada.",
+          "Para un hotel, una agencia o un restaurante de la zona, lo difícil es llenar fuera de temporada. La salida es tener una oferta distinta para cada momento del año y un canal de reserva propio que no dependa solo de las plataformas y su comisión. Con Hoteles Señor de Luren logramos 75 reservas en una sola campaña que cubrió alta y baja temporada.",
         enlaces: [{ label: "Marketing turístico y para hoteles", href: "/marketing-turismo" }],
       },
       {
@@ -272,7 +282,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Pueden ir presencialmente a Pisco?",
-        a: "Sí. Estamos a menos de una hora desde Ica, así que grabaciones, activaciones y reuniones presenciales no son problema. La operación diaria de campañas la llevamos en remoto, que es como se trabaja hoy incluso con clientes de la misma ciudad.",
+        a: "Sí. Estamos a cerca de una hora desde Ica, así que grabaciones, activaciones y reuniones presenciales no son problema. La operación diaria de campañas la llevamos en remoto, que es como se trabaja hoy incluso con clientes de la misma ciudad.",
       },
       {
         q: "¿Necesito una web si ya vendo por redes?",
@@ -306,7 +316,7 @@ export const CIUDADES: Ciudad[] = [
     btl: true,
     alrededores: ["Marcona", "Palpa", "Puquio"],
     proof:
-      "En Nazca: siete días de cortatráfico para la tienda Entel de la calle Bolognesi (del 12 al 18 de noviembre de 2026) y tres días de exhibición de maquinaria para XCMG · Dercomaq, con publimanes, anfitriona y promotora. A esa exhibición llegaron empresarios del sector minero y salió una venta.",
+      "En Nazca: siete días de cortatráfico para la tienda Entel de la calle Bolognesi (del 12 al 18 de noviembre de 2026) y tres días de exhibición de maquinaria para XCMG · Dercomaq (febrero de 2025), con publimanes, anfitriona y promotora. A esa exhibición llegaron empresarios del sector minero y salió una venta.",
     cobertura:
       "Nazca (Nasca, como la escribe la municipalidad) está a unas dos horas al sur de nuestra oficina en Ica, y ahí tenemos equipo propio de BTL: desde Nazca cubrimos Marcona, Palpa y Puquio. Las campañas digitales las operamos en remoto, y cada activación sale con su factura.",
     coberturaTitulo: "En Nazca, Marcona, Palpa y Puquio.",
@@ -380,7 +390,7 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Reserva directa: dejar de regalar comisión",
         parrafo:
-          "Cada reserva que entra por una plataforma se lleva un porcentaje que sale de tu margen. Construir un canal propio —web que reserve, WhatsApp con respuesta rápida, base de clientes que vuelven— no elimina las plataformas, pero cambia la proporción. Ese punto porcentual recuperado suele ser la diferencia entre el año bueno y el regular.",
+          "Cada reserva que entra por una plataforma se lleva un porcentaje que sale de tu margen. Construir un canal propio —web que reserve, WhatsApp con respuesta rápida, base de clientes que vuelven— no elimina las plataformas, pero cambia la proporción. Esa comisión recuperada suele ser la diferencia entre el año bueno y el regular.",
       },
       {
         h2: "Turismo internacional: el idioma importa",
@@ -429,7 +439,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Trabajan con negocios que no son de turismo?",
-        a: "Sí. Tenemos siete sectores con estrategia propia: inmobiliario, automotriz, turismo, marcas y consumo, salud, agroexportación y pisco y vino. Y si tu rubro no está en la lista, la primera llamada sirve para ver si podemos ayudarte.",
+        a: "Sí. Tenemos siete sectores con estrategia propia: inmobiliario, automotriz, turismo, marcas y consumo, salud, agroexportación y pisco y vino. Y si tu rubro no está en la lista, la consultoría cero (30 minutos, gratis) sirve para ver si podemos ayudarte.",
       },
     ],
     cierre: { h2: "Activemos tu marca en Nazca", cta: "Cotiza tu activación" },
@@ -438,7 +448,7 @@ export const CIUDADES: Ciudad[] = [
     slug: "arequipa",
     enCorto: [
       "Atendemos empresas de Arequipa desde Ica: campañas, reportes y reuniones por videollamada, y viajes cuando hay que grabar.",
-      "Rubros que llevamos a Arequipa: automotriz (19 marcas de vehículos atendidas), inmobiliario y salud.",
+      "Rubros que más pesan para una empresa de Arequipa: automotriz (19 marcas de vehículos atendidas), inmobiliario y salud.",
       "Anunciar en Arequipa suele costar más que en Ica; se compensa con mejor segmentación y sin desperdiciar los leads que ya entran.",
     ],
     nombre: "Arequipa",
@@ -449,9 +459,9 @@ export const CIUDADES: Ciudad[] = [
     hero: "Arequipa es la plaza más competida del sur. Con más oferta, gana quien tiene un embudo que convierte mejor y lo mide hasta el cierre.",
     cta: "Agenda tu consultoría cero",
     proof:
-      "Atendemos 19 marcas de vehículos y operamos planes de marketing para una red de concesionarios presente en Ica y Cusco.",
+      "Hemos atendido 19 marcas de vehículos y operamos planes de marketing para una red de concesionarios presente en Ica y Cusco.",
     cobertura:
-      "Trabajamos Arequipa en remoto desde Ica, que es como operan hoy la mayoría de cuentas: campañas, reportes y coordinación diaria por videollamada y WhatsApp. Cuando el proyecto pide presencia física —una grabación, un evento, una activación— se planifica y se viaja.",
+      "Atendemos a las empresas de Arequipa en remoto desde Ica, que es como operan hoy la mayoría de cuentas: campañas, reportes y coordinación diaria por videollamada y WhatsApp. Cuando el proyecto pide presencia física —una grabación, un evento, una activación— se planifica y se viaja.",
     secciones: [
       {
         h2: "Competir en una plaza con mucha oferta",
@@ -468,8 +478,11 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Inmobiliario: citas calificadas",
         parrafo:
-          "Un proyecto se vende en preventa, cuando la valorización todavía es un argumento. El trabajo es separar al comprador que busca vivienda del inversionista, hablarle distinto a cada uno y sostener el seguimiento hasta la visita a sala de ventas. Con Inmobiliaria Ceinys, S/3,000 en Meta Ads generaron 350 leads, 20 visitas y 8 lotes vendidos: S/350K en ventas.",
-        enlaces: [{ label: "Marketing inmobiliario", href: "/marketing-inmobiliario" }],
+          "Un proyecto se vende en preventa, cuando la valorización todavía es un argumento. El trabajo es separar al comprador que busca vivienda del inversionista, hablarle distinto a cada uno y sostener el seguimiento hasta la visita a sala de ventas. En el caso de Ceinys que publicamos, del 26 de agosto al 29 de septiembre de 2026 se cerraron 18 lotes por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026).",
+        enlaces: [
+          { label: "Marketing inmobiliario", href: "/marketing-inmobiliario" },
+          { label: "Caso Ceinys · septiembre 2026", href: "/casos/ceinys-septiembre-2026" },
+        ],
       },
       {
         h2: "Salud y servicios profesionales",
@@ -480,14 +493,14 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Por qué una agencia que no es de Arequipa",
         parrafo:
-          "Sinceramente: si buscas alguien que toque tu puerta cada semana, contrata local. Si lo que buscas es un equipo que ordene tu embudo y te muestre números reales cada mes, la distancia dejó de importar hace rato. Ya operamos cuentas fuera de Ica —la red de concesionarios que atendemos trabaja en Ica y Cusco— y la mecánica es la misma.",
+          "Sinceramente: si buscas alguien que toque tu puerta cada semana, contrata local. Si lo que buscas es un equipo que ordene tu embudo y te muestre números reales cada mes, la distancia dejó de importar hace rato. Ya operamos cuentas en otras ciudades —la red de concesionarios que atendemos trabaja en Ica y Cusco— y la mecánica es la misma.",
       },
     ],
     serviciosQueUsa: ["publicidad-digital", "crm-automatizacion", "desarrollo-web", "redes-sociales"],
     faq: [
       {
         q: "¿Pueden atender mi empresa en Arequipa desde Ica?",
-        a: "Sí. La operación de campañas es digital y se lleva igual desde cualquier ciudad: reportes, reuniones por videollamada y comunicación diaria. Ya trabajamos cuentas fuera de Ica. Cuando hace falta presencia física para grabar o para un evento, se planifica el viaje.",
+        a: "Sí. La operación de campañas es digital y se lleva igual desde cualquier ciudad: reportes, reuniones por videollamada y comunicación diaria. Ya trabajamos cuentas en otras ciudades. Cuando hace falta presencia física para grabar o para un evento, se planifica el viaje.",
       },
       {
         q: "¿Es más caro anunciar en Arequipa que en Ica?",
@@ -495,7 +508,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Tienen experiencia en el rubro automotriz?",
-        a: "Es uno de nuestros rubros fuertes: 19 marcas de vehículos atendidas, entre livianos, camiones y línea amarilla. También hacemos eventos de venta en concesionario; en dos activaciones se vendieron 8 autos.",
+        a: "Es uno de nuestros rubros fuertes: 19 marcas de vehículos atendidas, entre livianos, camiones y línea amarilla. También hacemos eventos de venta en concesionario; en dos eventos se vendieron 8 autos (3 el 22 de mayo y 5 el 25 de junio de 2026).",
       },
       {
         q: "¿Cómo sé que la inversión está funcionando?",
@@ -507,11 +520,11 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Son una agencia de marketing digital en Arequipa?",
-        a: "Somos una agencia de Ica que atiende empresas de Arequipa: publicidad en Meta y Google, posicionamiento web, páginas web y redes, con reportes y reuniones por videollamada. Si buscas una agencia de publicidad en Arequipa para producir paneles o impresos allá, conviene un proveedor local: lo que hacemos para Arequipa es lo digital.",
+        a: "Somos una agencia con equipo en Ica que atiende a empresas de Arequipa a distancia: publicidad en Meta y Google, posicionamiento web, páginas web y redes, con reportes y reuniones por videollamada. Si buscas una agencia de publicidad en Arequipa para producir paneles o impresos allá, conviene un proveedor local: lo que hacemos para Arequipa es lo digital.",
       },
       {
         q: "¿Hacen posicionamiento web en Arequipa?",
-        a: "Sí: posicionamiento web en Arequipa para que te encuentren quienes buscan tu servicio con la ciudad al lado, más SEO técnico y la ficha de Google. Como agencia SEO trabajamos a distancia, igual que la pauta.",
+        a: "Sí: posicionamiento web en Arequipa para que te encuentren quienes buscan tu servicio junto al nombre de la ciudad, más SEO técnico y la ficha de Google. Como agencia SEO trabajamos a distancia, igual que la pauta.",
       },
     ],
     cierre: { h2: "Hagamos crecer tu empresa en Arequipa", cta: "Agenda tu consultoría cero" },
@@ -519,16 +532,16 @@ export const CIUDADES: Ciudad[] = [
   {
     slug: "tacna",
     enCorto: [
-      "Segmentamos campañas para el cliente que llega desde Chile, con mensajes para quien compara en otra moneda.",
+      "El cliente que llega desde Chile se trabaja en una campaña aparte, con mensajes para quien compara en otra moneda.",
       "Frentes en Tacna: turismo médico, dental y estético, comercio fronterizo y automotriz, y agro de exportación.",
       "Atendemos en remoto desde Ica: campañas, seguimiento y reportes.",
     ],
     nombre: "Tacna",
     metaTitle: "Marketing para Empresas de Tacna | Suggestion",
     metaDescription:
-      "Marketing para negocios de Tacna: turismo médico, comercio fronterizo, automotriz y agro. Campañas que traen clientes. Consultoría gratis.",
+      "Marketing para negocios de Tacna: turismo médico, comercio fronterizo, automotriz y agro. Campañas que traen clientes. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para empresas de Tacna",
-    hero: "En Tacna una parte del cliente llega desde el otro lado de la frontera. Eso cambia todo: el idioma del anuncio, la moneda de la comparación y el momento en que se toma la decisión.",
+    hero: "En Tacna una parte del cliente llega desde el otro lado de la frontera. Eso cambia todo: las palabras del anuncio, la moneda de la comparación y el momento en que se toma la decisión.",
     cta: "Agenda tu consultoría cero",
     proof:
       "Desde 2019 hemos trabajado con más de 50 marcas, en siete sectores con estrategia propia para cada uno.",
@@ -538,7 +551,7 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "El cliente chileno: un público que hay que trabajar aparte",
         parrafo:
-          "El visitante que cruza la frontera compara precios en otra moneda, busca en otros términos y planifica el viaje con días de anticipación. Meterlo en la misma campaña que al cliente local es desperdiciar presupuesto: hay que segmentarlo por ubicación e idioma, hablarle del ahorro y de la garantía, y darle certezas de horario y atención antes de que se suba al auto.",
+          "El visitante que cruza la frontera compara precios en otra moneda, busca en otros términos y planifica el viaje con días de anticipación. Meterlo en la misma campaña que al cliente local es desperdiciar presupuesto: hay que segmentarlo por ubicación, hablarle del ahorro y de la garantía, y darle certezas de horario y atención antes de que se suba al auto.",
       },
       {
         h2: "Turismo médico, dental y estético",
@@ -549,26 +562,26 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Comercio fronterizo y automotriz",
         parrafo:
-          "El comercio de Tacna vive de la comparación de precios, así que la oferta tiene que estar visible y ser inequívoca. En vehículos aportamos experiencia directa: atendemos 19 marcas entre livianos, camiones y línea amarilla, y sabemos armar campañas que empujan a la prueba de manejo en lugar de acumular consultas que nunca llegan al piso.",
+          "El comercio de Tacna vive de la comparación de precios, así que la oferta tiene que estar visible y ser inequívoca. En vehículos aportamos experiencia directa: hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla, y sabemos armar campañas que empujan a la prueba de manejo en lugar de acumular consultas que nunca llegan al piso.",
         enlaces: [{ label: "Marketing automotriz", href: "/marketing-automotriz" }],
       },
       {
         h2: "Agro: olivo, orégano y exportación",
         parrafo:
-          "Para el productor que exporta, el marketing es institucional: una web que resista la revisión de un importador, catálogo y ficha de producto en orden, contenido que demuestre estándares y material para ferias. Es el mismo trabajo que hacemos con agroexportadoras, uno de nuestros siete sectores.",
+          "Para el productor que exporta, el marketing es institucional: una web que resista la revisión de un importador, catálogo y ficha de producto en orden, contenido que demuestre estándares y material para ferias. Es el trabajo que ofrecemos a agroexportadoras, uno de nuestros siete sectores.",
         enlaces: [{ label: "Marketing para agroexportadoras", href: "/marketing-agroexportacion" }],
       },
       {
         h2: "Qué medimos",
         parrafo:
-          "Consultas, citas agendadas y ventas cerradas, separando el público local del que cruza la frontera. Esa separación es la que permite saber en qué mercado conviene poner el presupuesto, y suele dar sorpresas.",
+          "Consultas, citas agendadas y ventas cerradas, separando el público local del que cruza la frontera. Esa separación es la que permite saber en qué mercado conviene poner el presupuesto.",
       },
     ],
     serviciosQueUsa: ["publicidad-digital", "redes-sociales", "desarrollo-web", "crm-automatizacion"],
     faq: [
       {
         q: "¿Pueden segmentar campañas para público de Chile?",
-        a: "Sí, la segmentación por ubicación e idioma es estándar en las plataformas. Lo que más pesa es el mensaje: ese público compara en otra moneda y necesita certezas de horario, garantía y atención antes de decidir el viaje.",
+        a: "Sí, la segmentación por ubicación es estándar en las plataformas. Lo que más pesa es el mensaje: ese público compara en otra moneda y necesita certezas de horario, garantía y atención antes de decidir el viaje.",
       },
       {
         q: "¿Trabajan con clínicas y consultorios?",
@@ -584,7 +597,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Qué necesito tener antes de empezar?",
-        a: "Como mínimo, capacidad de responder rápido las consultas que van a llegar y claridad sobre tu oferta y tus precios. Sin eso, la publicidad solo hace que más gente se entere de que no respondes. Si falta algo de eso, te lo decimos en el diagnóstico.",
+        a: "Como mínimo, capacidad de responder rápido las consultas que van a llegar y claridad sobre tu oferta y tus precios. Sin eso, la publicidad solo hace que más gente se entere de que no respondes. Si falta algo de eso, te lo decimos en la consultoría cero.",
       },
     ],
     cierre: { h2: "Hagamos crecer tu negocio en Tacna", cta: "Agenda tu consultoría cero" },
@@ -599,31 +612,31 @@ export const CIUDADES: Ciudad[] = [
     nombre: "Ayacucho",
     metaTitle: "Agencia de Publicidad y Marketing Digital en Ayacucho",
     metaDescription:
-      "Marketing digital y publicidad para empresas de Ayacucho: campañas medibles en reservas y ventas, e imprenta con envío desde Ica. Consultoría gratis.",
+      "Marketing digital y publicidad para empresas de Ayacucho: campañas medidas en ventas e imprenta con envío desde Ica. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de publicidad y marketing digital en Ayacucho",
     hero: "Ayacucho tiene un activo que pocas ciudades pueden comprar: identidad. El problema es que la identidad no se vende sola, y muchos negocios de la zona compiten por precio cuando podrían competir por lo que son.",
     cta: "Agenda tu consultoría cero",
     proof:
       "En turismo generamos 75 reservas para un hotel en una sola campaña, dentro y fuera de temporada.",
     cobertura:
-      "Ayacucho la atendemos desde Ica, donde ya trabajamos con empresas de la región. Las campañas se operan a diario en remoto, con reuniones por videollamada y reportes mensuales. Los impresos y el material de punto de venta se producen en Ica y viajan por agencia de carga, con el flete aparte. Cuando un proyecto necesita producción audiovisual en el lugar, se planifica el viaje aparte.",
+      "Ayacucho la atendemos desde Ica, y ya trabajamos con empresas de Ayacucho. Las campañas se operan a diario en remoto, con reuniones por videollamada y reportes mensuales. Los impresos y el material de punto de venta se producen en Ica y viajan por agencia de carga, con el flete aparte. Cuando un proyecto necesita producción audiovisual en el lugar, se planifica un viaje.",
     secciones: [
       {
         h2: "Turismo más allá de Semana Santa",
         parrafo:
-          "El calendario turístico de Ayacucho tiene un pico enorme y once meses de trabajo por hacer. Depender de una sola fecha es un riesgo: si ese año llueve, hay un problema logístico o cambia el feriado, el ejercicio completo se resiente. La salida es construir demanda para el resto del año con motivos distintos —cultura, gastronomía, naturaleza, viaje corto— dirigidos a públicos distintos.",
+          "El calendario turístico de Ayacucho tiene un pico enorme y once meses de trabajo por hacer. Depender de una sola fecha es un riesgo: si ese año llueve, hay un problema logístico o cambia el feriado, el año completo se resiente. La salida es construir demanda para el resto del año con motivos distintos —cultura, gastronomía, naturaleza, viaje corto— dirigidos a públicos distintos.",
         enlaces: [{ label: "Marketing turístico y para hoteles", href: "/marketing-turismo" }],
       },
       {
         h2: "Artesanía: de recuerdo a marca",
         parrafo:
-          "El retablo, el textil y la cerámica de la zona se venden muchas veces al precio del souvenir cuando tienen valor de pieza. La diferencia la hace la marca: fotografía decente, una historia que se pueda contar, presencia digital y un canal de venta que llegue más allá del visitante que pasó por la tienda. Es el mismo trabajo que hacemos en marcas y consumo, uno de nuestros sectores.",
+          "El retablo, el textil y la cerámica de la zona se venden muchas veces al precio del souvenir cuando tienen valor de pieza. La diferencia la hace la marca: buena fotografía, una historia que se pueda contar, presencia digital y un canal de venta que llegue más allá del visitante que pasó por la tienda. Es el mismo trabajo que hacemos en marcas y consumo, uno de nuestros sectores.",
         enlaces: [{ label: "Marketing para marcas de consumo", href: "/marketing-marcas-consumo" }],
       },
       {
         h2: "Hotelería y restaurantes",
         parrafo:
-          "El reto es idéntico al que ya resolvimos en turismo: llenar cuando no es temporada y depender menos de la comisión de las plataformas. Con Hoteles Señor de Luren fueron 75 reservas en una sola campaña, cubriendo alta y baja temporada. La receta es oferta distinta por momento del año y un canal propio de reserva.",
+          "El reto es el de cualquier destino con temporada: llenar cuando no es temporada y depender menos de la comisión de las plataformas. Con Hoteles Señor de Luren fueron 75 reservas en una sola campaña, cubriendo alta y baja temporada. El camino es una oferta distinta por momento del año y un canal propio de reserva.",
       },
       {
         h2: "Imprenta, gigantografías y merchandising con envío a Ayacucho",
@@ -663,7 +676,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Vale la pena invertir en Google si mi negocio es local?",
-        a: "Casi siempre sí, porque quien busca en Google ya tiene intención de comprar. Y lo primero suele ser gratis: tener la ficha del negocio bien puesta, con horarios, fotos y reseñas. Eso mueve más de lo que la mayoría cree.",
+        a: "Casi siempre sí, porque quien busca en Google ya tiene intención de comprar. Y lo primero suele ser gratis: tener la ficha de Google del negocio bien puesta, con horarios, fotos y reseñas. Eso mueve más de lo que la mayoría cree.",
       },
       {
         q: "¿Cuál es la inversión mínima?",
@@ -677,14 +690,14 @@ export const CIUDADES: Ciudad[] = [
     enCorto: [
       "El viajero de montaña decide semanas antes de llegar: las campañas apuntan a quien planifica el viaje, también desde otro país.",
       "Trabajamos la reserva directa para depender menos de las plataformas: web con reserva y respuesta rápida por WhatsApp.",
-      "En temporada baja se pueden alargar los bordes de la temporada con público nacional de escapada corta.",
+      "La temporada se puede alargar por sus bordes con público nacional de escapada corta.",
     ],
     nombre: "Huaraz",
     metaTitle: "Agencia de Marketing en Huaraz | Suggestion",
     metaDescription:
       "Marketing para negocios de Huaraz: hoteles, agencias de trekking, restaurantes y proveedores. Más reservas directas y menos comisión. Agenda hoy.",
     h1: "Agencia de marketing en Huaraz",
-    hero: "Huaraz vive del viajero que planifica con semanas de anticipación y compara desde otro país. Si tu negocio solo aparece cuando ya está en el jirón, llegaste tarde a la decisión.",
+    hero: "Huaraz vive del viajero que planifica con semanas de anticipación y compara desde otro país. Si tu negocio solo aparece cuando el viajero ya está en el jirón, llegaste tarde a la decisión.",
     cta: "Agenda tu consultoría cero",
     proof:
       "En turismo trabajamos con números concretos: 75 reservas para un hotel en una sola campaña.",
@@ -710,7 +723,7 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Agencias, restaurantes y proveedores",
         parrafo:
-          "Una agencia de tours vive de la confianza —seguridad, guías, equipamiento— y eso se comunica con fotos y videos propios. Los restaurantes se juegan la mesa en las reseñas y en aparecer bien en el mapa. Y las empresas que proveen a la actividad minera de la región juegan otro partido, el B2B, donde vale la credibilidad y el orden en el seguimiento de cotizaciones.",
+          "Una agencia de tours vive de la confianza —seguridad, guías, equipamiento— y eso se comunica con fotos y videos propios. Los restaurantes se juegan la mesa en las reseñas y en aparecer bien en el mapa. Y las empresas que proveen a la actividad minera de la región juegan otro partido, el B2B, donde valen la credibilidad y el orden en el seguimiento de cotizaciones.",
       },
       {
         h2: "Qué medimos",
@@ -726,7 +739,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Se puede hacer algo con la temporada baja?",
-        a: "Se puede alargar los bordes de la temporada y atraer público nacional de escapada corta, con una propuesta distinta a la del trekking de altura. Lo que no es realista es prometer que la baja rendirá como la alta: eso no lo hace ninguna campaña.",
+        a: "Se pueden alargar los bordes de la temporada y atraer público nacional de escapada corta, con una propuesta distinta a la del trekking de altura. Lo que no es realista es prometer que la baja rendirá como la alta: eso no lo hace ninguna campaña.",
       },
       {
         q: "¿Trabajan con turistas extranjeros?",
@@ -738,7 +751,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Qué pasa si ya tengo agencia y no veo resultados?",
-        a: "Te ofrecemos una auditoría gratuita: revisamos tu publicidad, tu web y tu seguimiento, y te decimos las tres cosas que más moverían tus resultados. Puedes aplicarlas con nosotros o por tu cuenta, sin compromiso.",
+        a: "Puedes pedir la auditoría gratis en 48 horas: revisamos lo público —tu web, tus redes y tus anuncios visibles— y te entregamos tres mejoras en un máximo de 48 horas hábiles. Puedes aplicarlas con nosotros o por tu cuenta.",
       },
     ],
     cierre: { h2: "Hagamos crecer tu negocio en Huaraz", cta: "Agenda tu consultoría cero" },
@@ -753,7 +766,7 @@ export const CIUDADES: Ciudad[] = [
     nombre: "Palpa",
     metaTitle: "Agencia de Marketing en Palpa | Suggestion",
     metaDescription:
-      "Marketing para negocios de Palpa: agro y cítricos, turismo de geoglifos y comercio local. Campañas medibles operadas desde Ica. Consultoría gratis.",
+      "Marketing para negocios de Palpa: agro y cítricos, turismo de geoglifos y comercio local. Campañas operadas desde Ica. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de marketing en Palpa",
     hero: "Palpa es un mercado pequeño con dos activos que pocos tienen: una fruta con nombre propio y unos geoglifos más antiguos que los de Nazca. Ninguno de los dos está bien contado, y ahí es donde hay negocio.",
     cta: "Agenda tu consultoría cero",
@@ -771,7 +784,7 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "La naranja de Palpa: un nombre que nadie ha convertido en marca",
         parrafo:
-          "Palpa es conocida por sus cítricos y tiene hasta su propia fiesta de la naranja. Eso es un activo de marca que en otros países valdría mucho dinero y que aquí se vende, casi siempre, como fruta a granel sin nombre. La oportunidad para un productor o una asociación es la de siempre en agro: dejar de competir por kilo y empezar a competir por procedencia. Eso se construye con marca, empaque, fotografía decente y una presencia digital que un comprador serio pueda revisar antes de llamar.",
+          "Palpa es conocida por sus cítricos y tiene hasta su propia fiesta de la naranja. Eso es un activo de marca que en otros países valdría mucho dinero y que aquí se vende, casi siempre, como fruta a granel sin nombre. La oportunidad para un productor o una asociación es la de siempre en agro: dejar de competir por kilo y empezar a competir por procedencia. Eso se construye con marca, empaque, fotografía cuidada y una presencia digital que un comprador serio pueda revisar antes de llamar.",
       },
       {
         h2: "Turismo: los geoglifos que casi nadie visita",
@@ -782,7 +795,7 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Agro: vender al comprador mayorista",
         parrafo:
-          "Para el productor de cítricos, uva o pecana, el marketing útil es que, cuando un acopiador, un exportador o un comprador mayorista te busque, encuentre una empresa que da confianza. Eso significa una web sencilla pero seria, fichas de producto con datos reales de calibre y campaña, fotografías que muestren el estado del cultivo y una forma ordenada de responder cada consulta. Es el mismo trabajo que hacemos en agroexportación, uno de nuestros siete sectores.",
+          "Para el productor de cítricos, uva o pecana, el marketing útil es que, cuando un acopiador, un exportador o un comprador mayorista te busque, encuentre una empresa que da confianza. Eso significa una web sencilla pero seria, fichas de producto con datos reales de calibre y campaña, fotografías que muestren el estado del cultivo y una forma ordenada de responder cada consulta. Es el trabajo que ofrecemos en agroexportación, uno de nuestros siete sectores.",
         enlaces: [{ label: "Marketing para agroexportadoras", href: "/marketing-agroexportacion" }],
       },
       {
@@ -804,7 +817,7 @@ export const CIUDADES: Ciudad[] = [
       },
       {
         q: "¿Cuánto debería invertir al mes?",
-        a: "En mercados chicos suele bastar un presupuesto modesto bien dirigido, y es preferible sostenerlo tres meses que hacer un mes fuerte y cortar. La cifra sale de tu margen por venta y de cuánto puedes atender. Si en el diagnóstico vemos que aún no es momento de invertir, te lo decimos.",
+        a: "En mercados chicos suele bastar un presupuesto modesto bien dirigido, y es preferible sostenerlo tres meses que hacer un mes fuerte y cortar. La cifra sale de tu margen por venta y de cuánto puedes atender. Si en la consultoría cero vemos que aún no es momento de invertir, te lo decimos.",
       },
       {
         q: "¿Pueden ir presencialmente a Palpa?",

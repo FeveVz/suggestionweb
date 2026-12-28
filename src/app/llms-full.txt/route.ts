@@ -6,68 +6,95 @@ import { CIUDADES, ciudadHref } from "@/content/ciudades";
 import { SERVICIOS_CIUDAD } from "@/content/servicios-ciudad";
 import { CASOS_DETALLE } from "@/content/casos";
 import { BLOG_POSTS } from "@/content/blog";
+import { getPrecios } from "@/content/precios";
+import { fichaEmpresa, notasParaCitar, periodoTexto } from "@/lib/ficha-ia";
 
 /**
- * /llms-full.txt — el texto completo del sitio para modelos de lenguaje
- * (auditoría AEO-13), complemento de /llms.txt, que es el índice.
+ * /llms-full.txt — el texto del sitio para modelos de lenguaje (auditoría
+ * AEO-13), complemento de /llms.txt, que es la ficha y el índice.
  *
- * Mismo filtro de reglas que /llms.txt: sale del MISMO contenido que pinta el
- * sitio (servicios, sectores, ciudades, casos y blog), así que hereda sus
- * salvaguardas (casos de Ceinys con sus fórmulas y fechas de corte, ubicación
- * solo «Ica, Perú» y el RUC). Y como /llms.txt, sin las tarifas de la agencia:
- * en los servicios se omite todo texto con un importe en soles (los planes
- * viven en cada página de servicio). Los rangos del mercado del blog sí van,
- * con su fuente y su fecha, porque no son precios de Suggestion.
+ * Rehecho el 28-dic-2026 (auditoría AEO):
+ * - Abre con la misma ficha de empresa que /llms.txt (contacto, precios, cómo
+ *   se empieza). Antes no traía ni un correo ni un enlace a WhatsApp.
+ * - Casos antes que servicios: es lo que conviene que una máquina cite con su
+ *   cifra y su fecha, y estaba en la línea 3,245.
+ * - Con los planes y precios de cada servicio. Antes se quitaba todo texto con
+ *   un importe y quedaban frases rotas («Los planes son la gestión» sin planes).
+ *   Publicar los precios aquí quedó preparado en la copia de prueba; lo
+ *   confirma el dueño al verlo.
+ * - Con el «En corto» de cada página, justo bajo su título.
+ * - Tablas en Markdown válido (sin línea en blanco entre filas).
+ * - El blog va resumido: título, fecha, entradilla, «En corto» y preguntas.
+ *   Entero ocupaba el 65 % de un archivo de 700 KB que ningún lector procesa
+ *   completo; el artículo completo está en su URL.
+ *
+ * Sale del MISMO contenido que pinta el sitio, así que hereda sus
+ * salvaguardas (casos con sus fórmulas y fechas de corte; ubicación solo
+ * «Ica, Perú» y el RUC).
  */
 export const dynamic = "force-static";
 
 const u = (path: string) => `${SITE_URL}${path}`;
-const CON_PRECIO = /S\/\s?\d/;
 
-function secciones(lista: Seccion[] | undefined, sinPrecios = false): string {
+function tabla(t: NonNullable<Seccion["tabla"]>): string {
+  const filas = [
+    `| ${t.cabeceras.join(" | ")} |`,
+    `| ${t.cabeceras.map(() => "---").join(" | ")} |`,
+    ...t.filas.map((f) => `| ${f.join(" | ")} |`),
+  ].join("\n");
+  return t.nota ? `${filas}\n\n${t.nota}` : filas;
+}
+
+function secciones(lista: Seccion[] | undefined): string {
   if (!lista?.length) return "";
-  const ok = (t?: string) => (t && !(sinPrecios && CON_PRECIO.test(t)) ? t : "");
   return lista
     .map((s) => {
       const partes = [`### ${s.h2}`];
-      if (ok(s.parrafo)) partes.push(s.parrafo!);
-      for (const sub of s.sub ?? []) if (ok(sub.texto)) partes.push(`**${sub.h3}.** ${sub.texto}`);
-      for (const b of s.bullets ?? []) if (ok(b.texto)) partes.push(`- ${b.titulo ? `**${b.titulo}.** ` : ""}${b.texto}`);
-      for (const p of s.pasos ?? []) if (ok(p.texto)) partes.push(`- **${p.titulo}.** ${p.texto}`);
-      if (s.tabla && !(sinPrecios && s.tabla.filas.some((f) => f.some((c) => CON_PRECIO.test(c))))) {
-        partes.push(`| ${s.tabla.cabeceras.join(" | ")} |`, `| ${s.tabla.cabeceras.map(() => "---").join(" | ")} |`);
-        for (const f of s.tabla.filas) partes.push(`| ${f.join(" | ")} |`);
-        if (s.tabla.nota) partes.push(s.tabla.nota);
+      if (s.parrafo) partes.push(s.parrafo);
+      for (const sub of s.sub ?? []) partes.push(`**${sub.h3}.** ${sub.texto}`);
+      const lista2 = [
+        ...(s.bullets ?? []).map((b) => `- ${b.titulo ? `**${b.titulo}.** ` : ""}${b.texto}`),
+        ...(s.pasos ?? []).map((p) => `- **${p.titulo}.** ${p.texto}`),
+      ];
+      if (lista2.length) partes.push(lista2.join("\n"));
+      if (s.tabla) partes.push(tabla(s.tabla));
+      if (s.grafico) {
+        partes.push(
+          [
+            ...(s.grafico.titulo ? [`${s.grafico.titulo}:`] : []),
+            ...s.grafico.barras.map((b) => `- ${b.etiqueta}: ${b.texto}${b.nota ? ` (${b.nota})` : ""}`),
+            ...(s.grafico.pie ? [s.grafico.pie] : []),
+          ].join("\n"),
+        );
       }
-      if (s.dato && ok(s.dato.texto)) partes.push(`${s.dato.cifra} ${s.dato.texto}${s.dato.fuente ? ` (Fuente: ${s.dato.fuente})` : ""}`);
-      if (s.nota && ok(s.nota.texto)) partes.push(`${s.nota.titulo ? `${s.nota.titulo}: ` : ""}${s.nota.texto}`);
+      if (s.dato) partes.push(`${s.dato.cifra} ${s.dato.texto}${s.dato.fuente ? ` (Fuente: ${s.dato.fuente})` : ""}`);
+      if (s.nota) partes.push(`${s.nota.titulo ? `${s.nota.titulo}: ` : ""}${s.nota.texto}`);
       return partes.join("\n\n");
     })
     .join("\n\n");
 }
 
-function preguntas(faq: Faq[] | undefined, sinPrecios = false): string {
-  const lista = (faq ?? []).filter((f) => !(sinPrecios && CON_PRECIO.test(f.a)));
-  if (!lista.length) return "";
-  return "### Preguntas frecuentes\n\n" + lista.map((f) => `**${f.q}**\n${f.a}`).join("\n\n");
+function preguntas(faq: Faq[] | undefined): string {
+  if (!faq?.length) return "";
+  return "### Preguntas frecuentes\n\n" + faq.map((f) => `**${f.q}**\n${f.a}`).join("\n\n");
+}
+
+const enCorto = (lineas: string[] | undefined) =>
+  lineas?.length ? "En corto:\n" + lineas.map((x) => `- ${x}`).join("\n") : "";
+
+function planes(slug: string): string {
+  const lista = getPrecios(slug);
+  if (!lista?.length) return "";
+  return (
+    "### Planes y precios (más IGV)\n\n" +
+    lista.map((p) => `- **${p.nombre}: ${p.precio} ${periodoTexto(p.periodo)}.** ${p.incluye.join("; ")}.`).join("\n")
+  );
 }
 
 const bloque = (titulo: string, url: string, ...partes: string[]) =>
   [`## ${titulo}`, `URL: ${url}`, ...partes.filter(Boolean)].join("\n\n");
 
 export function GET() {
-  const servicios = soloServicios()
-    .filter((s) => !s.noindex)
-    .map((s) =>
-      bloque(s.nombre, u(`/servicios/${s.slug}`), CON_PRECIO.test(s.hero) ? "" : s.hero, secciones(s.secciones, true), preguntas(s.faq, true)),
-    );
-  const sectores = SECTORES.map((s) => bloque(s.nombre, u(`/${s.slug}`), s.hero, secciones(s.secciones), preguntas(s.faq)));
-  const ciudades = CIUDADES.map((c) =>
-    bloque(c.h1, u(ciudadHref(c.slug)), c.hero, c.cobertura, secciones(c.secciones), preguntas(c.faq)),
-  );
-  const produccionCiudad = SERVICIOS_CIUDAD.map((p) =>
-    bloque(p.h1, u(`/${p.slug}`), p.hero, p.enCorto.map((x) => `- ${x}`).join("\n"), secciones(p.secciones), preguntas(p.faq)),
-  );
   const casos = CASOS_DETALLE.map((c) =>
     bloque(
       c.h1,
@@ -80,17 +107,41 @@ export function GET() {
       preguntas(c.faq),
     ),
   );
+  const servicios = soloServicios()
+    .filter((s) => !s.noindex)
+    .map((s) =>
+      bloque(s.nombre, u(`/servicios/${s.slug}`), s.hero, enCorto(s.enCorto), secciones(s.secciones), planes(s.slug), preguntas(s.faq)),
+    );
+  const sectores = SECTORES.map((s) => bloque(s.nombre, u(`/${s.slug}`), s.hero, enCorto(s.enCorto), secciones(s.secciones), preguntas(s.faq)));
+  const ciudades = CIUDADES.map((c) =>
+    bloque(c.h1, u(ciudadHref(c.slug)), c.hero, enCorto(c.enCorto), c.cobertura, secciones(c.secciones), preguntas(c.faq)),
+  );
+  const produccionCiudad = SERVICIOS_CIUDAD.map((p) =>
+    bloque(p.h1, u(`/${p.slug}`), p.hero, enCorto(p.enCorto), secciones(p.secciones), preguntas(p.faq)),
+  );
   const blog = BLOG_POSTS.map((p) =>
-    bloque(p.h1, u(`/blog/${p.categoria}/${p.slug}`), `Actualizado: ${p.actualizado ?? p.date}`, p.excerpt, secciones(p.secciones), preguntas(p.faq)),
+    bloque(p.h1, u(`/blog/${p.categoria}/${p.slug}`), `Actualizado: ${p.actualizado ?? p.date}`, p.excerpt, enCorto(p.enCorto), preguntas(p.faq)),
   );
 
-  const texto = `# ${site.name} — texto completo
+  const contacto = `Contacto: WhatsApp ${site.phoneDisplay} (https://wa.me/${site.whatsappNumber}) · ${site.email} · Consultoría cero, 30 minutos gratis: ${u("/consultoria-cero")}`;
 
-> ${site.legalName} · RUC ${site.ruc} · Ica, Perú. Agencia de marketing de performance: publicidad digital, web, CRM, branding y producción (imprenta, BTL y activaciones) para empresas de Ica y de todo el Perú. Índice del sitio: ${u("/llms.txt")}. Los planes y precios de cada servicio están en su página.
+  const texto = `${fichaEmpresa()}
+
+Este archivo trae el texto de las páginas del sitio. El índice está en ${u("/llms.txt")}.
+
+${notasParaCitar()}
+
+# Casos
+
+${casos.join("\n\n")}
+
+${contacto}
 
 # Servicios
 
 ${servicios.join("\n\n")}
+
+${contacto}
 
 # Sectores
 
@@ -104,13 +155,13 @@ ${ciudades.join("\n\n")}
 
 ${produccionCiudad.join("\n\n")}
 
-# Casos
+${contacto}
 
-${casos.join("\n\n")}
-
-# Blog
+# Blog (resumen de cada artículo; el texto completo está en su URL)
 
 ${blog.join("\n\n")}
+
+${contacto}
 `;
   return new Response(texto, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

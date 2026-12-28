@@ -67,12 +67,24 @@ export default function Faq({
                   </span>
                 </button>
               </h3>
+              {/* Cerrada, la respuesta sigue en el HTML: se pliega con CSS
+                  (alto 0 + visibility) en vez de con el atributo `hidden`.
+                  Con `hidden`, un lector de texto o un asistente de IA que
+                  descarta lo oculto solo veía la primera respuesta de cada
+                  página (auditoría del 27-dic-2026). `visibility: hidden` la
+                  saca igual del foco y del lector de pantalla mientras está
+                  cerrada. */}
               <div
                 id={panelId}
                 role="region"
                 aria-labelledby={btnId}
-                hidden={!open}
-                style={{ padding: open ? "0 0 22px" : 0 }}
+                aria-hidden={!open}
+                style={{
+                  padding: open ? "0 0 22px" : 0,
+                  height: open ? "auto" : 0,
+                  overflow: "hidden",
+                  visibility: open ? "visible" : "hidden",
+                }}
               >
                 <p style={{ font: "var(--fw-light) var(--fs-base)/1.6 var(--font-body)", color: body, maxWidth: "70ch" }}>
                   {item.a}

@@ -26,10 +26,10 @@ import type { ServicioCiudad, Faq } from "./types";
 const ENVIO_AYACUCHO =
   "Producimos en Ica y despachamos el pedido a Ayacucho por agencia de carga terrestre. El flete depende del peso y del volumen, y te lo cotizamos aparte, junto con el pedido, para que veas el total antes de aprobar. La fecha que te damos ya suma la producción y el transporte.";
 
-/** Preguntas que se repiten en las cuatro páginas, con la respuesta de cada una. */
+/** Preguntas que se repiten en las cuatro páginas (local y factura), con la respuesta de cada una. */
 const faqLocal = (que: string): Faq => ({
   q: "¿Tienen local en Ayacucho?",
-  a: `No. Producimos ${que} en Ica y lo despachamos a Ayacucho por agencia de carga. Todo se coordina por WhatsApp, sin que tengas que viajar.`,
+  a: `No. Producimos ${que} en Ica y despachamos el pedido a Ayacucho por agencia de carga. Todo se coordina por WhatsApp, sin que tengas que viajar.`,
 });
 const FAQ_FACTURA: Faq = {
   q: "¿Emiten factura?",
@@ -44,7 +44,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ciudadNombre: "Ayacucho",
     servicio: "imprenta",
     nombre: "Imprenta en Ayacucho",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     metaTitle: "Imprenta en Ayacucho: Offset, Digital y Envío | Suggestion",
     metaDescription:
       "Tarjetas, volantes, afiches, folletos y etiquetas para empresas de Ayacucho. Producimos en Ica y enviamos por agencia de carga. Cotiza por WhatsApp.",
@@ -59,7 +59,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ],
     cta: "Cotiza tu impresión",
     tema: "impresiones con envío a Ayacucho",
-    especificaciones: ["Qué necesito imprimir", "Medida", "Papel o material (si lo sabes)", "Cantidad", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
+    especificaciones: ["Qué necesito imprimir", "Medida", "Papel o material (si lo sé)", "Cantidad", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
     incluye: [
       { titulo: "Impresión digital", texto: "para tirajes cortos y piezas que cambian seguido." },
       { titulo: "Impresión offset", texto: "para volúmenes grandes, con el mismo color en todo el tiraje." },
@@ -71,7 +71,10 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
       {
         h2: "Qué imprimimos para empresas de Ayacucho",
         sub: [
-          { h3: "Papelería de empresa", texto: "Tarjetas de presentación, hojas membretadas, sobres y carpetas. La tarjeta más pedida en el Perú mide 9 × 5 cm; en couché de 350 g con plastificado mate no deja huellas y se puede escribir encima." },
+          // FALTA DATO DEL DUEÑO (producción): decía que sobre el plastificado mate
+          // «se puede escribir encima»; lo habitual es lo contrario. Se quitó
+          // hasta que producción lo confirme.
+          { h3: "Papelería de empresa", texto: "Tarjetas de presentación, hojas membretadas, sobres y carpetas. La tarjeta más pedida en el Perú mide 9 × 5 cm. En couché de 350 g con plastificado mate no deja huellas." },
           { h3: "Publicidad impresa", texto: "Volantes, afiches, dípticos, trípticos y folletos para campañas, matrículas, inauguraciones y ferias." },
           { h3: "Etiquetas y stickers", texto: "Para productos, empaques, vitrinas y vehículos, en papel o en vinil adhesivo." },
           { h3: "Gran formato", texto: "Gigantografías, banners y vinil para fachadas y eventos. Tienen su propia página, con materiales y acabados." },
@@ -158,7 +161,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ciudadNombre: "Ayacucho",
     servicio: "gigantografias",
     nombre: "Gigantografías en Ayacucho",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     metaTitle: "Gigantografías en Ayacucho: Banners y Vinil | Suggestion",
     metaDescription:
       "Gigantografías, banners, vinil y stickers para empresas de Ayacucho. Lona para exterior, con ojales o bastidor, y envío por agencia de carga desde Ica.",
@@ -173,10 +176,10 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ],
     cta: "Cotiza tu gigantografía",
     tema: "una gigantografía con envío a Ayacucho",
-    especificaciones: ["Medida (ancho x alto)", "Dónde va a ir (interior o exterior)", "Material (si lo sabes)", "Acabado: ojales, bastidor o bolsillo", "Cantidad", "Ciudad de entrega en Ayacucho"],
+    especificaciones: ["Medida (ancho × alto)", "Dónde va a ir (interior o exterior)", "Material (si lo sé)", "Acabado: ojales, bastidor o bolsillo", "Cantidad", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
     incluye: [
       { titulo: "Lona para exterior", texto: "frontlit, con refuerzo y ojales." },
-      { titulo: "Vinil adhesivo y microperforado", texto: "para vidrieras, paredes y vehículos." },
+      { titulo: "Vinil adhesivo y microperforado", texto: "para vidrios, paredes y vehículos." },
       { titulo: "Stickers", texto: "para productos, vitrinas y campañas." },
       { titulo: "Banderolas y roll-ups", texto: "en textil, livianos para ferias." },
       { titulo: "Acabado listo para colgar", texto: "ojales, refuerzo, bolsillo o bastidor." },
@@ -201,7 +204,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
       {
         h2: "Medidas más pedidas y el ancho del rollo",
         parrafo:
-          "Las medidas que más se piden son 1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m. El material viene en rollos de 3.20 m de ancho, así que una pieza que pasa esa medida en los dos lados se imprime en partes que se unen. Antes de pedir, mide el espacio real de la fachada: las tuberías, los medidores y los avisos que ya están ahí no se mueven.",
+          "Las medidas que más se piden son 1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m. El rollo más común mide 3.20 m de ancho, así que una pieza que pasa esa medida en los dos lados se imprime en partes que se unen. Antes de pedir, mide el espacio real de la fachada: las tuberías, los medidores y los avisos que ya están ahí no se mueven.",
         enlaces: [{ label: "Guía de gigantografías: medidas, material y precio por m²", href: "/blog/imprenta-btl/gigantografias-medidas-materiales-precios" }],
       },
       {
@@ -238,7 +241,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
       { q: "¿Qué material es mejor para exterior?", a: "Lona frontlit con tinta para exterior y refuerzo en el borde. Aguanta temporadas completas al sol y a la lluvia; con materiales de interior a la intemperie, se destiñe en semanas." },
       { q: "¿Qué medida me conviene?", a: "La que entra en el espacio real, medido en el lugar. Las más pedidas son 1 × 2 m, 2 × 1 m, 3 × 1 m y 1 × 3 m. Si la pieza pasa los 3.20 m en los dos lados, se imprime en partes." },
       { q: "¿Cuánto cuesta el envío a Ayacucho?", a: "Depende del tamaño y del peso de la pieza. Lo cotizamos aparte, junto con la gigantografía, para que veas el total antes de aprobar." },
-      { q: "¿Imprimen vinil para vidrieras y stickers?", a: "Sí: vinil adhesivo para vidrios, paredes y vehículos; vinil microperforado para ventanas que no deben quedar a oscuras; y stickers para productos y vitrinas." },
+      { q: "¿Imprimen vinil para vidrios y stickers?", a: "Sí: vinil adhesivo para vidrios, paredes y vehículos; vinil microperforado para ventanas que no deben quedar a oscuras; y stickers para productos y vitrinas." },
       faqLocal("la gigantografía"),
       FAQ_FACTURA,
     ],
@@ -246,7 +249,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     lecturas: [
       { label: "Gigantografías: el servicio completo", href: "/servicios/gigantografias" },
       { label: "Gigantografías: medidas, material y precio por m²", href: "/blog/imprenta-btl/gigantografias-medidas-materiales-precios" },
-      { label: "Panel, valla, bicivalla o vehículo rotulado", href: "/blog/imprenta-btl/panel-valla-bicivalla-o-vehiculo-rotulado" },
+      { label: "Panel, valla, bicivalla o vehículo rotulado: cuál te conviene", href: "/blog/imprenta-btl/panel-valla-bicivalla-o-vehiculo-rotulado" },
     ],
   },
 
@@ -257,7 +260,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ciudadNombre: "Ayacucho",
     servicio: "merchandising",
     nombre: "Merchandising en Ayacucho",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     metaTitle: "Merchandising en Ayacucho: Polos, Gorras y Tazas",
     metaDescription:
       "Polos, gorras, tazas personalizadas y regalos corporativos para empresas de Ayacucho. Bordado, serigrafía, DTF o sublimado, con envío desde Ica.",
@@ -272,7 +275,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ],
     cta: "Pide tu cotización",
     tema: "merchandising con envío a Ayacucho",
-    especificaciones: ["Qué producto necesito", "Cantidad", "Cómo va la marca (si lo sabes)", "Para qué es", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
+    especificaciones: ["Qué producto necesito", "Cantidad", "Cómo va la marca (si lo sé)", "Para qué es", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
     incluye: [
       { titulo: "Polos y gorras", texto: "para tu equipo, ferias y campañas." },
       { titulo: "Tazas y utilitarios", texto: "tazas, libretas y artículos de oficina." },
@@ -358,7 +361,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ciudadNombre: "Ayacucho",
     servicio: "material-pop",
     nombre: "Material POP en Ayacucho",
-    actualizado: "2026-11-23",
+    actualizado: "2026-12-28",
     metaTitle: "Material POP en Ayacucho para Tiendas y Marcas | Suggestion",
     metaDescription:
       "Displays, exhibidores, colgantes, banderolas y roll-ups para tiendas y marcas en Ayacucho. Material según cuánto debe durar y envío desde Ica.",
@@ -373,7 +376,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
     ],
     cta: "Pide tu cotización",
     tema: "material POP con envío a Ayacucho",
-    especificaciones: ["Qué pieza necesito", "Medida o espacio disponible", "Material (si lo sabes)", "Cantidad", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
+    especificaciones: ["Qué pieza necesito", "Medida o espacio disponible", "Material (si lo sé)", "Cantidad", "Ciudad de entrega en Ayacucho", "Para cuándo lo necesito"],
     incluye: [
       { titulo: "Displays y exhibidores", texto: "de mostrador o de piso." },
       { titulo: "Colgantes y banderolas", texto: "sobre el producto, visibles desde la puerta." },
@@ -433,6 +436,7 @@ export const SERVICIOS_CIUDAD: ServicioCiudad[] = [
       { q: "¿Diseñan la pieza o solo la producen?", a: "Las dos cosas. La diseñamos con las medidas reales del espacio, o producimos tu diseño si ya lo tienes." },
       { q: "¿Cuánto cuesta el envío a Ayacucho?", a: "Depende del peso y del volumen de las piezas. Lo cotizamos aparte, junto con la producción, para que veas el total antes de aprobar." },
       faqLocal("el material POP"),
+      FAQ_FACTURA,
     ],
     cierre: { h2: "Que tu producto se vea en Ayacucho", cta: "Pide tu cotización" },
     lecturas: [

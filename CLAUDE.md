@@ -1,15 +1,14 @@
 # CLAUDE.md — Repo de código del sitio web Suggestion (suggestion.pe)
 
-> Este archivo va en la **raíz del repo de código**. Renómbralo a `CLAUDE.md`.
-> El research, copy, SEO y plan ya están hechos y viven en `docs-fuente/`. Tu trabajo es **implementarlos en código**, no reinventarlos.
+> Actualizado el 28-dic-2026. Los documentos de `docs-fuente/` son el punto de partida de 2026 y en varios datos ya quedaron atrás (teléfono, botones, número de páginas). **Cuando un documento y el código digan cosas distintas, manda el código**: los datos de contacto en `src/lib/site.ts`, los botones en `src/lib/cta.ts`, los precios en `src/content/precios.ts`.
 
 ## Qué estamos construyendo
-Sitio corporativo de 41 páginas + blog (24 entradas), orientado a SEO y a una sola conversión: **agendar una llamada** (WhatsApp/agenda como secundarios). Research, copy, estructura on-page, schema y plan **ya están hechos** en `docs-fuente/`.
+Sitio de Suggestion: agencia de marketing del Perú que mide hasta la venta. Hoy tiene 24 servicios, 7 rubros, 9 páginas de ciudad, casos, portafolio y un blog; el número exacto sale de los archivos de `src/content/` (no lo escribas a mano en un texto: cuéntalo con `.length`). Intención mixta, informativa y de compra: el contenido se mantiene y a quien ya está interesado se le lleva a **escribir por WhatsApp**, que es la conversión que se mide (evento `contact`).
 
 ## Stack (decidido)
 - **Next.js (App Router) + TypeScript** — SSG/SSR para SEO.
 - **Tailwind CSS** — con los tokens de `docs-fuente/17_Sistema_de_Diseno.md`.
-- **MDX** para las entradas de blog.
+- Blog en datos: `src/content/blog.ts` y `src/content/blog-crm.ts` (no hay MDX).
 - **Deploy: Vercel.**
 - Sin librerías de UI pesadas; componentes propios y accesibles.
 
@@ -38,16 +37,20 @@ Sitio corporativo de 41 páginas + blog (24 entradas), orientado a SEO y a una s
 2. **Un solo H1 por página.** Jerarquía H2-H6 exactamente como en docs 04/05, sin saltar niveles.
 3. **Categorías de servicio = páginas hub.** Si una solo duplica el head de un hijo, márcala `noindex` (ver doc 10).
 4. **Cada página lleva su Schema JSON-LD** (doc 12) vía un componente `<JsonLd>`.
-5. **CTA primario en toda página:** "Agenda una llamada". Secundario: WhatsApp `+51 937 770 159`.
+5. **Botón principal:** abre WhatsApp con el tema de la página ya escrito (`CTA_WHATSAPP`, `CTA_HABLAR` y `mensajePrecio()` en `src/lib/cta.ts`). Las páginas de producto a cotizar usan «Cotiza». **Ningún botón se llama «Agenda una llamada» ni «Enviar por WhatsApp»**: Meta tenía reglas sobre esos textos que contaban ventas y contactos falsos. El número sale siempre de `site.whatsappNumber`, nunca escrito a mano. Como el sitio añade una línea de referencia al final del mensaje, cada mensaje de WhatsApp debe ser una frase completa.
+5b. **Solo dos ofertas gratis, con estos nombres:** «consultoría cero» (30 minutos) y «auditoría gratis en 48 horas» (3 mejoras, 48 horas hábiles). «Diagnóstico» es un plan de pago: no se usa como nombre de algo gratis.
+5c. **Precios y nombres de plan:** solo los de `src/content/precios.ts`, todos «más IGV». Ninguna cifra de resultados que no esté en `src/content/casos.ts`; para el caso inmobiliario rige `docs-fuente/21_Guardarrailes_Caso_Ceinys.md`.
+5d. **«En Ica»:** solo para lo que depende del lugar (imprenta, letreros, gigantografías, producción, BTL) y en las páginas que ya posicionan con esa palabra. Lo digital es para todo el Perú; el equipo trabaja desde Ica y eso se dice como dato, no como límite.
 6. **Mobile-first, Core Web Vitals primero.** `next/image` (AVIF/WebP), fuentes optimizadas, lazy loading.
 7. **Voz de marca:** directa, anti-vanidad, transparente. "Convertimos atención en ventas. No es lo que ves." No agregar relleno ni cambiar el copy aprobado.
-8. **Idioma:** español Perú. `lang="es"`, `hreflang="es-PE"`.
+8. **Idioma:** español Perú (celular, video). `lang="es-PE"`, `hreflang="es-PE"` (salen de `site.lang`).
 
 ## Datos de contacto / marca
-- Marca: **Suggestion** · Dominio: **suggestion.pe** · Base: **Ica, Perú** (atención nacional).
-- WhatsApp: **+51 937 770 159** · Email: **hola@suggestion.pe**
+- Marca: **Suggestion** · Dominio: **suggestion.pe** · Alcance: **todo el Perú**, con equipo en Ica.
+- WhatsApp y teléfono: **+51 920 010 308** (el 937 770 159 de los documentos antiguos ya no se usa) · Email: **hola@suggestion.pe**
+- Atención de personas: lunes a sábado, de 8:30 a 18:30 (`site.horario`; es la única promesa de respuesta de la web).
 - Instagram: `suggestion.mkt` · Facebook: `Suggestion.mk`
-- Colores: naranja `#F26A21` + cian (ver doc 17).
+- Colores: naranja `#ff8c00` y cian `#00bfff` (variables `--orange` y `--cyan` en `src/app/globals.css`; el `#F26A21` del doc 17 quedó atrás).
 
 ## Orden de trabajo
 Sigue el roadmap de `docs-fuente/16_Brief_Tecnico_Build.md` (setup → layout/componentes → Home → servicios → sectores → blog → SEO técnico → QA → deploy). Build guiado por datos (`content/servicios.ts`, `content/sectores.ts`) en vez de páginas hardcodeadas.
@@ -56,4 +59,8 @@ Sigue el roadmap de `docs-fuente/16_Brief_Tecnico_Build.md` (setup → layout/co
 Meta title/description correctos · H1 único + jerarquía exacta · copy del doc correspondiente · Schema válido (Rich Results Test) · CTA funcionando · responsive · Lighthouse ≥ 90 en SEO y Performance.
 
 ## Flujo de git
-Trabaja en la rama `feat/web-suggestion`. La página de prueba actual queda intacta en `main` hasta que el sitio esté listo para reemplazarla. Haz commits descriptivos por bloque del roadmap.
+`main` es lo que está publicado en suggestion.pe. Los cambios se preparan en una rama aparte, se revisan en su enlace de prueba de Vercel y pasan a `main` solo con el visto bueno del dueño. Commits descriptivos.
+
+## Scripts
+- `scripts/portafolio-imagenes.mjs` reescribe las fotos del portafolio desde una carpeta que solo existe en la computadora del dueño. Si no encuentra fotos de origen, no borra nada.
+- `scripts/generate-assets.mjs` y `scripts/apply-seo.mjs` son de la primera versión del sitio: revisar antes de correrlos, pueden pisar trabajo posterior.

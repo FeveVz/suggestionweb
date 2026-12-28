@@ -12,13 +12,16 @@ import Secciones from "@/components/Secciones";
 import Faq from "@/components/Faq";
 import type { Seccion, Faq as FaqItem } from "@/content/types";
 import { EQUIPO } from "@/content/equipo";
+import { SECTORS } from "@/content/navegacion";
 
 export const metadata: Metadata = buildMetadata({
-  // La frase exacta se reserva a la portada; aquí va en segundo plano para
-  // conservar relevancia sin competir de frente con ella.
-  title: "Nosotros | La Agencia de Performance de Ica | Suggestion",
+  // Nacional (28-dic-2026): la página que dice quiénes somos no define a la
+  // agencia por la ciudad. No aparece en Search Console para búsquedas con
+  // «Ica» (1 sep–26 dic), así que no se pierde posición. Que el equipo está en
+  // Ica se sigue diciendo, como hecho.
+  title: "Nosotros | Agencia de Marketing en Perú | Suggestion",
   description:
-    "Somos Suggestion, agencia de performance en Ica. Convertimos atención en ventas con una estrategia propia por sector. Conoce cómo trabajamos.",
+    "Somos Suggestion, agencia de marketing del Perú con equipo en Ica. Medimos el trabajo en ventas, con una estrategia propia por sector. Conoce cómo trabajamos.",
   path: "/nosotros",
   ogImage: "/assets/og2/nosotros.png",
 });
@@ -39,10 +42,10 @@ const SECCIONES: Seccion[] = [
         ["Dónde estamos", "Ica, Perú · operamos en todo el país"],
         ["Desde cuándo", `${site.fundacion} · ${aniosActivos()} años trabajando marcas de Ica y del Perú`],
         ["Marcas atendidas", "Más de 50"],
-        ["Sectores con estrategia propia", "7, cada uno con su método"],
+        ["Sectores con estrategia propia", `${SECTORS.length}, cada uno con su método`],
         ["Inmobiliario", "24 marcas inmobiliarias para las que hemos trabajado"],
         ["Automotriz", "19 marcas de vehículos atendidas, de livianos a línea amarilla"],
-        ["Equipo", "7 personas, cada una con nombre, rol y página propia en esta web"],
+        ["Equipo", `${EQUIPO.length} personas, cada una con nombre, rol y página propia en esta web`],
       ],
       nota: "Somos Agencia de Marketing Suggestion S.A.C. Los datos formales están en el pie de página.",
     },
@@ -50,7 +53,7 @@ const SECCIONES: Seccion[] = [
   {
     h2: "Digital y calle, bajo un mismo techo",
     parrafo:
-      "En Ica y en buena parte del Perú, la compra rara vez ocurre entera en la pantalla: alguien ve un anuncio, pregunta por WhatsApp, pasa por el local y decide delante del producto. Cuando la campaña la lleva una empresa y el material del punto de venta otra, el cliente nota la costura, y esa incoherencia se paga en ventas. Aquí las dos capas salen del mismo equipo.",
+      "En buena parte del Perú, y en Ica lo vemos a diario, la compra rara vez ocurre entera en la pantalla: alguien ve un anuncio, pregunta por WhatsApp, pasa por el local y decide delante del producto. Cuando la campaña la lleva una empresa y el material del punto de venta otra, el cliente nota la costura, y esa incoherencia se paga en ventas. Aquí las dos capas salen del mismo equipo.",
   },
   {
     h2: "Cómo empezamos con un cliente nuevo",
@@ -68,7 +71,7 @@ const SECCIONES: Seccion[] = [
       { titulo: "No prometemos el puesto número uno", texto: "nadie controla a la competencia ni el algoritmo. Prometemos medir y decirte dónde estás." },
       { titulo: "No compramos seguidores ni reseñas", texto: "las plataformas lo detectan, y el daño a una ficha dura mucho más que el beneficio." },
       { titulo: "No reportamos alcance como si fuera venta", texto: "lo que cuenta son las citas y los cierres." },
-      { titulo: "No vendemos una campaña cuando el problema es otro", texto: "si en el diagnóstico vemos que la causa es el precio, el producto o la capacidad de atención, lo decimos." },
+      { titulo: "No vendemos una campaña cuando el problema es otro", texto: "si al revisar tu caso vemos que la causa es el precio, el producto o la capacidad de atención, lo decimos." },
     ],
     nota: {
       titulo: "Qué necesitamos de tu lado",
@@ -79,8 +82,8 @@ const SECCIONES: Seccion[] = [
 
 const FAQ_NOSOTROS: FaqItem[] = [
   {
-    q: "¿Por qué una agencia de Ica y no una de Lima?",
-    a: "Por dos cosas. La primera es que conocemos el mercado de cerca: cómo se mueve la temporada, qué sectores mandan y cómo compra la gente aquí. La segunda es que producimos en la región, así que una gigantografía o una activación no dependen de coordinar a distancia. Para la parte digital la ubicación da igual, y trabajamos con marcas de todo el país.",
+    q: "¿Importa que el equipo esté en Ica y no en Lima?",
+    a: "Para la parte digital la ubicación da igual: trabajamos con marcas de todo el país. Para lo físico sí importa. Producimos en la región, así que una gigantografía o una activación en Ica no dependen de coordinar a distancia, y conocemos este mercado de cerca: cómo se mueve la temporada, qué sectores mandan y cómo compra la gente aquí.",
   },
   {
     q: "¿Con qué tamaño de empresa trabajan?",
@@ -114,7 +117,7 @@ const METODO = [
 const POR_QUE = [
   ["Medimos ventas", "Leads, citas y cierres, mes a mes."],
   ["Estrategia por sector", "Una inmobiliaria no se vende como un restaurante."],
-  ["Base en Ica, alcance nacional", "Conocemos el mercado local y operamos campañas en todo el Perú."],
+  ["Alcance nacional, equipo en Ica", "Llevamos campañas para empresas de todo el Perú. El equipo trabaja desde Ica."],
   ["Números a la vista", "Ves cada etapa, del anuncio a la venta."],
 ];
 
@@ -147,7 +150,7 @@ export default function Nosotros() {
           <div style={{ marginTop: "clamp(1.5rem,3vw,2.5rem)", maxWidth: 760 }}>
             <Label dot>Nosotros</Label>
             <h1 className="hk-enter-2" style={{ font: "var(--fw-bold) var(--fs-4xl)/1.04 var(--font-display)", letterSpacing: "var(--tracking-tight)", color: "var(--text-strong)", margin: "16px 0 0", maxWidth: "16ch" }}>
-              La agencia de performance de Ica
+              Agencia de marketing que mide hasta la venta
             </h1>
             <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", margin: "22px 0 0", maxWidth: "54ch" }}>
               Convertimos la atención de tu mercado en ventas, de la estrategia al cierre, y te mostramos los números.

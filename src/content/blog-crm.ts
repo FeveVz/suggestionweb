@@ -45,7 +45,7 @@ export const POSTS_CRM: BlogPost[] = [
     enCorto: [
       "Los clientes potenciales de un formulario de Facebook se descargan desde el Administrador de anuncios, desde Formularios instantáneos en Meta Business Suite o desde el Centro de clientes potenciales.",
       "Meta guarda los datos 90 días desde que la persona llenó el formulario. Después ya no se pueden descargar.",
-      "Para descargarlos hace falta control total de la página o el permiso de acceso a clientes potenciales que asigne quien administra el portfolio.",
+      "Para descargarlos hace falta control total de la página, permiso de mensajes o el permiso de acceso a clientes potenciales que asigne quien administra el portfolio.",
       "En TikTok es parecido: se bajan desde el Administrador de anuncios o su Centro de clientes potenciales, también durante 90 días y solo con permiso de administrador.",
     ],
     cierralead: {
@@ -54,6 +54,7 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-como-descargar-clientes-potenciales-de-facebook.webp", alt: "Formulario de clientes potenciales con nombre, teléfono e interés, y los tres lugares de Meta donde se descargan los leads: Administrador de anuncios, Formularios instantáneos y Centro de clientes potenciales", w: 1200, h: 750 },
     date: "2026-12-10",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Dónde ver los clientes potenciales de Facebook",
@@ -73,20 +74,20 @@ export const POSTS_CRM: BlogPost[] = [
         h2: "Cómo descargarlos desde el Administrador de anuncios, paso a paso",
         pasos: [
           { titulo: "Entra al Administrador de anuncios y abre la pestaña Anuncios", texto: "en las pestañas de campaña o de conjunto de anuncios no aparece el enlace de descarga." },
-          { titulo: "Busca el anuncio de clientes potenciales", texto: "y en la columna Resultados haz clic en el número de clientes potenciales." },
+          { titulo: "Busca el anuncio de clientes potenciales", texto: "en la columna Resultados, haz clic en el número de clientes potenciales." },
           { titulo: "Elige qué bajar", texto: "en la ventana de descarga puedes juntar varios anuncios y filtrar por ubicación, idioma y rango de fechas." },
           { titulo: "Revisa y elige el formato", texto: "CSV o XLS. El XLS se abre directo en Excel; el CSV sirve para importarlo a otro sistema." },
-          { titulo: "Descarga el archivo", texto: "y guárdalo donde lo vea tu equipo. Lo que no se descarga antes de los 90 días se pierde." },
+          { titulo: "Descarga el archivo", texto: "guárdalo donde lo vea tu equipo. Lo que no se descarga antes de los 90 días se pierde." },
         ],
       },
       {
         h2: "Cómo descargarlos desde Meta Business Suite",
         parrafo: "Es la ruta más corta si solo te interesa un formulario o los leads que llegaron desde la última descarga.",
         pasos: [
-          { titulo: "Abre Meta Business Suite", texto: "y entra a Todas las herramientas." },
+          { titulo: "Abre Meta Business Suite", texto: "entra a Todas las herramientas." },
           { titulo: "Elige Formularios instantáneos", texto: "verás la biblioteca con todos los formularios de la página." },
           { titulo: "Haz clic en Descargar junto al formulario", texto: "y elige entre «Descargar clientes potenciales nuevos», que trae solo los que llegaron desde la última vez, o descargar por rango de fechas." },
-          { titulo: "Elige CSV o XLS", texto: "y guarda el archivo." },
+          { titulo: "Elige CSV o XLS", texto: "guarda el archivo." },
         ],
       },
       {
@@ -112,7 +113,7 @@ export const POSTS_CRM: BlogPost[] = [
       {
         h2: "El problema de descargar los leads a mano",
         parrafo:
-          "Descargar sirve para no perder los datos, pero no resuelve lo que más pesa en la venta: cuánto tarda alguien en llamar. Si el archivo se baja el lunes, el lead del viernes en la noche lleva dos días esperando, y para entonces ya habló con otra empresa. Meta permite conectar Google Sheets o Excel para que cada lead nuevo aparezca solo en la hoja; es gratis y evita la descarga, pero la hoja tampoco le avisa a nadie.",
+          "Descargar sirve para no perder los datos, pero no resuelve lo que más pesa en la venta: cuánto tarda alguien en llamar. Si el archivo se baja el lunes, el lead del viernes en la noche lleva todo el fin de semana esperando, y para entonces ya habló con otra empresa. Meta permite conectar Google Sheets o Excel para que cada lead nuevo aparezca solo en la hoja; es gratis y evita la descarga, pero la hoja tampoco le avisa a nadie.",
         dato: DATO_PRIMERA_HORA,
         tabla: {
           cabeceras: ["", "Descarga manual", "Hoja conectada a Meta", "CRM conectado"],
@@ -124,6 +125,7 @@ export const POSTS_CRM: BlogPost[] = [
           ],
         },
         enlaces: [
+          { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" },
           { label: "CRM para inmobiliarias que pautan en Meta y TikTok", href: "/servicios/crm-para-inmobiliarias" },
           { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" },
         ],
@@ -156,8 +158,8 @@ export const POSTS_CRM: BlogPost[] = [
       },
     ],
     cierre:
-      "CierraLead se conecta a tus formularios de Meta y TikTok: cada lead suena en el celular del asesor en segundos, con su campaña de origen, y nadie tiene que descargar nada.",
-    moneyPage: { label: "CRM y automatización", href: "/servicios/crm-automatizacion" },
+      "CierraLead se conecta a tus formularios de Meta y TikTok: cada lead suena en el celular del asesor en segundos, con su campaña de origen, y nadie tiene que descargar nada. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
     relacionados: ["gestion-de-leads", "que-es-un-lead", "seguimiento-de-clientes"],
   },
 
@@ -183,6 +185,7 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-gestion-de-leads.webp", alt: "Las cinco etapas de la gestión de leads —captura, asignación, primer contacto en menos de 15 minutos, calificación A, B o C y seguimiento— con el aviso de un lead nuevo asignado a un asesor", w: 1200, h: 750 },
     date: "2026-12-10",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es la gestión de leads",
@@ -238,6 +241,7 @@ export const POSTS_CRM: BlogPost[] = [
           { titulo: "Sistema con avisos para equipos de venta en campo", texto: "para inmobiliarias y concesionarios que reciben leads de Meta y TikTok y tienen asesores fuera de la oficina: el lead tiene que sonar en el celular, no esperar en un correo." },
         ],
         enlaces: [
+          { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" },
           { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" },
           { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" },
         ],
@@ -266,8 +270,8 @@ export const POSTS_CRM: BlogPost[] = [
       },
     ],
     cierre:
-      "CierraLead ordena la gestión de leads de equipos que venden con formularios de Meta y TikTok: avisa al asesor en segundos, escala al supervisor a los 15 minutos y le muestra al gerente quién atendió a tiempo.",
-    moneyPage: { label: "CRM y automatización", href: "/servicios/crm-automatizacion" },
+      "CierraLead ordena la gestión de leads de equipos que venden con formularios de Meta y TikTok: avisa al asesor en segundos, escala al supervisor a los 15 minutos y le muestra al gerente quién atendió a tiempo. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-lead", "seguimiento-de-clientes", "pipeline-de-ventas"],
   },
 
@@ -293,11 +297,12 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-seguimiento-de-clientes.webp", alt: "Cadencia de seguimiento de clientes por WhatsApp: mensajes el día 0, 3, 7 y 14 sobre una línea de tiempo que termina en un contacto mensual", w: 1200, h: 750 },
     date: "2026-12-10",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es el seguimiento de clientes",
         parrafo:
-          "Es el orden con el que tu equipo vuelve a contactar a cada cliente potencial después del primer contacto. No se trata de insistir: se trata de que nadie quede olvidado. Un cliente que pidió precio y no recibió más mensajes no dijo que no; simplemente nadie volvió a escribirle. En la práctica, cada interesado tiene que tener tres datos al día: en qué etapa está, cuál es la próxima acción y cuándo toca.",
+          "Es el orden con el que tu equipo vuelve a contactar a cada cliente potencial después del primer contacto. No se trata de insistir: se trata de que nadie quede olvidado. Un cliente que pidió precio y no recibió más mensajes no dijo que no; simplemente nadie volvió a escribirle. En la práctica, cada interesado debe tener tres datos al día: en qué etapa está, cuál es la próxima acción y cuándo toca.",
       },
       {
         h2: "Cada cuánto hacer seguimiento",
@@ -316,9 +321,9 @@ export const POSTS_CRM: BlogPost[] = [
         h2: "Qué decir en cada mensaje de seguimiento",
         parrafo: "El seguimiento funciona cuando cada mensaje le da al cliente una razón para responder. Algunos ejemplos por WhatsApp:",
         bullets: [
-          { titulo: "Responder la duda que quedó", texto: "«Hola Rosa, te comparto el plano del lote de 120 m² que preguntaste; está a dos cuadras del parque.»" },
+          { titulo: "Responder la duda que quedó", texto: "«Hola Rosa, te comparto el plano del lote de 120 m² por el que preguntaste; está a dos cuadras del parque.»" },
           { titulo: "Proponer una fecha", texto: "«Este sábado tenemos visitas al proyecto a las 10 y a las 4. ¿Te reservo un horario?»" },
-          { titulo: "Ofrecer una alternativa", texto: "«Si el modelo que viste se pasa de tu presupuesto, hay una versión con el mismo motor desde un precio menor. ¿Te mando la ficha?»" },
+          { titulo: "Ofrecer una alternativa", texto: "«Si el modelo que viste se pasa de tu presupuesto, hay una versión con el mismo motor a un precio menor. ¿Te mando la ficha?»" },
           { titulo: "Cerrar el ciclo con respeto", texto: "«Para no escribirte de más: ¿sigues buscando o prefieres que te contacte en unos meses?»" },
         ],
         nota: {
@@ -349,8 +354,8 @@ export const POSTS_CRM: BlogPost[] = [
       {
         h2: "Cuándo el Excel deja de alcanzar",
         bullets: [
-          { titulo: "Hay más de un vendedor", texto: "y dos personas le escriben al mismo cliente, o ninguna porque cada una creyó que lo hacía la otra." },
-          { titulo: "Entran leads todos los días", texto: "de formularios de Facebook o TikTok, y alguien tiene que copiarlos a mano a la hoja." },
+          { titulo: "Hay más de un vendedor", texto: "dos personas le escriben al mismo cliente, o ninguna porque cada una creyó que lo hacía la otra." },
+          { titulo: "Entran leads todos los días", texto: "llegan de formularios de Facebook o TikTok y alguien tiene que copiarlos a mano a la hoja." },
           { titulo: "Nadie mira la hoja a tiempo", texto: "la planilla no avisa: el lead nuevo espera hasta que alguien la abra." },
           { titulo: "No puedes saber quién llamó", texto: "si el registro depende de que cada asesor lo anote, el día que no lo anota el historial desaparece." },
         ],
@@ -360,7 +365,7 @@ export const POSTS_CRM: BlogPost[] = [
         h2: "Seguimiento por WhatsApp sin perder el control",
         parrafo:
           "En Perú casi todo el seguimiento pasa por WhatsApp, y ahí está el riesgo: si cada asesor escribe desde su número personal, cuando se va se lleva a sus clientes. El seguimiento tiene que salir de números de la empresa o quedar registrado en un sistema que no dependa del celular de cada uno. Así, si un asesor renuncia, su cartera pasa a otro con todo el historial.",
-        enlaces: [{ label: "CRM para WhatsApp: qué debe tener", href: "/blog/ia-automatizacion/crm-para-whatsapp" }],
+        enlaces: [{ label: "CRM para WhatsApp: qué debe tener", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }],
       },
     ],
     faq: [
@@ -386,8 +391,8 @@ export const POSTS_CRM: BlogPost[] = [
       },
     ],
     cierre:
-      "Con CierraLead cada lead de Meta o TikTok llega al asesor en segundos y queda con su responsable, su etapa y su historial, para que el seguimiento no dependa de la memoria de nadie.",
-    moneyPage: { label: "CRM y automatización", href: "/servicios/crm-automatizacion" },
+      "Con CierraLead cada lead de Meta o TikTok llega al asesor en segundos y queda con su responsable, su etapa y su historial, para que el seguimiento no dependa de la memoria de nadie. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
     relacionados: ["gestion-de-leads", "como-vender-por-whatsapp-paso-a-paso", "pipeline-de-ventas"],
   },
 
@@ -413,6 +418,7 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-pipeline-de-ventas.webp", alt: "Tablero de pipeline de ventas con las columnas Nuevo, Contactado, Visita, Propuesta y Ganado, y una tarjeta por cliente con su producto, su origen y su asesor", w: 1200, h: 750 },
     date: "2026-12-10",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es un pipeline de ventas",
@@ -456,9 +462,10 @@ export const POSTS_CRM: BlogPost[] = [
             ["Maquinaria o venta a empresas", "Nuevo → Reunión → Demostración → Propuesta → Negociación → Orden de compra"],
             ["Servicios profesionales", "Nuevo → Diagnóstico → Propuesta → Negociación → Contrato firmado"],
           ],
-          nota: "En inmobiliaria conviene separar «visita agendada» de «visita realizada»: la diferencia entre las dos es el no-show, y es una de las fugas más grandes del pipeline.",
+          nota: "En inmobiliaria conviene separar «visita agendada» de «visita realizada»: la diferencia entre las dos son los que no se presentan, y es una de las fugas más grandes del pipeline.",
         },
         enlaces: [
+          { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" },
           { label: "CRM para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" },
           { label: "CRM para concesionarios", href: "/servicios/crm-para-concesionarios" },
         ],
@@ -503,8 +510,8 @@ export const POSTS_CRM: BlogPost[] = [
       },
     ],
     cierre:
-      "CierraLead mete cada lead de Meta y TikTok en el pipeline en cuanto llega, con su asesor, su etapa y su historial, y le avisa al supervisor si nadie lo atendió a tiempo.",
-    moneyPage: { label: "CRM y automatización", href: "/servicios/crm-automatizacion" },
+      "CierraLead mete cada lead de Meta y TikTok en el pipeline en cuanto llega, con su asesor, su etapa y su historial, y le avisa al supervisor si nadie lo atendió a tiempo. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-embudo-de-ventas", "gestion-de-leads", "seguimiento-de-clientes"],
   },
 
@@ -523,7 +530,7 @@ export const POSTS_CRM: BlogPost[] = [
       "Cuánto cuesta Kommo CRM en Perú (planes Básico, Avanzado y Pro), cómo se cobra, qué incluye y qué alternativas mirar según cómo te llegan los leads.",
     h1: "Kommo CRM: precios, cómo funciona y alternativas en Perú",
     excerpt:
-      "Kommo es uno de los CRM más usados en Perú por negocios que venden por WhatsApp. Antes de contratarlo conviene saber cómo cobra, qué trae cada plan y para qué tipo de equipo está pensado.",
+      "Kommo es un CRM conocido entre los negocios que venden por WhatsApp. Antes de contratarlo conviene saber cómo cobra, qué trae cada plan y para qué tipo de equipo está pensado.",
     enCorto: [
       "Kommo, antes amoCRM, es un CRM pensado para vender por chat: junta WhatsApp, Instagram y Messenger en una bandeja con embudos y bots.",
       "En su página para Latinoamérica, consultada el 10 de diciembre de 2026, cuesta US$20 por usuario al mes en Básico, US$30 en Avanzado y US$45 en Pro, con un pago mínimo de seis meses.",
@@ -536,6 +543,7 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-kommo-crm-precios.webp", alt: "Precios de Kommo CRM para Latinoamérica en diciembre de 2026: Básico US$20, Avanzado US$30 y Pro US$45 por usuario al mes, con pago mínimo de 6 meses", w: 1200, h: 750 },
     date: "2026-12-10",
+    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es Kommo",
@@ -545,7 +553,7 @@ export const POSTS_CRM: BlogPost[] = [
       {
         h2: "Precios de Kommo en Perú",
         parrafo:
-          "Kommo cobra por usuario, en dólares, y no permite pagar mes a mes: el periodo mínimo es de seis meses. Estos son los precios de su página en español para Latinoamérica, consultada el 10 de diciembre de 2026:",
+          "Kommo cobra por usuario, en dólares, y no permite pagar mes a mes: el período mínimo es de seis meses. Estos son los precios de su página en español para Latinoamérica, consultada el 10 de diciembre de 2026:",
         tabla: {
           cabeceras: ["Plan", "Por usuario al mes", "Pago por usuario cada 6 meses", "Lo principal"],
           filas: [
@@ -570,9 +578,9 @@ export const POSTS_CRM: BlogPost[] = [
       {
         h2: "Para quién es Kommo",
         bullets: [
-          { titulo: "Negocios que venden por chat", texto: "donde el cliente escribe por WhatsApp o Instagram y la venta se cierra conversando." },
-          { titulo: "Equipos que atienden desde la computadora", texto: "con varias personas respondiendo el mismo número desde una bandeja compartida." },
-          { titulo: "Quien quiere automatizar respuestas", texto: "con bots que contestan, preguntan y reparten las conversaciones." },
+          { titulo: "Negocios que venden por chat", texto: "el cliente escribe por WhatsApp o Instagram y la venta se cierra conversando." },
+          { titulo: "Equipos que atienden desde la computadora", texto: "varias personas responden el mismo número desde una bandeja compartida." },
+          { titulo: "Quien quiere automatizar respuestas", texto: "Kommo trae bots que contestan, preguntan y reparten las conversaciones." },
         ],
       },
       {
@@ -581,9 +589,9 @@ export const POSTS_CRM: BlogPost[] = [
           "Kommo está hecho alrededor de la conversación. Si tu venta empieza de otra manera, conviene revisar si la herramienta resuelve tu problema principal antes de pagar seis meses.",
         bullets: [
           { titulo: "Tus leads llegan por formularios de Meta o TikTok", texto: "y el reto no es conversar, sino que el asesor se entere en segundos y alguien controle si llamó." },
-          { titulo: "Tus asesores trabajan en campo", texto: "en el proyecto, en el piso de ventas o en la calle, y no frente a una bandeja en la computadora." },
-          { titulo: "Necesitas un CRM general con marketing", texto: "con correo, páginas de captura y reportes de marketing en el mismo sistema." },
-          { titulo: "Vendes a empresas con ciclos largos", texto: "donde importan más las propuestas, las reuniones y el seguimiento de varias personas por cuenta." },
+          { titulo: "Tus asesores trabajan en campo", texto: "están en el proyecto, en el piso de ventas o en la calle, y no frente a una bandeja en la computadora." },
+          { titulo: "Necesitas un CRM general con marketing", texto: "buscas correo, páginas de captura y reportes de marketing en el mismo sistema." },
+          { titulo: "Vendes a empresas con ciclos largos", texto: "ahí importan más las propuestas, las reuniones y el seguimiento de varias personas por cuenta." },
         ],
       },
       {
@@ -597,11 +605,11 @@ export const POSTS_CRM: BlogPost[] = [
             ["Zoho CRM", "CRM general muy configurable", "Si necesitas adaptar campos, procesos y reportes a una operación grande"],
             ["Pipedrive", "Embudo de ventas visual", "Si tu equipo trabaja oportunidades de venta consultiva, una por una"],
             ["Bitrix24", "Suite con CRM, tareas y comunicación interna", "Si quieres CRM y gestión de proyectos en el mismo lugar"],
-            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con aviso al celular del asesor", "Si eres inmobiliaria o concesionario, pautas con formularios y tus asesores están en campo"],
+            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con aviso al celular del asesor", "Si pautas con formularios y tus asesores están en campo, como en una inmobiliaria o un concesionario"],
           ],
           nota: "CierraLead es el CRM que desarrollamos en Suggestion. Lo incluimos porque resuelve un caso que las demás no cubren de la misma forma, no porque sea mejor para todos.",
         },
-        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }],
+        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }],
       },
     ],
     faq: [
@@ -619,7 +627,7 @@ export const POSTS_CRM: BlogPost[] = [
       },
       {
         q: "¿Se puede pagar Kommo mes a mes?",
-        a: "No. Según su página de precios, el pago mensual no está disponible y el periodo mínimo de suscripción es de seis meses.",
+        a: "No. Según su página de precios, el pago mensual no está disponible y el período mínimo de suscripción es de seis meses.",
       },
       {
         q: "¿Kommo incluye WhatsApp?",
@@ -631,8 +639,8 @@ export const POSTS_CRM: BlogPost[] = [
       },
     ],
     cierre:
-      "Si tus leads llegan por formularios y tu problema es que nadie los llama a tiempo, CierraLead le avisa al asesor en segundos y te avisa a ti si no lo hizo. Pide una demo y compáralo con lo que usas hoy.",
-    moneyPage: { label: "CRM y automatización", href: "/servicios/crm-automatizacion" },
+      "Si tus leads llegan por formularios y tu problema es que nadie los llama a tiempo, CierraLead le avisa al asesor en segundos y te avisa a ti si no lo hizo. Pide una demo y compáralo con lo que usas hoy. Y si lo que necesitas es que alguien implemente el CRM con tu equipo, en Suggestion también lo hacemos.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
     relacionados: ["crm-para-whatsapp", "que-es-un-crm", "gestion-de-leads"],
   },
 ];

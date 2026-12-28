@@ -2,8 +2,10 @@
  * Portafolio de producción BTL y ATL.
  *
  * Qué es y qué NO es. Esta página prueba capacidad de EJECUCIÓN: dirección,
- * coordinación, montaje y logística de eventos. No prueba resultados
- * comerciales: eso vive en /casos, con su inversión, su período y su cifra.
+ * coordinación, montaje y logística de eventos. No es la página de los
+ * resultados comerciales medidos: eso vive en /casos. Algunas piezas sí
+ * mencionan visitas o ventas que dictó el owner (natación, XCMG en Nazca);
+ * son datos del detalle, no un caso con inversión y período.
  *
  * Son dos servicios distintos y por eso son dos páginas distintas. El
  * relanzamiento de Mitsubishi aparece en las dos: aquí por cómo se produjo,
@@ -82,16 +84,16 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     titular: "Bicivalla, bicipluma y mochivalla en la puerta de la universidad y de los malls",
     cliente: "Centro de Idiomas Continental",
     fecha: "2026-11-27",
-    fechaLabel: "27 al 29 de noviembre",
+    fechaLabel: "27 al 29 de noviembre de 2026",
     tipo: "Publicidad móvil",
     sector: "Educación",
     enlace: { label: "El servicio de publicidad móvil", href: "/servicios/publicidad-movil" },
     reto:
       "Juntar interesados para los ciclos de inglés de verano antes del inicio de clases del 4 de enero. La meta era 150 datos por jornada durante tres jornadas.",
     hicimos:
-      "Tres formatos en la calle a la vez —una bicivalla con código QR, una bicipluma y una mochivalla— y tres publimanes con fotocheck de la marca que repartían volantes y registraban a los interesados en su celular. Los puntos se eligieron por dónde está ese público: la salida de la Universidad Tecnológica del Perú, Plaza Vea, el Mall MegaPlaza y el C.C. Plaza del Sol.",
+      "Tres formatos en la calle a la vez —una bicivalla con código QR, una bicipluma y una mochivalla— y tres publimanes (personal de calle con la publicidad de la marca) con fotocheck que repartían volantes y registraban a los interesados en su celular. Los puntos se eligieron por dónde está ese público: la salida de la Universidad Tecnológica del Perú, Plaza Vea, el Mall MegaPlaza y el C.C. Plaza del Sol.",
     detalle:
-      "El primer día casi nadie usó el QR: la gente lo asociaba con estafas. Desde ahí los publimanes pidieron el nombre y el celular en persona, sin retirar el QR, y la cifra pasó de 90 datos el viernes a 157 el domingo. En total fueron 390 en tres jornadas: 261 tomados por los publimanes y 129 formularios llenados desde el QR.",
+      "El primer día casi nadie usó el QR: la gente lo asociaba con estafas. Desde ahí los publimanes pidieron el nombre y el celular en persona, sin retirar el QR, y la cifra pasó de 90 datos el viernes a 157 el domingo. En total fueron 390 en tres jornadas: 261 tomados por los publimanes y 129 formularios llenados desde el QR. La meta de 150 por jornada solo se superó el domingo.",
     altBase: "Publicidad móvil del Centro de Idiomas Continental en Ica",
     alts: [
       "Publimanes de Suggestion junto a la bicivalla, la bicipluma y la mochivalla del Centro de Idiomas Continental, en un mismo punto de Ica",
@@ -112,7 +114,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     titular: "Una semana de cortatráfico en los cruces del centro de Nazca",
     cliente: "Tienda Entel · Nazca",
     fecha: "2026-11-12",
-    fechaLabel: "12 al 18 de noviembre",
+    fechaLabel: "12 al 18 de noviembre de 2026",
     tipo: "Cortatráfico",
     sector: "Telecomunicaciones",
     enlace: { label: "BTL en Nazca, con equipo propio", href: "/agencia-de-marketing-en-nazca" },
@@ -141,16 +143,16 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     titular: "Una bicivalla iluminada anunciando un local nuevo por el centro de Ica",
     cliente: "Little Caesars Pizza",
     fecha: "2026-10-21",
-    fechaLabel: "octubre",
+    fechaLabel: "octubre de 2026",
     tipo: "Publicidad móvil",
     sector: "Restaurantes",
     enlace: { label: "El servicio de publicidad móvil", href: "/servicios/publicidad-movil" },
     reto:
       "Avisar que abría un local nuevo de la marca en Ica, en las calles y a la hora en que la gente decide dónde va a cenar.",
     hicimos:
-      "Bicivalla con operador y panel iluminado por LED, con el mensaje «¡Hola Ica!» y la dirección del local, en dos rutas diseñadas para la campaña por el centro de la ciudad. Cada ruta paraba frente a los locales de comida con más movimiento, y el día de la apertura la bicivalla estuvo en la puerta del local.",
+      "Bicivalla con operador y panel iluminado por led, con el mensaje «¡Hola Ica!» y la dirección del local, en dos rutas diseñadas para la campaña por el centro de la ciudad. Cada ruta paraba frente a los locales de comida con más movimiento, y el día de la apertura la bicivalla estuvo en la puerta del local.",
     detalle:
-      "Cuatro días, de miércoles a sábado, de 5:30 a 9:30 p. m., cuando el panel encendido se ve desde lejos. La ruta 1 medía 2.3 km y tomaba unos 25 minutos por vuelta, con paradas frente a 8 locales de comida; la ruta 2, 3.7 km y 40 minutos, frente a 10.",
+      "Cuatro días, de miércoles a sábado, de 17:30 a 21:30, cuando el panel encendido se ve desde lejos. La ruta 1 medía 2.3 km y tomaba unos 25 minutos por vuelta, con paradas frente a 8 locales de comida; la ruta 2, 3.7 km y 40 minutos, frente a 10.",
     altBase: "Bicivalla de Little Caesars Pizza con el mensaje «¡Hola Ica!» en una calle de Ica",
     alts: [
       "Bicivalla de Little Caesars con el mensaje «¡Hola Ica!» en la entrada del local nuevo, el día de la apertura",
@@ -171,7 +173,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     titular: "Un relanzamiento de tienda que trajo a ocho canales de prensa",
     cliente: "Autoniza · Mitsubishi Motors",
     fecha: "2026-05-22",
-    fechaLabel: "22 de mayo",
+    fechaLabel: "22 de mayo de 2026",
     tipo: "Relanzamiento",
     sector: "Automotriz",
     reto:
@@ -179,7 +181,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     hicimos:
       "Producción completa de un relanzamiento de tienda, con la convocatoria apuntando a dos públicos a la vez: autoridad local y prospectos reales con intención de compra. Dirección del evento, coordinación de protocolo, montaje del showroom y gestión de la prensa.",
     detalle:
-      "Invitar al alcalde cambió la naturaleza del evento: dejó de ser una apertura comercial y pasó a ser noticia local. Ocho canales de prensa cubrieron la jornada. Esa difusión no se compró, se produjo.",
+      "Invitar a la autoridad local cambió la naturaleza del evento: dejó de ser una apertura comercial y pasó a ser noticia local. Ocho canales de prensa cubrieron la jornada. Esa difusión no se compró, se produjo.",
     caso: { label: "El resultado comercial, en el caso de Autoniza", href: "/casos/autoniza-eventos" },
     altBase: "Relanzamiento de la tienda Mitsubishi de Autoniza en Ica, producido por Suggestion",
     alts: [
@@ -212,7 +214,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     tipo: "Activación de marca",
     sector: "Automotriz",
     reto:
-      "Hacer visible la marca y alimentar el embudo donde de verdad hay tránsito: un mercado en hora punta, no una sala de ventas vacía.",
+      "Hacer visible la marca y juntar interesados donde de verdad hay tránsito: un mercado en hora punta, no una sala de ventas vacía.",
     hicimos:
       "Montaje de módulos en el mercado y equipo de promotoría abordando a pie de puesto, con registro de datos en el momento. El perfil del comprador de mercado se cruzó con la oferta de la marca antes de salir a campo, para que el abordaje tuviera argumento y no un volante.",
     detalle:
@@ -235,6 +237,8 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     sector: "Automotriz",
     reto:
       "Una promoción con fecha de caducidad no se comunica con una pieza: se comunica con un sistema. Si el cliente ve la oferta en la fachada y no la vuelve a ver adentro, la olvida entre la puerta y el mostrador.",
+    // FALTA DATO DEL DUEÑO: «El despliegue fue regional» no dice en qué región
+    // ni en cuántos locales. Es la única pista de trabajo en varias ciudades.
     hicimos:
       "Producción e instalación del sistema gráfico completo de la campaña: gigantografía de fachada, colgantes de techo en sala de ventas, banderolas y roll-ups, con el mismo mensaje en cada punto del recorrido del visitante. El despliegue fue regional; estas fotos son de uno de los locales.",
     detalle:
@@ -256,12 +260,12 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     reto:
       "Presentar un modelo nuevo fuera del concesionario, en un pasillo por el que la gente pasa camino a otra cosa. Sin asesor al lado y sin folleto en la mano, la unidad tiene que explicarse sola.",
     hicimos:
-      "Puesta en escena de la unidad en el centro comercial —corona de PVC, vinilo de piso y cordón de acceso— y producción de la ficha impresa que va sobre el techo: nombre del modelo, tres características y un QR para quien quiera seguir.",
+      "Puesta en escena de la unidad en el centro comercial —moño de PVC, vinilo de piso y cordón de acceso— y producción de la ficha impresa que va sobre el techo: nombre del modelo, tres características y un QR para quien quiera seguir.",
     detalle:
       "La ficha de techo es la que trabaja cuando no hay nadie. Está a la altura de los ojos del que pasa, dice tres cosas y ni una más, y el QR recoge al interesado sin obligarlo a entrar a ningún sitio ni a dar la cara.",
     altBase: "Presentación del Changan CS15 montada en un centro comercial",
     alts: [
-      "Unidad Changan CS15 con corona de PVC y cordón de acceso en el pasillo de un centro comercial",
+      "Unidad Changan CS15 con moño de PVC y cordón de acceso en el pasillo de un centro comercial",
       "Ficha impresa sobre el techo del Changan CS15 con las características del modelo y un código QR",
       "Puesta en escena del Changan CS15 en centro comercial, con vinilo de piso y moño de PVC",
     ],
@@ -275,7 +279,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     tipo: "Activación de marca",
     sector: "Mixto",
     reto:
-      "Público A/B y tradicionalista, dos ofertas distintas —vehículo y lote— y un evento con códigos propios que no perdona la intromisión.",
+      "Público de nivel socioeconómico A y B, tradicionalista, dos ofertas distintas —vehículo y lote— y un evento con códigos propios que no perdona la intromisión.",
     hicimos:
       "Tres días de exhibición vehicular y punto de información inmobiliaria colocados dentro del circuito, no en la puerta. La marca entra como parte del ambiente, que es la única forma de que ese público no levante la guardia.",
     detalle:
@@ -285,7 +289,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
       "Exhibición de vehículos y punto inmobiliario en el campeonato de caballos de paso de Ica 2025",
       "Promotora atendiendo a los asistentes bajo la carpa del campeonato de caballos de paso 2025",
       "Dinámica con figuras gigantes de auto y llave en el campeonato de caballos de paso 2025",
-      "Maquinaria de la Serie 2 exhibida en el campeonato de caballos de paso 2025",
+      "Maquinaria exhibida en el campeonato de caballos de paso 2025",
       "Anfitriona entregando material informativo en el circuito de caballos de paso 2025",
       "Punto de información inmobiliaria montado en el campeonato de caballos de paso 2025",
       "Equipo de Pacífico Motors en el circuito del campeonato de caballos de paso 2025",
@@ -300,7 +304,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     tipo: "Activación de marca",
     sector: "Automotriz",
     reto:
-      "El conductor que espera en un grifo está quieto, aburrido y con el vehículo en la cabeza. Es tránsito cautivo y casi nadie lo aprovecha.",
+      "El conductor que espera en un grifo está quieto, aburrido y con el vehículo en la cabeza. Es un público que no se mueve de ahí y casi nadie lo aprovecha.",
     hicimos:
       "Exhibición de unidades en el punto de espera, con captación de datos en sitio y agendamiento de prueba de manejo en el momento, sin pedirle a nadie que fuera después al concesionario.",
     detalle:
@@ -322,11 +326,11 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     tipo: "Activación de marca",
     sector: "Automotriz",
     reto:
-      "Exhibir el portafolio completo del grupo en un mismo espacio sin que las marcas se canibalicen entre sí ni aquello se vuelva un estacionamiento.",
+      "Exhibir el portafolio completo del grupo en un mismo espacio sin que las marcas se quiten espacio entre sí ni aquello se vuelva un estacionamiento.",
     hicimos:
       "Coordinación de montaje y reparto del espacio para que cada marca tuviera su zona de protagonismo, con un recorrido pensado para que el visitante pudiera comparar sin tener que preguntar.",
     detalle:
-      "Noventa metros cuadrados, cuatro horas de montaje, tres unidades en piso. Con ese ratio el plano no es dónde va cada auto: es por dónde camina el visitante y qué ve al girar la cabeza.",
+      "Noventa metros cuadrados, cuatro horas de montaje, tres unidades en piso. Con esa proporción el plano no es dónde va cada auto: es por dónde camina el visitante y qué ve al girar la cabeza.",
     altBase: "Exhibición de varias marcas del grupo coordinada por Suggestion en Ica",
     alts: [
       "Camioneta JAC con moño rojo y módulo de Pacífico Motors frente al rótulo de Autoplan, en Ica",
@@ -435,14 +439,16 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     cliente: "Pacífico Motors",
     fecha: "2025-01-01",
     fechaLabel: "enero 2025",
-    tipo: "Campaña digital",
+    // Era «Campaña digital»: es una gira de calle y de centro comercial con
+    // registro por QR, el mismo tipo que las demás activaciones.
+    tipo: "Activación de marca",
     sector: "Automotriz",
     reto:
       "Subir la tasa de registro sin pedirle a nadie que llene un formulario de papel apoyado en el capó.",
     hicimos:
-      "Dinámica phygital con código QR y ruleta de premios virtual. El registro deja de ser un trámite y pasa a ser el precio de jugar, que es una fricción que la gente sí acepta.",
+      "Dinámica que une la calle y el celular: código QR y ruleta de premios virtual. El registro deja de ser un trámite y pasa a ser el precio de jugar, que es una fricción que la gente sí acepta.",
     detalle:
-      "La dinámica estuvo activa todo el mes de enero, no un fin de semana. Ese plazo lo aguanta un QR; un formulario de papel apoyado en el capó, no.",
+      "La dinámica estuvo activa todo el mes de enero, no un fin de semana. Ese plazo lo aguanta un QR; un formulario de papel, no.",
     altBase: "Activación de la campaña Conduce tu Rumbo de Pacífico Motors",
     alts: [
       "Montaje de la gira Conduce tu Rumbo con unidades JAC en la vía pública",
@@ -460,6 +466,8 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
   },
   {
     slug: "subaru-plaza-barranca",
+    // FALTA DATO DEL DUEÑO: en qué ciudad está «la plazuela de Barranca» (el
+    // texto no lo dice y puede leerse como la ciudad de Barranca, en Lima).
     titular: "Subaru en la plaza, un sábado de compras",
     cliente: "Subaru Motors",
     fecha: "2024-09-21",
@@ -510,7 +518,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     tipo: "Auspicio",
     sector: "Automotriz",
     reto:
-      "Demostrar el ADN off-road y la tracción integral donde se puede comprobar: en terreno agreste, delante de gente que sabe distinguir.",
+      "Demostrar la capacidad todoterreno y la tracción integral donde se puede comprobar: en terreno agreste, delante de gente que sabe distinguir.",
     hicimos:
       "Activación en la ruta de competencia, con la marca como vehículo oficial acompañando a competidores y asistentes. El argumento no se contó: se vio.",
     detalle:
@@ -539,7 +547,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     hicimos:
       "Activación sutil que conectó la compra del lote con la necesidad del vehículo mientras la gente disfrutaba del aniversario. Un solo montaje trabajando para dos clientes a la vez.",
     detalle:
-      "Unas 200 personas. El contacto elegía él mismo hacia cuál de las dos ofertas quería que lo derivaran, vehículo o lote. Así un montaje alimentó dos embudos sin que el invitado sintiera que lo pasaban de mano en mano.",
+      "Unas 200 personas. Cada persona elegía por cuál de las dos ofertas quería que la atendieran, vehículo o lote. Así un montaje juntó interesados para dos marcas sin que el invitado sintiera que lo pasaban de mano en mano.",
     altBase: "Activación conjunta de Urb. La Reserva y Pacífico Motors en el aniversario de Amon Amen",
     alts: [
       "Anfitriona de Pacífico Motors en la barra del local durante el aniversario de Amon Amen",
@@ -551,18 +559,18 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
   },
   {
     slug: "gala-oficiales-la-reserva",
-    titular: "Presencia premium en una gala de acceso difícil",
+    titular: "Presencia de marca en una gala de acceso difícil",
     cliente: "PB Inversiones Inmobiliarias",
     fecha: "2024-08-01",
     fechaLabel: "agosto 2024",
     tipo: "Auspicio",
     sector: "Inmobiliario",
     reto:
-      "Una audiencia de alta jerarquía y de nicho, a la que no se llega comprando medios, dentro de un entorno social cerrado.",
+      "Un público reducido y de alto rango, al que no se llega comprando medios, dentro de un entorno social cerrado.",
     hicimos:
-      "Auspicio con obsequio corporativo y una dinámica calibrada al perfil de los asistentes, con equipo de protocolo gestionando la interacción. La exclusividad del proyecto se asoció al estatus del invitado.",
+      "Auspicio con obsequio corporativo y una dinámica calibrada al perfil de los asistentes, con equipo de protocolo gestionando la interacción.",
     detalle:
-      "Ochenta oficiales en sala. El obsequio fue una caja de madera con un pisco y piezas de la marca: en ese tipo de evento el regalo es lo que decide si al día siguiente alguien se acuerda de quién auspiciaba.",
+      "Ochenta oficiales en la gala. El obsequio fue una caja de madera con un pisco y piezas de la marca: en ese tipo de evento el regalo es lo que decide si al día siguiente alguien se acuerda de quién auspiciaba.",
     altBase: "Auspicio de Urb. La Reserva en la gala de oficiales del Ejército",
     alts: [
       "Tótems de Urb. La Reserva montados en el jardín de la gala de oficiales del Ejército",
@@ -588,7 +596,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     hicimos:
       "Punto de contacto dentro del recinto con una dinámica relajada que invitaba a acercarse a las unidades entre momentos de la celebración. Los datos se capturaron sin abordaje.",
     detalle:
-      "Unas mil personas en el recinto y 238 datos recogidos: uno de cada cuatro asistentes, sin que nadie saliera a abordar. Las unidades en piso fueron la Changan X7 Plus y la CS15.",
+      "Unas mil personas en el recinto y 238 datos recogidos: casi uno de cada cuatro asistentes, sin que nadie saliera a abordar. Las unidades en piso fueron la Changan X7 Plus y la CS15.",
     altBase: "Activación de Derco Center en la celebración del Día del Maestro en Ica",
     alts: [
       "Marco fotográfico de Pacífico Motors con asistentes en el Día del Maestro, en Ica",
@@ -613,7 +621,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     hicimos:
       "Integración como presentador oficial del show y activación en el foyer, trabajando los tiempos de espera a la entrada y el intermedio. La marca se asoció a una experiencia que la gente ya estaba disfrutando.",
     detalle:
-      "Aforo de 150 y 67 datos: casi uno de cada dos asistentes. En sala estuvieron la Haval Dargo y la Changan X7 Plus. El foyer rinde porque la espera y el intermedio son los dos únicos momentos en que ese público no está mirando el escenario.",
+      "Aforo de 150 y 67 datos recogidos. En sala estuvieron la Haval Dargo y la Changan X7 Plus. El foyer rinde porque la espera y el intermedio son los dos únicos momentos en que ese público no está mirando el escenario.",
     altBase: "Activación de Derco Center en un show de stand-up comedy en Ica",
     alts: [
       "Unidad Haval Dargo bajo el toldo de Pacífico Motors en la activación del show de stand-up en Ica",
@@ -638,7 +646,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     hicimos:
       "Exhibición vehicular y punto inmobiliario integrados en el circuito durante los tres días. Lo que funcionó aquí es lo que permitió repetir en 2025 con el formato ya probado.",
     detalle:
-      "Lo que se aprendió: manda la experiencia. Conseguir que la gente subiera al vehículo y lo probara posicionó más que cualquier argumento dicho de pie, y eso es lo que se trasladó al montaje de 2025.",
+      "Lo que se aprendió: manda la experiencia. Conseguir que la gente subiera al vehículo y lo probara convenció más que cualquier argumento dicho de pie, y eso es lo que se trasladó al montaje de 2025.",
     altBase: "Exhibición de Pacífico Motors y Urb. La Reserva en el campeonato de caballos de paso 2024",
     alts: [
       "Haval H6 rojo exhibido con panel informativo en el campeonato de caballos de paso 2024",
@@ -662,10 +670,10 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     reto:
       "Un evento nocturno exclusivo, con público que valora la privacidad y la atmósfera, y que castiga la publicidad agresiva.",
     hicimos:
-      "Branding ambiental: el vehículo integrado en la escenografía como un elemento más de la noche, y el equipo en modo acompañamiento. El interés por la marca salió del relacionamiento, no del abordaje.",
+      "Ambientación de marca: el vehículo integrado en la escenografía como un elemento más de la noche, y el equipo acompañando, sin abordar. El interés por la marca salió de la conversación, no del abordaje.",
     detalle:
-      "Una Subaru Crosstrek y una Mazda CX5, iluminadas con led indirecto, ante más de 120 invitados. La luz es la decisión del montaje: directa convierte el auto en un stand, indirecta lo deja ser parte del salón.",
-    altBase: "Branding ambiental de Derco Center en un evento nocturno de cabalgantes en Ica",
+      "Una Subaru Crosstrek y una Mazda CX-5, iluminadas con led indirecto, ante más de 120 invitados. La luz es la decisión del montaje: directa convierte el auto en un stand, indirecta lo deja ser parte del salón.",
+    altBase: "Ambientación de marca de Derco Center en un evento nocturno de cabalgantes en Ica",
     alts: [
       "Vehículos integrados en la escenografía del evento nocturno de cabalgantes, en Ica",
       "Invitados con las piezas de marca en el evento de cabalgantes, en Ica",
@@ -708,7 +716,7 @@ export const PORTAFOLIO: PiezaPortafolio[] = [
     tipo: "Evento municipal",
     sector: "Automotriz",
     reto:
-      "Testear cómo recibía un mercado costero y turístico a los modelos robustos de la marca, antes de comprometer inversión en el canal.",
+      "Probar cómo recibía un mercado costero y turístico a los modelos robustos de la marca, antes de comprometer inversión en el canal.",
     hicimos:
       "Montaje de un showroom al aire libre aprovechando el flujo masivo del aniversario distrital, con la exhibición centrada en la capacidad todoterreno, que es lo que pide la geografía de la zona.",
     detalle:

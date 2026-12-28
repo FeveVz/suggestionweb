@@ -9,18 +9,18 @@ import { allCiudadSlugs, ciudadHref } from "@/content/ciudades";
 import { SERVICIOS_CIUDAD } from "@/content/servicios-ciudad";
 
 /**
- * Sitemap dinámico: raíz + servicios (pilar/5 categorías/16 hijas) + sectores
+ * Sitemap dinámico: raíz + servicios (pilar/5 categorías y sus hijas) + sectores
  * (hub + los que haya en SECTORS) + blog (pilar/categorías/entradas). Las
  * categorías hub son indexables (copy único); si alguna se marca noindex,
  * excluirla aquí. /gracias queda fuera a propósito (noindex, post-conversión).
  *
  * Sobre `lastModified`: NUNCA la fecha de compilación. Antes se sellaban así
- * las 66 páginas, de modo que cada despliegue le decía a Google que todas
+ * todas las páginas, de modo que cada despliegue le decía a Google que todas
  * habían cambiado —fuera cierto o no—, y una señal que miente se acaba
  * ignorando.
  *
- * `CAMBIO_GLOBAL` es otra cosa: la fecha de un cambio real que SÍ tocó las 92
- * páginas. El 2026-09-27 cambió el teléfono de la empresa, que sale en el pie
+ * `CAMBIO_GLOBAL` es otra cosa: la fecha de un cambio real que SÍ tocó todas
+ * las páginas. El 2026-09-27 cambió el teléfono de la empresa, que sale en el pie
  * de todas. Por eso es legítimo —y útil— pedirle a Google que las revisite.
  *
  * ⚠️ Solo se toca esta constante cuando vuelva a haber un cambio que afecte
@@ -38,23 +38,23 @@ const GLOBAL = new Date(`${CAMBIO_GLOBAL}T12:00:00Z`);
  */
 const ACTUALIZADA: Record<string, string> = {
   "/agencia-de-marketing-en-ica": "2026-12-28",
-  "/": "2026-11-23",
-  "/nosotros": "2026-11-23",
+  "/": "2026-12-28",
+  "/nosotros": "2026-12-28",
   "/metodo": "2026-11-23",
-  "/casos": "2026-11-23",
+  "/casos": "2026-12-28",
   "/portafolio": "2026-11-23",
-  "/consultoria-cero": "2026-11-23",
-  "/contacto": "2026-11-23",
-  "/auditoria-gratis": "2026-11-23",
+  "/consultoria-cero": "2026-12-28",
+  "/contacto": "2026-12-28",
+  "/auditoria-gratis": "2026-12-28",
   // 2026-11-14: títulos, H1 o secciones nuevas tras el keyword research.
-  "/servicios/publicidad-digital": "2026-11-23",
-  "/servicios/seo": "2026-11-23",
-  "/servicios/marketing-digital": "2026-11-23",
-  "/servicios/redes-sociales": "2026-11-23",
-  "/servicios/investigacion-de-mercado": "2026-11-23",
-  "/servicios/consultoria": "2026-11-23",
-  "/servicios/desarrollo-web": "2026-11-23",
-  "/servicios/crm-automatizacion": "2026-11-23",
+  "/servicios/publicidad-digital": "2026-12-28",
+  "/servicios/seo": "2026-12-28",
+  "/servicios/marketing-digital": "2026-12-28",
+  "/servicios/redes-sociales": "2026-12-28",
+  "/servicios/investigacion-de-mercado": "2026-12-28",
+  "/servicios/consultoria": "2026-12-28",
+  "/servicios/desarrollo-web": "2026-12-28",
+  "/servicios/crm-automatizacion": "2026-12-28",
   "/servicios/produccion-audiovisual": "2026-11-23",
   "/servicios/btl": "2026-11-23",
   "/agencia-de-marketing-en-nazca": "2026-11-23",
@@ -65,14 +65,14 @@ const ACTUALIZADA: Record<string, string> = {
   "/servicios/estructuras-publicitarias": "2026-11-23",
   "/servicios/material-pop": "2026-11-23",
   "/servicios/imprenta": "2026-11-23",
-  "/servicios/branding": "2026-11-23",
-  "/marketing-inmobiliario": "2026-11-23",
-  "/marketing-automotriz": "2026-11-23",
-  "/marketing-turismo": "2026-11-23",
-  "/marketing-marcas-consumo": "2026-11-23",
-  "/marketing-salud": "2026-11-23",
-  "/marketing-agroexportacion": "2026-11-23",
-  "/marketing-pisco-vino": "2026-11-23",
+  "/servicios/branding": "2026-12-28",
+  "/marketing-inmobiliario": "2026-12-28",
+  "/marketing-automotriz": "2026-12-28",
+  "/marketing-turismo": "2026-12-28",
+  "/marketing-marcas-consumo": "2026-12-28",
+  "/marketing-salud": "2026-12-28",
+  "/marketing-agroexportacion": "2026-12-28",
+  "/marketing-pisco-vino": "2026-12-28",
   "/casos/ceinys-septiembre-2026": "2026-11-20",
   "/casos/ceinys-agosto-2026": "2026-11-20",
   "/casos/inmobiliaria-ceinys": "2026-11-23",
@@ -80,15 +80,15 @@ const ACTUALIZADA: Record<string, string> = {
   "/equipo/carolina": "2026-10-13",
   "/servicios/merchandising": "2026-11-23",
   // Keyword research del 2026-11-14: títulos nuevos y 6 páginas nuevas.
-  "/servicios/meta-ads": "2026-11-23",
-  "/servicios/tienda-virtual": "2026-11-23",
-  "/servicios/chatbot-whatsapp": "2026-11-23",
+  "/servicios/meta-ads": "2026-12-28",
+  "/servicios/tienda-virtual": "2026-12-28",
+  "/servicios/chatbot-whatsapp": "2026-12-28",
   "/servicios/eventos-corporativos": "2026-11-23",
   "/servicios/gigantografias": "2026-11-23",
   "/servicios/letreros-luminosos": "2026-11-20",
   // 2026-11-20: correcciones de la auditoría suprema (tareas 1.04, 1.06, 1.16 y 2.12).
   // Las páginas de arriba que también cambiaron ese día ya llevan esa fecha.
-  "/equipo/abraham": "2026-11-21",
+  "/equipo/abraham": "2026-12-28",
   "/agencia-de-marketing-en-chincha": "2026-11-23",
   "/agencia-de-marketing-en-tacna": "2026-11-23",
   "/agencia-de-marketing-en-palpa": "2026-11-23",
@@ -103,6 +103,13 @@ const ACTUALIZADA: Record<string, string> = {
   "/servicios/btl-medios": "2026-11-23",
   "/casos/granjas-bonanza": "2026-11-23",
   "/casos/hoteles-senor-de-luren": "2026-11-23",
+  // 2026-12-28: cambios de la auditoría de la web en la copia de prueba.
+  // Las páginas de arriba que cambiaron ese día (portada, nosotros, casos,
+  // contacto, las dos ofertas gratuitas, y los servicios y rubros a los que se
+  // les reescribió el párrafo de cobertura) ya llevan esa fecha. Estas dos no
+  // tenían fecha propia y salían con el 27-sep, antes de existir.
+  "/servicios/crm-para-inmobiliarias": "2026-12-28",
+  "/servicios/crm-para-concesionarios": "2026-12-28",
 };
 const dia = (iso: string) => new Date(`${iso}T12:00:00Z`);
 const fecha = (path: string) => (ACTUALIZADA[path] ? dia(ACTUALIZADA[path]) : GLOBAL);
@@ -137,7 +144,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: fecha("/portafolio"),
       changeFrequency: "monthly",
       priority: 0.7,
-      // Las 164 fotos declaradas aquí. Es el mecanismo estándar para que
+      // Las fotos del portafolio, declaradas aquí. Es el mecanismo estándar para que
       // Google Imágenes las descubra: en la página viven dentro de un
       // carrusel con carga diferida, así que un rastreador que no ejecute
       // JavaScript solo ve las primeras.

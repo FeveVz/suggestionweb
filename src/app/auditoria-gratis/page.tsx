@@ -9,14 +9,17 @@ import type { Seccion } from "@/content/types";
 import { buildMetadata } from "@/lib/seo";
 
 const FAQ = [
-  { q: "¿De verdad es gratis? ¿Cuál es el truco?", a: "Sí. Si el diagnóstico te sirve y quieres que lo ejecutemos, hablamos de una propuesta; si no, te quedas con las 3 mejoras." },
-  { q: "¿Qué necesito darles acceso?", a: "Para el diagnóstico inicial, nada: trabajamos con lo público (tu web, redes y anuncios visibles) y lo que nos cuentes del negocio. Si luego avanzamos, ahí sí revisamos tus cuentas con permisos de solo lectura." },
-  { q: "¿En cuánto tiempo lo recibo?", a: "En un máximo de 48 horas hábiles te contactamos con el diagnóstico: 20 minutos por videollamada o un resumen por WhatsApp, como prefieras." },
-  { q: "¿Sirve si recién estoy empezando?", a: "Sí. Si aún no inviertes en publicidad, el diagnóstico se enfoca en tu oferta, tu presencia digital y por dónde te conviene empezar sin quemar presupuesto." },
+  { q: "¿De verdad es gratis? ¿Cuál es el truco?", a: "Sí. Si la auditoría te sirve y quieres que lo ejecutemos, hablamos de una propuesta; si no, te quedas con las 3 mejoras." },
+  { q: "¿Qué necesito darles acceso?", a: "Para la auditoría, nada: trabajamos con lo público (tu web, redes y anuncios visibles) y lo que nos cuentes del negocio. Si luego avanzamos, ahí sí revisamos tus cuentas con permisos de solo lectura." },
+  { q: "¿En cuánto tiempo lo recibo?", a: "En un máximo de 48 horas hábiles te contactamos con el resultado: 20 minutos por videollamada o un resumen por WhatsApp, como prefieras." },
+  { q: "¿Sirve si recién estoy empezando?", a: "Sí. Si aún no inviertes en publicidad, la auditoría se enfoca en tu oferta, tu presencia digital y por dónde te conviene empezar sin quemar presupuesto." },
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: "Auditoría de Marketing Gratis en Ica (48 h) | Suggestion",
+  // Sin «en Ica» (28-dic-2026): la auditoría se hace con lo público y a
+  // distancia, no depende del lugar, y esta página no aparece en Search
+  // Console para búsquedas con «Ica».
+  title: "Auditoría de Marketing Gratis en 48 Horas | Suggestion",
   description: "Te auditamos gratis el embudo de ventas: pauta, web y seguimiento. Recibes 3 mejoras accionables en 48 horas hábiles, sin compromiso. Para negocios en Perú.",
   path: "/auditoria-gratis",
   ogImage: "/assets/og2/auditoria-gratis.png",
@@ -35,7 +38,7 @@ const SECCIONES: Seccion[] = [
     pasos: [
       { titulo: "Cómo te encuentran hoy", texto: "qué aparece cuando alguien busca lo que vendes en tu zona, y si tu ficha de empresa está completa. Es lo más barato de arreglar y lo que más veces está descuidado." },
       { titulo: "Qué dice tu publicidad visible", texto: "a quién le habla, qué promete y si eso encaja con lo que el cliente busca. Lo revisamos con lo público: no necesitamos acceso a tus cuentas." },
-      { titulo: "Qué pasa cuando llegan a tu web", texto: "si se entiende qué haces en cinco segundos, si es rápida en el móvil y si hay una forma clara de escribirte sin buscarla." },
+      { titulo: "Qué pasa cuando llegan a tu web", texto: "si se entiende qué haces en cinco segundos, si es rápida en el celular y si hay una forma clara de escribirte sin buscarla." },
       { titulo: "Qué ocurre después del contacto", texto: "cuánto tardas en responder y por qué canal. Es donde más clientes se pierden." },
       { titulo: "Qué estás midiendo", texto: "si sabes cuánto te cuesta un cliente hoy. Si la respuesta es que no, ese es el primer hallazgo." },
     ],
@@ -43,10 +46,10 @@ const SECCIONES: Seccion[] = [
   {
     h2: "Por qué es gratis",
     parrafo:
-      "Porque es la mejor forma de enseñarte cómo trabajamos: puedes juzgar el diagnóstico sin haber pagado nada. Algunos terminan trabajando con nosotros y otros aplican las tres mejoras por su cuenta. Las dos cosas nos parecen bien.",
+      "Porque es la mejor forma de enseñarte cómo trabajamos: puedes juzgar la revisión sin haber pagado nada. Algunos terminan trabajando con nosotros y otros aplican las tres mejoras por su cuenta. Las dos cosas nos parecen bien.",
     nota: {
       titulo: "Lo que NO es",
-      texto: "Son veinte minutos con tres cosas concretas, no una llamada de venta. Para el diagnóstico inicial no pedimos acceso a tus cuentas publicitarias: trabajamos con lo público y con lo que nos cuentes.",
+      texto: "Son veinte minutos con tres cosas concretas, no una llamada de venta. Para la auditoría no pedimos acceso a tus cuentas publicitarias: trabajamos con lo público y con lo que nos cuentes.",
     },
   },
 ];
@@ -54,7 +57,7 @@ const SECCIONES: Seccion[] = [
 const ENTREGABLES = [
   { Icon: Search, t: "Leemos tu embudo de ventas completo", d: "Revisamos tu pauta, tu web/redes y tu seguimiento: dónde se está escapando la venta." },
   { Icon: Target, t: "3 mejoras accionables", d: "Las 3 cosas que más moverían tus resultados. Puedes aplicarlas con o sin nosotros." },
-  { Icon: Zap, t: "En 48 h, sin compromiso", d: "20 minutos por videollamada o un resumen por WhatsApp." },
+  { Icon: Zap, t: "En 48 horas hábiles, sin compromiso", d: "Te lo contamos en 20 minutos por videollamada o en un resumen por WhatsApp." },
 ];
 
 export default function AuditoriaGratis() {
@@ -64,12 +67,12 @@ export default function AuditoriaGratis() {
       <section style={{ background: "var(--white)" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(1.25rem,3vw,2rem) var(--gutter) clamp(2.5rem,5vw,3.5rem)" }}>
           <Breadcrumbs items={[{ name: "Inicio", href: "/" }, { name: "Auditoría gratis", href: "/auditoria-gratis" }]} />
-          <div className="hk-enter" style={{ marginTop: "clamp(1.25rem,3vw,2rem)" }}><Label dot>Auditoría gratuita</Label></div>
+          <div className="hk-enter" style={{ marginTop: "clamp(1.25rem,3vw,2rem)" }}><Label dot>Auditoría gratis en 48 horas</Label></div>
           <h1 className="hk-enter-2" style={{ font: "var(--fw-bold) var(--fs-4xl)/1.04 var(--font-display)", letterSpacing: "var(--tracking-tight)", color: "var(--text-strong)", margin: "16px 0 0", maxWidth: "17ch" }}>
             Te decimos dónde se escapa tu venta. Gratis, en 48 horas.
           </h1>
           <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", margin: "22px 0 0", maxWidth: "52ch" }}>
-            Es el diagnóstico con el que empezamos cada cuenta, aplicado a tu negocio. Si te sirve, hablamos; si no, te quedas con las mejoras.
+            Es la revisión con la que empezamos cada cuenta, aplicado a tu negocio. Si te sirve, hablamos; si no, te quedas con las mejoras.
           </p>
           <div className="hk-enter-4" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "var(--space-4)", marginTop: 40 }}>
             {ENTREGABLES.map(({ Icon, t, d }) => (
@@ -91,7 +94,7 @@ export default function AuditoriaGratis() {
             Pide tu auditoría
           </h2>
           <p style={{ font: "var(--fw-light) var(--fs-base)/1.6 var(--font-body)", color: "var(--text-on-inverse-mut)", margin: "0 0 30px", maxWidth: "54ch" }}>
-            2 minutos. Mientras más contexto nos des, más útil será el diagnóstico.
+            2 minutos. Mientras más contexto nos des, más útil será la auditoría.
           </p>
           <AuditForm />
         </div>

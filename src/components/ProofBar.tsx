@@ -31,7 +31,7 @@ const DEFAULT_STATS: ProofStat[] = [
   { value: String(SECTORES.length), label: "Rubros que conocemos a fondo: inmobiliario, autos, turismo y más", href: "/sectores" },
   // "7 años" es una afirmación; "desde 2019" es un dato que se puede
   // comprobar. Y el número se calcula, así que no caduca en enero.
-  { value: String(aniosActivos()), label: `Años en Ica y Perú, desde ${site.fundacion}`, href: "/nosotros" },
+  { value: String(aniosActivos()), label: `Años con marcas del Perú, desde ${site.fundacion}`, href: "/nosotros" },
 ];
 
 const FUNNEL = ["Lead", "Cita", "Cierre"];

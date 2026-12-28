@@ -104,7 +104,7 @@ export const CASOS_DETALLE: Caso[] = [
             { etiqueta: "Cerrados por leads que entraron durante el período de pauta", valor: 18, texto: "18", nota: "S/230.51 por lote · es la cifra que publicamos", destacada: true },
             { etiqueta: "De ese grupo, los que además tienen origen de anuncio en el CRM", valor: 12, texto: "12", nota: "S/345.77 por lote" },
           ],
-          pie: "Cuanto más estricto es el criterio, menos lotes quedan y más caro sale cada uno. Las tres cifras son ciertas; la del medio es la que firmamos. Los 25 incluyen 7 lotes que cerró gente de cartera anterior al período: esa venta la pagó el esfuerzo de meses anteriores, no esta pauta. La cifra que usamos es la de 18: lotes cerrados por leads que entraron durante el período, sin exigir que el CRM confirme el origen. La de 12 toma solo los lotes de esa misma cohorte en los que además el CRM confirma que el lead vino de un anuncio, y es la que sobrevive a cualquier auditoría.",
+          pie: "Cuanto más estricto es el criterio, menos lotes quedan y más caro sale cada uno. Las tres cifras son ciertas; la del medio es la que firmamos. Los 25 incluyen 7 lotes que cerró gente de cartera anterior al período: esa venta la pagó el esfuerzo de meses anteriores, no esta pauta. La cifra que usamos es la de 18: lotes cerrados por leads que entraron durante el período, sin exigir que el CRM confirme el origen. La de 12 toma solo los lotes de esa misma cohorte en los que además el CRM confirma que el lead vino de un anuncio, y es la más estricta de las tres.",
         },
         nota: {
           tipo: "aviso",
@@ -115,14 +115,14 @@ export const CASOS_DETALLE: Caso[] = [
       {
         h2: "De dónde vino lo que se vendió",
         parrafo:
-          "Reconocer lo que no es tuyo cuesta poco y vale mucho, pero antes va un aviso que el lector merece. Los 25 lotes se pueden partir de dos maneras distintas, y las dos dan 18 y 7 por pura casualidad. La tabla de arriba separa por cuándo entró el lead. Esta separa por otra cosa: el origen que el CRM tiene escrito en ese lead. No son los mismos 18 ni los mismos 7, y solo 12 lotes cumplen las dos condiciones a la vez —son los de la tercera fila de la tabla anterior—. De los 7 que no tienen origen de anuncio, tres entraron por canales ajenos a esta pauta y cuatro quedaron sin origen registrado: de esos cuatro no sabemos de dónde vinieron, así que no los contamos como anuncio, aunque tampoco afirmamos que no lo fueran.",
+          "Reconocer lo que no es tuyo cuesta poco y vale mucho, pero antes va un aviso que el lector merece. Los 25 lotes se pueden partir de dos maneras distintas, y las dos dan 18 y 7 por pura casualidad. El gráfico de arriba separa por cuándo entró el lead. Esta separa por otra cosa: el origen que el CRM tiene escrito en ese lead. No son los mismos 18 ni los mismos 7, y solo 12 lotes cumplen las dos condiciones a la vez —son los de la tercera barra del gráfico anterior—. De los 7 que no tienen origen de anuncio, tres entraron por canales ajenos a esta pauta y cuatro quedaron sin origen registrado: de esos cuatro no sabemos de dónde vinieron, así que no los contamos como anuncio, aunque tampoco afirmamos que no lo fueran.",
         tabla: {
           cabeceras: ["Origen del lead", "Lotes", "% de los 25"],
           filas: [
             ["Con origen de anuncio en el CRM", "18", "72%"],
             ["Otras fuentes o sin origen registrado", "7", "28%"],
           ],
-          nota: "Este reparto es por origen del lead, no por cohorte, y por eso aquí no va ningún costo por lote: ese sale de la tabla anterior, que usa otro denominador. De estos 18 con origen de anuncio, 12 vienen de leads que entraron durante esta pauta y 6 de leads anteriores que maduraron y cerraron ahora.",
+          nota: "Este reparto es por origen del lead, no por cohorte, y por eso aquí no va ningún costo por lote: ese sale del gráfico anterior, que usa otro denominador. De estos 18 con origen de anuncio, 12 vienen de leads que entraron durante esta pauta y 6 de leads anteriores que maduraron y cerraron ahora.",
         },
       },
       {
@@ -136,7 +136,7 @@ export const CASOS_DETALLE: Caso[] = [
             ["Compraron y su lead entró durante el período de pauta", "10", "S/414.92"],
             ["De ese grupo, los que además tienen origen de anuncio en el CRM", "7", "S/592.74"],
           ],
-          nota: "Cambia el denominador, no el método: son las mismas ventas de la primera tabla, contadas por persona en vez de por lote. El costo por comprador sale más alto que el costo por lote justamente porque varios compradores se llevaron más de uno, y esa es la razón por la que la cifra que publicamos arriba es la de lotes: es la unidad que el cliente vende.",
+          nota: "Cambia el denominador, no el método: son las mismas ventas del gráfico del principio, contadas por persona en vez de por lote. El costo por comprador sale más alto que el costo por lote justamente porque varios compradores se llevaron más de uno, y esa es la razón por la que la cifra que publicamos arriba es la de lotes: es la unidad que el cliente vende.",
         },
       },
       {
@@ -170,7 +170,7 @@ export const CASOS_DETALLE: Caso[] = [
         ],
         nota: {
           titulo: "La misma regla con todos",
-          texto: "Ceinys autorizó por escrito la publicación de estas cifras y sabe exactamente cuáles son. Con los datos de cualquier otro cliente —incluido el suyo, si trabajamos juntos— aplicamos la misma regla.",
+          texto: "Ceinys autorizó por escrito la publicación de estas cifras y sabe exactamente cuáles son. Con los datos de cualquier otro cliente —incluido el tuyo, si trabajamos juntos— aplicamos la misma regla.",
         },
       },
     ],
@@ -307,24 +307,30 @@ export const CASOS_DETALLE: Caso[] = [
     grupo: "ceinys",
     publicado: "2026-07-01",
     revisado: "2026-11-23",
-    cliente: "Inmobiliaria Ceinys",
+    cliente: "Grupo Inmobiliario Ceinys",
     sector: "Inmobiliario",
     sectorHref: "/marketing-inmobiliario",
-    metaTitle: "Caso Ceinys: S/350K en Ventas con S/3,000 | Suggestion",
+    // FALTA DATO DEL DUEÑO: confirmar si la cifra de S/350,000 es real o se retira
+    // (sale en metaTitle, metaDescription, h1, stats y en la nota «Lo que este
+    // caso NO demuestra»). Fuera de esta página ya no se usa en sectores.ts ni
+    // en ciudades.ts.
+    // FALTA DATO DEL DUEÑO: período y fechas de esta campaña (el caso no tiene).
+    metaTitle: "Caso Ceinys: S/350,000 en Ventas con S/3,000 | Suggestion",
     metaDescription:
-      "Cómo llevamos a Inmobiliaria Ceinys a S/350K en ventas: 350 leads, 20 visitas y 8 lotes vendidos con S/3,000 en Meta Ads. El caso completo, paso a paso.",
-    h1: "Ceinys: S/350.000 en ventas con S/3,000 de pauta",
+      "Cómo llevamos a Grupo Inmobiliario Ceinys a S/350,000 en ventas: 350 leads, 20 visitas y 8 lotes vendidos con S/3,000 en Meta Ads. El caso completo.",
+    h1: "Ceinys: S/350,000 en ventas con S/3,000 de pauta",
     resumen:
-      "Una inmobiliaria de Ica con buen producto y poca predictibilidad comercial. Con una sola campaña bien armada —segmentación, landing, creatividades de valorización y seguimiento— el proyecto pasó de esperar compradores a llenarse de citas calificadas.",
+      "Una inmobiliaria de Ica con buen producto y poca predictibilidad comercial. Con una sola campaña bien armada —segmentación, landing, creatividades de valorización y seguimiento— el proyecto pasó de esperar compradores a recibir visitas en su sala de ventas y cerrar lotes.",
     stats: [
-      { valor: "S/350,000", locale: "es-ES", label: "En ventas generadas" },
-      { valor: "350", label: "Leads calificados" },
+      // FALTA DATO DEL DUEÑO: confirmar si la cifra de S/350,000 es real o se retira
+      { valor: "S/350,000", label: "En ventas generadas" },
+      { valor: "350", label: "Leads captados" },
       { valor: "20", label: "Visitas a sala de ventas" },
       { valor: "8", label: "Lotes vendidos" },
     ],
     reto: "El proyecto tenía interesados, pero llegaban curiosos: pocos calificaban y el equipo de ventas perdía tiempo en contactos que nunca iban a comprar. La inversión publicitaria anterior se medía en alcance, no en ventas.",
     solucion: [
-      { titulo: "Leímos al comprador", texto: "Separamos los dos públicos reales del proyecto: el que busca su primer lote y el inversor que compra plusvalía. A cada uno, su mensaje." },
+      { titulo: "Leímos al comprador", texto: "Separamos los dos públicos reales del proyecto: el que busca su primer lote y el inversionista que compra plusvalía. A cada uno, su mensaje." },
       { titulo: "Creatividades de valorización", texto: "Piezas que venden la etapa inicial y el precio de lanzamiento." },
       { titulo: "Captura sin fricción", texto: "Formulario + WhatsApp con respuesta inmediata, para que ningún lead se enfríe esperando." },
       { titulo: "Filtro y seguimiento", texto: "Calificamos cada lead antes de pasarlo a ventas y sostuvimos el seguimiento hasta la visita. Ventas cerró en sala." },
@@ -342,11 +348,11 @@ export const CASOS_DETALLE: Caso[] = [
       {
         h2: "Los números, en contexto",
         parrafo:
-          "Las cifras sueltas impresionan poco hasta que se ponen en cadena. Dividiendo la inversión entre cada etapa aparece lo que de verdad explica el resultado, y también lo que sorprende a casi todo el mundo: solo 1 de cada 17 leads llegó a pisar el terreno, y aun así la campaña fue muy rentable.",
+          "Las cifras sueltas impresionan poco hasta que se ponen en cadena. Dividiendo la inversión entre cada etapa aparece lo que de verdad explica el resultado, y también lo que sorprende a casi todo el mundo: solo 1 de cada 17 leads llegó a la sala de ventas, y aun así la campaña fue muy rentable.",
         grafico: {
           titulo: "De 350 contactos a 8 firmas",
           barras: [
-            { etiqueta: "Leads calificados", valor: 350, texto: "350", nota: "S/8.57 por lead" },
+            { etiqueta: "Leads captados", valor: 350, texto: "350", nota: "S/8.57 por lead" },
             { etiqueta: "Visitas a la sala de ventas", valor: 20, texto: "20", nota: "S/150 por visita" },
             { etiqueta: "Lotes vendidos", valor: 8, texto: "8", nota: "S/375 por venta", destacada: true },
           ],
@@ -372,14 +378,14 @@ export const CASOS_DETALLE: Caso[] = [
         parrafo:
           "El resultado no salió de subir el presupuesto. Salió de cuatro decisiones tomadas antes de gastar el primer sol, y las cuatro se pueden repetir en cualquier proyecto.",
         pasos: [
-          { titulo: "Separar los dos compradores", texto: "el que busca su primer lote y el inversor que compra plusvalía no responden al mismo anuncio. Hablarle a los dos a la vez es hablarle a ninguno." },
+          { titulo: "Separar los dos compradores", texto: "el que busca su primer lote y el inversionista que compra plusvalía no responden al mismo anuncio. Hablarle a los dos a la vez es hablarle a ninguno." },
           { titulo: "Vender la etapa, no el metro cuadrado", texto: "el argumento de valorización —comprar en etapa inicial, antes de que suba— activa una decisión; una ficha técnica no." },
           { titulo: "Quitar fricción a la captura", texto: "formulario y WhatsApp con respuesta inmediata, porque un lead inmobiliario compara varios proyectos la misma tarde." },
           { titulo: "Calificar antes de pasar a ventas", texto: "el equipo comercial recibió contactos con plazo y forma de pago identificados." },
         ],
         nota: {
           titulo: "Lo que este caso NO demuestra",
-          texto: "Que S/3,000 vendan S/350.000 en cualquier proyecto. Funcionó porque el producto era vendible, el precio competitivo y había un equipo capaz de cerrar en sala. El marketing quitó la fricción y trajo a la gente correcta; no fabricó demanda que no existía.",
+          texto: "Que S/3,000 vendan S/350,000 en cualquier proyecto. Funcionó porque el producto era vendible, el precio competitivo y había un equipo capaz de cerrar en sala. El marketing quitó la fricción y trajo a la gente correcta; no fabricó demanda que no existía.",
         },
       },
     ],
@@ -393,7 +399,10 @@ export const CASOS_DETALLE: Caso[] = [
         a: "Porque la visita exige tiempo y desplazamiento, y ese filtro es normal en inmobiliario. Lo que importa es cuántos de los que llegan compran: aquí fueron 8 de 20. Un proyecto con muchas visitas y pocos cierres tiene un problema distinto, y no se arregla con más pauta.",
       },
       {
-        q: "¿Cuánto tiempo tomó la campaña?",
+        // FALTA DATO DEL DUEÑO: cuánto duró esta campaña y en qué fechas. La
+        // pregunta decía «¿Cuánto tiempo tomó la campaña?» y la respuesta no lo
+        // dice; mientras falte el dato, la pregunta es la que la respuesta sí contesta.
+        q: "¿En cuánto tiempo se ven las ventas de una campaña inmobiliaria?",
         a: "Los leads empiezan a llegar en días, pero la venta de un lote tiene su propio ritmo: visita, decisión familiar, separación. Juzgar una campaña inmobiliaria por las ventas de la primera semana lleva a apagarla justo cuando está llenando el embudo.",
       },
       {
@@ -405,10 +414,17 @@ export const CASOS_DETALLE: Caso[] = [
         a: "No todos eran una pérdida. Una parte no calificaba, otra no estaba en su momento y otra quedó en seguimiento para etapas siguientes. En proyectos por fases, el embudo de una campaña alimenta la venta de la siguiente si alguien lo mantiene vivo.",
       },
     ],
+    // Fuera de la galería (28-dic-2026): `ceinys-campana-2.webp` lleva el logo
+    // con el nombre de un proyecto del cliente y a una presentadora con el
+    // uniforme del cliente (no consta si es modelo o parte de su equipo), y
+    // `ceinys-campana-3.webp` lleva el logo y el nombre de otro proyecto, su
+    // precio y caras identificables. Las reglas del cliente (docs-fuente/21)
+    // dicen que nunca se publican nombres de proyecto, de asesoras ni de
+    // compradores. Los archivos siguen en /public por si el dueño decide otra
+    // cosa. La primera pieza se queda sin nombrar el proyecto en su texto
+    // alternativo; ojo: la imagen enseña un precio y la palabra clave de la campaña.
     imagenes: [
-      { src: "/assets/casos/ceinys-campana-1.webp", alt: "Pieza de campaña del club privado de 12 hectáreas de Ceinys", cap: "Pieza de campaña — amenidades del proyecto" },
-      { src: "/assets/casos/ceinys-campana-2.webp", alt: "Campaña de bono de S/500 por WhatsApp de Ceinys", cap: "Oferta de cierre — bono por WhatsApp" },
-      { src: "/assets/casos/ceinys-campana-3.webp", alt: "Campaña del proyecto Casa de Playa", cap: "Campaña — proyecto Casa de Playa" },
+      { src: "/assets/casos/ceinys-campana-1.webp", alt: "Pieza de campaña de Ceinys sobre las áreas comunes de un proyecto de lotes", cap: "Pieza de campaña — amenidades del proyecto" },
       { src: "/assets/casos/ceinys-render.webp", alt: "Render del proyecto inmobiliario", cap: "Render del proyecto" },
     ],
   },
@@ -417,11 +433,15 @@ export const CASOS_DETALLE: Caso[] = [
     publicado: "2026-07-01",
     revisado: "2026-11-23",
     cliente: "Granjas Bonanza",
+    // FALTA DATO DEL DUEÑO: qué vende Granjas Bonanza y a quién (la página lo
+    // llama «negocio de consumo» y las fotos son de una granja), qué es
+    // exactamente un «contrato» y en qué fechas fue la campaña. Mientras falte,
+    // el texto no dice más de lo que ya decía: 15 contratos con S/2,500.
     sector: "Marcas y consumo",
     sectorHref: "/marketing-marcas-consumo",
     metaTitle: "Caso Granjas Bonanza: 15 Contratos con S/2,500 | Suggestion",
     metaDescription:
-      "Cómo Granjas Bonanza cerró 15 contratos con S/2,500 en campañas de demanda directa. Demanda que se convierte en venta. El caso completo.",
+      "Cómo Granjas Bonanza cerró 15 contratos con S/2,500 en campañas de demanda directa: oferta clara, público correcto y respuesta rápida.",
     h1: "Granjas Bonanza: 15 contratos con S/2,500 de inversión",
     resumen:
       "Un negocio de consumo que necesitaba contratos. Con campañas de demanda directa —oferta clara, público correcto y respuesta rápida— la inversión se convirtió en ventas firmadas.",
@@ -429,26 +449,26 @@ export const CASOS_DETALLE: Caso[] = [
       { valor: "15", label: "Contratos cerrados" },
       { valor: "S/2,500", label: "Inversión total en pauta" },
     ],
-    reto: "La marca invertía esfuerzo en presencia digital, pero la presencia no se convertía en pedidos. Faltaba una campaña pensada para generar demanda con intención de compra real.",
+    reto: "La marca invertía esfuerzo en presencia digital, pero la presencia no se convertía en contratos. Faltaba una campaña pensada para generar demanda con intención de compra real.",
     solucion: [
       { titulo: "Oferta al frente", texto: "Definimos el mensaje alrededor de la oferta concreta —lo que el cliente quiere oír para decidir— en lugar de contenido de relleno." },
-      { titulo: "Demanda directa", texto: "Campañas orientadas a conversación y pedido, no a alcance: cada sol apuntó a generar un contacto con intención." },
+      { titulo: "Demanda directa", texto: "Campañas orientadas a conversación y cierre, no a alcance: cada sol apuntó a generar un contacto con intención." },
       { titulo: "Respuesta que cierra", texto: "Atención rápida de cada contacto para convertir el interés en contrato antes de que se enfríe." },
     ],
     secciones: [
       {
         h2: "Lo que costó cada contrato",
         parrafo:
-          "Quince contratos con S/2,500 de inversión sale a poco menos de S/167 por contrato cerrado. La cifra por sí sola no dice si es buena o mala: eso depende de cuánto deja cada contrato y de cuánto dura la relación con ese cliente. Pero convierte la conversación con cualquier proveedor de marketing en otra cosa, porque ya no se discute el precio de la pauta sino el retorno.",
+          "Quince contratos con S/2,500 de inversión salen a poco menos de S/167 por contrato cerrado. La cifra por sí sola no dice si es buena o mala: eso depende de cuánto deja cada contrato y de cuánto dura la relación con ese cliente. Pero convierte la conversación con cualquier proveedor de marketing en otra cosa, porque ya no se discute el precio de la pauta sino el retorno.",
         dato: {
           cifra: "S/167",
           texto: "de inversión publicitaria por contrato cerrado, dividiendo los S/2,500 de pauta entre los 15 contratos. Es el número que permite decidir si conviene escalar.",
         },
       },
       {
-        h2: "Demanda directa frente a “estar presente”",
+        h2: "Demanda directa frente a «estar presente»",
         parrafo:
-          "La mayoría de marcas de consumo invierte en presencia: publicar con constancia, cuidar el feed, sumar seguidores. Está bien, pero resuelve un problema distinto del que tenía este negocio. Aquí hacía falta que alguien preguntara el precio y cerrara, y para eso el contenido de marca es un camino lento. Lo caro es confundirlas y esperar contratos de una estrategia diseñada para recordación.",
+          "La mayoría de marcas de consumo invierte en presencia: publicar con constancia, cuidar el feed, sumar seguidores. Está bien, pero resuelve un problema distinto del que tenía este negocio. Aquí hacía falta que alguien preguntara el precio y cerrara, y para eso el contenido de marca es un camino lento. Lo caro es confundir las dos cosas y esperar contratos de una estrategia diseñada para recordación.",
         tabla: {
           cabeceras: ["", "Contenido de marca", "Campaña de demanda directa"],
           filas: [
@@ -467,7 +487,7 @@ export const CASOS_DETALLE: Caso[] = [
         nota: {
           tipo: "aviso",
           titulo: "El error que anula la inversión",
-          texto: "Encender una campaña de demanda directa sin tener quién atienda los mensajes en el día. El resultado es pagar por generar interés y dejar que se enfríe: se ve como una campaña que “no funcionó”, cuando lo que falló fue el tramo posterior al clic.",
+          texto: "Encender una campaña de demanda directa sin tener quién atienda los mensajes en el día. El resultado es pagar por generar interés y dejar que se enfríe: se ve como una campaña que «no funcionó», cuando lo que falló fue el tramo posterior al clic.",
         },
       },
     ],
@@ -497,7 +517,7 @@ export const CASOS_DETALLE: Caso[] = [
     ],
     servicios: [
       { label: "Marketing y publicidad digital", href: "/servicios/marketing-digital-publicidad" },
-      { label: "Gestión de Redes Sociales", href: "/servicios/redes-sociales" },
+      { label: "Redes Sociales", href: "/servicios/redes-sociales" },
     ],
     // Fotos tomadas por nosotros en la granja (owner, 22-nov-2026). Los
     // originales vienen de WhatsApp: sirven para galería, no para cabecera.
@@ -511,23 +531,27 @@ export const CASOS_DETALLE: Caso[] = [
     publicado: "2026-07-01",
     revisado: "2026-11-23",
     cliente: "Hoteles Señor de Luren",
+    // FALTA DATO DEL DUEÑO: cuánto se invirtió en la campaña (y, con eso, el
+    // costo por reserva) y en qué fechas fue. Sin ese dato la página no puede
+    // decir «costo medido»: se quitó de la descripción y del resumen, y el
+    // tercer paso dice qué se mide en una campaña así, sin presumir una cifra.
     sector: "Turismo",
     sectorHref: "/marketing-turismo",
     metaTitle: "Caso Señor de Luren: 75 Reservas en una Campaña | Suggestion",
     metaDescription:
-      "Cómo Hoteles Señor de Luren generó 75 reservas en una sola campaña, dentro y fuera de temporada. Marketing turístico con costo medido. El caso completo.",
+      "Cómo Hoteles Señor de Luren generó 75 reservas en una sola campaña, dentro y fuera de temporada: reserva directa y un mensaje distinto para cada temporada.",
     h1: "Señor de Luren: 75 reservas en una sola campaña",
     resumen:
-      "Un hotel con el reto clásico del turismo en Ica: llenar también cuando no es temporada. Una campaña de reservas directas, con oferta segmentada y costo medido, sostuvo la ocupación todo el ciclo.",
+      "Un hotel con el reto clásico del turismo en Ica: llenar también cuando no es temporada. Una campaña de reservas directas, con un mensaje distinto para la temporada alta y para la baja, generó 75 reservas.",
     stats: [
       { valor: "75", label: "Reservas generadas" },
       { valor: "1", label: "Campaña (alta y baja temporada)" },
     ],
-    reto: "La ocupación dependía de la temporada y de las OTAs con su comisión. El hotel necesitaba un canal propio de reservas que funcionara también en los meses flojos.",
+    reto: "La ocupación dependía de la temporada y de las agencias en línea, con su comisión. El hotel necesitaba un canal propio de reservas que funcionara también en los meses flojos.",
     solucion: [
       { titulo: "Oferta por temporada", texto: "Mensajes distintos para la temporada alta (decisión rápida) y la baja (incentivo que mueve la escapada)." },
       { titulo: "Reserva directa", texto: "La campaña llevó al huésped a reservar directo con el hotel, reduciendo la dependencia de intermediarios." },
-      { titulo: "Costo medido", texto: "Cada reserva con su costo claro, para invertir con control y escalar lo que funciona." },
+      { titulo: "Qué se mide", texto: "En una campaña así se mide cuánto cuesta cada reserva directa, para compararlo con la comisión de una plataforma. De este caso publicamos el número de reservas; el costo no está publicado." },
     ],
     secciones: [
       {
@@ -579,7 +603,7 @@ export const CASOS_DETALLE: Caso[] = [
     faq: [
       {
         q: "¿Conviene dejar las agencias en línea?",
-        a: "Casi nunca del todo. Siguen siendo el escaparate donde te encuentra quien no te conoce. Lo que cambia la rentabilidad es no depender solo de ellas: tener un canal propio de reserva directa que capture a quien ya te conoce o llega por tu campaña.",
+        a: "Casi nunca del todo. Siguen siendo la vitrina donde te encuentra quien no te conoce. Lo que cambia la rentabilidad es no depender solo de ellas: tener un canal propio de reserva directa que capture a quien ya te conoce o llega por tu campaña.",
       },
       {
         q: "¿Cómo lleno el hotel en temporada baja?",
@@ -590,8 +614,8 @@ export const CASOS_DETALLE: Caso[] = [
         a: "Varía según temporada y competencia, y por eso la referencia útil no es un promedio del sector sino la comparación con lo que te cuesta una reserva por plataforma. Mientras el costo por reserva directa quede por debajo de la comisión, el canal propio conviene.",
       },
       {
-        q: "¿Sirve tener perfil de empresa y reseñas si ya estoy en las agencias?",
-        a: "Sirve mucho, porque son cosas distintas. Buena parte de los viajeros busca el nombre del hotel fuera de la plataforma antes de reservar, para comprobar que existe y ver fotos reales. Un perfil abandonado hace dudar justo en el último paso.",
+        q: "¿Sirve tener ficha de Google y reseñas si ya estoy en las agencias?",
+        a: "Sirve mucho, porque son cosas distintas. Buena parte de los viajeros busca el nombre del hotel fuera de la plataforma antes de reservar, para comprobar que existe y ver fotos reales. Una ficha abandonada hace dudar justo en el último paso.",
       },
     ],
     quote: "En una sola campaña generamos 75 reservas. Los resultados hablan por sí solos.",
@@ -602,27 +626,31 @@ export const CASOS_DETALLE: Caso[] = [
     ],
     servicios: [
       { label: "Marketing y publicidad digital", href: "/servicios/marketing-digital-publicidad" },
-      { label: "Gestión de Redes Sociales", href: "/servicios/redes-sociales" },
+      { label: "Redes Sociales", href: "/servicios/redes-sociales" },
     ],
   },
 ];
 
 CASOS_DETALLE.push({
   slug: "autoniza-eventos",
-    publicado: "2026-07-01",
-    revisado: "2026-11-22",
+  publicado: "2026-07-01",
+  revisado: "2026-11-22",
   cliente: "Autoniza",
+  // FALTA DATO DEL DUEÑO: cuánto se invirtió en los dos eventos y en su
+  // convocatoria (el caso da autos vendidos, no costo), y los datos y fotos del
+  // segundo evento, el del 25 de junio de 2026: todo el texto y las cuatro fotos
+  // son del primero.
   sector: "Automotriz",
   sectorHref: "/marketing-automotriz",
   metaTitle: "Caso Autoniza: 8 Autos Vendidos en 2 Eventos | Suggestion",
   metaDescription:
-    "Cómo Autoniza vendió 3 autos en el evento del 22 de mayo y 5 en el del 25 de junio: convocatoria segmentada, activación y cierre en piso. El caso completo.",
+    "Cómo Autoniza vendió 3 autos en el evento del 22 de mayo y 5 en el del 25 de junio de 2026: convocatoria segmentada, activación y cierre en piso.",
   h1: "Autoniza: 8 autos vendidos en 2 eventos",
   resumen:
     "Un concesionario que convirtió sus eventos en un canal de ventas medible. Con convocatoria segmentada previa, activación en el punto y cierre en piso, cada evento salió con ventas firmadas el mismo día.",
   stats: [
-    { valor: "3", label: "Autos vendidos · evento del 22 de mayo" },
-    { valor: "5", label: "Autos vendidos · evento del 25 de junio" },
+    { valor: "3", label: "Autos vendidos · evento del 22 de mayo de 2026" },
+    { valor: "5", label: "Autos vendidos · evento del 25 de junio de 2026" },
     { valor: "2", label: "Eventos, ambos con venta el mismo día" },
   ],
   reto: "Un evento automotriz sin estrategia junta curiosos: gente que mira, sube al auto, toma fotos y se va. La inversión en local, personal y logística no garantiza ni un cierre. Autoniza necesitaba que cada evento terminara en ventas.",
@@ -640,7 +668,7 @@ CASOS_DETALLE.push({
     // otra marca, otro cliente. Se puso cuando del relanzamiento solo había
     // tres fotos publicadas. Ahora hay dieciocho y no hace falta pedir
     // prestado a otro evento.
-    { src: fotoPortafolio("relanzamiento-mitsubishi-autoniza", 15), alt: "Cliente y asesores junto a una unidad Mitsubishi durante el evento de Autoniza", cap: "El cierre en piso: lo que el evento existía para que pasara" },
+    { src: fotoPortafolio("relanzamiento-mitsubishi-autoniza", 15), alt: "Cliente y asesores junto a una unidad Mitsubishi durante el evento de Autoniza", cap: "El cierre en piso: para eso se hizo el evento" },
   ],
   secciones: [
     {
@@ -665,7 +693,7 @@ CASOS_DETALLE.push({
         cabeceras: ["", "Evento sin convocatoria", "Evento con convocatoria segmentada"],
         filas: [
           ["Quién asiste", "Quien pasaba por el centro comercial", "Quien buscaba cambiar de vehículo"],
-          ["Qué hace el asistente", "Mira, sube, se hace una foto", "Pregunta condiciones y financiamiento"],
+          ["Qué hace el asistente", "Mira, sube, se toma una foto", "Pregunta condiciones y financiamiento"],
           ["Qué se lleva la marca", "Alcance y fotos", "Datos de contacto y ventas firmadas"],
           ["Costo fijo del día", "El mismo", "El mismo"],
           ["Qué queda para después", "Nada", "Una base de interesados para el siguiente"],
@@ -676,7 +704,7 @@ CASOS_DETALLE.push({
     {
       h2: "Los cuatro momentos que deciden la venta",
       parrafo:
-        "Un evento que vende sigue una secuencia. Estos cuatro momentos son los que separan las ventas firmadas de los “te llamo la próxima semana” que nunca se concretan.",
+        "Un evento que vende sigue una secuencia. Estos cuatro momentos son los que separan las ventas firmadas de los «te llamo la próxima semana» que nunca se concretan.",
       pasos: [
         { titulo: "La semana previa", texto: "campaña dirigida a quien tiene intención de compra. Aquí se decide quién llega a la sala." },
         { titulo: "La puerta", texto: "cada asistente queda registrado. Sin ese dato, todo el que no compra hoy se pierde para siempre." },
@@ -703,7 +731,7 @@ CASOS_DETALLE.push({
   faq: [
     {
       q: "¿Cuánta antelación necesita la convocatoria de un evento?",
-      a: "Suficiente para que la campaña salga de su fase de aprendizaje y para que el interesado organice su sábado, lo que en la práctica se cuenta en semanas y no en días. Convocar con 48 horas obliga a pagar más por llegar a menos gente y deja fuera a quien tenía que cuadrar la agenda familiar.",
+      a: "Suficiente para que la campaña salga de su fase de aprendizaje y para que el interesado se organice para ir, lo que en la práctica se cuenta en semanas y no en días. Convocar con 48 horas obliga a pagar más por llegar a menos gente y deja fuera a quien tenía que cuadrar la agenda familiar.",
     },
     {
       q: "¿Qué se hace con los asistentes que no compran?",
@@ -723,8 +751,8 @@ CASOS_DETALLE.push({
     },
   ],
   enlaces: [
-    { label: "El evento de fin de semana que sale con autos firmados, paso a paso", href: "/blog/automotriz/marketing-automotriz-ejemplos" },
-    { label: "Cómo se produjo, en el portafolio", href: "/portafolio" },
+    { label: "El evento que sale con autos firmados, paso a paso", href: "/blog/automotriz/marketing-automotriz-ejemplos" },
+    { label: "Cómo se produjo, en el portafolio", href: "/portafolio#relanzamiento-mitsubishi-autoniza" },
     { label: "Cómo medimos una campaña", href: "/metodo" },
   ],
   servicios: [

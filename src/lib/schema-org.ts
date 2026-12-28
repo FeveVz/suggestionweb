@@ -123,19 +123,21 @@ export function organizationSchema(): Json {
     },
     geo: { "@type": "GeoCoordinates", latitude: -14.0678, longitude: -75.7286 },
     // Lo que la agencia trabaja: cada servicio y cada rubro con página propia.
-    // Es lo que consultan los asistentes para responder «qué agencia en Ica
-    // hace X»; antes solo había 7 temas digitales y nada de producción.
+    // Es lo que consultan los asistentes para responder «qué agencia hace
+    // X»; antes solo había 7 temas digitales y nada de producción.
     knowsAbout: [
       ...soloServicios().filter((s) => !s.noindex).map((s) => s.nombre),
       ...SECTORES.map((s) => s.nombre),
     ],
-    // Dónde se presta el servicio: Ica y las ciudades con página propia, más
-    // el país. No dice que haya oficina en ellas (regla de ciudades.ts).
+    // Dónde se presta el servicio: el país primero (lo digital es nacional,
+    // regla del dueño del 27-dic-2026), y después Ica y las ciudades con
+    // página propia, donde además se produce y se trabaja en la calle. No dice
+    // que haya oficina en ellas (regla de ciudades.ts).
     areaServed: [
+      { "@type": "Country", name: "Perú" },
       { "@type": "City", name: site.city },
       { "@type": "AdministrativeArea", name: "Región Ica" },
       ...CIUDADES.filter((c) => c.nombre !== site.city).map((c) => ({ "@type": "City", name: c.nombre })),
-      { "@type": "Country", name: "Perú" },
     ],
     numberOfEmployees: { "@type": "QuantitativeValue", value: EQUIPO.length },
     hasOfferCatalog: catalogoServicios(),

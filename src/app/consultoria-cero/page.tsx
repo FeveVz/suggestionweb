@@ -10,7 +10,7 @@ import ProofBar from "@/components/ProofBar";
 import { buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema, servicioId, paginaId } from "@/lib/schema";
-import { ORG_ID, absoluteUrl } from "@/lib/site";
+import { ORG_ID, absoluteUrl, site } from "@/lib/site";
 
 /**
  * /consultoria-cero — la puerta de entrada de todo el sitio.
@@ -22,7 +22,8 @@ import { ORG_ID, absoluteUrl } from "@/lib/site";
  * deseo."
  *
  * No es la auditoría de /auditoria-gratis, que es otra oferta: allí nosotros
- * revisamos y entregamos tres mejoras en 20 minutos. Aquí el que habla es el
+ * revisamos lo público y entregamos tres mejoras en un máximo de 48 horas
+ * hábiles (contadas en una llamada de 20 minutos o por WhatsApp). Aquí el que habla es el
  * cliente y lo que se lleva es un camino. Por eso esta página no promete
  * revisiones previas, plazos de entrega ni mejoras concretas: no forman parte
  * de lo que el owner describió.
@@ -51,7 +52,7 @@ const FAQ = [
   { q: "¿Cuánto dura?", a: "30 minutos." },
   { q: "¿Necesito saber de marketing?", a: "No. Basta con que nos cuentes qué te pasa o qué quieres lograr." },
   { q: "¿Qué me llevo?", a: "Qué conviene hacer, en qué orden y con qué servicios. Si decides seguir con nosotros, preparamos la propuesta; si no, te quedas con la orientación." },
-  { q: "¿Cómo la agendo?", a: "Por WhatsApp o con el formulario de esta página. Nuestro agente de IA te responde al momento, y una persona te confirma el día y la hora de lunes a sábado, de 8:30 a 18:30." },
+  { q: "¿Cómo la agendo?", a: `Por WhatsApp o con el formulario de esta página. Nuestro agente de IA te responde al momento, y una persona te confirma el día y la hora de ${site.horario}.` },
 ];
 
 /**
@@ -160,7 +161,7 @@ export default function ConsultoriaCero() {
             <WaConsultoria>Agenda tu consultoría cero <ArrowRight size={18} /></WaConsultoria>
             {/* La otra oferta sigue viva y este es su enlace de entrada. */}
             <Link href="/auditoria-gratis" className="hk-ulink" style={{ font: "var(--fw-medium) var(--fs-sm)/1.4 var(--font-body)", color: "var(--text-muted)" }}>
-              ¿Prefieres que revisemos primero tu marketing? Pide la auditoría
+              ¿Prefieres que revisemos primero tu marketing? Pide la auditoría gratis en 48 horas
             </Link>
           </div>
         </div>

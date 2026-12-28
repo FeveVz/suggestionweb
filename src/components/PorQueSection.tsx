@@ -38,7 +38,7 @@ const RAZONES_BTL: [string, string][] = [
 const RAZONES: [string, string][] = [
   ["Medimos ventas", "Leads, citas y cierres, mes a mes."],
   ["Estrategia por sector", "Una inmobiliaria no se vende como un restaurante."],
-  ["Base en Ica, alcance nacional", "Conocemos el mercado local y operamos campañas en todo el Perú."],
+  ["Alcance nacional, equipo en Ica", "Llevamos campañas para empresas de todo el Perú. El equipo trabaja desde Ica."],
   ["Números a la vista", "Ves cada etapa, del anuncio a la venta."],
 ];
 

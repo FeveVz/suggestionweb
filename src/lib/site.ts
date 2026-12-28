@@ -16,8 +16,15 @@ export const site = {
   url: SITE_URL,
   slogan: "Convertimos atención en ventas",
   tagline: "No es lo que ves.",
+  // Frase de identidad (28-dic-2026). Antes: «Agencia de marketing de
+  // performance en Ica, Perú…». Esta línea va a la descripción por defecto, al
+  // dato de organización que lee Google en todas las páginas y al archivo para
+  // asistentes de IA, así que definía a la agencia por la ciudad en todo el
+  // sitio. Regla del dueño (27-dic): lo digital es nacional; Ica, para lo que
+  // depende del lugar. La portada tiene su propio título y descripción, que no
+  // cambian.
   description:
-    "Agencia de marketing de performance en Ica, Perú. Convertimos atención en ventas: leads, citas y cierres medibles.",
+    "Agencia de marketing del Perú que mide hasta la venta: estrategia, publicidad digital, web, CRM y marca para empresas de todo el país, y producción y BTL desde Ica.",
   locale: "es_PE",
   lang: "es-PE",
   hreflang: "es-PE",

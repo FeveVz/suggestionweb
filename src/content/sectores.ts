@@ -1,5 +1,5 @@
 /**
- * Datos de los 5 sectores (landings a raíz) + hub /sectores.
+ * Datos de los sectores (landings a raíz) + hub /sectores.
  * Copy literal de docs-fuente 08. Páginas de conversión, bajo volumen / alto win-rate.
  * serviciosQueUsa enlaza al silo de /servicios (enlazado interno).
  */
@@ -10,8 +10,8 @@ import type { Sector, ItemTT, Paso } from "./types";
 export const SECTORES_HUB = {
   metaTitle: "Marketing por Industria en Perú | Sectores | Suggestion",
   metaDescription:
-    "Marketing de performance por industria en Perú: inmobiliario, automotriz, turismo, marcas, salud, agroexportación y pisco/vino. Elige tu sector y hablemos.",
-  h1: "Cada mercado tiene su perspectiva. Nosotros la entendemos.",
+    "Marketing de performance por industria en Perú: inmobiliario, automotriz, turismo, marcas, salud, agroexportación y pisco y vino. Elige tu sector y hablemos.",
+  h1: "Cada mercado tiene su perspectiva. Elige el tuyo.",
   intro:
     "No hacemos el mismo marketing para todos. Cada industria tiene su cliente, su ciclo y su forma de cerrar. Por eso trabajamos con una estrategia propia por sector.",
   cta: "Agenda tu consultoría cero",
@@ -20,26 +20,29 @@ export const SECTORES_HUB = {
 export const SECTORES: Sector[] = [
   {
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Caso Ceinys · septiembre 2026", href: "/casos/ceinys-septiembre-2026" },
       { label: "Caso Ceinys · agosto 2026", href: "/casos/ceinys-agosto-2026" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
+      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
     ],
     slug: "marketing-inmobiliario",
     enCorto: [
       "Generamos leads para proyectos inmobiliarios, los filtramos y los llevamos a tu sala de ventas como citas.",
-      "Hemos trabajado para 24 marcas inmobiliarias y constructoras, desde la preventa y el lanzamiento.",
+      "Hemos trabajado para 24 marcas inmobiliarias, desde la preventa y el lanzamiento.",
       "Medimos el embudo completo con el CRM: leads, visitas al proyecto y ventas, con el origen de cada lead escrito.",
     ],
     nombre: "Inmobiliario",
     metaTitle: "Agencia de Marketing Inmobiliario en Perú | Suggestion",
     metaDescription:
-      "Agencia de marketing inmobiliario en Perú: citas calificadas con performance, drone y CRM con el origen de cada lead escrito. Consultoría gratis.",
-    h1: "Marketing inmobiliario que llena tu pipeline de citas",
-    hero: "Interesados hay. Lo que faltan son citas que cierren. Generamos leads calificados, los filtramos y los llevamos a tu sala de ventas listos para decidir.",
+      "Agencia de marketing inmobiliario en Perú: citas calificadas, drone y CRM con el origen de cada lead escrito. Consultoría cero: 30 minutos, gratis.",
+    h1: "Marketing inmobiliario que llena tu agenda de citas",
+    hero: "Interesados hay. Lo que falta son citas que cierren. Generamos leads calificados, los filtramos y los llevamos a tu sala de ventas listos para decidir.",
     cta: "Agenda tu consultoría cero",
+    // La prueba del rubro es el caso de septiembre de 2026, con su frase exacta
+    // y su fecha de corte (docs-fuente/21). El caso antiguo y su cifra de
+    // S/350,000 ya no se citan aquí: esa cifra está por confirmar por el dueño.
     proof:
-      "Caso Inmobiliaria Ceinys: S/350K en ventas, 350 leads y 8 lotes vendidos con S/3,000 en Meta Ads.",
+      "Caso Ceinys: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote, del 26 de agosto al 29 de septiembre de 2026. Resultado medido al 29 de septiembre de 2026.",
     secciones: [
       {
         h2: "Publicidad inmobiliaria que capta compradores",
@@ -47,7 +50,7 @@ export const SECTORES: Sector[] = [
           "Campañas pensadas para el comprador peruano: el que busca su primer lote, el que invierte por plusvalía y el que valida estatus. A cada uno, su mensaje.",
       },
       {
-        h2: "Para inmobiliarias y constructoras: 24 marcas trabajadas",
+        h2: "Para inmobiliarias y constructoras",
         parrafo:
           "Hemos trabajado para 24 marcas inmobiliarias. Llevamos el recorrido completo de un proyecto, del lanzamiento a la separación, con material que vende la valorización antes que el ladrillo.",
       },
@@ -58,33 +61,40 @@ export const SECTORES: Sector[] = [
         dato: {
           cifra: "21×",
           texto: "menos probabilidades de calificar un lead si lo contactas a los 30 minutos en vez de a los 5. Por eso, antes que la campaña, definimos quién responde y en cuánto tiempo.",
-          fuente: "Lead Response Management Study (MIT / InsideSales.com)",
+          fuente: "Lead Response Management Study (MIT / InsideSales.com, 2007)",
         },
       },
       {
         h2: "El embudo completo, con números reales",
+        // Antes esta tabla usaba el caso antiguo (S/3,000, 350 leads, 20 visitas,
+        // 8 lotes a S/375). Con la prueba de la página en el caso de septiembre,
+        // dejaba dos costos por lote del mismo cliente en la misma página y
+        // citaba un caso que la página no enlaza. Ahora usa el embudo del caso
+        // de septiembre, que es el que se enlaza en «La prueba»: solo los
+        // porcentajes autorizados (docs-fuente/21), sin conteos de leads.
         parrafo:
-          "Esta es la cadena de un proyecto que trabajamos en Ica. La incluimos por un dato que sorprende: de cada diecisiete leads, uno pisó el terreno. Un proyecto que juzgue su marketing por esa cifra apagaría una campaña rentable.",
+          "Este es el recorrido de los leads que el CRM registró en el caso de septiembre de 2026, en porcentaje sobre esa misma base. Lo incluimos por un dato que sorprende: el 8.8% llegó a visita agendada o realizada. Un proyecto que juzgue su marketing solo por esa cifra apagaría la campaña antes de ver los cierres.",
         tabla: {
-          cabeceras: ["Etapa", "Resultado", "Costo por unidad"],
+          cabeceras: ["Etapa", "De los leads registrados"],
           filas: [
-            ["Inversión en pauta", "S/3,000", "—"],
-            ["Leads calificados", "350", "S/8.57"],
-            ["Visitas a sala de ventas", "20", "S/150"],
-            ["Lotes vendidos", "8", "S/375"],
+            ["Recibió contacto efectivo", "78.7%"],
+            ["Llegó a interesado o más avanzado", "18.1%"],
+            ["Llegó a visita agendada o realizada", "8.8%"],
+            ["Compró", "4.6%"],
           ],
-          nota: "Caso Inmobiliaria Ceinys. El resultado lo sostiene el 40% de cierre en la visita, y eso lo hace el equipo comercial.",
+          nota: "Caso Ceinys, del 26 de agosto al 29 de septiembre de 2026. Resultado medido al 29 de septiembre de 2026. Escalera acumulada: quien compró ya pasó por visita, así que los tramos no se suman. El cierre lo hace el equipo comercial del proyecto.",
         },
+        enlaces: [{ label: "El caso completo, con su resta y su fecha de corte", href: "/casos/ceinys-septiembre-2026" }],
       },
       {
         h2: "Cómo trabajamos el lanzamiento de un proyecto",
         parrafo:
           "La publicidad inmobiliaria funciona por fases, no encendiendo todo el presupuesto en captación desde el día uno. Ese error agota el público de la zona en semanas y hace que el costo por lead suba sin que nadie entienda por qué.",
         pasos: [
-          { titulo: "Definimos a quién le hablamos", texto: "el comprador de primera vivienda y el inversor que busca plusvalía no responden al mismo anuncio. Salen de tus propias ventas anteriores." },
+          { titulo: "Definimos a quién le hablamos", texto: "el comprador de primera vivienda y el inversionista que busca plusvalía no responden al mismo anuncio. Salen de tus propias ventas anteriores." },
           { titulo: "Construimos el argumento", texto: "para la venta de lotes en etapa inicial manda la valorización; con entrega inmediata manda la comparación con lo que hay en la zona." },
           { titulo: "Montamos la captura y la respuesta", texto: "formulario o landing según dónde tengas el cuello de botella, WhatsApp conectado y una regla clara de quién contesta y en cuánto." },
-          { titulo: "Calificamos antes de pasar a ventas", texto: "plazo, forma de pago y si hay un inmueble de por medio. Tu equipo recibe a cada persona con su contexto." },
+          { titulo: "Calificamos antes de pasar a ventas", texto: "plazo, forma de pago y si necesita vender otra propiedad antes. Tu equipo recibe a cada persona con su contexto." },
           { titulo: "Sostenemos el seguimiento", texto: "una parte importante de las ventas ocurre semanas después. Sin un registro ordenado, esos interesados se pierden por olvido y no por falta de interés." },
         ],
       },
@@ -100,13 +110,13 @@ export const SECTORES: Sector[] = [
         nota: {
           tipo: "aviso",
           titulo: "Cuando el problema no es el marketing",
-          texto: "Cuando el precio está por encima de lo que paga la zona, la habilitación no avanza o la ubicación no encaja con el público al que se le habla, la publicidad solo consigue que más gente lo descubra antes. Si en el diagnóstico vemos eso, te lo decimos.",
+          texto: "Cuando el precio está por encima de lo que paga la zona, la habilitación no avanza o la ubicación no encaja con el público al que se le habla, la publicidad solo consigue que más gente lo descubra antes. Si en la consultoría cero vemos eso, te lo decimos.",
         },
       },
       {
-        h2: "Proyectos inmobiliarios fuera de Ica",
+        h2: "Proyectos inmobiliarios en cualquier ciudad del Perú",
         parrafo:
-          "El trabajo con un proyecto se puede llevar en remoto. En Arequipa, una plaza con mucha más oferta, la diferencia está en separar al comprador que busca vivienda del inversionista y sostener el seguimiento hasta la visita a sala de ventas.",
+          "El trabajo con un proyecto se lleva igual desde cualquier ciudad: las campañas, el CRM y el seguimiento se operan a distancia, y viajamos cuando hay que grabar. En Arequipa, una plaza con mucha oferta, la diferencia está en separar al comprador que busca vivienda del inversionista y sostener el seguimiento hasta la visita a sala de ventas.",
         enlaces: [
           { label: "Marketing para empresas de Arequipa", href: "/agencia-de-marketing-en-arequipa" },
         ],
@@ -134,11 +144,11 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Trabajan preventa y lanzamiento?",
-        a: "Sí, desde la etapa inicial, que es cuando la valorización vende sola.",
+        a: "Sí, desde la etapa inicial, que es cuando la valorización es el argumento más fuerte.",
       },
       {
         q: "¿Cuántos leads necesito para vender un lote?",
-        a: "Depende de tu cadena, no de un promedio. Con los porcentajes de tu propio proyecto —cuántos leads llegan a visita y cuántas visitas cierran— el número sale solo. En el caso que publicamos hicieron falta unos 44 leads por lote vendido, pero eso cambia con el precio, la zona y la capacidad de cierre del equipo.",
+        a: "Depende de tu cadena, no de un promedio. Con los porcentajes de tu propio proyecto —cuántos leads llegan a visita y cuántas visitas cierran— el número sale solo. En el caso de septiembre de 2026 que publicamos, el 4.6% de los leads que el CRM registró durante el período terminó comprando (resultado medido al 29 de septiembre de 2026); eso cambia con el precio, la zona y la capacidad de cierre del equipo.",
       },
       {
         q: "¿Conviene poner el precio en los anuncios de venta de lotes?",
@@ -158,37 +168,39 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Son una agencia de marketing para inmobiliarias?",
-        a: "Sí: hemos trabajado para 24 marcas inmobiliarias. Hacemos marketing inmobiliario en Perú desde Ica: campañas para lotes y proyectos, lanzamientos inmobiliarios en preventa y el seguimiento de cada lead hasta la visita a la sala de ventas.",
+        a: "Sí: hemos trabajado para 24 marcas inmobiliarias. Hacemos marketing inmobiliario para proyectos de todo el Perú, con equipo en Ica: campañas para lotes y proyectos, lanzamientos inmobiliarios en preventa y el seguimiento de cada lead hasta la visita a la sala de ventas.",
       },
     ],
     cierre: { h2: "Llenemos tu sala de ventas", cta: "Agenda tu consultoría cero" },
   },
   {
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Caso Autoniza · 8 autos en 2 eventos", href: "/casos/autoniza-eventos" },
+      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
     ],
     slug: "marketing-automotriz",
     enCorto: [
       "Diseñamos campañas para concesionarios que llevan al interesado a la prueba de manejo, donde cierra tu asesor.",
       "El anuncio pone adelante lo que mueve la decisión: cuota inicial, bono, mantenimiento incluido o modelo del mes.",
-      "Hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla; con Autoniza se vendieron 8 autos en dos eventos.",
+      "Hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla; con Autoniza se vendieron 8 autos en dos eventos (3 el 22 de mayo y 5 el 25 de junio de 2026).",
     ],
     nombre: "Automotriz",
     metaTitle: "Agencia de Marketing Automotriz en Perú | Suggestion",
     metaDescription:
-      "Marketing automotriz que lleva del clic a la prueba de manejo: leads listos para cierre en piso. Campañas para concesionarios y autos. Agenda hoy.",
+      "Marketing automotriz que lleva del clic a la prueba de manejo: leads listos para cierre en piso. Campañas para concesionarios de todo el Perú.",
     h1: "Marketing automotriz: del clic a la prueba de manejo",
     hero: "Un lead de auto que no llega al piso no sirve. Diseñamos campañas que no solo generan interesados: los califican y los empujan a la prueba de manejo, donde tu equipo cierra.",
     cta: "Agenda tu consultoría cero",
+    // La prueba del rubro es el caso publicado (Autoniza). Lo de Pacífico Motors
+    // no tiene página de caso ni cifras: se dice como hecho, no como «Caso».
     proof:
-      "Caso Pacífico Motors: operamos los planes de marketing de su red de concesionarios (Mazda, Suzuki, Subaru, Changan, JAC, Renault y más) en Ica y Cusco.",
+      "Caso Autoniza: 8 autos vendidos en 2 eventos (3 el 22 de mayo y 5 el 25 de junio de 2026). Además operamos los planes de marketing de la red de concesionarios de Pacífico Motors (Mazda, Suzuki, Subaru, Changan, JAC, Renault y más) en Ica y Cusco.",
     secciones: [
       {
         h2: "¿Por qué tus leads de autos no llegan al piso de venta?",
         parrafo:
-          "La mayoría de concesionarios no tiene un problema de anuncios: tiene un problema de filtro. El patrón típico: cien formularios, treinta llamadas que contestan, tres personas que llegan al piso. El resto solo estaba mirando. El marketing automotriz en Ica que hacemos ataca ese hueco: menos volumen y más leads (prospectos con nombre, teléfono y modelo de interés) que sí pueden pagar la cuota.",
+          "La mayoría de concesionarios no tiene un problema de anuncios: tiene un problema de filtro. Un ejemplo de cómo suele verse: de cien formularios, contestan la llamada treinta y llegan al piso tres. El resto solo estaba mirando. El marketing automotriz que hacemos, con equipo en Ica y para concesionarios de todo el Perú, ataca ese hueco: menos formularios y más prospectos (con nombre, teléfono y modelo de interés) que sí pueden pagar la cuota.",
       },
       {
         h2: "Marketing automotriz paso a paso: del anuncio a la prueba de manejo",
@@ -208,12 +220,12 @@ export const SECTORES: Sector[] = [
       {
         h2: "Camiones, livianos y línea amarilla: 19 marcas de vehículos atendidas",
         parrafo:
-          "Llevamos 19 marcas de vehículos atendidas entre livianos, camiones y línea amarilla —la maquinaria pesada de construcción—, incluida XCMG. No es lo mismo vender una camioneta familiar que una excavadora: cambia el comprador, el plazo y quién firma. En livianos decide una familia en semanas. En camiones y maquinaria decide un gerente, con evaluación de crédito, ficha técnica y respaldo de repuestos sobre la mesa. Ya sabemos qué mensaje va para cada uno.",
+          "Hemos atendido 19 marcas de vehículos entre livianos, camiones y línea amarilla —la maquinaria pesada de construcción—, incluida XCMG. No es lo mismo vender una camioneta familiar que una excavadora: cambia el comprador, el plazo y quién firma. En livianos decide una familia en semanas. En camiones y maquinaria decide un gerente, con evaluación de crédito, ficha técnica y respaldo de repuestos sobre la mesa. Por eso el mensaje se arma distinto para cada uno.",
       },
       {
         h2: "Autoniza: 8 autos vendidos en dos eventos",
         parrafo:
-          "Alquilar el local, colgar banderolas y esperar que caiga gente es la forma más cara de no vender. Con Autoniza invertimos el orden: primero llenamos la lista de asistentes con perfiles que califican, después montamos la activación con captura de datos y dejamos a los asesores con la oferta del día en la mano. Salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio: ocho unidades en dos fechas.",
+          "Alquilar el local, colgar banderolas y esperar que caiga gente es la forma más cara de no vender. Con Autoniza invertimos el orden: primero llenamos la lista de asistentes con perfiles que califican, después montamos la activación con captura de datos y dejamos a los asesores con la oferta del día en la mano. Salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio de 2026: ocho unidades en dos fechas.",
       },
       {
         h2: "¿Cómo se mide el marketing automotriz? En pruebas de manejo",
@@ -227,7 +239,7 @@ export const SECTORES: Sector[] = [
         tabla: {
           cabeceras: ["Tramo", "Qué lo rompe", "Cómo se arregla"],
           filas: [
-            ["Del anuncio al mensaje", "Anuncio sin precio ni cuota: filtra mal", "Mostrar la cuota de entrada desde la pieza"],
+            ["Del anuncio al mensaje", "Anuncio sin precio ni cuota: filtra mal", "Mostrar la cuota inicial desde la pieza"],
             ["Del mensaje a la respuesta", "Nadie contesta en la primera hora", "Asignación automática y alerta al asesor en el celular"],
             ["De la respuesta a la cita", "Se conversa pero no se propone una fecha", "Pedir la cita en el segundo mensaje, con dos horarios concretos"],
             ["De la cita a la prueba de manejo", "La unidad no está lista o el asesor no está", "Confirmar la víspera y tener la unidad separada"],
@@ -244,7 +256,7 @@ export const SECTORES: Sector[] = [
       {
         h2: "¿Por qué una agencia de marketing automotriz en Ica?",
         parrafo:
-          "Porque conocemos el piso de venta por dentro y el mercado por fuera. Sabemos cómo la campaña agrícola de la región mueve la compra de camionetas y de camiones, y qué fines de semana vale la pena un evento. Estamos a minutos de tu concesionario para grabar las unidades, cubrir una activación o sentarnos con tu jefe de ventas cuando el número no sale. Eso no lo reemplaza una llamada desde Lima.",
+          "Porque conocemos el piso de venta por dentro y el mercado por fuera. Nuestro equipo está en Ica: sabemos cómo la campaña agrícola de la región mueve la compra de camionetas y de camiones, y qué fines de semana vale la pena un evento. Si tu concesionario está en Ica, estamos a minutos para grabar las unidades, cubrir una activación o sentarnos con tu jefe de ventas cuando el número no sale. Si está en otra ciudad, las campañas, el CRM y el reporte se llevan igual a distancia, y viajamos a tu piso de venta para eventos y grabaciones.",
       },
       {
         h2: "Qué incluye trabajar con nosotros",
@@ -252,7 +264,7 @@ export const SECTORES: Sector[] = [
           "Un responsable de cuenta que conoce tu operación y te contesta. Estrategia y calendario de campañas por modelo y por mes. Producción de las piezas: foto y video de tus unidades en tu propio piso. Puesta en marcha del CRM y del seguimiento comercial junto a tu equipo. Y un reporte mensual con prospectos, pruebas de manejo, cierres y costo por unidad, revisado contigo en reunión.",
       },
       {
-        h2: "Concesionarios fuera de Ica",
+        h2: "Concesionarios en Ica y en todo el Perú",
         parrafo:
           "La mecánica es la misma —campañas pensadas para llegar a la prueba de manejo—, pero cambia según la plaza: en Chincha el concesionario compite con la oferta de Lima, en Arequipa con muchos más anunciantes pagando por el mismo comprador y en Tacna con un comercio que vive de comparar precios.",
         enlaces: [
@@ -279,7 +291,7 @@ export const SECTORES: Sector[] = [
     faq: [
       {
         q: "¿Cuánto debo invertir al mes?",
-        a: "Depende de cuántas unidades quieras mover y del margen que deja cada una. No vendemos paquetes cerrados: calculamos cuántas pruebas de manejo necesitas para tu meta y cuánto costaría cada una en tu mercado. De ahí sale el presupuesto. Si no cierra contra tu margen, te lo decimos antes de que firmes.",
+        a: "Depende de cuántas unidades quieras mover y del margen que deja cada una. No partimos de un monto fijo de inversión: calculamos cuántas pruebas de manejo necesitas para tu meta y cuánto costaría cada una en tu mercado. De ahí sale el presupuesto. Si no cierra contra tu margen, te lo decimos antes de que firmes.",
       },
       {
         q: "¿En cuánto tiempo se ven resultados?",
@@ -290,7 +302,7 @@ export const SECTORES: Sector[] = [
         a: "Con segmentación precisa, creatividades que filtran al curioso y un seguimiento rápido. Menos leads basura, más pruebas de manejo reales. Y la palanca más grande casi nunca está en el anuncio: está en cuánto demora tu asesor en llamar.",
       },
       {
-        q: "¿Trabajan con concesionarios fuera de Ica?",
+        q: "¿Trabajan con concesionarios de cualquier ciudad del Perú?",
         a: "Sí. Operamos para todo el Perú con el mismo método: campaña, calificación, agenda y reporte. Para eventos y grabaciones viajamos a tu piso de venta; el resto se maneja a distancia con reuniones fijas. Escríbenos al +51 920 010 308.",
       },
       {
@@ -303,16 +315,16 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Trabajan solo autos o también camiones y maquinaria?",
-        a: "Las tres líneas. Entre livianos, camiones y línea amarilla llevamos 19 marcas de vehículos atendidas, incluida XCMG. El comprador de maquinaria pesada pide otra conversación —ficha técnica, repuestos, respaldo del taller y financiamiento— y ese contenido lo preparamos con tu equipo técnico.",
+        a: "Las tres líneas. Entre livianos, camiones y línea amarilla hemos atendido 19 marcas de vehículos, incluida XCMG. El comprador de maquinaria pesada pide otra conversación —ficha técnica, repuestos, respaldo del taller y financiamiento— y ese contenido lo preparamos con tu equipo técnico.",
       },
     ],
     cierre: { h2: "Del clic al cierre en piso", cta: "Agenda tu consultoría cero" },
   },
   {
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Caso Hoteles Señor de Luren · 75 reservas", href: "/casos/hoteles-senor-de-luren" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
+      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
     ],
     slug: "marketing-turismo",
     enCorto: [
@@ -325,7 +337,10 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Agencia de marketing para hoteles, restaurantes y agencias de viaje: reservas reales en temporada y fuera de ella, y la ficha de Google trabajando.",
     h1: "Marketing turístico que genera reservas reales",
-    hero: "En turismo, el reto es no vaciarse en temporada baja. Diseñamos campañas que generan reservas todo el año, con costo medido.",
+    // FALTA DATO DEL DUEÑO: inversión y fechas de la campaña de Hoteles Señor de
+    // Luren. Sin costo publicado, la página dice qué se mide (el costo de cada
+    // reserva), no que haya un «costo medido» que enseñar.
+    hero: "En turismo, el reto es no vaciarse en temporada baja. Diseñamos campañas que buscan reservas todo el año y medimos cuánto cuesta cada una.",
     cta: "Agenda tu consultoría cero",
     proof:
       "Caso Hoteles Señor de Luren: 75 reservas generadas en una sola campaña, dentro y fuera de temporada.",
@@ -333,7 +348,7 @@ export const SECTORES: Sector[] = [
       {
         h2: "Marketing para hoteles",
         parrafo:
-          "Campañas de reservas directas que reducen tu dependencia de las OTAs y su comisión.",
+          "Campañas de reservas directas que reducen tu dependencia de las agencias en línea y su comisión.",
       },
       {
         h2: "Marketing para restaurantes",
@@ -343,7 +358,7 @@ export const SECTORES: Sector[] = [
       {
         h2: "Antes de la campaña, que te encuentren",
         parrafo:
-          "En turismo, buena parte de la decisión se toma en el mapa. Alguien que ya está en Ica y busca dónde dormir, dónde comer o qué hacer mañana no abre Instagram: abre el buscador y mira lo que hay cerca. Esa búsqueda tiene la conversión más rápida que existe, y no cuesta un sol de publicidad. Por eso, antes de proponerte una campaña, revisamos que tu ficha esté verificada, con horarios reales, ubicación exacta, fotos actuales y reseñas recientes.",
+          "En turismo, buena parte de la decisión se toma en el mapa. Alguien que ya llegó a tu ciudad y busca dónde dormir, dónde comer o qué hacer mañana no abre Instagram: abre el buscador y mira lo que hay cerca. Esa búsqueda es de las que más rápido terminan en una visita, y no cuesta un sol de publicidad. Por eso, antes de proponerte una campaña, revisamos que tu ficha esté verificada, con horarios reales, ubicación exacta, fotos actuales y reseñas recientes.",
         dato: {
           cifra: "76%",
           texto: "de quienes buscan en el celular algo cercano visita un negocio relacionado en menos de un día. En turismo, ese es el turista que ya está en la ciudad decidiendo dónde cenar.",
@@ -362,7 +377,7 @@ export const SECTORES: Sector[] = [
             ["A quién le hablas", "A quien ya está buscando", "A quien no está buscando todavía"],
             ["Riesgo", "Competir solo por precio", "Descontar y enseñar al cliente a esperar la rebaja"],
           ],
-          nota: "La cercanía de Ica a Lima convierte el fin de semana en un producto real: no hace falta que alguien planifique vacaciones, basta con que decida salir el sábado.",
+          nota: "Un destino cercano a una ciudad grande, como Ica o Paracas respecto de Lima, convierte el fin de semana en un producto real: no hace falta que alguien planifique vacaciones, basta con que decida salir el sábado.",
         },
       },
       {
@@ -397,7 +412,7 @@ export const SECTORES: Sector[] = [
         tabla: {
           cabeceras: ["Negocio", "El problema real", "Por dónde empezamos"],
           filas: [
-            ["Hotel", "Depender de la temporada y de la comisión", "Ficha local y canal de reserva directa"],
+            ["Hotel", "Depender de la temporada y de la comisión", "Ficha de Google y canal de reserva directa"],
             ["Restaurante", "Llenar de martes a jueves", "Reseñas, búsqueda local y propuesta por día"],
             ["Bodega o experiencia", "Vender la visita, no solo el producto", "Contenido del lugar y sistema de reservas"],
             ["Agencia o tour", "Competir con precio en plataformas", "Marca propia y venta directa por WhatsApp"],
@@ -405,13 +420,13 @@ export const SECTORES: Sector[] = [
         },
         nota: {
           titulo: "Antes de invertir en pauta",
-          texto: "Comprueba que tu ficha de empresa esté verificada y con el horario real, incluidos feriados. Una campaña que trae gente a un negocio que parece cerrado gasta el presupuesto en la puerta.",
+          texto: "Comprueba que tu ficha de Google esté verificada y con el horario real, incluidos feriados. Una campaña que trae gente a un negocio que parece cerrado gasta el presupuesto en la puerta.",
         },
       },
       {
-        h2: "El turismo en las otras ciudades que atendemos",
+        h2: "El turismo, ciudad por ciudad",
         parrafo:
-          "Además de Ica, el turismo es el rubro que más pesa en varias de las ciudades que atendemos, y cada destino tiene su problema: en Paracas, llenar fuera de temporada; en Nazca y Palpa, aparecer en la planificación del viaje antes de que el turista llegue; en Huaraz y Ayacucho, una temporada corta que hay que alargar. Lo contamos ciudad por ciudad.",
+          "El turismo es el rubro que más pesa en varias ciudades, y cada destino tiene su problema: en Paracas, llenar fuera de temporada; en Nazca y Palpa, aparecer en la planificación del viaje antes de que el turista llegue; en Huaraz y Ayacucho, una temporada corta que hay que alargar. Lo contamos ciudad por ciudad.",
         enlaces: [
           { label: "Agencia de marketing en Pisco y Paracas", href: "/agencia-de-marketing-en-pisco" },
           { label: "Agencia BTL y de marketing en Nazca", href: "/agencia-de-marketing-en-nazca" },
@@ -437,22 +452,22 @@ export const SECTORES: Sector[] = [
     faq: [
       {
         q: "¿Se puede generar reservas en temporada baja?",
-        a: "Sí. Con ofertas segmentadas y campañas de demanda directa se llena la baja, como hicimos con Hoteles Señor de Luren.",
+        a: "Sí. Se trabaja con un motivo para viajar y con campañas dirigidas a quien todavía no decidió salir. Con Hoteles Señor de Luren, una sola campaña generó 75 reservas, dentro y fuera de temporada. Lo que ninguna campaña hace es que la baja rinda como la alta.",
       },
       {
         q: "¿Conviene dejar las agencias en línea?",
-        a: "Casi nunca del todo: siguen siendo el escaparate donde te encuentra quien no te conoce. Lo que cambia la rentabilidad es no depender solo de ellas, teniendo un canal propio que capture a quien ya te conoce o llega por tu campaña.",
+        a: "Casi nunca del todo: siguen siendo la vitrina donde te encuentra quien no te conoce. Lo que cambia la rentabilidad es no depender solo de ellas, teniendo un canal propio que capture a quien ya te conoce o llega por tu campaña.",
       },
       {
         q: "¿Sirve el marketing turístico para un negocio pequeño?",
-        a: "Sí, y en un negocio pequeño el orden importa más. Ordenar la ficha local, las fotos y las reseñas cuesta tiempo pero no presupuesto, y en turismo suele mover más que una campaña pequeña mal dirigida.",
+        a: "Sí, y en un negocio pequeño el orden importa más. Ordenar la ficha de Google, las fotos y las reseñas cuesta tiempo pero no presupuesto, y en turismo suele mover más que una campaña pequeña mal dirigida.",
       },
       {
         q: "¿Qué contenido funciona mejor en turismo?",
         a: "El que muestra la experiencia real y responde una duda: cómo se llega, qué se ve, cómo es la habitación de verdad. En un sector donde el cliente compra algo que no puede probar antes, el video honesto convence más que la foto perfecta.",
       },
       {
-        q: "¿Trabajan con hoteles fuera de Ica?",
+        q: "¿Trabajan con hoteles de cualquier ciudad del Perú?",
         a: "Sí. Buena parte del método —búsqueda local, reserva directa, mensajes por temporada— es igual en Paracas, Nazca o Arequipa. Lo que cambia es el calendario de temporadas y de dónde viene el viajero.",
       },
       {
@@ -461,37 +476,41 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Son una agencia de marketing turístico?",
-        a: "Sí: hacemos marketing turístico y hotelero para hoteles, tours y bodegas de Ica y del resto del Perú, con la ficha de Google, la pauta y las redes apuntando a reservas. Con Hoteles Señor de Luren, una sola campaña trajo 75 reservas.",
+        a: "Sí: hacemos marketing turístico y hotelero para hoteles, tours y bodegas de todo el Perú, con la ficha de Google, la pauta y las redes apuntando a reservas. Con Hoteles Señor de Luren, una sola campaña trajo 75 reservas.",
       },
     ],
-    cierre: { h2: "Llena tu temporada (y la baja también)", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Reservas en temporada alta, y también en la baja", cta: "Agenda tu consultoría cero" },
   },
   {
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Caso Granjas Bonanza · 15 contratos", href: "/casos/granjas-bonanza" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
+      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
     ],
     slug: "marketing-marcas-consumo",
     enCorto: [
       "Combinamos posicionamiento, performance y presencia física para que la demanda termine en venta.",
-      "Medimos lo que cuesta conseguir un cliente. Con Granjas Bonanza, la campaña cerró 15 contratos.",
+      "Medimos lo que cuesta conseguir un cliente. Con Granjas Bonanza, la campaña cerró 15 contratos con S/2,500.",
       "Producimos el merchandising y el material del punto de venta, que sigue decidiendo la compra.",
     ],
     nombre: "Marcas y consumo",
     metaTitle: "Agencia de Marketing para Marcas de Consumo | Suggestion",
     metaDescription:
-      "Marketing para marcas y consumo: demanda que se convierte en venta. Posicionamiento, performance y activación. Consultoría gratis.",
+      "Marketing para marcas y consumo: demanda que se convierte en venta. Posicionamiento, performance y activación. Consultoría cero: 30 minutos, gratis.",
     h1: "Marcas y consumo: demanda que se vuelve venta",
-    hero: "Generamos demanda que se convierte en venta, combinando posicionamiento, performance y presencia física.",
+    hero: "Trabajamos dos capas a la vez: la campaña que hace que te escriban hoy y lo que el cliente encuentra en el punto de venta, con material POP, merchandising y exhibición. Y medimos cuánto cuesta conseguir cada cliente.",
     cta: "Agenda tu consultoría cero",
+    // FALTA DATO DEL DUEÑO: qué vende Granjas Bonanza, qué es un «contrato» y en
+    // qué fechas fue la campaña. Es la única prueba de esta página, que habla de
+    // góndolas, bodegas y supermercados; mientras falte el dato, la cifra se cita
+    // tal cual está en su caso (15 contratos con S/2,500; S/167 por contrato).
     proof:
       "Caso Granjas Bonanza: 15 contratos cerrados con S/2,500 en campañas de demanda directa.",
     secciones: [
       {
         h2: "Marketing orientado a ventas",
         parrafo:
-          "Cada acción de marca tiene una métrica de negocio detrás. Branding sí, pero que mueva la aguja de las ventas.",
+          "Cada acción de marca tiene una métrica de negocio detrás. Branding sí, pero que se note en las ventas.",
       },
       {
         h2: "Merchandising y material para marcas",
@@ -526,10 +545,10 @@ export const SECTORES: Sector[] = [
       {
         h2: "El punto de venta sigue decidiendo",
         parrafo:
-          "En consumo, buena parte de la decisión se toma delante del producto, y ahí no llega ninguna campaña digital. Un lineal bien resuelto, un material que explique en tres segundos por qué tu producto y no el de al lado, y una presencia coherente entre lo que el cliente vio en el móvil y lo que encuentra en la tienda, hacen más por la venta que subir el presupuesto de pauta. Por eso trabajamos las dos capas juntas: lo que pasa en la pantalla y lo que pasa en el estante.",
+          "En consumo, buena parte de la decisión se toma delante del producto, y ahí no llega ninguna campaña digital. Una góndola bien resuelta, un material que explique en tres segundos por qué tu producto y no el de al lado, y una presencia coherente entre lo que el cliente vio en el celular y lo que encuentra en la tienda, hacen más por la venta que subir el presupuesto de pauta. Por eso trabajamos las dos capas juntas: lo que pasa en la pantalla y lo que pasa en el estante.",
         bullets: [
           { titulo: "Coherencia entre canales", texto: "si el envase no se parece a lo que anunciaste, el cliente duda justo en el momento de decidir." },
-          { titulo: "Tres segundos en el lineal", texto: "es lo que dura la mirada. El material tiene que responder qué es y por qué conviene en ese tiempo." },
+          { titulo: "Tres segundos frente a la góndola", texto: "es lo que dura la mirada. El material tiene que responder qué es y por qué conviene en ese tiempo." },
           { titulo: "Material que dura", texto: "un display que se vence en dos semanas comunica descuido de la marca, no ahorro." },
         ],
       },
@@ -569,7 +588,7 @@ export const SECTORES: Sector[] = [
         },
       },
       {
-        h2: "Marcas de consumo fuera de Ica",
+        h2: "Un ejemplo: la artesanía de Ayacucho",
         parrafo:
           "La misma lógica de marca y canal sirve para la artesanía de Ayacucho —retablo, textil y cerámica—, que muchas veces se vende al precio del souvenir cuando tiene valor de pieza.",
         enlaces: [
@@ -600,11 +619,11 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Necesito invertir en marca si mi producto ya se vende?",
-        a: "Si se vende por precio y cada mes hay que volver a comprar el tráfico, sí: la marca es lo que hace que el crecimiento no dependa del presupuesto del mes. Si se vende porque te buscan por nombre, ya tienes marca y conviene protegerla.",
+        a: "Si se vende por precio y cada mes hay que volver a pagar por cada visita, sí: la marca es lo que hace que el crecimiento no dependa del presupuesto del mes. Si se vende porque te buscan por nombre, ya tienes marca y conviene protegerla.",
       },
       {
         q: "¿Producen el material del punto de venta?",
-        a: "Sí, y desde el mismo sitio: diseño, impresión y merchandising. Que la pieza física salga del mismo equipo que hizo la campaña evita el problema habitual de que el estante no se parezca a lo que el cliente vio en el móvil.",
+        a: "Sí, y desde el mismo sitio: diseño, impresión y merchandising. Que la pieza física salga del mismo equipo que hizo la campaña evita el problema habitual de que el estante no se parezca a lo que el cliente vio en el celular.",
       },
       {
         q: "¿Cuánto tarda en verse el resultado?",
@@ -614,8 +633,10 @@ export const SECTORES: Sector[] = [
     cierre: { h2: "Demanda que se vuelve venta", cta: "Agenda tu consultoría cero" },
   },
   {
+    // Salud no tiene caso publicado: «La prueba» enlaza al método y a los casos
+    // de otros rubros. Se quitó el portafolio de calle, que no prueba nada para
+    // una clínica.
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
       { label: "Todos los casos publicados", href: "/casos" },
     ],
@@ -623,33 +644,34 @@ export const SECTORES: Sector[] = [
     enCorto: [
       "Campañas para clínicas, consultorios y profesionales de la salud, segmentadas por especialidad y zona, para llenar la agenda.",
       "Primero trabajamos la ficha de Google y las reseñas: en salud, la búsqueda local pesa más que la campaña.",
-      "Los anuncios cumplen las políticas de salud: sin prometer resultados ni usar fotos de antes y después.",
+      "Los anuncios cumplen las políticas de salud: sin prometer resultados ni usar fotos de antes y después en la pauta.",
     ],
     nombre: "Salud",
     metaTitle: "Agencia de Marketing para Clínicas en Perú | Suggestion",
     metaDescription:
-      "Agencia de marketing para clínicas dentales, estéticas y médicas: capta pacientes sin quemar presupuesto, con la agenda y la ficha de Google medidas.",
+      "Agencia de marketing para clínicas dentales, estéticas y médicas: capta pacientes sin quemar presupuesto. Medimos la agenda y la ficha de Google.",
     h1: "Marketing para clínicas que capta pacientes",
-    // Sin barra de cifras: las de lotes y autos no prueban nada en salud y no
-    // hay un caso de salud publicado (auditoría CON-29, 20-nov-2026).
-    proof: "",
+    // No hay un caso de salud publicado (auditoría CON-29, 20-nov-2026). Antes
+    // iba vacío; desde el 28-dic-2026 lleva la línea general de las reglas para
+    // rubros sin caso propio, que no afirma clientes de salud.
+    proof: "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.",
     hero: "Más pacientes, sin quemar tu presupuesto en clics que no agendan. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en llenar la agenda.",
     cta: "Agenda tu consultoría cero",
     secciones: [
       {
         h2: "Marketing y publicidad dental",
         parrafo:
-          "Campañas para clínicas y consultorios dentales que convierten búsquedas en citas.",
+          "Campañas para clínicas y consultorios dentales, pensadas para que la búsqueda termine en una cita.",
       },
       {
         h2: "Captación de pacientes",
         parrafo:
-          "Generamos y calificamos pacientes potenciales, y los llevamos al agendamiento con un seguimiento que responde a tiempo.",
+          "La campaña trae consultas, se filtran y se llevan a la agenda con un seguimiento que responde a tiempo.",
       },
       {
         h2: "Para consultorios y profesionales",
         parrafo:
-          "Desde un consultorio independiente hasta un policlínico: presencia profesional y un flujo constante de pacientes.",
+          "Desde un consultorio independiente hasta un policlínico: se ordena la presencia profesional y la captación según el tamaño de la agenda.",
       },
       {
         h2: "Lo que más cuesta es la hora vacía",
@@ -664,7 +686,7 @@ export const SECTORES: Sector[] = [
       {
         h2: "La búsqueda local decide más que la campaña",
         parrafo:
-          "Cuando alguien necesita un dentista, un pediatra o una consulta que no puede esperar, busca cerca. Esa búsqueda tiene la conversión más rápida que existe y no cuesta publicidad: lo que decide es tener un perfil de empresa verificado, con horarios reales, ubicación exacta y reseñas recientes. Por eso ese es el primer trabajo que hacemos, antes de encender nada.",
+          "Cuando alguien necesita un dentista, un pediatra o una consulta que no puede esperar, busca cerca. Esa búsqueda es de las que más rápido terminan en una visita y no cuesta publicidad: lo que decide es tener una ficha de Google verificada, con horarios reales, ubicación exacta y reseñas recientes. Por eso ese es el primer trabajo que hacemos, antes de encender nada.",
         dato: {
           cifra: "76%",
           texto: "de quienes buscan en el celular algo cercano visita un negocio relacionado en menos de un día. En salud es el paciente que necesita atención hoy.",
@@ -706,7 +728,7 @@ export const SECTORES: Sector[] = [
         bullets: [
           { titulo: "No prometer resultados", texto: "ningún tratamiento garantiza un desenlace. Una campaña que lo insinúa genera expectativas que después alguien tiene que sostener en consulta." },
           { titulo: "Los datos del paciente son sensibles", texto: "nombres, diagnósticos y fotos no entran en un anuncio ni en una publicación. En Perú la protección de datos personales trata la información de salud con una categoría aparte, y con razón." },
-          { titulo: "Antes y después, solo con consentimiento escrito y específico", texto: "y que ese consentimiento diga para qué se va a usar la imagen y dónde. Un permiso verbal no es un permiso." },
+          { titulo: "Antes y después: nunca en anuncios; fuera de la pauta, solo con consentimiento escrito y específico", texto: "y que ese consentimiento diga para qué se va a usar la imagen y dónde. Un permiso verbal no es un permiso." },
           { titulo: "El profesional, identificado", texto: "quién atiende y con qué credenciales. Es lo que el paciente busca antes de decidir, y ocultarlo levanta más dudas de las que resuelve." },
           { titulo: "Nada de descuentos que presionen una decisión clínica", texto: "una oferta con cuenta regresiva para un procedimiento médico es la clase de pieza que destruye la confianza que costó años construir." },
         ],
@@ -723,13 +745,13 @@ export const SECTORES: Sector[] = [
         nota: {
           tipo: "aviso",
           titulo: "Tres cosas que no verás en tus anuncios",
-          texto: "No interpelamos al paciente sobre su estado de salud («¿tienes dolor de rodilla?»), no prometemos resultados ni curas, y no usamos imágenes de antes y después como reclamo principal. Las tres son motivo habitual de rechazo de anuncios y, en varias especialidades, también un problema regulatorio. Lo que sí construimos es credibilidad verificable: especialidad, colegiatura, años de ejercicio y pacientes que hablan por ti.",
+          texto: "No interpelamos al paciente sobre su estado de salud («¿tienes dolor de rodilla?»), no prometemos resultados ni curas, y no usamos imágenes de antes y después en los anuncios. Las tres son motivo habitual de rechazo de anuncios y, en varias especialidades, también un problema regulatorio. Lo que sí construimos es credibilidad verificable: especialidad, colegiatura, años de ejercicio y pacientes que hablan por ti.",
         },
       },
       {
         h2: "Clínicas en Arequipa y Tacna",
         parrafo:
-          "Fuera de Ica, la salud pesa en Arequipa, donde una clínica compite con mucha oferta por el mismo paciente, y en Tacna, donde el turismo médico, dental y estético vive del paciente que cruza la frontera y decide por confianza.",
+          "La salud pesa en Arequipa, donde una clínica compite con mucha oferta por el mismo paciente, y en Tacna, donde el turismo médico, dental y estético vive del paciente que cruza la frontera y decide por confianza.",
         enlaces: [
           { label: "Marketing para empresas de Arequipa", href: "/agencia-de-marketing-en-arequipa" },
           { label: "Marketing para empresas de Tacna", href: "/agencia-de-marketing-en-tacna" },
@@ -764,7 +786,7 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Trabajan con clínicas dentales?",
-        a: "Sí, y es donde más demanda de búsqueda hay dentro de salud. También con especialidades médicas, policlínicos y profesionales independientes; lo que cambia es la segmentación y el ciclo de decisión del paciente.",
+        a: "Sí, hacemos campañas para clínicas dentales; es donde más demanda de búsqueda hay dentro de salud. También para especialidades médicas, policlínicos y profesionales independientes; lo que cambia es la segmentación y el ciclo de decisión del paciente.",
       },
       {
         q: "¿Ayudan con las reseñas?",
@@ -782,8 +804,9 @@ export const SECTORES: Sector[] = [
     cierre: { h2: "Llena tu agenda de pacientes", cta: "Agenda tu consultoría cero" },
   },
   {
+    // Agroexportación no tiene caso publicado: sin portafolio de calle, que no
+    // prueba nada para una agroexportadora.
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
       { label: "Todos los casos publicados", href: "/casos" },
     ],
@@ -794,14 +817,18 @@ export const SECTORES: Sector[] = [
       "La relación con el importador la lleva tu equipo; nosotros armamos el material y el sistema de seguimiento.",
     ],
     nombre: "Agroexportación",
-    metaTitle: "Marketing para Agroexportadoras de Ica y Perú | Suggestion",
+    metaTitle: "Marketing para Agroexportadoras del Perú | Suggestion",
     metaDescription:
-      "Marketing y web B2B para agroexportadoras: presencia internacional, fichas de producto, ferias y CRM para cerrar con importadores. Consultoría gratis.",
+      "Marketing y web B2B para agroexportadoras: fichas de producto, material para ferias y CRM de seguimiento a importadores. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para agroexportadoras que abren mercados",
-    hero: "Tu producto ya compite en calidad; falta que el importador correcto te encuentre y confíe. Construimos tu presencia B2B —web, catálogo y contenido institucional— para abrir mercados en EE.UU., Europa y Asia desde Ica.",
+    hero: "Tu producto ya compite en calidad; falta que el importador correcto te encuentre y confíe. Construimos tu presencia B2B —web, catálogo y contenido institucional— para que un importador de Estados Unidos, Europa o Asia pueda evaluarte antes de escribirte.",
     cta: "Agenda tu consultoría cero",
+    // Sin caso publicado en este rubro: va la línea general de las reglas. La
+    // barra anterior afirmaba conocer «al comprador internacional» (la propia
+    // página dice que el contacto con el importador lo lleva el cliente) y daba
+    // un puesto de la región sin fuente.
     proof:
-      "Operamos desde Ica, segunda región agroexportadora del Perú: conocemos el calendario de campaña, las ferias del rubro y al comprador internacional.",
+      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.",
     secciones: [
       {
         h2: "Presencia B2B que genera confianza internacional",
@@ -827,7 +854,7 @@ export const SECTORES: Sector[] = [
         nota: {
           tipo: "aviso",
           titulo: "El error más caro después de una feria",
-          texto: "Volver con tarjetas y no escribir en las 48 horas siguientes. El importador vio decenas de proveedores esa semana; pasado ese plazo ya no recuerda cuál eras. La secuencia de seguimiento se prepara antes de viajar, no al volver.",
+          texto: "Volver con tarjetas y no escribir en las 48 horas siguientes. La secuencia de seguimiento se prepara antes de viajar, no al volver.",
         },
       },
       {
@@ -873,9 +900,9 @@ export const SECTORES: Sector[] = [
         },
       },
       {
-        h2: "El agro que vende fuera, en otras ciudades del sur",
+        h2: "El agro que vende fuera, ciudad por ciudad",
         parrafo:
-          "Además de Ica, el agro que le vende a compradores de fuera pesa en Pisco, con la pesca y la agroexportación; en Chincha, con la agroindustria y las avícolas; en Palpa, con los cítricos, la uva y la pecana; y en Tacna, con el olivo y el orégano.",
+          "El agro que le vende a compradores de fuera pesa en Pisco, con la pesca y la agroexportación; en Chincha, con la agroindustria y las avícolas; en Palpa, con los cítricos, la uva y la pecana; y en Tacna, con el olivo y el orégano.",
         enlaces: [
           { label: "Agencia de marketing en Pisco y Paracas", href: "/agencia-de-marketing-en-pisco" },
           { label: "Agencia de marketing en Chincha", href: "/agencia-de-marketing-en-chincha" },
@@ -923,33 +950,35 @@ export const SECTORES: Sector[] = [
         a: "Es como mejor funciona. Ellos conocen el producto, el calendario y al comprador; nosotros ponemos el material, el orden y la medición. Las reuniones fijas son con esa área, no con gerencia general, porque es donde está la información que hace falta.",
       },
       {
-        q: "¿Trabajan con empresas fuera de Ica?",
-        a: "Sí. El método es el mismo en cualquier región agroexportadora; lo que cambia es el calendario de campaña y los productos. Lo que aportamos de Ica es conocer de cerca cómo opera el sector y su ritmo.",
+        q: "¿Trabajan con agroexportadoras de cualquier región?",
+        a: "Sí. El método es el mismo en cualquier región agroexportadora; lo que cambia es el calendario de campaña y los productos. Nuestro equipo está en Ica, una región agroexportadora, y viaja para grabar en el fundo y en el packing.",
       },
     ],
-    cierre: { h2: "Llevemos tu marca al mundo", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Preparemos tu empresa para el importador", cta: "Agenda tu consultoría cero" },
   },
   {
+    // Pisco y vino no tiene caso publicado: sin portafolio de calle como prueba.
     pruebas: [
-      { label: "Portafolio: el trabajo de calle, en fotos", href: "/portafolio" },
       { label: "Cómo medimos una campaña", href: "/metodo" },
       { label: "Todos los casos publicados", href: "/casos" },
     ],
     slug: "marketing-pisco-vino",
     enCorto: [
-      "Unimos branding premium, venta en línea y enoturismo para que tu bodega venda dentro y fuera de Ica.",
+      "Unimos marca, tienda en línea y enoturismo para que tu bodega venda en su región y en todo el país.",
       "Diseñamos la etiqueta, que es lo que sostiene el precio en el estante.",
-      "Trabajamos con bodegas pequeñas y grandes, y las campañas siguen la temporada: vendimia, feriados largos y fiestas.",
+      "El trabajo sirve para bodegas pequeñas y grandes, y las campañas siguen la temporada: vendimia, feriados largos y fiestas.",
     ],
-    nombre: "Pisco y Vino",
+    nombre: "Pisco y vino",
     metaTitle: "Marketing para Bodegas de Pisco y Vino en Ica | Suggestion",
     metaDescription:
-      "Marketing para bodegas de pisco y vino: branding premium, e-commerce, enoturismo y contenido que cuenta tu tradición y vende. Consultoría gratis.",
+      "Marketing para bodegas de pisco y vino: marca, tienda en línea, enoturismo y contenido que cuenta tu tradición. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para bodegas de pisco y vino",
-    hero: "Tu pisco tiene historia y medallas; falta que más gente la conozca y la compre. Unimos branding premium, e-commerce y enoturismo para que tu bodega venda dentro y fuera de Ica.",
+    hero: "Tu pisco tiene historia y medallas; falta que más gente lo conozca y lo compre. Unimos marca, tienda en línea y enoturismo para que tu bodega venda en su región y en todo el país.",
     cta: "Agenda tu consultoría cero",
+    // Sin caso publicado en este rubro: va la línea general de las reglas, en
+    // lugar de una barra que solo decía «conocemos…».
     proof:
-      "Desde Ica, tierra del pisco: conocemos la tradición, la ruta del pisco y al consumidor que busca lo auténtico.",
+      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.",
     secciones: [
       {
         h2: "Branding premium que justifica el precio",
@@ -959,12 +988,12 @@ export const SECTORES: Sector[] = [
       {
         h2: "Vende en línea y recibe en bodega",
         parrafo:
-          "Montamos tu tienda online para vender a todo el país y trabajamos el enoturismo: visitas, catas y experiencias que llenan tu bodega y fidelizan al cliente.",
+          "Montamos tu tienda en línea para vender a todo el país y trabajamos el enoturismo: visitas, catas y experiencias que llenan tu bodega y fidelizan al cliente.",
       },
       {
         h2: "Qué construimos primero, y por qué en ese orden",
         parrafo:
-          "Ese orden decide si el dinero de publicidad rinde o se pierde. En una bodega empezamos siempre por lo que sostiene el precio, seguimos por lo que quita dudas al comprador y solo al final abrimos el grifo del tráfico. Traer visitas a una tienda que no explica cómo llega la botella es la forma más cara de aprender esto.",
+          "Ese orden decide si el dinero de publicidad rinde o se pierde. En una bodega empezamos siempre por lo que sostiene el precio, seguimos por lo que quita dudas al comprador y solo al final invertimos en traer visitas. Traer gente a una tienda que no explica cómo llega la botella es la forma más cara de aprender esto.",
         pasos: [
           { titulo: "Marca y etiqueta", texto: "la etiqueta es lo único de tu producto que alguien ve antes de probarlo, y es lo que sostiene el precio en un estante donde todas las botellas prometen tradición. De aquí sale el resto." },
           { titulo: "La ficha que resuelve dudas", texto: "cobertura real por provincia, cómo va embalado el vidrio y verificación de mayoría de edad. Escrito en la propia ficha del producto, no en una página de ayuda que nadie abre." },
@@ -974,7 +1003,7 @@ export const SECTORES: Sector[] = [
         nota: {
           tipo: "aviso",
           titulo: "Dónde termina nuestro trabajo",
-          texto: "No despachamos, no embalamos y no gestionamos tu transportista: eso es tuyo. Lo que sí hacemos es no dejar que la tienda se abra hasta que esas tres cosas estén decididas y escritas, porque la primera duda de quien compra desde fuera de Ica es si su botella va a llegar entera.",
+          texto: "No despachamos, no embalamos y no gestionamos tu transportista: eso es tuyo. Lo que sí hacemos es no dejar que la tienda se abra hasta que esas tres cosas estén decididas y escritas, porque la primera duda de quien compra desde otra ciudad es si su botella va a llegar entera.",
         },
       },
       {
@@ -994,7 +1023,7 @@ export const SECTORES: Sector[] = [
         tabla: {
           cabeceras: ["Indicador", "Qué responde", "Cada cuánto"],
           filas: [
-            ["Ventas de la tienda online", "Si el canal propio crece o solo se mueve en campaña", "Semanal"],
+            ["Ventas de la tienda en línea", "Si el canal propio crece o solo se mueve en campaña", "Semanal"],
             ["Ticket promedio", "Si la marca sostiene el precio o vende por descuento", "Mensual"],
             ["Reservas de visita", "Si el enoturismo llena agenda fuera de feriados", "Semanal"],
             ["Recompra a 90 días", "Si el cliente vuelve, que es donde está el margen", "Trimestral"],
@@ -1004,10 +1033,11 @@ export const SECTORES: Sector[] = [
         },
       },
       {
-        h2: "El pisco fuera de Ica: Chincha y Pisco",
+        h2: "El pisco en Ica, Chincha y Pisco",
         parrafo:
-          "Fuera de Ica, el pisco pesa en dos ciudades que atendemos: Chincha, que suma su identidad afroperuana a la marca, y Pisco, donde el visitante de Paracas puede volverse cliente de la bodega gracias al enoturismo.",
+          "El pisco pesa en Ica y también en Chincha, que suma su identidad afroperuana a la marca, y en Pisco, donde el visitante de Paracas puede volverse cliente de la bodega gracias al enoturismo.",
         enlaces: [
+          { label: "Agencia de marketing en Ica", href: "/agencia-de-marketing-en-ica" },
           { label: "Agencia de marketing en Chincha", href: "/agencia-de-marketing-en-chincha" },
           { label: "Agencia de marketing en Pisco y Paracas", href: "/agencia-de-marketing-en-pisco" },
         ],
@@ -1028,11 +1058,11 @@ export const SECTORES: Sector[] = [
     faq: [
       {
         q: "¿Trabajan con bodegas pequeñas o solo con las grandes?",
-        a: "Con bodegas pequeñas también, y suele ser donde más se nota el cambio: una marca bien construida y una etiqueta que sostiene el precio pesan más cuando no hay presupuesto para competir por volumen. Lo que sí hace falta es producto estable y capacidad para atender lo que se venda.",
+        a: "Con bodegas pequeñas también: una marca bien construida y una etiqueta que sostiene el precio pesan más cuando no hay presupuesto para competir por volumen. Lo que sí hace falta es producto estable y capacidad para atender lo que se venda.",
       },
       {
         q: "¿Ayudan con el diseño de la etiqueta?",
-        a: "Sí, y suele ser el punto donde más se gana. La etiqueta es lo único de tu producto que el cliente ve antes de probarlo, y es lo que sostiene el precio en un estante donde todas las botellas prometen tradición.",
+        a: "Sí. La etiqueta es lo único de tu producto que el cliente ve antes de probarlo, y es lo que sostiene el precio en un estante donde todas las botellas prometen tradición.",
       },
       {
         q: "¿Trabajan enoturismo y visitas a la bodega?",
@@ -1040,22 +1070,22 @@ export const SECTORES: Sector[] = [
       },
       {
         q: "¿Se encargan del envío de las botellas?",
-        a: "No. El embalaje, el transportista y la cobertura son tuyos; nosotros no despachamos. Lo que hacemos es no abrir la tienda hasta que esas tres cosas estén decididas y escritas en la ficha del producto, porque es la primera duda de quien compra desde fuera de Ica.",
+        a: "No. El embalaje, el transportista y la cobertura son tuyos; nosotros no despachamos. Lo que hacemos es no abrir la tienda hasta que esas tres cosas estén decididas y escritas en la ficha del producto, porque es la primera duda de quien compra desde otra ciudad.",
       },
       {
         q: "¿Qué necesitan de mi lado para empezar?",
         a: "Acceso a la bodega para grabar una vez por temporada, la información real del producto (valle, variedad, método, premios verificables), quién responde los pedidos y a qué provincias llegas hoy. Con eso arrancamos; lo demás lo construimos nosotros.",
       },
       {
-        q: "¿En cuánto tiempo se ve la primera venta online?",
+        q: "¿En cuánto tiempo se ve la primera venta en línea?",
         a: "Las primeras ventas suelen aparecer en las primeras semanas de campaña, pero el primer mes es calibración: hay poco historial y las cifras se mueven mucho. La conversación seria sobre si el canal funciona es al segundo mes, con datos suficientes para decidir.",
       },
       {
-        q: "¿Atienden bodegas fuera de Ica?",
-        a: "Sí, en todo el Perú. Operamos desde Ica, así que para bodegas de la región el trabajo de grabación es más fácil de agendar; fuera de la región viajamos para el rodaje y el resto se maneja a distancia con reuniones fijas.",
+        q: "¿Atienden bodegas de todo el Perú?",
+        a: "Sí. Nuestro equipo está en Ica, así que para las bodegas de la región la grabación es más fácil de agendar; para las demás viajamos para el rodaje y el resto se maneja a distancia con reuniones fijas.",
       },
     ],
-    cierre: { h2: "Tu bodega merece más mesas", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Tu bodega merece más visitas y más ventas", cta: "Agenda tu consultoría cero" },
   },
 ];
 
@@ -1073,14 +1103,14 @@ export const SECTOR_AST: Record<string, { beneficios: ItemTT[]; proceso: Paso[] 
     beneficios: [
       { titulo: "Citas calificadas", texto: "Filtramos al interesado real y lo llevamos a tu sala de ventas listo para decidir." },
       { titulo: "Embudo completo del proyecto", texto: "Del lanzamiento a la separación, con pauta, landing, drone y CRM conectados." },
-      { titulo: "Valorización que vende", texto: "Mensajes de plusvalía y etapa inicial que activan al inversor." },
+      { titulo: "Valorización que vende", texto: "Mensajes de plusvalía y etapa inicial que activan al inversionista." },
       { titulo: "Seguimiento que no enfría", texto: "CRM y respuesta rápida para que ningún lead de alto valor se pierda." },
     ],
     proceso: [
       { paso: "01", titulo: "Leemos", texto: "Auditamos tu proyecto, tu comprador y tu embudo de ventas." },
-      { paso: "02", titulo: "Captamos", texto: "Pauta segmentada + landing del proyecto que agenda citas." },
-      { paso: "03", titulo: "Calificamos", texto: "Filtramos y nutrimos con CRM hasta la visita." },
-      { paso: "04", titulo: "Cerramos", texto: "Reportamos citas, visitas y separaciones; iteramos." },
+      { paso: "02", titulo: "Captamos", texto: "Pauta segmentada y landing del proyecto que agenda citas." },
+      { paso: "03", titulo: "Calificamos", texto: "Filtramos y damos seguimiento con el CRM hasta la visita." },
+      { paso: "04", titulo: "Medimos", texto: "Reportamos citas, visitas y separaciones; ajustamos. El cierre lo hace tu equipo comercial." },
     ],
   },
   "marketing-automotriz": {
@@ -1088,41 +1118,41 @@ export const SECTOR_AST: Record<string, { beneficios: ItemTT[]; proceso: Paso[] 
       { titulo: "Leads que llegan al piso", texto: "Filtramos al curioso y empujamos a la prueba de manejo." },
       { titulo: "Ofertas que mueven", texto: "Financiamiento, bono y modelo del mes con el mensaje correcto." },
       { titulo: "Conectado a tu equipo", texto: "Generación y calificación enlazadas a tu fuerza comercial." },
-      { titulo: "Menos costo por venta", texto: "Seguimiento rápido que baja el costo por prueba de manejo y cierre." },
+      { titulo: "Menor costo por venta", texto: "Seguimiento rápido que baja el costo por prueba de manejo y cierre." },
     ],
     proceso: [
       { paso: "01", titulo: "Leemos", texto: "Analizamos tu marca, tus modelos y tu proceso comercial." },
       { paso: "02", titulo: "Captamos", texto: "Campañas que generan y filtran prospectos de compra." },
-      { paso: "03", titulo: "Agendamos", texto: "Calificación + seguimiento que lleva a la prueba de manejo." },
+      { paso: "03", titulo: "Agendamos", texto: "Calificación y seguimiento que llevan a la prueba de manejo." },
       { paso: "04", titulo: "Medimos", texto: "Reportamos pruebas de manejo y cierres; optimizamos." },
     ],
   },
   "marketing-turismo": {
     beneficios: [
-      { titulo: "Reservas directas", texto: "Menos dependencia de las OTAs y su comisión." },
-      { titulo: "Llena la temporada baja", texto: "Ofertas segmentadas que mueven en los días flojos." },
-      { titulo: "El lugar se vende mostrándolo", texto: "Audiovisual que despierta el deseo de reservar." },
-      { titulo: "Costo medido", texto: "Cada campaña con su costo por reserva claro." },
+      { titulo: "Reservas directas", texto: "Menos dependencia de las agencias en línea y su comisión." },
+      { titulo: "También en temporada baja", texto: "Un motivo para viajar, dirigido a quien todavía no decidió salir." },
+      { titulo: "El lugar se vende mostrándolo", texto: "Video y fotos del lugar tal como es." },
+      { titulo: "Costo por reserva", texto: "Medimos cuánto cuesta cada reserva directa, para compararlo con la comisión de la plataforma." },
     ],
     proceso: [
       { paso: "01", titulo: "Leemos", texto: "Entendemos tu temporada, tu huésped y tu competencia." },
       { paso: "02", titulo: "Creamos", texto: "Contenido y ofertas que generan reserva directa." },
-      { paso: "03", titulo: "Convertimos", texto: "Pauta + seguimiento que cierra la reserva." },
+      { paso: "03", titulo: "Convertimos", texto: "Pauta y seguimiento hasta la reserva." },
       { paso: "04", titulo: "Medimos", texto: "Reportamos reservas y costo; ajustamos por temporada." },
     ],
   },
   "marketing-marcas-consumo": {
     beneficios: [
-      { titulo: "Demanda que vende", texto: "Branding medido en ventas." },
-      { titulo: "Punto de venta ganado", texto: "Material POP y merchandising que mueven el lineal." },
+      { titulo: "Marca medida en ventas", texto: "Cada acción de marca lleva detrás un número de negocio." },
+      { titulo: "Punto de venta ganado", texto: "Material POP y merchandising pensados para la góndola." },
       { titulo: "Marca que justifica el precio", texto: "Posicionamiento que reduce la objeción de precio." },
-      { titulo: "Contenido que vende producto", texto: "Audiovisual que despierta la compra." },
+      { titulo: "Contenido que vende producto", texto: "Video y fotos que muestran el producto en uso." },
     ],
     proceso: [
-      { paso: "01", titulo: "Leemos", texto: "Analizamos tu categoría, tu shopper y tu competencia." },
-      { paso: "02", titulo: "Moldeamos", texto: "Posicionamiento, mensaje y mezcla digital + física." },
+      { paso: "01", titulo: "Leemos", texto: "Analizamos tu categoría, tu comprador y tu competencia." },
+      { paso: "02", titulo: "Moldeamos", texto: "Posicionamiento, mensaje y la mezcla de lo digital con lo físico." },
       { paso: "03", titulo: "Activamos", texto: "Pauta, contenido y presencia en el punto de venta." },
-      { paso: "04", titulo: "Medimos", texto: "Reportamos demanda y venta; iteramos." },
+      { paso: "04", titulo: "Medimos", texto: "Reportamos demanda y venta; ajustamos." },
     ],
   },
   "marketing-salud": {
@@ -1134,7 +1164,7 @@ export const SECTOR_AST: Record<string, { beneficios: ItemTT[]; proceso: Paso[] 
     ],
     proceso: [
       { paso: "01", titulo: "Leemos", texto: "Entendemos tu especialidad, tu zona y tu paciente." },
-      { paso: "02", titulo: "Captamos", texto: "Pauta segmentada + web que transmite confianza." },
+      { paso: "02", titulo: "Captamos", texto: "Pauta segmentada y web que transmite confianza." },
       { paso: "03", titulo: "Agendamos", texto: "Seguimiento y recordatorios hasta la cita." },
       { paso: "04", titulo: "Medimos", texto: "Reportamos citas y costo por paciente; optimizamos." },
     ],
@@ -1144,26 +1174,26 @@ export const SECTOR_AST: Record<string, { beneficios: ItemTT[]; proceso: Paso[] 
       { titulo: "Confianza internacional", texto: "Web B2B, fichas y certificaciones que el importador valora antes de escribir." },
       { titulo: "Listos para la feria", texto: "Catálogo y material institucional para Expoalimentaria y Fruit Logistica." },
       { titulo: "Tu estándar, visible", texto: "Audiovisual que muestra tu operación, tu calidad y tu trazabilidad." },
-      { titulo: "Contactos que avanzan", texto: "CRM para no perder ninguna oportunidad del comprador internacional." },
+      { titulo: "Contactos que avanzan", texto: "CRM para dar seguimiento a cada contacto con un comprador internacional." },
     ],
     proceso: [
       { paso: "01", titulo: "Leemos", texto: "Analizamos tu mercado destino, tu comprador y tu competencia." },
       { paso: "02", titulo: "Construimos", texto: "Web B2B, catálogo y contenido institucional en inglés y español." },
-      { paso: "03", titulo: "Posicionamos", texto: "Te ponemos frente al importador: ferias, LinkedIn y rondas de negocio." },
-      { paso: "04", titulo: "Medimos", texto: "Reportamos contactos y oportunidades; iteramos." },
+      { paso: "03", titulo: "Posicionamos", texto: "Preparamos tu material para ferias, LinkedIn y rondas de negocio; el contacto con el importador lo lleva tu equipo." },
+      { paso: "04", titulo: "Medimos", texto: "Reportamos contactos y oportunidades; ajustamos." },
     ],
   },
   "marketing-pisco-vino": {
     beneficios: [
       { titulo: "Marca que se paga", texto: "Branding premium que justifica el precio frente al consumidor." },
       { titulo: "Vende en línea", texto: "Una tienda en línea para vender en todo el país." },
-      { titulo: "Enoturismo lleno", texto: "Visitas, catas y experiencias con reservas durante todo el año." },
+      { titulo: "Enoturismo con agenda", texto: "Visitas, catas y experiencias con un sistema de reservas." },
       { titulo: "Tu historia, contada", texto: "Contenido que convierte tu tradición en deseo de compra." },
     ],
     proceso: [
       { paso: "01", titulo: "Leemos", texto: "Entendemos tu bodega, tu producto y tu consumidor." },
-      { paso: "02", titulo: "Moldeamos", texto: "Marca, etiqueta e historia que elevan tu percepción." },
-      { paso: "03", titulo: "Activamos", texto: "E-commerce, pauta y enoturismo trabajando juntos." },
+      { paso: "02", titulo: "Moldeamos", texto: "Marca, etiqueta e historia que elevan cómo se percibe tu marca." },
+      { paso: "03", titulo: "Activamos", texto: "Tienda en línea, pauta y enoturismo trabajando juntos." },
       { paso: "04", titulo: "Medimos", texto: "Reportamos ventas y reservas; optimizamos." },
     ],
   },

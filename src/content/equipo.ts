@@ -5,6 +5,11 @@ import { site } from "@/lib/site";
  * Cada tarjeta física lleva un QR a su página. Contacto: por defecto el de la
  * empresa (los directos se agregan cuando cada talento los confirme).
  * `foto` es opcional: si existe, reemplaza al monograma (foto-ready).
+ *
+ * FALTA DATO DEL DUEÑO: la foto de seis de las siete personas (solo Abraham
+ * tiene) y el contacto directo de cada una; hoy las siete fichas llevan el
+ * teléfono, el WhatsApp y el correo de la empresa. La bio de Carolina describe
+ * el cargo, heredada de quien lo ocupaba antes: falta la suya.
  */
 
 export type Talento = {
@@ -36,9 +41,9 @@ export const EQUIPO: Talento[] = [
     nombre: "Abraham Velásquez",
     corto: "Abraham",
     rol: "Gerente General",
-    bio: "Dirige la estrategia comercial y de performance de cada cuenta, y convierte la atención de los mercados de Ica y Perú en ventas medibles.",
+    bio: "Dirige la estrategia comercial y de performance de cada cuenta, para empresas de todo el Perú, con la venta como medida.",
     iniciales: "AV",
-    especialidades: ["Estrategia comercial", "Marketing de performance", "Negociación B2B"],
+    especialidades: ["Estrategia comercial", "Marketing de performance", "Negociación entre empresas"],
     foto: "/assets/equipo/abraham.webp",
     ...T,
   },
@@ -61,7 +66,7 @@ export const EQUIPO: Talento[] = [
     corto: "Cristofer",
     rol: "Análisis de mercado y tendencias",
     rolSeo: "Análisis de mercado",
-    bio: "Investigación, datos y tendencias que guían cada estrategia antes de invertir un sol en pauta.",
+    bio: "Investigación, datos y tendencias que guían cada estrategia antes de invertir un sol en anuncios.",
     iniciales: "CA",
     especialidades: ["Investigación de mercado", "Análisis de datos", "Tendencias"],
     ...T,
@@ -71,9 +76,9 @@ export const EQUIPO: Talento[] = [
     nombre: "Diego Urday",
     corto: "Diego",
     rol: "Desarrollo web",
-    bio: "Construye las webs, landings y automatizaciones que convierten la atención en leads.",
+    bio: "Construye las webs, landing pages y automatizaciones que convierten la atención en contactos.",
     iniciales: "DU",
-    especialidades: ["Desarrollo web", "Landings de conversión", "Automatización"],
+    especialidades: ["Desarrollo web", "Landing pages", "Automatización"],
     ...T,
   },
   {
@@ -91,9 +96,9 @@ export const EQUIPO: Talento[] = [
     nombre: "José Carlos Muñoz",
     corto: "José Carlos",
     rol: "Audiovisual y edición",
-    bio: "Cámaras, dirección de foto y edición del contenido que hace visible a cada marca.",
+    bio: "Cámaras, dirección de fotografía y edición del contenido que hace visible a cada marca.",
     iniciales: "JM",
-    especialidades: ["Producción audiovisual", "Dirección de foto", "Edición"],
+    especialidades: ["Producción audiovisual", "Dirección de fotografía", "Edición"],
     ...T,
   },
   {
@@ -102,7 +107,7 @@ export const EQUIPO: Talento[] = [
     corto: "Nicolás",
     rol: "Logística y dirección de eventos",
     rolSeo: "Eventos y logística",
-    bio: "Coordina la logística y dirige las activaciones y eventos en calle, del plano al día D.",
+    bio: "Coordina la logística y dirige las activaciones y eventos en calle, del plano al día del evento.",
     iniciales: "NM",
     especialidades: ["Eventos y activaciones", "Logística", "Producción en campo"],
     ...T,

@@ -17,8 +17,10 @@ import { enviarGa4 } from "@/lib/ga4-mp";
  * Measurement Protocol (lib/ga4-mp.ts). Solo pasa cuando la librería de GA4 no
  * corrió en el navegador, para no contarlo dos veces (GA_MP en lib/tracking.ts).
  *
- * Abierta al público, así que se acota: solo esos dos eventos, solo URLs del
- * propio sitio, tamaños máximos y 30 eventos por IP cada 10 minutos.
+ * Abierta al público, así que se acota: solo esos dos eventos (lista cerrada
+ * `EVENTOS`), solo URLs del propio sitio, solo llamadas hechas desde una
+ * página del sitio (`vieneDelSitio`), tamaños máximos y 30 eventos por IP cada
+ * 10 minutos.
  */
 
 const EVENTOS = new Set(["Contact", "Lead"]);
@@ -64,7 +66,27 @@ function urlPropia(u: string): boolean {
   }
 }
 
+/**
+ * La petición tiene que venir de una página del propio sitio (28-dic-2026).
+ *
+ * El navegador declara desde dónde llama con `Origin` y `Sec-Fetch-Site`. Si
+ * los manda y dicen que la llamada sale de otro sitio, se rechaza: así otra
+ * web no puede hacer que los navegadores de sus visitantes fabriquen
+ * contactos hacia Meta y GA4. Si no los manda (navegadores viejos), pasa, para
+ * no perder eventos reales. No frena a quien escriba la petición a mano desde
+ * fuera de un navegador: para eso quedan la lista cerrada de eventos, la URL
+ * propia, los tamaños máximos y el límite por IP.
+ */
+function vieneDelSitio(req: Request): boolean {
+  const sitio = req.headers.get("sec-fetch-site");
+  if (sitio && sitio !== "same-origin" && sitio !== "same-site" && sitio !== "none") return false;
+  const origen = req.headers.get("origin");
+  if (origen && origen !== "null" && !urlPropia(origen)) return false;
+  return true;
+}
+
 export async function POST(req: Request) {
+  if (!vieneDelSitio(req)) return NextResponse.json({ ok: false }, { status: 403 });
   const ip = ipDe(req);
   if (!pasaLimite(ip)) return NextResponse.json({ ok: false }, { status: 429 });
 

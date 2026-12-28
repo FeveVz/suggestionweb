@@ -156,8 +156,46 @@ async function analizar(file, elegidaAMano) {
   return { descartada: false, score, w, h };
 }
 
-fs.rmSync(DESTINO, { recursive: true, force: true });
+/**
+ * Antes de borrar nada se comprueba que el origen existe y trae fotos.
+ *
+ * Este script reescribe la carpeta pública del portafolio. Si la exportación
+ * de Notion no está en este equipo (otra computadora, la ruta cambió, el disco
+ * no está conectado), la versión anterior borraba las ~380 fotos publicadas y
+ * dejaba el portafolio vacío. Ahora, sin origen, no toca nada y sale con error.
+ */
+const esFoto = (f) => EXT.test(f) && !EXCLUIR.has(f);
+let fotosDeOrigen = 0;
+for (const contenedor of CARPETAS) {
+  const base = path.join(RAIZ, contenedor);
+  if (!fs.existsSync(base)) continue;
+  for (const carpeta of fs.readdirSync(base, { withFileTypes: true })) {
+    if (!carpeta.isDirectory() || !SLUGS[carpeta.name]) continue;
+    fotosDeOrigen += fs.readdirSync(path.join(base, carpeta.name)).filter(esFoto).length;
+  }
+}
+if (fotosDeOrigen === 0) {
+  console.error(
+    "No se encontraron fotos de origen en:\n  " +
+      RAIZ +
+      "\nNo se borró ni se cambió nada. Revisa la ruta RAIZ (la exportación de Notion vive fuera del repo)."
+  );
+  process.exit(1);
+}
+
+/**
+ * Solo se borran las fotos de los trabajos que este script va a regenerar.
+ *
+ * En la misma carpeta viven las fotos de los trabajos que no están en Notion
+ * (ver src/content/portafolio-fotos-extra.ts). Borrar la carpeta entera se las
+ * llevaba, y este script no sabe volver a crearlas.
+ */
 fs.mkdirSync(DESTINO, { recursive: true });
+const slugsDeNotion = new Set(Object.values(SLUGS));
+for (const f of fs.readdirSync(DESTINO)) {
+  const m = /^(.+)-\d+(?:-s)?\.[0-9a-f]+\.webp$/i.exec(f);
+  if (m && slugsDeNotion.has(m[1])) fs.rmSync(path.join(DESTINO, f), { force: true });
+}
 
 const manifiesto = {};
 let descartadas = 0;
