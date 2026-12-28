@@ -914,36 +914,19 @@ footer:hover .hk-foot-ghost { opacity: 0.9; -webkit-text-stroke-color: var(--ink
 .hk-h2-nota a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) { .hk-h2-art svg { width: 250px; } }
 
-/* ── PRUEBA (27-dic-2026): tres opciones de primera pantalla (HeroPortada.tsx) ── */
-.hk-h3-b .hk-h2-titular > span, .hk-h3-c .hk-h2-titular > span { display: block; }
+/* ── PRUEBA: primera pantalla elegida el 28-dic-2026, la pregunta (HeroPortada.tsx) ── */
 .hk-h3 .hk-h2-art { align-items: center; width: 100%; }
 .hk-h2-art svg.hk-h3-etiqueta { width: min(100%, 340px); }
 .hk-h3-nota { max-width: 54ch; margin-top: 12px; }
 .hk-h3-n { font: 700 2rem/1 var(--font-display); letter-spacing: -0.02em; color: var(--text-strong); }
 .hk-h3-u { font: 500 var(--fs-sm)/1.2 var(--font-body); color: var(--text-strong); }
 .hk-h3-r { font: var(--fw-bold) 0.6875rem/1.3 var(--font-accent); text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
-/* a · fila de cuatro resultados bajo la etiqueta */
+/* fila de cuatro resultados bajo la etiqueta */
 .hk-h3-fila { list-style: none; margin: 14px 0 0; padding: 0; width: 100%; max-width: 500px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--hairline); }
 .hk-h3-fila li { padding: 14px 10px 2px; border-left: 1px solid var(--hairline); }
 .hk-h3-fila li:first-child { border-left: 0; padding-left: 0; }
 .hk-h3-fila a { display: flex; flex-direction: column; gap: 3px; color: inherit; text-decoration: none; }
 .hk-h3-fila .hk-h3-r { margin-top: 5px; }
-/* b · marcador por rubro que termina en «tu negocio» */
-.hk-h3-marcador { list-style: none; margin: 0; padding: 0; width: 100%; max-width: 450px; }
-.hk-h3-marcador li > a, .hk-h3-tuyo { display: grid; grid-template-columns: 4.6rem minmax(0, 1fr) auto; align-items: baseline; column-gap: 14px; padding: 13px 16px; color: inherit; text-decoration: none; }
-.hk-h3-marcador li { border-bottom: 1px solid var(--hairline); }
-.hk-h3-marcador .hk-h3-n { font-size: 2.6rem; text-align: right; }
-.hk-h3-marcador .hk-h3-u { font-size: var(--fs-md); }
-.hk-h3-marcador li.hk-h3-tuyo { background: #FF8D00; border-bottom: 0; border-radius: 12px; margin-top: 10px; }
-.hk-h3-tuyo .hk-h3-r { color: #000; }
-/* c · cuatro fotos propias, cuatro rubros */
-.hk-h3-fotos { list-style: none; margin: 0; padding: 0; width: 100%; max-width: 470px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.hk-h3-fotos li { position: relative; overflow: hidden; border-radius: 10px; background: var(--surface-raised); }
-.hk-h3-fotos img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 0.82; object-fit: cover; }
-.hk-h3-fotos span { position: absolute; left: 8px; bottom: 8px; background: #fff; color: #000; padding: 4px 8px; border-radius: 4px; font: var(--fw-bold) 0.6875rem/1 var(--font-accent); text-transform: uppercase; letter-spacing: 0.06em; }
-/* barra para cambiar de opción, solo en /prueba-portada */
-.hk-h3-opciones { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; max-width: var(--container-max); margin: 0 auto; padding: 18px var(--gutter) 40px; font: var(--fw-light) var(--fs-sm)/1.4 var(--font-body); color: var(--text-body); }
-.hk-h3-opciones a { color: var(--text-strong); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 920px) {
   .hk-h3 .hk-h2-art { align-items: flex-start; margin-top: 4px; }
   .hk-h2-art svg.hk-h3-etiqueta { display: none; }
@@ -951,6 +934,4 @@ footer:hover .hk-foot-ghost { opacity: 0.9; -webkit-text-stroke-color: var(--ink
   .hk-h3-fila .hk-h3-n { font-size: 1.6rem; }
   .hk-h3-fila .hk-h3-u { font-size: var(--fs-xs); }
   .hk-h3-nota { text-align: left; }
-  .hk-h3-marcador li > a, .hk-h3-tuyo { padding: 9px 12px; }
-  .hk-h3-marcador .hk-h3-n { font-size: 2rem; }
 }

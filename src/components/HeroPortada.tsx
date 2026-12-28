@@ -3,36 +3,27 @@ import { ArrowRight } from "lucide-react";
 import { Btn } from "@/components/brand/parts";
 import Magnetic from "@/components/Magnetic";
 import { whatsappLink } from "@/lib/site";
-import { fotoPortafolio } from "@/content/portafolio-fotos";
 
 /**
- * PRIMERA PANTALLA DE LA PORTADA — PRUEBA (27-dic-2026, rama prueba/portada-y-whatsapp).
+ * PRIMERA PANTALLA DE LA PORTADA — PRUEBA (rama prueba/portada-y-whatsapp).
  *
  * El dueño rechazó la versión anterior («S/231 por lote vendido» con una
  * llave): «no somos una agencia de marketing inmobiliario exclusivamente».
- * Tras leer toda la web, la marca y el código, la prueba de la primera
- * pantalla deja de ser la cifra de un solo rubro. Hay tres opciones para que
- * elija; las tres comparten rótulo, puerta para cotizar producción y botón a
- * WhatsApp con una frase completa (sin hueco al final, porque la línea «Ref:»
- * se añade después del texto).
- *
- *   a · La pregunta: «¿Cuánto te cuesta cada venta?» + etiqueta sin precio +
- *       un resultado por rubro.
- *   b · La afirmación: «No te reportamos clics. Te contamos ventas.» + marcador
- *       por rubro que termina en «tu negocio».
- *   c · El problema: «No es que no te vean. Es que no te compran.» + cuatro
- *       fotos propias de cuatro rubros. No usa ninguna cifra de casos.
+ * Tras leer toda la web, la marca y el código se le mostraron tres opciones y
+ * el 28-dic-2026 eligió esta: la pregunta «¿Cuánto te cuesta cada venta?»,
+ * con la etiqueta sin precio y un resultado por rubro. Las otras dos (la
+ * afirmación y el problema) están en el historial de la rama, commit b9a78a3.
  *
  * Reglas que se respetan aquí:
  *   - Sin «en Ica»: lo digital se ofrece a nivel nacional (dueño, 27-dic-2026).
  *   - Clientes por rubro, no por nombre.
  *   - Caso de la inmobiliaria: el 18 va con su frase completa y su fecha de
  *     corte, sin redondear (docs-fuente/21_Guardarrailes_Caso_Ceinys.md).
- *   - PENDIENTE DEL DUEÑO: confirmar que los casos del hotel y de la marca de
- *     consumo son reales antes de publicar las opciones a y b.
+ *   - El botón abre WhatsApp con una frase completa, sin hueco al final,
+ *     porque la línea «Ref:» se añade después del texto.
+ *   - PENDIENTE DEL DUEÑO antes de publicar: confirmar que los casos del hotel
+ *     y de la marca de consumo son reales.
  */
-
-export type VarianteHero = "a" | "b" | "c";
 
 const ROTULO = "Agencia de marketing · para marcas de todo el Perú";
 
@@ -53,41 +44,12 @@ const NOTA_RESULTADOS = (
   </>
 );
 
-/** Cuatro trabajos propios, de cuatro rubros, con foto propia. */
-const FOTOS = [
-  { slug: "relanzamiento-mitsubishi-autoniza", n: 2, rubro: "Concesionaria", alt: "Unidad cubierta con un moño antes del destape, en el relanzamiento de una tienda de autos" },
-  { slug: "xcmg-linea-amarilla-ica", n: 7, rubro: "Maquinaria pesada", alt: "Presentación de maquinaria de línea amarilla ante constructores y contratistas" },
-  { slug: "bicivalla-little-caesars", n: 3, rubro: "Restaurante", alt: "Bicivalla de una cadena de pizzas recorriendo una avenida" },
-  { slug: "centro-idiomas-continental", n: 2, rubro: "Centro de idiomas", alt: "Bicivalla de un centro de idiomas frente a un centro comercial, de noche" },
-] as const;
+const TITULAR = <>¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</>;
+const SUB = <>Casi todos saben cuánto gastan en publicidad. Casi nadie, cuánto le cuesta cada venta. Nosotros medimos <strong>hasta la venta cerrada</strong>, no hasta el clic.</>;
+const BOTON = "Averígualo en 30 minutos, gratis";
+const WA_HERO = whatsappLink("Hola Suggestion, quiero saber cuánto me cuesta cada venta. Les cuento qué vendo.");
 
-const TEXTOS: Record<VarianteHero, {
-  titular: React.ReactNode;
-  sub: React.ReactNode;
-  boton: string;
-  mensaje: string;
-}> = {
-  a: {
-    titular: <>¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</>,
-    sub: <>Casi todos saben cuánto gastan en publicidad. Casi nadie, cuánto le cuesta cada venta. Nosotros medimos <strong>hasta la venta cerrada</strong>, no hasta el clic.</>,
-    boton: "Averígualo en 30 minutos, gratis",
-    mensaje: "Hola Suggestion, quiero saber cuánto me cuesta cada venta. Les cuento qué vendo.",
-  },
-  b: {
-    titular: <>No te reportamos clics. <span style={{ color: "var(--cyan-text)" }}>Te contamos ventas.</span></>,
-    sub: <>Lotes, autos, reservas o contratos: medimos en lo que tú vendes, <strong>hasta la venta cerrada</strong>. Y te decimos qué se contó y qué no.</>,
-    boton: "Hablemos 30 minutos, gratis",
-    mensaje: "Hola Suggestion, quiero que mi publicidad se mida en ventas. Les cuento qué vendo.",
-  },
-  c: {
-    titular: <>No es que no te vean. <span style={{ color: "var(--cyan-text)" }}>Es que no te compran.</span></>,
-    sub: <>Te ven, te escriben y no cierran. Revisamos tu publicidad y tu seguimiento, y te decimos <strong>dónde se pierde la venta</strong>.</>,
-    boton: "Muéstrame dónde pierdo ventas",
-    mensaje: "Hola Suggestion, quiero saber dónde se me están perdiendo las ventas. Les cuento qué vendo.",
-  },
-};
-
-function ArteA() {
+function Arte() {
   return (
     <>
       {/* La etiqueta sin precio: la pregunta del titular, hecha objeto. */}
@@ -116,67 +78,22 @@ function ArteA() {
   );
 }
 
-function ArteB() {
-  return (
-    <>
-      <ul className="hk-h3-marcador" aria-label="Ventas contadas con el cliente, por rubro">
-        {RESULTADOS.map((r) => (
-          <li key={r.rubro}>
-            <Link href={r.href}>
-              <span className="hk-h3-n">{r.n}</span>
-              <span className="hk-h3-u">{r.unidad}</span>
-              <span className="hk-h3-r">{r.rubro}</span>
-            </Link>
-          </li>
-        ))}
-        <li className="hk-h3-tuyo">
-          <span className="hk-h3-n">?</span>
-          <span className="hk-h3-u">las tuyas</span>
-          <span className="hk-h3-r">Tu negocio</span>
-        </li>
-      </ul>
-      <p className="hk-h2-nota hk-h3-nota">{NOTA_RESULTADOS}</p>
-    </>
-  );
-}
-
-function ArteC() {
-  return (
-    <>
-      <ul className="hk-h3-fotos" aria-label="Trabajos propios en cuatro rubros">
-        {FOTOS.map((f) => (
-          <li key={f.slug}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={fotoPortafolio(f.slug, f.n, true)} alt={f.alt} width={440} height={440} loading="eager" decoding="async" />
-            <span>{f.rubro}</span>
-          </li>
-        ))}
-      </ul>
-      <p className="hk-h2-nota hk-h3-nota">
-        Trabajo nuestro, con fotos nuestras. Desde 2019, siete personas, digital y calle en un mismo equipo.{" "}
-        <Link href="/portafolio">Ver el portafolio</Link>
-      </p>
-    </>
-  );
-}
-
-export default function HeroPortada({ variante = "a" }: { variante?: VarianteHero }) {
-  const t = TEXTOS[variante];
+export default function HeroPortada() {
   return (
     <div
-      className={`hk-hero hk-h3 hk-h3-${variante}`}
+      className="hk-hero hk-h3"
       style={{ position: "relative", zIndex: 1, maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(1.75rem,3vw,2.75rem) var(--gutter) clamp(1.25rem,2.5vw,2rem)", display: "grid", gridTemplateColumns: "minmax(0,1.1fr) minmax(0,0.9fr)", gap: "clamp(2rem,5vw,4rem)", alignItems: "center", minHeight: "min(calc(86vh - 68px), 680px)" }}
     >
       <div style={{ minWidth: 0 }}>
         <h1 className="hk-enter-2 hk-display" style={{ margin: 0, maxWidth: 720 }}>
           <span className="hk-h2-rotulo">{ROTULO}</span>
-          <span className="big hk-h2-titular">{t.titular}</span>
+          <span className="big hk-h2-titular">{TITULAR}</span>
         </h1>
-        <p className="hk-enter-3 hk-h2-sub">{t.sub}</p>
+        <p className="hk-enter-3 hk-h2-sub">{SUB}</p>
         <div className="hk-enter-4 hk-hero-ctas" style={{ display: "flex", gap: 14, marginTop: 26, flexWrap: "wrap", alignItems: "center" }}>
           <Magnetic>
-            <Btn as="a" href={whatsappLink(t.mensaje)} target="_blank" rel="noopener noreferrer" data-cta={`hero ${variante}`} size="lg">
-              {t.boton} <ArrowRight size={18} />
+            <Btn as="a" href={WA_HERO} target="_blank" rel="noopener noreferrer" data-cta="hero" size="lg">
+              {BOTON} <ArrowRight size={18} />
             </Btn>
           </Magnetic>
         </div>
@@ -195,7 +112,7 @@ export default function HeroPortada({ variante = "a" }: { variante?: VarianteHer
         </p>
       </div>
       <div className="hk-enter-3 hk-h2-art" style={{ minWidth: 0 }}>
-        {variante === "a" ? <ArteA /> : variante === "b" ? <ArteB /> : <ArteC />}
+        <Arte />
       </div>
     </div>
   );

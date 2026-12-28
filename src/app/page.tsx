@@ -170,15 +170,15 @@ export default function Home() {
           faqPageSchema(FAQ),
         ]}
       />
-      {/* HERO — PRUEBA (27-dic-2026, rama prueba/portada-y-whatsapp).
-          La primera pantalla vive en components/HeroPortada.tsx, con tres
-          opciones (a, b, c) para que el dueño elija. Aquí va la «a». Las tres
-          se ven una por una en /prueba-portada/a, /b y /c (sin indexar).
+      {/* HERO — PRUEBA (rama prueba/portada-y-whatsapp).
+          La primera pantalla vive en components/HeroPortada.tsx. De tres
+          opciones, el dueño eligió el 28-dic-2026 la de la pregunta:
+          «¿Cuánto te cuesta cada venta?», con un resultado por rubro.
           La versión anterior ponía de prueba la cifra de un solo rubro
           («S/231 por lote vendido») y el dueño la rechazó: la agencia no es
           solo inmobiliaria. */}
       <section style={{ background: "var(--white)", position: "relative", overflow: "hidden" }}>
-        <HeroPortada variante="a" />
+        <HeroPortada />
         <div className="hk-nav" style={{ position: "relative", zIndex: 1, maxWidth: "var(--container-max)", margin: "0 auto", padding: "0 var(--gutter) clamp(1.25rem,2.5vw,2rem)" }}>
           <a href="#problemas" className="hk-scrollcue"><ArrowDown size={14} /> Desliza</a>
         </div>
