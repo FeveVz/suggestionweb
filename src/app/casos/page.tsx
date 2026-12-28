@@ -28,7 +28,7 @@ export const metadata: Metadata = buildMetadata({
     // Sin cifras de un caso suelto: en 155 caracteres no cabe la etiqueta ni la
     // fecha de corte de cada una (docs-fuente/21). Tampoco la de «S/350K en
     // ventas», que está pendiente de confirmación del dueño.
-    "Lotes, autos, reservas y contratos: casos contados en ventas cerradas, cada uno con su período, su inversión y su fecha de corte.",
+    "Lotes, autos, reservas y contratos: casos de marketing contados en ventas cerradas, no en clics, con lo que se midió en cada uno.",
   path: "/casos",
   ogImage: "/assets/og2/casos.png",
 });
@@ -120,7 +120,7 @@ const CASOS: {
     tag: "Automotriz",
     href: "/casos/autoniza-eventos",
     title: "Autoniza",
-    periodo: "Eventos del 22 de mayo y el 25 de junio",
+    periodo: "Eventos del 22 de mayo y el 25 de junio de 2026",
     metric: "8",
     note: "autos vendidos en 2 eventos con convocatoria segmentada, activación y cierre en piso.",
     quote: "",
@@ -176,9 +176,15 @@ export default function Casos() {
       <JsonLd
         data={collectionPageSchema({
           name: "Casos de éxito de marketing en Perú",
-          description: "Resultados de campañas de Suggestion para empresas del Perú, contados en ventas cerradas, con período y fecha de corte.",
+          description: "Resultados de campañas de Suggestion para empresas del Perú, contados en ventas cerradas.",
           url: "/casos",
-          items: CASOS_DETALLE.map((c) => ({ name: `${c.cliente}: ${c.h1}`, url: `/casos/${c.slug}` })),
+          // El caso antiguo va con lo que sí está contado en su página (8 lotes con
+          // S/3,000): la cifra de S/350,000 está pendiente de confirmación del
+          // dueño y no sale fuera de la página del propio caso.
+          items: CASOS_DETALLE.map((c) => ({
+            name: c.slug === "inmobiliaria-ceinys" ? "Ceinys: 8 lotes vendidos con S/3,000 en Meta Ads" : c.h1,
+            url: `/casos/${c.slug}`,
+          })),
         })}
       />
 
@@ -192,7 +198,7 @@ export default function Casos() {
               Resultados medidos en ventas
             </h1>
             <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", margin: "22px 0 0", maxWidth: "48ch" }}>
-              Lotes, reservas, contratos y autos vendidos, con su período y su fecha de corte.
+              Lotes, reservas, contratos y autos vendidos. Contamos ventas cerradas, no clics.
             </p>
           </div>
         </div>

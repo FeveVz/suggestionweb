@@ -162,12 +162,12 @@ export default function HeroPortada() {
         {/* Qué pasa al tocar el botón, pegado al botón. */}
         <p className="hk-enter-4 hk-hero-garantia">
           <span>Por <strong>WhatsApp</strong> · sin compromiso</span>
-          <span>Responde una persona, de lunes a sábado</span>
+          <span>Una persona te confirma, de lunes a sábado</span>
         </p>
         {/* La otra puerta: quien viene por un precio de producción no quiere
             una reunión. Va a WhatsApp con el pedido empezado. */}
         <p className="hk-enter-4 hk-h2-puerta">
-          ¿Solo necesitas imprenta, un letrero o una activación?{" "}
+          ¿Solo necesitas imprenta, un letrero o una activación en Ica?{" "}
           <a href={WA_COTIZA} target="_blank" rel="noopener noreferrer" data-cta="hero cotiza">
             Cotiza aquí <ArrowRight size={15} aria-hidden />
           </a>

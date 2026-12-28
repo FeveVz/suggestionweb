@@ -652,9 +652,8 @@ export const SECTORES: Sector[] = [
       "Agencia de marketing para clínicas dentales, estéticas y médicas: capta pacientes sin quemar presupuesto. Medimos la agenda y la ficha de Google.",
     h1: "Marketing para clínicas que capta pacientes",
     // No hay un caso de salud publicado (auditoría CON-29, 20-nov-2026). Antes
-    // iba vacío; desde el 28-dic-2026 lleva la línea general de las reglas para
-    // rubros sin caso propio, que no afirma clientes de salud.
-    proof: "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.",
+    // va vacío a propósito: lotes y autos no prueban nada en salud.
+    proof: "",
     hero: "Más pacientes, sin quemar tu presupuesto en clics que no agendan. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en llenar la agenda.",
     cta: "Agenda tu consultoría cero",
     secciones: [
@@ -828,7 +827,7 @@ export const SECTORES: Sector[] = [
     // página dice que el contacto con el importador lo lleva el cliente) y daba
     // un puesto de la región sin fuente.
     proof:
-      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.",
+      "Desde Ica, región agroexportadora. Medimos en ventas cerradas, no en clics. Siete personas, desde 2019.",
     secciones: [
       {
         h2: "Presencia B2B que genera confianza internacional",
@@ -964,7 +963,7 @@ export const SECTORES: Sector[] = [
     ],
     slug: "marketing-pisco-vino",
     enCorto: [
-      "Unimos marca, tienda en línea y enoturismo para que tu bodega venda en su región y en todo el país.",
+      "Unimos marca, tienda en línea y enoturismo para que tu bodega venda dentro y fuera de Ica.",
       "Diseñamos la etiqueta, que es lo que sostiene el precio en el estante.",
       "El trabajo sirve para bodegas pequeñas y grandes, y las campañas siguen la temporada: vendimia, feriados largos y fiestas.",
     ],
@@ -973,12 +972,12 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing para bodegas de pisco y vino: marca, tienda en línea, enoturismo y contenido que cuenta tu tradición. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para bodegas de pisco y vino",
-    hero: "Tu pisco tiene historia y medallas; falta que más gente lo conozca y lo compre. Unimos marca, tienda en línea y enoturismo para que tu bodega venda en su región y en todo el país.",
+    hero: "Tu pisco tiene historia y medallas; falta que más gente lo conozca y lo compre. Unimos marca, tienda en línea y enoturismo para que tu bodega venda dentro y fuera de Ica.",
     cta: "Agenda tu consultoría cero",
     // Sin caso publicado en este rubro: va la línea general de las reglas, en
     // lugar de una barra que solo decía «conocemos…».
     proof:
-      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.",
+      "Desde Ica, tierra del pisco. Medimos en ventas cerradas, no en clics. Siete personas, desde 2019.",
     secciones: [
       {
         h2: "Branding premium que justifica el precio",

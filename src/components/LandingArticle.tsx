@@ -51,14 +51,14 @@ export type RelatedBlock = { title: string; links: RelatedLink[]; columns?: numb
  * clínicas» (salud) y «trabajamos con empresas del sector» (agroexportación).
  */
 const COBERTURA: Record<string, string> = {
-  "/servicios/consultoria": "Ordenamos la estrategia de empresas de todo el Perú antes de que inviertan un sol en anuncios: las reuniones son por videollamada. Si buscas consultoría de marketing en Ica, el equipo está aquí y también nos reunimos en persona con negocios de Ica, Parcona y Chincha.",
+  "/servicios/consultoria": "Ordenamos la estrategia de empresas de todo el Perú antes de que inviertan un sol en anuncios. Si buscas consultoría de marketing en Ica, el equipo está aquí, cerca de los negocios de Ica, Parcona y Chincha.",
   "/servicios/marketing-digital": "Llevamos el marketing digital de empresas de todo el Perú, con reporte de leads, citas y cierres. El equipo está en Ica, y a los negocios de Ica y sus distritos —Parcona, Subtanjalla, La Tinguiña— les sumamos el material de calle con el mismo equipo.",
   "/servicios/publicidad-digital": "Gestionamos Google Ads para empresas de todo el Perú, con campañas segmentadas por la ciudad o región donde vendes: de Lima, Arequipa o Trujillo a Ica y Chincha. El equipo trabaja desde Ica.",
-  "/servicios/investigacion-de-mercado": "Hacemos estudios de mercado para empresas de todo el Perú, para que decidas con datos y no con intuición. En Ica, donde está el equipo, el trabajo de campo es propio, de Parcona a Ocucaje.",
+  "/servicios/investigacion-de-mercado": "Hacemos estudios de mercado para empresas de todo el Perú, para que decidas con datos y no con intuición. El equipo está en Ica y conoce su mercado de cerca, de Parcona a Ocucaje.",
   "/servicios/seo": "Atendemos proyectos SEO de todo el Perú, y sabemos de lo que hablamos: así como llegaste tú a esta página, tus clientes también buscan. Para negocios de Ica, Subtanjalla y Chincha trabajamos además la búsqueda local.",
-  "/servicios/redes-sociales": "Gestionamos las redes de marcas de todo el Perú: contenido, comunidad y anuncios con objetivos de venta. El equipo está en Ica, así que a las marcas de Ica, La Tinguiña y Los Aquijes también les grabamos en su local.",
+  "/servicios/redes-sociales": "Gestionamos las redes de marcas de todo el Perú: contenido, comunidad y anuncios con objetivos de venta. El equipo está en Ica, cerca de las marcas de Ica, La Tinguiña y Los Aquijes.",
   "/servicios/desarrollo-web": "Desarrollamos páginas web para empresas de todo el Perú, siempre orientadas a convertir: el trabajo se hace a distancia y se entrega funcionando. El equipo está en Ica y diseña también para negocios de Ica, Chincha, Pisco, Nazca y Palpa.",
-  "/servicios/crm-automatizacion": "Implementamos CRM y automatización para equipos de venta de todo el Perú: cada lead con su seguimiento, sin importar si el asesor está en Lima o en Subtanjalla. La puesta en marcha y la capacitación se hacen a distancia; el equipo está en Ica.",
+  "/servicios/crm-automatizacion": "Implementamos CRM y automatización para equipos de venta de todo el Perú: cada lead con su seguimiento, sin importar si el asesor está en Lima o en Subtanjalla. El equipo trabaja desde Ica.",
   "/servicios/branding": "Construimos marcas para empresas de todo el Perú: identidad, voz y sistema visual que funcionan igual en un corporativo de Lima que en una bodega de Ocucaje. El equipo trabaja desde Ica.",
   "/servicios/produccion-audiovisual": "Producimos video y foto en Ica y sus provincias —de las dunas de Ocucaje a los geoglifos de Palpa y las líneas de Nazca— con spots, drone y contenido para redes, y viajamos a donde tu marca lo necesite.",
   // Producción (auditoría CON-12 y LOC-16, tarea 2.04): Ica y sus distritos, sin «Lima incluida».
@@ -75,11 +75,11 @@ const COBERTURA: Record<string, string> = {
   "/marketing-marcas-consumo": "Trabajamos la demanda de marcas de consumo de todo el Perú. En Ica y sus provincias —del comercio de Parcona a las bodegas de Chincha— sumamos el material de punto de venta y las activaciones con el mismo equipo.",
   // FALTA DATO DEL DUEÑO: un trabajo publicable de salud. Hasta entonces la
   // página no afirma experiencia en clínicas; dice qué se hace y cómo se mide.
-  "/marketing-salud": "Llevamos el marketing de clínicas y consultorios de cualquier ciudad del Perú y lo medimos en costo por paciente agendado. El equipo está en Ica.",
+  "/marketing-salud": "El marketing para clínicas y consultorios se trabaja igual para cualquier ciudad del Perú y se mide en costo por paciente agendado. El equipo está en Ica, cerca de las clínicas y consultorios de Ica, Parcona y Subtanjalla.",
   // FALTA DATO DEL DUEÑO: un trabajo publicable de agroexportación.
-  "/marketing-agroexportacion": "Trabajamos la presencia comercial de agroexportadoras de todo el corredor costero del Perú. El equipo está en Ica, tierra agroexportadora: cerca del corredor de Villacurí y Salas Guadalupe, con salida por el puerto de Pisco y San Juan de Marcona.",
+  "/marketing-agroexportacion": "La presencia comercial de una agroexportadora se trabaja a distancia, para cualquier punto del corredor costero del Perú. El equipo está en Ica, tierra agroexportadora: cerca del corredor de Villacurí y Salas Guadalupe, con salida por el puerto de Pisco y San Juan de Marcona.",
   // FALTA DATO DEL DUEÑO: un trabajo publicable de pisco y vino.
-  "/marketing-pisco-vino": "Estamos en la tierra del pisco: el equipo trabaja en Ica, a minutos de las bodegas de Subtanjalla y Ocucaje. Trabajamos la marca y la venta directa de bodegas y viñas de todo el Perú.",
+  "/marketing-pisco-vino": "Estamos en la tierra del pisco: el equipo trabaja en Ica, a minutos de las bodegas de Subtanjalla y Ocucaje. La marca y la venta directa se trabajan para bodegas y viñas de todo el Perú.",
 };
 
 /** Cobertura por defecto de lo que no depende del lugar (digital, estrategia, rubros). */

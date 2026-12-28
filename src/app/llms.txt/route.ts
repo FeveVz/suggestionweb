@@ -42,8 +42,12 @@ export function GET() {
   // Todos los casos, con el titular y la descripción de su propia página, para
   // no redactar aquí cifras que luego se separen de las publicadas. La ficha
   // de arriba ya da uno por rubro; esta es la lista completa.
-  const casos = CASOS_DETALLE.map(
-    (c) => `- [${c.h1}](${u(`/casos/${c.slug}`)}): ${c.metaDescription}`,
+  // El caso antiguo va con lo que sí está contado en su página: la cifra de
+  // S/350,000 está pendiente de confirmación del dueño y no sale de ahí.
+  const casos = CASOS_DETALLE.map((c) =>
+    c.slug === "inmobiliaria-ceinys"
+      ? `- [Ceinys: 8 lotes vendidos con S/3,000 en Meta Ads](${u(`/casos/${c.slug}`)}): 350 leads, 20 visitas a la sala de ventas y 8 lotes vendidos con S/3,000 en Meta Ads.`
+      : `- [${c.h1}](${u(`/casos/${c.slug}`)}): ${c.metaDescription}`,
   ).join("\n");
 
   const blog = BLOG_CATEGORIAS.map((c) => {
@@ -67,7 +71,7 @@ ${ciudades}
 
 ## Producción con envío a otras ciudades
 
-Producimos en Ica y despachamos por agencia de carga (flete aparte). No tenemos local en esas ciudades ni instalamos allá.
+Producimos en Ica y despachamos por agencia de carga (flete aparte). La instalación se coordina al cotizar.
 
 ${produccionCiudad}
 

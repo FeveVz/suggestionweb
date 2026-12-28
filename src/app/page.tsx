@@ -99,7 +99,7 @@ const SECTORES = [
   { title: "Marcas y consumo", result: "Demanda que termina en venta.", href: "/marketing-marcas-consumo", icon: ShoppingBag, shape: 5 },
   { title: "Salud", result: "Agenda llena de pacientes sin quemar tu presupuesto.", href: "/marketing-salud", icon: Stethoscope, shape: 4 },
   { title: "Agroexportación", result: "Presencia B2B que te pone frente al importador correcto.", href: "/marketing-agroexportacion", icon: Sprout, shape: 3 },
-  { title: "Pisco y vino", result: "Tu tradición, contada para vender dentro y fuera del país.", href: "/marketing-pisco-vino", icon: Wine, shape: 7 },
+  { title: "Pisco y vino", result: "Tu tradición, contada para vender dentro y fuera de Ica.", href: "/marketing-pisco-vino", icon: Wine, shape: 7 },
 ];
 
 // Cada caso enlaza a su página: antes las tarjetas no llevaban a ningún sitio
@@ -126,7 +126,7 @@ const FAQ = [
   },
   {
     q: "¿Cuánto cuesta trabajar con ustedes?",
-    a: "Depende de lo que necesites. Cada servicio tiene sus precios publicados en su página, desde planes mensuales hasta proyectos de una sola vez. En la consultoría cero te decimos qué conviene hacer primero y cuánto tiene sentido invertir, para que no gastes en lo que todavía no necesitas.",
+    a: "Depende de lo que necesites. Los servicios con plan fijo tienen su precio publicado en su página; imprenta, letreros, estructuras, BTL y eventos se cotizan por WhatsApp. En la consultoría cero te decimos qué conviene hacer primero y cuánto tiene sentido invertir, para que no gastes en lo que todavía no necesitas.",
   },
   {
     q: "¿Qué hace una agencia de marketing y publicidad?",
@@ -349,7 +349,7 @@ export default function Home() {
               Todo lo que hace falta para vender, en un solo equipo.
             </SectionHeading>
             <p style={{ font: "var(--fw-light) var(--fs-md)/1.55 var(--font-body)", color: "var(--text-body)", marginTop: 18, maxWidth: "36ch" }}>
-              De la estrategia a los anuncios, la web y el material en la calle. Cada servicio tiene sus precios publicados.
+              De la estrategia a los anuncios, la web y el material en la calle. Los planes tienen su precio publicado; la producción se cotiza.
             </p>
             {/* Para el que llega hasta aquí sin saber qué elegir, que es lo
                 normal: el catálogo no tiene por qué entenderlo el cliente. */}

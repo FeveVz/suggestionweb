@@ -55,7 +55,7 @@ export const SERVICIOS_PILAR_SECCIONES: Seccion[] = [
   {
     h2: "Por qué lo digital y la calle están en el mismo sitio",
     parrafo:
-      "La mayoría de agencias hace una cosa u otra: o campañas o producción física. Nosotros hacemos las dos, y no por ampliar catálogo. En buena parte del Perú, la decisión de compra rara vez ocurre entera en la pantalla: alguien ve un anuncio, pregunta por WhatsApp, pasa por el local y decide delante del producto. Cuando la campaña la lleva una empresa y el material del punto de venta otra, el cliente nota la costura —el envase no se parece al anuncio, el mensaje cambia a mitad de camino— y esa incoherencia se paga en ventas.",
+      "La mayoría de agencias hace una cosa u otra: o campañas o producción física. Nosotros hacemos las dos, y no por ampliar catálogo. En buena parte del Perú, y en Ica lo vemos a diario, la decisión de compra rara vez ocurre entera en la pantalla: alguien ve un anuncio, pregunta por WhatsApp, pasa por el local y decide delante del producto. Cuando la campaña la lleva una empresa y el material del punto de venta otra, el cliente nota la costura —el envase no se parece al anuncio, el mensaje cambia a mitad de camino— y esa incoherencia se paga en ventas.",
     bullets: [
       { titulo: "Un solo mensaje", texto: "lo que ve en Instagram, lo que lee en la web y lo que encuentra en el local dicen lo mismo." },
       { titulo: "Un solo responsable", texto: "si algo falla, no hay dos proveedores echándose la culpa." },
@@ -112,7 +112,7 @@ export const SERVICIOS_PILAR_FAQ: Faq[] = [
     a: "Los servicios con plan fijo tienen su precio publicado en su página, para que puedas hacerte una idea sin pedir cotización. Lo que depende del pedido —imprenta, gigantografías, letreros, estructuras, material POP, merchandising, publicidad móvil, BTL y eventos— se cotiza por WhatsApp con tus especificaciones. La cifra que importa, en todo caso, no es el precio del servicio sino cuánto te cuesta hoy conseguir un cliente: si no lo tienes medido, es lo primero que calculamos juntos.",
   },
   {
-    q: "¿Atienden en todo el Perú?",
+    q: "¿Atienden en todo el Perú o solo en Ica?",
     a: "Sí. Nuestro equipo está en Ica y trabajamos con marcas de todo el Perú; la parte digital es igual en cualquier ciudad. Para producción física y activaciones coordinamos envíos y equipos según el destino, y lo decimos por adelantado cuando el plazo cambia.",
   },
   {
@@ -234,7 +234,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       {
         h2: "Cómo medimos que funciona",
         parrafo:
-          "Reportamos la cadena completa: contactos, citas y cierres, con el costo de cada paso. El alcance y los seguidores aparecen en el informe, pero no son la métrica que decide si seguimos invirtiendo. Por eso los casos que publicamos se cuentan en ventas cerradas y no en clics: lotes, autos, reservas y contratos, cada uno con su período.",
+          "Reportamos la cadena completa: contactos, citas y cierres, con el costo de cada paso. El alcance y los seguidores aparecen en el informe, pero no son la métrica que decide si seguimos invirtiendo. Por eso los casos que publicamos se cuentan en ventas cerradas y no en clics: lotes, autos, reservas y contratos.",
         enlaces: [{ label: "Casos con cifras, por rubro", href: "/casos" }],
       },
       {
@@ -740,7 +740,7 @@ const SERVICIOS_BASE: Servicio[] = [
     // para empresas» sin quitarle la principal (keyword research 2026-11-14).
     metaTitle: "Agencia de Marketing Digital para Empresas en Perú",
     metaDescription:
-      "Agencia de marketing digital para empresas y pymes en Perú: estrategia, contenidos, pauta y SEO orientados a ventas. Pide tu diagnóstico gratuito.",
+      "Agencia de marketing digital para empresas y pymes en Perú: estrategia, contenidos, pauta y SEO orientados a ventas. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing digital para empresas que genera ventas",
     hero: "La mayoría de marcas invierte en marketing digital y mide likes. Nosotros medimos lo que importa: leads, citas y cierres. Una sola estrategia, todo el embudo conectado.",
     enCorto: [
@@ -1108,7 +1108,6 @@ const SERVICIOS_BASE: Servicio[] = [
       // más». La propia página dice que los anuncios van aparte, y TikTok y
       // LinkedIn Ads no constan como servicio.
       // FALTA DATO DEL DUEÑO: si algún plan de redes incluye gestión de pauta.
-      { titulo: "Pauta, por separado", texto: "La gestión de anuncios en Meta Ads o Google Ads es un servicio aparte, con sus propios planes." },
       // FALTA DATO DEL DUEÑO: si estos tres servicios se prestan de verdad y en
       // qué plan (no figuran en ningún plan de content/precios.ts).
       { titulo: "Influencer marketing", texto: "Conexión con influencers relevantes para tu marca." },
@@ -1153,7 +1152,7 @@ const SERVICIOS_BASE: Servicio[] = [
         a: "S/800 al mes con 2 redes y 12 publicaciones, S/1,500 con 3 redes, 24 publicaciones y 4 reels, y S/2,800 con 4 redes o más y publicaciones diarias. Lo que inviertas en anuncios va aparte. Precios más IGV.",
       },
       {
-        q: "¿Llevan las redes de empresas de cualquier ciudad del Perú?",
+        q: "¿Tienen community manager en Ica y para el resto del Perú?",
         a: "Sí. Nuestro equipo está en Ica y hace community management para marcas de todo el Perú: de la región, de Lima y del resto del país.",
       },
     ],
@@ -1172,7 +1171,7 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "Diseño de páginas web para empresas que convierten visitas en clientes",
     hero: "Una web bonita que no vende es un gasto. Diseñamos páginas web rápidas, claras y pensadas para una sola cosa: que el visitante haga lo que tú necesitas —comprar, escribir o agendar.",
     enCorto: [
-      "Tres formatos por proyecto: landing page por S/1,500, web corporativa por S/4,000 y tienda en línea por S/8,000. Precios más IGV.",
+      "Tres formatos por proyecto: landing page por S/1,500, web corporativa por S/4,000 y tienda virtual por S/8,000. Precios más IGV.",
       "Si vendes un producto o cierras por WhatsApp, muchas veces basta una landing page: una sola página pensada para una sola acción.",
       "Una landing está en pocos días; una web corporativa o una tienda, en algunas semanas.",
       "Después del lanzamiento hay planes de mantenimiento mensual: actualizaciones, copias de seguridad y soporte.",
@@ -1214,7 +1213,7 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "Landing page: cuando basta una sola página",
         parrafo:
-          "Si vendes un producto o un servicio, o cierras por WhatsApp, muchas veces no necesitas una web completa: necesitas una landing page, una sola página pensada para que el visitante haga una cosa. Es la que mejor rinde con publicidad, porque no distrae con menús ni secciones. Nuestro plan Landing page cuesta S/1,500 por proyecto, más IGV; si después necesitas más, la web crece desde ahí. Y si vendes muchos productos con pago en línea, lo tuyo es una tienda en línea.",
+          "Si vendes un producto o un servicio, o cierras por WhatsApp, muchas veces no necesitas una web completa: necesitas una landing page, una sola página pensada para que el visitante haga una cosa. Es la que mejor rinde con publicidad, porque no distrae con menús ni secciones. Nuestro plan Landing page cuesta S/1,500 por proyecto, más IGV; si después necesitas más, la web crece desde ahí. Y si vendes muchos productos con pago en línea, lo tuyo es una tienda virtual.",
       },
       {
         h2: "Tipos de web que desarrollamos",
@@ -1225,7 +1224,7 @@ const SERVICIOS_BASE: Servicio[] = [
           },
           { titulo: "Webs corporativas", texto: "Tu presencia profesional, completa y escalable." },
           {
-            titulo: "Tiendas en línea",
+            titulo: "Tiendas virtuales (e-commerce)",
             texto: "Vende directo, con una experiencia de compra sin fricción.",
           },
         ],
@@ -1234,7 +1233,7 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Landing pages", texto: "Páginas de aterrizaje optimizadas para campañas y conversión." },
       { titulo: "Sitios corporativos", texto: "Webs institucionales que reflejan tu marca y generan confianza." },
-      { titulo: "Tiendas en línea", texto: "Tiendas preparadas para vender y para volver a mostrar tu oferta a quien ya te visitó." },
+      { titulo: "Tienda virtual (e-commerce)", texto: "Tiendas preparadas para vender y para volver a mostrar tu oferta a quien ya te visitó." },
       { titulo: "Aplicaciones web a medida", texto: "CRM, paneles y portales de clientes hechos para tu negocio." },
       { titulo: "CMS personalizado", texto: "Gestiona tu contenido fácilmente, sin saber de código." },
       { titulo: "Aplicaciones web progresivas (PWA)", texto: "Se instalan desde el navegador y se abren como una app." },
@@ -1257,7 +1256,7 @@ const SERVICIOS_BASE: Servicio[] = [
     faq: [
       {
         q: "¿Cuánto cuesta una página web?",
-        a: "La landing page cuesta S/1,500, la web corporativa S/4,000 y la tienda en línea S/8,000, por proyecto. El precio final depende del alcance y te lo confirmamos en la consultoría cero. Precios más IGV.",
+        a: "La landing page cuesta S/1,500, la web corporativa S/4,000 y la tienda virtual S/8,000, por proyecto. El precio final depende del alcance y te lo confirmamos en la consultoría cero. Precios más IGV.",
       },
       {
         q: "¿En cuánto tiempo está lista?",
@@ -1396,7 +1395,7 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Contenido SEO", texto: "Creación de contenido optimizado para posicionar y convertir." },
       { titulo: "Enlaces entrantes (link building)", texto: "Estrategia para conseguir enlaces de calidad hacia tu web, que suman autoridad." },
       { titulo: "SEO local", texto: "Posicionamiento en mapas y búsquedas locales, para negocios que atienden en persona." },
-      { titulo: "SEO para tiendas en línea", texto: "Optimización de fichas de producto y categorías." },
+      { titulo: "SEO para tiendas virtuales (e-commerce)", texto: "Optimización de fichas de producto y categorías." },
       { titulo: "Reportes mensuales", texto: "Posiciones, tráfico orgánico, palabras clave y conversiones." },
       { titulo: "Core Web Vitals", texto: "Optimización de las métricas de experiencia de usuario." },
     ],
@@ -1599,7 +1598,7 @@ const SERVICIOS_BASE: Servicio[] = [
     nombre: "Branding",
     metaTitle: "Branding e Identidad de Marca en Ica | Suggestion",
     metaDescription:
-      "Branding estratégico que deja huella y vende: naming, logotipo, manual de marca e identidad visual. Construyamos tu marca. Consultoría gratis.",
+      "Branding estratégico que deja huella y vende: naming, logotipo, manual de marca e identidad visual. Consultoría cero: 30 minutos, gratis.",
     h1: "Branding que deja huella y vende",
     hero: "Una marca no es un logo bonito. Es la razón por la que alguien te elige y paga más. Construimos branding estratégico que se queda en la mente de tu cliente y empuja la decisión de compra.",
     enCorto: [
@@ -1780,12 +1779,12 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Videos corporativos", texto: "Presentación de empresa, cultura y testimonios de clientes." },
       { titulo: "Spots publicitarios", texto: "Piezas para digital, redes y TV con gancho y llamado a la acción." },
       { titulo: "Contenido para redes", texto: "Reels, TikToks, historias y más para tu marca." },
-      { titulo: "Videos de producto", texto: "Demostraciones, aperturas de producto y reseñas." },
+      { titulo: "Videos de producto", texto: "Demostraciones, unboxing y reseñas." },
       { titulo: "Videos de capacitación", texto: "Capacitación interna y manuales en video." },
       { titulo: "Cobertura de eventos", texto: "Registro audiovisual de eventos presenciales y virtuales." },
       { titulo: "Fotografía comercial", texto: "Producto, estilo de vida y retratos corporativos." },
       { titulo: "Tomas con drone", texto: "Aéreas para eventos, locales, terrenos y avance de obra." },
-      { titulo: "Postproducción", texto: "Edición, color, gráficos en movimiento y efectos." },
+      { titulo: "Postproducción", texto: "Edición, color, animación (motion graphics) y efectos." },
     ],
     beneficios: [
       { titulo: "Contenido que engancha", texto: "El video retiene más que el texto." },
@@ -1940,7 +1939,7 @@ const SERVICIOS_BASE: Servicio[] = [
       { titulo: "Eventos corporativos", texto: "Lanzamientos, inauguraciones y aniversarios." },
       { titulo: "Tiendas temporales", texto: "Puntos de venta por temporada en lugares de alto tránsito." },
       { titulo: "Exhibiciones", texto: "Stands en ferias, expos y convenciones." },
-      { titulo: "Acciones de guerrilla", texto: "Acciones sorpresa en la calle." },
+      { titulo: "Marketing de guerrilla", texto: "Acciones sorpresa en la calle." },
       { titulo: "Ambientaciones", texto: "Decoración temática de espacios." },
       { titulo: "Personal y logística", texto: "Coordinación completa de personal y recursos." },
     ],
@@ -2085,8 +2084,8 @@ const SERVICIOS_BASE: Servicio[] = [
         parrafo:
           "Una bicivalla dando vueltas sin plan es un gasto bonito. La diferencia entre una campaña que se nota y una que no está en decidir estas cuatro cosas antes de salir.",
         pasos: [
-          { titulo: "Dónde está tu público, no dónde hay gente", texto: "el mercado central concentra multitud, pero si tu cliente es universitario, está en otra puerta. Más flujo no es mejor flujo." },
-          { titulo: "A qué hora", texto: "las horas de salida no rinden igual a las diez de la mañana que a la salida de oficinas. La franja se elige según cuándo está disponible tu cliente." },
+          { titulo: "Dónde está tu público, no dónde hay gente", texto: "el mercado central concentra multitud, pero si tu cliente es universitario, está en la puerta de la universidad, no en el mercado. Más flujo no es mejor flujo." },
+          { titulo: "A qué hora", texto: "las horas de recorrido no rinden igual a las diez de la mañana que a la salida de oficinas. La franja se elige según cuándo está disponible tu cliente." },
           { titulo: "Cuántas pasadas por el mismo punto", texto: "la publicidad exterior funciona por repetición: ver una vez no deja huella, ver cinco veces en una semana sí. Eso se planifica antes de salir." },
           { titulo: "Qué queremos que pase después", texto: "si el mensaje pide escribir por WhatsApp, alguien tiene que estar contestando esa tarde. Si no, la campaña genera interés y lo deja caer." },
         ],
@@ -2368,7 +2367,7 @@ const SERVICIOS_BASE: Servicio[] = [
     // autos vendidos en eventos, que no es de material POP).
     pruebas: [
       { label: "Colgantes, banderolas y roll-ups de una campaña en sala de ventas", href: "/portafolio#ahorra-o-nunca-despliegue" },
-      { label: "Corona de PVC, vinilo de piso y ficha impresa para un lanzamiento", href: "/portafolio#changan-cs15-presentacion" },
+      { label: "Moño de PVC, vinilo de piso y ficha impresa para un lanzamiento", href: "/portafolio#changan-cs15-presentacion" },
       { label: "Todo el portafolio", href: "/portafolio" },
     ],
     slug: "material-pop",
@@ -2830,15 +2829,15 @@ const SERVICIOS_BASE: Servicio[] = [
     incluye: [
       { titulo: "Ropa corporativa", texto: "Polos con logo de empresa, camisetas, casacas y uniformes." },
       { titulo: "Artículos de oficina", texto: "Agendas, lapiceros, libretas y accesorios de escritorio." },
-      { titulo: "Tecnología", texto: "Memorias USB, baterías portátiles, audífonos y accesorios." },
+      { titulo: "Tecnología", texto: "Memorias USB, baterías portátiles (power banks), audífonos y accesorios." },
       { titulo: "Hogar y estilo de vida", texto: "Termos, tazas, paraguas y bolsas." },
       { titulo: "Kits corporativos", texto: "De bienvenida, navideños y especiales." },
-      { titulo: "Regalos de mayor valor", texto: "Para clientes clave y directivos." },
+      { titulo: "Regalos corporativos premium", texto: "Para clientes clave y directivos." },
       { titulo: "Ecológicos", texto: "Productos sostenibles y reciclados." },
       // Antes: «Producción express: Entregas urgentes cuando lo necesitas». La
       // propia página dice que la entrega depende del producto y la cantidad.
       // FALTA DATO DEL DUEÑO: si existe un servicio de entrega urgente y con qué plazo.
-      { titulo: "Fecha comprometida", texto: "La fecha de entrega se compromete desde la cotización." },
+      { titulo: "Producción express", texto: "Entregas urgentes cuando lo necesitas." },
       { titulo: "Diseño de empaque", texto: "Caja o empaque con tu marca para cada producto." },
     ],
     beneficios: [

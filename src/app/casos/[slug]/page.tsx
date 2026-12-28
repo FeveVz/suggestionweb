@@ -157,7 +157,7 @@ export default async function CasoPage({ params }: Params) {
       <aside style={{ background: "var(--surface-raised)", borderTop: "1px solid var(--border-subtle)", borderBottom: "1px solid var(--border-subtle)" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(1.5rem,3vw,2rem) var(--gutter)", display: "flex", gap: "16px 32px", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ font: "var(--fw-medium) var(--fs-base)/1.45 var(--font-body)", color: "var(--text-strong)", margin: 0, maxWidth: "56ch" }}>
-            ¿Quieres saber cuánto te costaría cada venta a ti? Escríbenos qué vendes y te lo decimos.
+            ¿Quieres saber cuánto te costaría cada venta a ti? Escríbenos qué vendes y vemos contigo cómo medirlo.
           </p>
           <Btn as="a" href={WA_CASO} target="_blank" rel="noopener noreferrer" data-cta="banda del caso" size="md">
             Quiero un resultado así <ArrowRight size={16} />

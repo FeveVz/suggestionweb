@@ -24,7 +24,7 @@ export const site = {
   // depende del lugar. La portada tiene su propio título y descripción, que no
   // cambian.
   description:
-    "Agencia de marketing del Perú que mide hasta la venta: estrategia, publicidad digital, web, CRM y marca para empresas de todo el país, y producción y BTL desde Ica.",
+    "Agencia de marketing del Perú que mide hasta la venta: estrategia, publicidad digital, web y CRM para empresas de todo el país, y producción y BTL desde Ica.",
   locale: "es_PE",
   lang: "es-PE",
   hreflang: "es-PE",

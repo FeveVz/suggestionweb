@@ -20,7 +20,7 @@ export const metadata: Metadata = buildMetadata({
   // distancia, no depende del lugar, y esta página no aparece en Search
   // Console para búsquedas con «Ica».
   title: "Auditoría de Marketing Gratis en 48 Horas | Suggestion",
-  description: "Te auditamos gratis el embudo de ventas: pauta, web y seguimiento. Recibes 3 mejoras accionables en 48 horas hábiles, sin compromiso. Para negocios en Perú.",
+  description: "Auditoría gratis: revisamos lo público de tu negocio (web, redes y anuncios visibles) y recibes 3 mejoras en un máximo de 48 horas hábiles. Para negocios en Perú.",
   path: "/auditoria-gratis",
   ogImage: "/assets/og2/auditoria-gratis.png",
 });
@@ -55,7 +55,7 @@ const SECCIONES: Seccion[] = [
 ];
 
 const ENTREGABLES = [
-  { Icon: Search, t: "Leemos tu embudo de ventas completo", d: "Revisamos tu pauta, tu web/redes y tu seguimiento: dónde se está escapando la venta." },
+  { Icon: Search, t: "Leemos tu embudo de ventas completo", d: "Revisamos lo público —tu web, tus redes y tus anuncios visibles— y lo que nos cuentes: dónde se está escapando la venta." },
   { Icon: Target, t: "3 mejoras accionables", d: "Las 3 cosas que más moverían tus resultados. Puedes aplicarlas con o sin nosotros." },
   { Icon: Zap, t: "En 48 horas hábiles, sin compromiso", d: "Te lo contamos en 20 minutos por videollamada o en un resumen por WhatsApp." },
 ];
@@ -72,7 +72,7 @@ export default function AuditoriaGratis() {
             Te decimos dónde se escapa tu venta. Gratis, en 48 horas.
           </h1>
           <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", margin: "22px 0 0", maxWidth: "52ch" }}>
-            Es la revisión con la que empezamos cada cuenta, aplicado a tu negocio. Si te sirve, hablamos; si no, te quedas con las mejoras.
+            Es la revisión con la que empezamos cada cuenta, aplicada a tu negocio. Si te sirve, hablamos; si no, te quedas con las mejoras.
           </p>
           <div className="hk-enter-4" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "var(--space-4)", marginTop: 40 }}>
             {ENTREGABLES.map(({ Icon, t, d }) => (

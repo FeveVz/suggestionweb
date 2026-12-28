@@ -41,7 +41,7 @@ export const CIUDADES: Ciudad[] = [
     nombre: "Ica",
     metaTitle: "Agencia de Marketing en Ica, con equipo local | Suggestion",
     metaDescription:
-      "Agencia de marketing en Ica con equipo propio de siete personas: campañas, web, imprenta, letreros, publicidad móvil y activaciones. Trabajo hecho en Ica, con fotos.",
+      "Agencia de marketing en Ica con equipo propio de siete personas: campañas, web, imprenta, letreros, publicidad móvil y activaciones hechas en Ica, con fotos.",
     h1: "Agencia de marketing en Ica",
     hero: "Aquí está el equipo: siete personas que hacen la estrategia, las campañas, la web, el diseño, el video y la producción. Por eso en Ica podemos hacer también lo que no se resuelve a distancia: imprimir, fabricar, montar y salir a la calle.",
     cta: "Agenda tu consultoría cero",

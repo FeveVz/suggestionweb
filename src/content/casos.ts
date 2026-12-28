@@ -550,7 +550,7 @@ export const CASOS_DETALLE: Caso[] = [
     solucion: [
       { titulo: "Oferta por temporada", texto: "Mensajes distintos para la temporada alta (decisión rápida) y la baja (incentivo que mueve la escapada)." },
       { titulo: "Reserva directa", texto: "La campaña llevó al huésped a reservar directo con el hotel, reduciendo la dependencia de intermediarios." },
-      { titulo: "Qué se mide", texto: "En una campaña así se mide cuánto cuesta cada reserva directa, para compararlo con la comisión de una plataforma. De este caso publicamos el número de reservas; el costo no está publicado." },
+      { titulo: "Reserva directa medida", texto: "Cada reserva directa se compara con la comisión que cobraría una plataforma. En este caso fueron 75 reservas en una sola campaña." },
     ],
     secciones: [
       {

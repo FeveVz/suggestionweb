@@ -624,7 +624,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-crear-un-logo.webp", alt: "Logo de Aura Andina aplicado en el empaque negro y cobre de Black Maca Reserve", w: 1200, h: 750 },
     date: "2026-01-14",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Los 3 caminos para crear un logo",
@@ -738,7 +738,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-crear-logo-con-ia.webp", alt: "Prompt para crear un logo con IA y cuatro variantes del logo de una panadería de ejemplo, del PNG de la IA al vector para imprimir", w: 1200, h: 750 },
     date: "2026-01-21",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Antes de abrir la IA: tu brief en tres líneas",
@@ -832,7 +832,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo: "ChatGPT y Gemini generan desde la conversación, así que son cómodas para explorar y corregir sobre la marcha; las dos entregan PNG. Canva parte de plantillas y te deja ajustar texto, colores y tipografía a mano, aunque el SVG y el fondo transparente están en Canva Pro. Si necesitas el vector desde el principio, hay herramientas que lo generan directamente: las comparamos en la guía de las mejores IA para crear logos.",
         enlaces: [
           {
-            label: "Las mejores IA para crear logos en 2027",
+            label: "Las mejores IA para crear logos en 2026",
             href: "/blog/ia-automatizacion/mejores-ia-para-crear-logos",
           },
         ],
@@ -920,7 +920,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Existen vectorizadores automáticos y funcionan razonablemente con trazos simples. Con dibujos complejos, degradados o texturas el resultado queda sucio y con cientos de puntos imposibles de editar. En la práctica, lo que se hace es redibujarlo tomando el archivo de IA como referencia.",
       },
     ],
-    cierre: "En Suggestion usamos la IA para explorar rumbos y un diseñador cierra el logo, con sus archivos vectoriales y su manual básico. Es el plan Inicial de branding: S/1,800, pago único más IGV.",
+    cierre: "En Suggestion usamos la IA para explorar rumbos y un diseñador cierra el logo. Es el plan Inicial de branding: S/1,800, pago único más IGV, con concepto, paleta, tipografías y manual básico.",
     moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["mejores-ia-para-crear-logos", "como-crear-un-logo", "cuanto-cuesta-un-logotipo-en-peru"],
   },
@@ -940,7 +940,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-que-es-rebranding.webp", alt: "Diferencia entre un refresh, que actualiza el logo y conserva el nombre, y un rebranding total, que cambia el nombre y la identidad", w: 1200, h: 750 },
     date: "2026-01-28",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Qué es un rebranding",
@@ -1038,7 +1038,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Qué es el Marketing Digital y Cómo Funciona | Suggestion",
     description:
-      "Qué es el marketing digital, cómo funciona y qué canales lo componen. Guía 2027 para que dejes de medir likes y empieces a medir ventas.",
+      "Qué es el marketing digital, cómo funciona y qué canales lo componen. Guía 2026 para que dejes de medir likes y empieces a medir ventas.",
     h1: "Qué es el marketing digital y cómo funciona",
     excerpt:
       "El marketing digital es usar canales digitales —buscador, redes, web, WhatsApp, correo— para atraer clientes, convertirlos y fidelizarlos. Suena simple, pero la mayoría lo hace mal por una razón: mide likes en vez de ventas. Aquí va lo que cuesta empezar en Perú y lo que puedes esperar.",
@@ -1179,7 +1179,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "La cuenta es ventas que quieres, entre tu tasa de cierre, por tu costo por lead. Con 10 ventas al mes, 1 cierre de cada 5 leads y S/15 por lead, la pauta base es S/750.",
       "Meta necesita unos 50 eventos de optimización por semana en cada conjunto de anuncios para salir de la fase de aprendizaje. Si tu presupuesto no llega, optimiza por un evento más frecuente.",
       "En Perú el costo por lead va de S/3 a S/40 según el rubro (rangos de mercado de octubre de 2026, sin la gestión).",
-      "La gestión se paga aparte de la inversión en anuncios: en Suggestion cuesta S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas.",
+      "La gestión se paga aparte de la inversión en anuncios: en Suggestion cuesta S/800, S/1,500 o S/3,000 al mes más IGV.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-invertir-en-ads-peru.webp", alt: "Cálculo del presupuesto de publicidad desde la meta: 10 ventas, 20 % de cierre, 50 leads a S/15 cada uno, S/750 de pauta al mes", w: 1200, h: 750 },
     date: "2026-02-11",
@@ -1205,9 +1205,9 @@ export const BLOG_POSTS: BlogPost[] = [
           "Google Ads captura demanda existente (gente que ya busca lo que vendes): ideal para servicios e intención alta. Meta Ads genera demanda (interrumpe con una oferta atractiva): ideal para productos y captación masiva. La mayoría de negocios necesita ambos, en proporciones según su caso.",
       },
       {
-        h2: "La métrica que importa: cuánto te cuesta cada venta",
+        h2: "La métrica que importa: el costo por venta (y el ROAS)",
         parrafo:
-          "No preguntes «¿cuánto gasto?» sino «¿cuánto me cuesta cada venta y cuánto me deja?». Dos referencias medidas, de rubros distintos: en venta de lotes, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026); en consumo, 15 contratos con S/2,500 de pauta, S/167 por contrato. El monto importa menos que saber qué devolvió.",
+          "No preguntes «¿cuánto gasto?» sino «¿cuánto me cuesta cada venta y cuánto me deja?»: eso es lo que mide el ROAS, el retorno por cada sol invertido. Dos referencias medidas, de rubros distintos: en venta de lotes, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026); en consumo, 15 contratos con S/2,500 de pauta, S/167 por contrato. El monto importa menos que saber qué devolvió.",
         enlaces: [
           { label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" },
           { label: "Caso Granjas Bonanza: 15 contratos con S/2,500 de pauta", href: "/casos/granjas-bonanza" },
@@ -1268,7 +1268,7 @@ export const BLOG_POSTS: BlogPost[] = [
             ["CPC en campañas de tráfico", "de S/0.20 a S/0.70", "Lo que cuesta cada clic hacia tu web"],
             ["CPC general", "de S/0.30 a S/1.50", "Varía mucho con el objetivo de campaña"],
             ["Costo por lead", "de S/3 a S/40", "Lo que cuesta un contacto registrado"],
-            ["CPM en rubros competidos (educación, seguros)", "de S/15 a S/25", "Precio alto y mucha competencia por el mismo público"],
+            ["CPM en rubros competidos (educación, seguros)", "de S/15 a S/25", "Productos de precio alto y mucha competencia por el mismo público"],
             ["CPM en consumo masivo (restaurantes, ropa)", "de S/5 a S/12", "Público amplio y menos pujas por el mismo espacio: por eso puede quedar por debajo del rango habitual"],
           ],
           nota: "Rangos publicados por otras agencias del Perú, consultados el 4 de octubre de 2026. Son costos de medios —lo que se le paga a la plataforma—, sin incluir la gestión. La gestión de Suggestion se cobra aparte: S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas.",
@@ -1345,7 +1345,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-crear-una-pagina-web.webp", alt: "Página web de ejemplo con una sola acción principal y las tres Core Web Vitals con sus umbrales: LCP, INP y CLS", w: 1200, h: 750 },
     date: "2026-02-18",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Opción 1: hacerla tú (Wix, WordPress, etc.)",
@@ -1564,9 +1564,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "mejores-ia-para-crear-logos",
     categoria: "ia-automatizacion",
-    title: "Mejores IA para Crear Logos en 2027: 7 Opciones | Suggestion",
+    title: "Mejores IA para Crear Logos en 2026: 7 Opciones | Suggestion",
     description: "7 IA para crear logos revisadas en noviembre de 2026: ChatGPT, Gemini, Ideogram, Recraft, Illustrator, Canva y Looka. Cuáles son gratis y cuáles dan vector.",
-    h1: "Las mejores IA para crear logos en 2027 y qué entrega cada una",
+    h1: "Las mejores IA para crear logos en 2026 y qué entrega cada una",
     excerpt: "Hay decenas de IA que prometen un logo en segundos. Estas son siete que vale la pena conocer: qué hace bien cada una, cuáles tienen plan gratis y cuáles entregan el archivo vectorial que vas a necesitar el día que imprimas.",
     enCorto: [
       "Para explorar ideas gratis, ChatGPT y Gemini; si el logo lleva el nombre escrito, Ideogram; si necesitas el archivo en vector, Recraft o Illustrator; y para algo listo en una tarde, Canva o Looka.",
@@ -1732,7 +1732,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Es posible, sobre todo con plantillas y con estilos muy pedidos dentro de un mismo rubro. Estas herramientas se entrenan con lo que ya existe y tienden a repetir patrones. Una búsqueda inversa por imagen antes de adoptarlo cuesta dos minutos y evita un problema caro.",
       },
     ],
-    cierre: "En Suggestion usamos la IA para explorar y un diseñador cierra el logo, con el archivo vectorial que vas a necesitar el día que imprimas. Es el plan Inicial de branding: S/1,800, pago único más IGV.",
+    cierre: "En Suggestion usamos la IA para explorar y un diseñador cierra el logo. Es el plan Inicial de branding: S/1,800, pago único más IGV, con concepto, paleta, tipografías y manual básico.",
     moneyPage: { label: "Ver planes y precios de branding", href: "/servicios/branding" },
     relacionados: ["crear-logo-con-ia", "cuanto-cuesta-un-logotipo-en-peru", "como-crear-un-logo"],
   },
@@ -1758,7 +1758,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-que-es-un-lead.webp", alt: "Un formulario con nombre y teléfono convertido en un lead con origen, interés, plazo, responsable y calificación A", w: 1200, h: 750 },
     date: "2026-03-04",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "¿Qué es un lead, en palabras simples?",
@@ -1867,7 +1867,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Ninguno de los dos por sí solo. Lo que importa es cuántos terminan comprando. Un lead más caro que cierra con frecuencia sale más barato que diez que solo consumen el tiempo de tu equipo. Mide el costo por venta.",
       },
     ],
-    cierre: "Si tus leads se están enfriando entre WhatsApp, correos y cuadernos, el problema está en el proceso. Eso se ordena: en Suggestion implementamos el CRM y el seguimiento con tu equipo. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    cierre: "Si tus leads se están enfriando entre WhatsApp, correos y cuadernos, el problema está en el proceso. Eso se ordena: en Suggestion implementamos el CRM y el seguimiento con tu equipo.",
     moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-embudo-de-ventas", "como-automatizar-whatsapp", "que-es-el-marketing-digital"],
   },
@@ -1876,7 +1876,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "psicologia-de-mercado",
     title: "Qué es el Neuromarketing y Cómo Aplicarlo | Suggestion",
     description:
-      "Qué es el neuromarketing, cómo funciona y 6 sesgos para aplicarlo en tu negocio sin manipular. La ciencia detrás de por qué la gente compra.",
+      "Qué es el neuromarketing, cómo funciona y 6 técnicas (sesgos) para aplicarlo en tu negocio sin manipular. La ciencia detrás de por qué la gente compra.",
     h1: "Qué es el neuromarketing y cómo usarlo para vender más",
     excerpt:
       "El neuromarketing estudia cómo decide el cerebro de tu cliente: no lo que dice que decide, sino lo que realmente hace. Es un campo con mucha evidencia útil y también con mucho charlatán, así que aquí va la versión honesta: qué sirve, qué no, y qué puedes aplicar sin un laboratorio.",
@@ -1997,7 +1997,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-cpl-vs-roas.webp", alt: "CPL y ROAS con ejemplo: S/1,000 entre 50 leads da un CPL de S/20; S/5,000 en ventas entre S/1,000 invertidos da un ROAS de 5", w: 1200, h: 750 },
     date: "2026-03-18",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Qué es el CPL (costo por lead)",
@@ -2677,7 +2677,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-marketing-para-restaurantes.webp", alt: "Tarjeta de mesa con QR para pedir reseñas, la semana con martes a jueves destacados y los números que mide un restaurante", w: 1200, h: 750 },
     date: "2026-04-29",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Estrategias que funcionan",
@@ -2987,10 +2987,10 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "ia-en-el-marketing",
     categoria: "ia-automatizacion",
-    title: "IA en el Marketing: Qué Sí Funciona en 2027 | Suggestion",
+    title: "IA en el Marketing: Qué Sí Funciona en 2026 | Suggestion",
     description:
-      "Qué usos de la IA en marketing dan resultados reales y cuáles son ruido, por dónde empezar y qué cuidar con los datos de tus clientes. Guía 2027.",
-    h1: "IA en el marketing: qué sí funciona en 2027 (y qué es ruido)",
+      "Qué usos de la IA en marketing dan resultados reales y cuáles son ruido, por dónde empezar y qué cuidar con los datos de tus clientes. Guía 2026.",
+    h1: "IA en el marketing: qué sí funciona en 2026 (y qué es ruido)",
     excerpt:
       "La IA está en todos los discursos de marketing, pero no todo lo que brilla vende. Aquí separamos lo que mueve resultados de lo que solo suena moderno.",
     enCorto: [
@@ -3095,7 +3095,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "inmobiliario",
     title: "Marketing Inmobiliario: Ejemplos que Venden | Suggestion",
     description:
-      "Ejemplos de marketing inmobiliario y un caso medido: 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote.",
+      "Ejemplos de marketing inmobiliario que generan citas y ventas: mensajes, formatos y un caso real medido en lotes vendidos, con su costo de publicidad por lote.",
     h1: "Marketing inmobiliario: ejemplos de campañas que sí venden lotes",
     excerpt:
       "Los mejores ejemplos de marketing inmobiliario tienen algo en común: venden valorización, oportunidad y futuro. Aquí van los ángulos que funcionan y un caso real con sus cifras.",
@@ -3120,7 +3120,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Un caso real",
         parrafo:
-          "Grupo Inmobiliario Ceinys, del 26 de agosto al 29 de septiembre de 2026: con S/4,149.21 en Meta Ads, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). En esos 35 días se cerraron 25 lotes en total; 7 venían de cartera anterior y no se cuentan. En una campaña anterior del mismo cliente, S/3,000 en Meta Ads trajeron 350 leads, 20 visitas y 8 lotes vendidos. En las dos, la clave no fue solo el anuncio: fue segmentar bien, registrar de dónde vino cada contacto y un seguimiento que no dejó enfriar al interesado.",
+          "Grupo Inmobiliario Ceinys, del 26 de agosto al 29 de septiembre de 2026: con S/4,149.21 en Meta Ads, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). En esos 35 días se cerraron 25 lotes en total; 7 venían de cartera anterior y no se cuentan. En una campaña anterior del mismo cliente, S/3,000 en Meta Ads trajeron 350 leads, 20 visitas y 8 lotes vendidos. En la de septiembre, la clave no fue solo el anuncio: fue segmentar bien, registrar el origen de los contactos y un seguimiento que no dejó enfriar al interesado.",
         enlaces: [
           { label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" },
           { label: "Caso Ceinys: 350 leads, 20 visitas y 8 lotes con S/3,000", href: "/casos/inmobiliaria-ceinys" },
@@ -3283,7 +3283,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Caso real: 18 lotes cerrados a S/230.51 de publicidad por lote",
         parrafo:
-          "Grupo Inmobiliario Ceinys, venta de lotes, del 26 de agosto al 29 de septiembre de 2026: con S/4,149.21 en Meta Ads, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). En el período se cerraron 25 lotes en total; 7 los cerró gente que ya estaba en cartera y por eso no entran en la cuenta. La campaña en Meta y el CRM usaron el mismo nombre de campaña, así que el origen de cada contacto quedó escrito al crearlo, y el reporte cruzó lo que dice Meta con lo que dice el CRM. En una campaña anterior del mismo cliente, de 350 interesados solo 20 llegaron a la visita y se vendieron 8 lotes con S/3,000: lo que cuenta es lo que haces con los contactos.",
+          "Grupo Inmobiliario Ceinys, venta de lotes, del 26 de agosto al 29 de septiembre de 2026: con S/4,149.21 en Meta Ads, 18 lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote (resultado medido al 29 de septiembre de 2026). En el período se cerraron 25 lotes en total; 7 los cerró gente que ya estaba en cartera y por eso no entran en la cuenta. La campaña en Meta y el campo de campaña del CRM comparten la misma estructura, así que en la mayoría de los casos el origen quedó escrito en el lead al crearlo, y el reporte cruzó lo que dice Meta con lo que dice el CRM. En una campaña anterior del mismo cliente, de 350 interesados solo 20 llegaron a la visita y se vendieron 8 lotes con S/3,000: lo que cuenta es lo que haces con los contactos.",
         enlaces: [{ label: "Caso Ceinys: 18 lotes cerrados a S/230.51 de publicidad por lote", href: "/casos/ceinys-septiembre-2026" }],
       },
       {
@@ -3366,7 +3366,7 @@ export const BLOG_POSTS: BlogPost[] = [
         h2: "Ejemplo 3: el evento que sale con autos firmados",
         foto: propia("/assets/blog/exhibicion-camioneta-plaza-ica.webp", 1100, 825, "Camioneta Mitsubishi L200 exhibida de noche en la Plaza de Armas de Ica, con público y el escenario del aniversario de la ciudad al fondo", "Exhibición de Autoniza en la Plaza de Armas de Ica, durante el aniversario de la ciudad (junio de 2026)."),
         parrafo:
-          "Un día de puertas abiertas no vende solo. Vende la convocatoria previa: dos semanas de pauta dirigida a un perfil con intención y capacidad, más una condición que solo existe ese día. Con Autoniza, en Ica, así salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio.",
+          "Un día de puertas abiertas no vende solo. Vende la convocatoria previa: dos semanas de pauta dirigida a un perfil con intención y capacidad, más una condición que solo existe ese día. Con Autoniza, en Ica, así salieron 3 autos vendidos el 22 de mayo y 5 el 25 de junio de 2026.",
         bullets: [
           { titulo: "Qué se hace", texto: "invitación pagada con registro previo, recordatorio el día anterior y la oferta del día por escrito." },
           { titulo: "Por qué funciona", texto: "la fecha límite es verdadera y el cliente ya está frente al auto. Del interés a la firma queda una tarde." },
@@ -3437,7 +3437,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Los eventos en concesionario venden o solo llenan de gente?",
-        a: "Venden si la convocatoria está segmentada y hay una condición que solo existe ese día. Autoniza cerró 3 unidades el 22 de mayo y 5 el 25 de junio con ese esquema. Sin convocatoria previa, un evento es un gasto en toldo y bocaditos.",
+        a: "Venden si la convocatoria está segmentada y hay una condición que solo existe ese día. Autoniza cerró 3 unidades el 22 de mayo y 5 el 25 de junio de 2026 con ese esquema. Sin convocatoria previa, un evento es un gasto en toldo y bocaditos.",
       },
       {
         q: "¿Cuántos leads necesito para vender un vehículo?",
@@ -3638,7 +3638,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Qué hacer con el lead en los primeros minutos",
         parrafo:
-          "El mejor anuncio sin seguimiento rinde la mitad. La ventana es corta: el interesado consulta a tres o cuatro concesionarios la misma tarde, y quien contesta primero se queda con la visita. Lo mínimo que tiene que estar resuelto antes de prender la pauta: alguien que conteste por WhatsApp antes de cinco minutos y un primer mensaje que proponga dos horarios concretos para la prueba de manejo. Cómo calificar sin espantar, cuántas veces insistir y por qué el seguimiento vale más que el volumen lo contamos en el artículo de leads para concesionarios.",
+          "El mejor anuncio sin seguimiento rinde a medias. La ventana es corta: el interesado consulta a tres o cuatro concesionarios la misma tarde, y quien contesta primero se queda con la visita. Lo mínimo que tiene que estar resuelto antes de prender la pauta: alguien que conteste por WhatsApp antes de cinco minutos y un primer mensaje que proponga dos horarios concretos para la prueba de manejo. Cómo calificar sin espantar, cuántas veces insistir y por qué el seguimiento vale más que el volumen lo contamos en el artículo de leads para concesionarios.",
         enlaces: [{ label: "Leads para concesionarios que sí cierran", href: "/blog/automotriz/leads-para-concesionarios" }],
       },
       {
@@ -3852,7 +3852,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Qué mira un importador antes de responderte",
         parrafo:
-          "El comprador internacional hace un filtro antes de contestar un solo correo, y la hace con lo que encuentra online. No busca inspiración: busca motivos para descartarte rápido y quedarse con una lista corta. Esto es lo que revisa, más o menos en este orden.",
+          "El comprador internacional hace un filtro antes de contestar un solo correo, y lo hace con lo que encuentra online. No busca inspiración: busca motivos para descartarte rápido y quedarse con una lista corta. Esto es lo que revisa, más o menos en este orden.",
         pasos: [
           { titulo: "Que la empresa exista y sea seria", texto: "web propia con dominio corporativo, correos que no sean gratuitos, datos formales y presencia coherente. Un correo de Gmail y un Facebook desactualizado bastan para quedar fuera." },
           { titulo: "Certificaciones vigentes y a la vista", texto: "Global G.A.P., HACCP, BRC, orgánico, comercio justo. No en un PDF que hay que pedir: visibles en la web, con su fecha." },
@@ -3946,7 +3946,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "Cuánto cuesta una gigantografía en Perú",
         parrafo:
-          "El precio se cotiza por metro cuadrado y baja cuanto más metros pidas: imprimir dos metros sueltos sale bastante más caro por metro que imprimir treinta del mismo material. En Suggestion no hay una lista de precios publicada: cada pedido se cotiza por WhatsApp con medidas, material, cantidad y fecha de entrega. Estos son los rangos que publican otras imprentas del Perú, para que sepas en qué orden de cifras te mueves.",
+          "El precio se cotiza por metro cuadrado y baja cuanto más metros pidas: imprimir dos metros sueltos sale bastante más caro por metro que imprimir treinta del mismo material. Estos son los rangos del mercado peruano.",
         tabla: {
           cabeceras: ["Material", "Precio por m²"],
           filas: [
@@ -4044,7 +4044,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "¿Cuánto está una gigantografía por metro?",
-        a: "Se cobra por metro cuadrado: el precio de una gigantografía es su área, ancho por alto, por la tarifa del material. En octubre de 2026 el mercado peruano iba desde unos S/18 por m² en lona de interior hasta S/120 en acabados premium, según fichas de producto con precio listado y referencias publicadas por proveedores del rubro. Una de 3 × 1 m tiene 3 m². En Suggestion el precio sale de la cotización por WhatsApp.",
+        a: "Se cobra por metro cuadrado: el precio de una gigantografía es su área, ancho por alto, por la tarifa del material. En octubre de 2026 el mercado peruano iba desde unos S/18 por m² en lona de interior hasta S/120 en acabados premium, según fichas de producto con precio listado y referencias publicadas por proveedores del rubro. Una de 3 × 1 m tiene 3 m².",
       },
       {
         q: "¿Cuáles son los tamaños de gigantografías más pedidos?",
@@ -4679,7 +4679,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         dato: {
           cifra: "El troquel",
-          texto: "es el costo de arranque que explica por qué un tiraje corto parece caro. Se paga una vez y sirve para las reposiciones siguientes: si prevés repetir la pieza, pide por escrito que el troquel queda a tu nombre y dónde se guarda.",
+          texto: "es el costo de arranque que explica por qué un tiraje corto parece caro. Se paga una vez y sirve para las reposiciones siguientes: si prevés repetir la pieza, pide por escrito que el troquel quede a tu nombre y dónde se guarda.",
         },
       },
       {
@@ -4847,41 +4847,22 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "cuanto-cuesta-una-pagina-web-en-peru",
     categoria: "conversion",
-    title: "Cuánto Cuesta una Página Web en Perú 2027 | Suggestion",
+    title: "Cuánto Cuesta una Página Web en Perú 2026 | Suggestion",
     description:
-      "En Suggestion: landing page S/1,500, web corporativa S/4,000 y tienda en línea S/8,000, más IGV. Los rangos del mercado y lo que se paga aparte.",
+      "Rangos del mercado peruano por tipo de web: landing desde S/300, corporativa desde S/2,000, tienda desde S/2,500. Qué mueve el precio y cuánto cobra Suggestion.",
     h1: "Cuánto cuesta una página web en Perú",
     excerpt:
       "«Depende» es cierto, pero no sirve de nada. Estos son los precios de Suggestion, los rangos del mercado peruano, qué entra en cada uno y qué se paga aparte aunque nadie te lo diga al cotizar.",
     enCorto: [
-      "En Suggestion una landing page cuesta S/1,500, una web corporativa S/4,000 y una tienda en línea S/8,000, por proyecto y más IGV.",
       "En el mercado peruano, en octubre de 2026, una landing de una sola página iba desde unos S/300 y una web informativa desde S/800; una corporativa llegaba a S/10,000 y una tienda virtual a S/15,000 (rangos publicados por otras agencias).",
+      "En Suggestion una landing page cuesta S/1,500, una web corporativa S/4,000 y una tienda en línea S/8,000, por proyecto y más IGV.",
       "Lo que mueve el precio son las integraciones (pagos, CRM, reservas) y quién hace los textos y las fotos.",
       "Construir no es lo mismo que tener: el dominio y el hosting se pagan cada año, y tienen que quedar a nombre de tu empresa.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-una-pagina-web-en-peru.webp", alt: "Precios de una página web en Perú: landing desde S/300, web informativa desde S/800, corporativa desde S/2,000 y tienda virtual desde S/2,500", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-12-28",
-    whatsappEnCorto: {
-      label: "¿Quieres saber cuánto costaría tu web? Escríbenos por WhatsApp",
-      mensaje: "Hola Suggestion, leí cuánto cuesta una página web. Quiero saber cuánto costaría la mía. Rubro: … Qué tiene que hacer la web: …",
-    },
     secciones: [
-      {
-        h2: "Lo que cobra Suggestion por una página web",
-        parrafo:
-          "Son tres planes por proyecto, con precio publicado. El precio final depende del alcance y lo confirmamos antes de empezar.",
-        tabla: {
-          cabeceras: ["Plan", "Precio por proyecto", "Qué incluye"],
-          filas: [
-            ["Landing page", "S/1,500", "Diseño adaptado al celular, formulario de contacto, SEO básico y una revisión"],
-            ["Web corporativa", "S/4,000", "Diseño personalizado, gestor de contenidos, SEO técnico, formularios y capacitación"],
-            ["Tienda en línea", "S/8,000", "Catálogo, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte"],
-          ],
-          nota: "Precios de Suggestion, más IGV. El dominio y el hosting se pagan cada año, como se explica más abajo.",
-        },
-        enlaces: [{ label: "Planes y precios de desarrollo web", href: "/servicios/desarrollo-web" }],
-      },
       {
         h2: "Los rangos del mercado peruano",
         parrafo:
@@ -4898,6 +4879,21 @@ export const BLOG_POSTS: BlogPost[] = [
           nota: "Rangos publicados por otras agencias y estudios web del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización.",
         },
         enlaces: [{ label: "Cuánto cuesta una tienda virtual en Perú", href: "/blog/conversion/cuanto-cuesta-una-tienda-virtual-en-peru" }],
+      },
+      {
+        h2: "Lo que cobra Suggestion por una página web",
+        parrafo:
+          "Son tres planes por proyecto, con precio publicado. El precio final depende del alcance y lo confirmamos antes de empezar.",
+        tabla: {
+          cabeceras: ["Plan", "Precio por proyecto", "Qué incluye"],
+          filas: [
+            ["Landing page", "S/1,500", "Diseño adaptado al celular, formulario de contacto, SEO básico y una revisión"],
+            ["Web corporativa", "S/4,000", "Diseño personalizado, gestor de contenidos, SEO técnico, formularios y capacitación"],
+            ["Tienda en línea", "S/8,000", "Catálogo, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte"],
+          ],
+          nota: "Precios de Suggestion, más IGV. El dominio y el hosting se pagan cada año, como se explica más abajo.",
+        },
+        enlaces: [{ label: "Planes y precios de desarrollo web", href: "/servicios/desarrollo-web" }],
       },
       {
         h2: "Lo que mueve el precio no es lo que crees",
@@ -4975,39 +4971,20 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Cuánto Cobra una Agencia de Marketing en Perú | Suggestion",
     description:
-      "Suggestion cobra S/1,500, S/2,500 o S/4,500 al mes más IGV por marketing digital. Los modelos de cobro, los rangos del mercado y por qué la pauta va aparte.",
+      "Modelos de cobro y rangos del mercado peruano desde S/1,500 al mes, por qué el fee no incluye la pauta y los planes de Suggestion, desde S/1,500 más IGV.",
     h1: "Cuánto cobra una agencia de marketing digital en Perú",
     excerpt:
       "Hay una confusión que arruina más relaciones entre cliente y agencia que ninguna otra, y aparece en la primera reunión: creer que el honorario que le pagas a la agencia es lo que se va a invertir en publicidad.",
     enCorto: [
-      "Los planes de marketing digital de Suggestion cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV, con el alcance escrito; la inversión en anuncios va aparte.",
       "En octubre de 2026, el mercado formal peruano iba de unos S/1,500 al mes por un community manager júnior con una red a S/60,000 en un servicio integral amplio de agencia, antes de IGV.",
+      "Los planes de marketing digital de Suggestion cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV, con el alcance escrito; la inversión en anuncios va aparte.",
       "Cuando la agencia cobra un porcentaje de la inversión en pauta, la comisión habitual va de 12 % a 18 %, según el monto invertido.",
       "El honorario de la agencia no incluye la publicidad: pide el honorario y la inversión en anuncios en líneas separadas, y el alcance mensual por escrito para comparar propuestas.",
     ],
-    whatsappEnCorto: {
-      label: "¿Quieres saber qué plan corresponde a tu negocio? Escríbenos por WhatsApp",
-      mensaje: "Hola Suggestion, leí cuánto cobra una agencia de marketing digital. Quiero saber qué plan corresponde a mi negocio. Rubro: … Qué necesito: …",
-    },
     imagen: { src: "/assets/blog/hero-cuanto-cobra-una-agencia-de-marketing-digital-en-peru.webp", alt: "Lo que cobra al mes un community manager o una agencia de marketing en Perú, de S/1,500 a S/60,000, y la comisión de 12 a 18 % sobre la pauta", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-12-28",
     secciones: [
-      {
-        h2: "Lo que cobra Suggestion",
-        parrafo:
-          "Suggestion cobra un monto fijo al mes por un alcance escrito: cuántas redes, cuántas publicaciones y cuántas campañas. La inversión en anuncios va aparte y se le paga a la plataforma.",
-        tabla: {
-          cabeceras: ["Plan de marketing digital", "Precio al mes", "Alcance"],
-          filas: [
-            ["Inicial", "S/1,500", "2 redes sociales, 8 publicaciones al mes y reporte mensual"],
-            ["Profesional", "S/2,500", "4 redes sociales, 15 publicaciones al mes, una campaña publicitaria y reporte quincenal"],
-            ["Empresa", "S/4,500", "Varias campañas, SEO avanzado y reunión semanal"],
-          ],
-          nota: "Precios de Suggestion, más IGV, sin la inversión en anuncios. Son planes de alcance cerrado, no un equipo completo a disposición: por eso cuestan menos que el servicio integral de agencia que aparece más abajo en la tabla del mercado.",
-        },
-        enlaces: [{ label: "Planes y precios de marketing digital", href: "/servicios/marketing-digital" }],
-      },
       {
         h2: "Los tres modelos de cobro",
         parrafo:
@@ -5015,7 +4992,7 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Modelo", "Cómo funciona", "A quién le conviene"],
           filas: [
-            ["Honorario mensual fijo", "Un monto acordado por un alcance definido", "Quien quiere previsibilidad y un equipo disponible"],
+            ["Fee mensual fijo (honorario)", "Un monto acordado por un alcance definido", "Quien quiere previsibilidad y un equipo disponible"],
             ["Porcentaje sobre la inversión", "La agencia cobra un porcentaje de lo que se gasta en pauta", "Cuentas con inversión alta y estable"],
             ["Por proyecto", "Un monto cerrado por un entregable concreto", "Trabajos acotados: una web, una campaña, un plan"],
           ],
@@ -5045,7 +5022,22 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       },
       {
-        h2: "El honorario no incluye la pauta",
+        h2: "Lo que cobra Suggestion",
+        parrafo:
+          "Suggestion cobra un monto fijo al mes por un alcance escrito: cuántas redes, cuántas publicaciones y cuántas campañas. La inversión en anuncios va aparte y se le paga a la plataforma.",
+        tabla: {
+          cabeceras: ["Plan de marketing digital", "Precio al mes", "Alcance"],
+          filas: [
+            ["Inicial", "S/1,500", "2 redes sociales, 8 publicaciones al mes y reporte mensual"],
+            ["Profesional", "S/2,500", "4 redes sociales, 15 publicaciones al mes, una campaña publicitaria y reporte quincenal"],
+            ["Empresa", "S/4,500", "Varias campañas, SEO avanzado y reunión semanal"],
+          ],
+          nota: "Precios de Suggestion, más IGV, sin la inversión en anuncios. El alcance de cada plan está en la página del servicio.",
+        },
+        enlaces: [{ label: "Planes y precios de marketing digital", href: "/servicios/marketing-digital" }],
+      },
+      {
+        h2: "El fee (honorario) no incluye la pauta",
         parrafo:
           "Es la confusión más cara del rubro y conviene desmontarla antes de firmar nada. Lo que le pagas a la agencia es por el trabajo: estrategia, creatividades, configuración, optimización y reportes. Lo que se gasta en Meta o en Google es dinero que va directo a la plataforma y que no entra en el bolsillo de nadie más. Son dos partidas distintas y las dos salen de tu presupuesto.",
         bullets: [
@@ -5075,10 +5067,10 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cobra una agencia de marketing digital en Perú?",
-        a: "En octubre de 2026, el mercado formal iba desde unos S/1,500 mensuales por un community manager júnior llevando una red, hasta S/60,000 en un servicio integral amplio de agencia. El rango habitual de un servicio integral de agencia para mediana empresa arrancaba entre S/8,000 y S/15,000 mensuales, antes de IGV y sin contar la inversión en pauta. Los planes de marketing digital de Suggestion, de alcance cerrado, cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV.",
+        a: "En octubre de 2026, el mercado formal iba desde unos S/1,500 mensuales por un community manager júnior llevando una red, hasta S/60,000 en un servicio integral amplio de agencia. El rango habitual de un servicio integral de agencia para mediana empresa arrancaba entre S/8,000 y S/15,000 mensuales, antes de IGV y sin contar la inversión en pauta. Los planes de marketing digital de Suggestion, cuestan S/1,500, S/2,500 y S/4,500 al mes más IGV.",
       },
       {
-        q: "¿El honorario de la agencia incluye el presupuesto de publicidad?",
+        q: "¿El fee de la agencia incluye el presupuesto de publicidad?",
         a: "Normalmente no, y es la confusión más cara del rubro. El honorario paga el trabajo de la agencia; la inversión en anuncios va directo a Meta o a Google y sale aparte de tu bolsillo. Pide siempre las dos cifras en líneas separadas de la propuesta.",
       },
       {
@@ -5101,26 +5093,36 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "cuanto-cuesta-un-logotipo-en-peru",
     categoria: "marca",
-    title: "Cuánto Cuesta un Logotipo en Perú 2027 | Suggestion",
+    title: "Cuánto Cuesta un Logotipo en Perú 2026 | Suggestion",
     description:
-      "En Suggestion, el logo con paleta, tipografías y manual básico cuesta S/1,800 más IGV. Los rangos del mercado, de S/800 a S/25,000, y qué archivos exigir.",
+      "Rangos del mercado peruano, de S/800 a S/25,000, y qué entra en cada uno. Logo o identidad, qué archivos exigir y el plan de Suggestion: S/1,800 más IGV.",
     h1: "Cuánto cuesta un logotipo en Perú",
     excerpt:
       "Entre una cotización de S/800 y una de S/25,000 no hay un estafador y un honesto: hay dos trabajos completamente distintos que se llaman igual.",
     enCorto: [
-      "En Suggestion el logotipo va dentro del plan Inicial de branding: S/1,800, pago único más IGV, con concepto de marca, paleta de colores, tipografías y manual básico.",
       "En noviembre de 2026, un logo en Perú iba de S/800 a S/2,500 con un freelance o estudio pequeño, y de S/3,500 a S/9,000 en un estudio o agencia pequeña con investigación y manual básico (rangos publicados por otras agencias).",
+      "En Suggestion el logotipo va dentro del plan Inicial de branding: S/1,800, pago único más IGV, con concepto de marca, paleta de colores, tipografías y manual básico.",
       "La diferencia de precio no está en el dibujo: está en la investigación previa y en el sistema con el que vas a aplicar el logo. Un logo suelto no es una identidad de marca.",
       "En cualquier rango tienes que recibir el vectorial editable y las versiones horizontal, vertical, a un color y en negativo, con los derechos a tu nombre por escrito.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-logotipo-en-peru.webp", alt: "Precios de un logo en Perú: de S/800 a S/2,500 con un freelance, de S/3,500 a S/9,000 con un estudio y de S/10,000 a S/25,000 con una agencia", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-12-28",
-    whatsappEnCorto: {
-      label: "¿Quieres saber qué plan corresponde a tu marca? Escríbenos por WhatsApp",
-      mensaje: "Hola Suggestion, leí cuánto cuesta un logotipo. Quiero saber qué plan de branding corresponde a mi marca. Rubro: … ¿Ya tengo logo?: …",
-    },
     secciones: [
+      {
+        h2: "Tres rangos, y qué entra en cada uno",
+        parrafo:
+          "El precio de un logo en Perú no se explica por el dibujo, que es la parte visible y la más rápida. Se explica por lo que viene antes —investigación y criterio— y por lo que viene después —el sistema con el que vas a aplicarlo—.",
+        tabla: {
+          cabeceras: ["Rango", "Quién lo hace", "Qué incluye"],
+          filas: [
+            ["de S/800 a S/2,500", "Freelance o estudio pequeño", "Una o dos rondas de cambios y los archivos editables. Sin estudio de competencia ni manual"],
+            ["de S/3,500 a S/9,000", "Estudio de diseño o agencia pequeña", "Investigación inicial, dos o tres propuestas, tres rondas de ajuste y un manual básico"],
+            ["de S/10,000 a S/25,000", "Agencia con equipo estratégico", "Diagnóstico de marca, definición del ADN, varias rutas conceptuales, manual completo y sistema visual extendido"],
+          ],
+          nota: "Rangos publicados por otra agencia del Perú en su guía de precios de logos de 2026, consultada el 21 de noviembre de 2026. Otras fuentes ponen el piso del freelance más abajo, de S/200 a S/500 por un logo básico. Son referencias de mercado, no una cotización.",
+        },
+      },
       {
         h2: "Lo que cobra Suggestion por un logo y una marca",
         parrafo:
@@ -5135,20 +5137,6 @@ export const BLOG_POSTS: BlogPost[] = [
           nota: "Precios de Suggestion, más IGV.",
         },
         enlaces: [{ label: "Planes y precios de branding", href: "/servicios/branding" }],
-      },
-      {
-        h2: "Tres rangos, y qué entra en cada uno",
-        parrafo:
-          "El precio de un logo en Perú no se explica por el dibujo, que es la parte visible y la más rápida. Se explica por lo que viene antes —investigación y criterio— y por lo que viene después —el sistema con el que vas a aplicarlo—.",
-        tabla: {
-          cabeceras: ["Rango", "Quién lo hace", "Qué incluye"],
-          filas: [
-            ["de S/800 a S/2,500", "Freelance o estudio pequeño", "Una o dos rondas de cambios y los archivos editables. Sin estudio de competencia ni manual"],
-            ["de S/3,500 a S/9,000", "Estudio de diseño o agencia pequeña", "Investigación inicial, dos o tres propuestas, tres rondas de ajuste y un manual básico"],
-            ["de S/10,000 a S/25,000", "Agencia con equipo estratégico", "Diagnóstico de marca, definición del ADN, varias rutas conceptuales, manual completo y sistema visual extendido"],
-          ],
-          nota: "Rangos publicados por otra agencia del Perú en su guía de precios de logos de 2026, consultada el 21 de noviembre de 2026. Otras fuentes ponen el piso del freelance más abajo, de S/200 a S/500 por un logo básico. Son referencias de mercado, no una cotización.",
-        },
       },
       {
         h2: "Un logo no es una identidad de marca",
@@ -5330,12 +5318,12 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "marca",
     title: "Cuánto Cuesta Registrar una Marca en Indecopi | Suggestion",
     description:
-      "La tasa publicada de Indecopi es S/534.90 por la primera clase y S/401.20 para MYPE que califican. La búsqueda previa y por qué no se devuelve si te la niegan.",
+      "La tasa publicada de Indecopi es S/534.99 por la primera clase y S/401.24 para MYPE que califican. La búsqueda previa y por qué no se devuelve si te la niegan.",
     h1: "Cuánto cuesta registrar una marca en Indecopi",
     excerpt:
       "La tasa no se devuelve aunque te rechacen la solicitud. Por eso, lo que más pesa en el costo de registrar tu marca es lo que hagas antes de pagar la tasa.",
     enCorto: [
-      "La tasa publicada de Indecopi es S/534.90 por la primera clase, S/533.30 por cada clase adicional y S/401.20 para las MYPE que califican (fuentes consultadas en octubre de 2026).",
+      "La tasa publicada de Indecopi es S/534.99 por la primera clase, S/533.30 por cada clase adicional y S/401.24 para las MYPE que califican (fuentes consultadas en octubre de 2026).",
       "Se paga por clase: registra solo las clases en las que vendes o vas a vender pronto. Registrar «por si acaso» multiplica el costo sin darte más protección.",
       "La tasa no se devuelve si te deniegan la solicitud. La búsqueda previa cuesta unas decenas de soles por clase y es lo que te protege de pagar por un rechazo.",
     ],
@@ -5350,15 +5338,15 @@ export const BLOG_POSTS: BlogPost[] = [
         tabla: {
           cabeceras: ["Concepto", "Monto"],
           filas: [
-            ["Solicitud de registro, primera clase (arancel 20100562)", "S/534.90"],
+            ["Solicitud de registro, primera clase (arancel 20100562)", "S/534.99"],
             ["Cada clase adicional", "S/533.30"],
-            ["Tarifa reducida para MYPE que califican", "S/401.20"],
+            ["Tarifa reducida para MYPE que califican", "S/401.24"],
             ["Búsqueda fonética previa, opcional", "S/30.66 por clase"],
             ["Búsqueda figurativa previa, opcional", "S/38.46 por clase"],
             ["Oposición presentada por un tercero", "S/378.70"],
           ],
-          // FALTA DATO DEL DUEÑO: confirmar a mano en Indecopi la tasa vigente. Las fuentes del artículo dan S/534.90 y S/401.20; El Peruano (7-nov-2024) publicó S/534.99 y S/401.24.
-          nota: "Montos recogidos el 4 de octubre de 2026 de seis guías peruanas de trámites y estudios legales que coinciden entre sí y en el código de arancel. El diario oficial El Peruano publicó en noviembre de 2024 S/534.99 por la tasa regular y S/401.24 para las MYPE: la diferencia es de céntimos, pero confirma el monto vigente en el canal oficial de Indecopi antes de pagar, porque las tasas se actualizan por decreto.",
+          // FALTA DATO DEL DUEÑO: confirmar a mano en Indecopi la tasa vigente y rehacer la imagen de cabecera, que aún lleva S/534.90 y S/401.20. Las fuentes del artículo dan S/534.99 y S/401.24; El Peruano (7-nov-2024) publicó S/534.99 y S/401.24.
+          nota: "Tasas publicadas en el diario oficial El Peruano (noviembre de 2024). Confirma el monto vigente en el canal oficial de Indecopi antes de pagar: las tasas se actualizan por decreto.",
         },
         nota: {
           tipo: "aviso",
@@ -5380,7 +5368,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "La búsqueda previa: lo más barato del trámite",
         parrafo:
-          "Antes de pagar la tasa completa se puede consultar si ya existe una marca igual o parecida en la misma clase. Cuesta unas decenas de soles y es lo único que te protege de pagar S/534.90 por un rechazo.",
+          "Antes de pagar la tasa completa se puede consultar si ya existe una marca igual o parecida en la misma clase. Cuesta unas decenas de soles y es lo único que te protege de pagar S/534.99 por un rechazo.",
         pasos: [
           { titulo: "Búsqueda fonética", texto: "revisa nombres que suenan parecido, no solo los idénticos. Es la que atrapa los conflictos más comunes, porque la ley protege contra la confusión, no solo contra la copia literal." },
           { titulo: "Búsqueda figurativa", texto: "revisa logos y elementos gráficos semejantes. Vale la pena cuando tu marca se apoya mucho en un símbolo." },
@@ -5407,11 +5395,11 @@ export const BLOG_POSTS: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuesta patentar una marca en Perú?",
-        a: "En Perú las marcas no se patentan, se registran: la patente es para invenciones. Registrar una marca en Indecopi cuesta S/534.90 por la primera clase según la tasa publicada, S/533.30 por cada clase adicional y S/401.20 para las MYPE que califican. Verifica el monto vigente en Indecopi antes de pagar.",
+        a: "En Perú las marcas no se patentan, se registran: la patente es para invenciones. Registrar una marca en Indecopi cuesta S/534.99 por la primera clase según la tasa publicada, S/533.30 por cada clase adicional y S/401.24 para las MYPE que califican. Verifica el monto vigente en Indecopi antes de pagar.",
       },
       {
         q: "¿Cuánto cuesta registrar una marca en Indecopi?",
-        a: "Según las fuentes consultadas en octubre de 2026, la tasa de la primera clase es de S/534.90 y cada clase adicional cuesta S/533.30. Las MYPE que califican acceden a una tarifa reducida de S/401.20. Conviene confirmar el monto vigente en el canal oficial de Indecopi antes de pagar, porque las tasas se actualizan por decreto.",
+        a: "Según las fuentes consultadas en octubre de 2026, la tasa de la primera clase es de S/534.99 y cada clase adicional cuesta S/533.30. Las MYPE que califican acceden a una tarifa reducida de S/401.24. Conviene confirmar el monto vigente en el canal oficial de Indecopi antes de pagar, porque las tasas se actualizan por decreto.",
       },
       {
         q: "¿Qué pasa si me deniegan la solicitud?",
@@ -5439,42 +5427,20 @@ export const BLOG_POSTS: BlogPost[] = [
     categoria: "performance",
     title: "Cuánto Cuesta un Plan de Marketing en Perú | Suggestion",
     description:
-      "En Suggestion: Diagnóstico S/1,500 y Plan completo S/3,500, más IGV. En el mercado, de S/300 a S/15,000. Qué compras en cada rango y cómo saber si lo vale.",
+      "De S/300 una sesión estratégica a S/15,000 un plan completo en el mercado peruano. Qué compras en cada rango y los planes de Suggestion, desde S/1,500 más IGV.",
     h1: "Cuánto cuesta un plan de marketing en Perú",
     excerpt:
       "Un plan de marketing puede costar S/300 o S/15,000, y los dos pueden ser precios justos. La diferencia está en quién lo ejecuta después.",
     enCorto: [
-      "En Suggestion la consultoría tiene tres planes, más IGV: Diagnóstico, S/1,500 pago único; Plan completo, S/3,500 por proyecto; y Acompañamiento mensual, S/2,000 al mes.",
       "«Plan de marketing» se usa para cuatro cosas distintas: sesión estratégica, diagnóstico, plan como proyecto y acompañamiento mensual. Por eso las cotizaciones no se parecen.",
       "En octubre de 2026, una sesión estratégica de unas dos horas iba desde unos S/300 y un plan estratégico completo, entre S/5,000 y S/15,000 (rangos publicados por otras agencias y consultores del Perú).",
+      "En Suggestion la consultoría tiene tres planes, más IGV: Diagnóstico, S/1,500 pago único; Plan completo, S/3,500 por proyecto; y Acompañamiento mensual, S/2,000 al mes.",
       "Vale lo que cuesta si trae un objetivo en número y con fecha, a quién le hablas y quién ejecuta cada cosa. La mayoría de planes fracasa porque nadie los ejecutó.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-plan-de-marketing-en-peru.webp", alt: "Cuatro formas de comprar un plan de marketing y su precio: sesión estratégica, diagnóstico, plan estratégico y acompañamiento mensual", w: 1200, h: 750 },
     date: "2026-10-05",
     actualizado: "2026-12-28",
-    whatsappEnCorto: {
-      label: "¿Quieres saber qué plan corresponde a tu caso? Escríbenos por WhatsApp",
-      mensaje: "Hola Suggestion, leí cuánto cuesta un plan de marketing. Quiero saber qué plan de consultoría corresponde a mi caso. Rubro: … Qué quiero resolver: …",
-    },
     secciones: [
-      {
-        h2: "Lo que cobra Suggestion por un plan de marketing",
-        parrafo:
-          "La consultoría de Suggestion tiene tres planes con precio publicado. Antes de cualquiera de ellos está la consultoría cero: una reunión de 30 minutos, gratis, en la que cuentas tu caso y te llevas qué conviene hacer, en qué orden y con qué servicios.",
-        tabla: {
-          cabeceras: ["Plan de consultoría", "Precio", "Qué incluye"],
-          filas: [
-            ["Diagnóstico", "S/1,500, pago único", "Análisis completo, informe de diagnóstico, recomendaciones y una sesión de presentación"],
-            ["Plan completo", "S/3,500 por proyecto", "Lo del Diagnóstico, más el plan de marketing, 2 meses de seguimiento y sesiones quincenales"],
-            ["Acompañamiento mensual", "S/2,000 al mes", "Consultor dedicado, reuniones semanales y ajustes continuos"],
-          ],
-          nota: "Precios de Suggestion, más IGV.",
-        },
-        enlaces: [
-          { label: "Planes y precios de consultoría", href: "/servicios/consultoria" },
-          { label: "Consultoría cero: 30 minutos, gratis", href: "/consultoria-cero" },
-        ],
-      },
       {
         h2: "Primero: qué estás comprando exactamente",
         parrafo:
@@ -5505,6 +5471,24 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
           nota: "Rangos publicados por otras agencias y consultores del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización.",
         },
+      },
+      {
+        h2: "Lo que cobra Suggestion por un plan de marketing",
+        parrafo:
+          "La consultoría de Suggestion tiene tres planes con precio publicado. Antes de cualquiera de ellos está la consultoría cero: una reunión de 30 minutos, gratis, en la que cuentas tu caso y te llevas qué conviene hacer, en qué orden y con qué servicios.",
+        tabla: {
+          cabeceras: ["Plan de consultoría", "Precio", "Qué incluye"],
+          filas: [
+            ["Diagnóstico", "S/1,500, pago único", "Análisis completo, informe de diagnóstico, recomendaciones y una sesión de presentación"],
+            ["Plan completo", "S/3,500 por proyecto", "Lo del Diagnóstico, más el plan de marketing, 2 meses de seguimiento y sesiones quincenales"],
+            ["Acompañamiento mensual", "S/2,000 al mes", "Consultor dedicado, reuniones semanales y ajustes continuos"],
+          ],
+          nota: "Precios de Suggestion, más IGV.",
+        },
+        enlaces: [
+          { label: "Planes y precios de consultoría", href: "/servicios/consultoria" },
+          { label: "Consultoría cero: 30 minutos, gratis", href: "/consultoria-cero" },
+        ],
       },
       {
         h2: "Qué tiene que traer para que valga lo que cuesta",
@@ -5578,7 +5562,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-elegir-una-agencia-de-marketing-digital.webp", alt: "Lista de lo que hay que pedir a una agencia de marketing antes de firmar y señales para desconfiar", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Lo que se evalúa no es la presentación",
@@ -5658,7 +5642,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Si están a nombre de tu empresa, no pasa nada: quitas un acceso y sigues. Si están a nombre de la agencia, puedes perder el histórico, los públicos y hasta el perfil de tu negocio. Por eso se acuerda al empezar y no al terminar.",
       },
     ],
-    cierre: "En Suggestion las cuentas quedan siempre a tu nombre y el reporte mensual termina en qué se cambia. Hay casos publicados con su inversión, su período y su resultado, y los planes tienen el precio a la vista: marketing digital desde S/1,500 al mes más IGV.",
+    cierre: "En Suggestion las cuentas quedan siempre a tu nombre y el reporte mensual termina en qué se cambia. Hay casos publicados con sus cifras, y los planes tienen el precio a la vista: marketing digital desde S/1,500 al mes más IGV.",
     moneyPage: { label: "Ver planes y precios de marketing digital", href: "/servicios/marketing-digital" },
     relacionados: ["cuanto-cobra-una-agencia-de-marketing-digital-en-peru", "cuanto-cuesta-un-plan-de-marketing-en-peru", "que-es-el-marketing-digital"],
   },
@@ -5678,7 +5662,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-aparecer-primero-en-google-maps.webp", alt: "Mapa con un negocio de ejemplo destacado y los tres factores con que Google ordena el mapa: relevancia, distancia y prominencia", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-22",
     secciones: [
       {
         h2: "Los tres factores, y cuál puedes mover",
@@ -6002,7 +5986,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Depende tanto del rubro y del ticket que compararte con un promedio ajeno sirve de poco. El punto de referencia útil es tu propio mes anterior: si el paso entre dos etapas mejora, lo que hiciste funcionó.",
       },
     ],
-    cierre: "En Suggestion montamos el embudo con las etapas de tu operación y dejamos el seguimiento automatizado, para que la caída se vea sola. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    cierre: "En Suggestion montamos el embudo con las etapas de tu operación y dejamos el seguimiento automatizado, para que la caída se vea sola.",
     moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["pipeline-de-ventas", "gestion-de-leads", "que-es-un-lead"],
   },
@@ -6029,7 +6013,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-10-06",
     // 13-dic-2026: reescrito para «crm», «qué es un crm», «sistema crm» y
     // «gestión de crm» (Search Console: «crm» en posición 52).
-    actualizado: "2026-12-28",
+    actualizado: "2026-12-13",
     secciones: [
       {
         h2: "Qué es un CRM",
@@ -6180,7 +6164,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Una configuración básica con los campos esenciales y un pipeline simple puede estar lista en semanas. Lo que toma meses es acordar las etapas, decidir qué se registra y conseguir que el equipo lo haga todos los días.",
       },
     ],
-    cierre: "En Suggestion implementamos el CRM con los campos mínimos que el equipo sí llena, y conectado a WhatsApp y a tus formularios. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+    cierre: "En Suggestion implementamos el CRM con los campos mínimos que el equipo sí llena, y conectado a WhatsApp y a tus formularios.",
     moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["crm-para-whatsapp", "gestion-de-leads", "kommo-crm-precios"],
   },
@@ -6200,7 +6184,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-que-es-el-remarketing.webp", alt: "Remarketing: cinco audiencias según lo que hizo cada persona y el anuncio que le corresponde a cada una", w: 1200, h: 750 },
     date: "2026-10-06",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Qué es y por qué rinde tanto",
@@ -6567,7 +6551,7 @@ export const BLOG_POSTS: BlogPost[] = [
         parrafo:
           "Cuando un terreno lleva meses publicado y no se vende, la reacción habitual es cambiar la foto o bajar el precio. Antes de eso conviene revisar lo que un comprador serio va a mirar en los primeros diez minutos, porque si algo de eso falla el interesado desaparece sin decirte por qué.",
         bullets: [
-          { titulo: "El terreno no está inscrito o la partida no está clara", texto: "es el freno más común entre los papeles. Si el comprador o su abogado no pueden verificar quién es el dueño, la conversación se acaba ahí." },
+          { titulo: "El terreno no está inscrito o la partida no está clara", texto: "es el freno más común. Si el comprador o su abogado no pueden verificar quién es el dueño, la conversación se acaba ahí." },
           { titulo: "Hay más de un propietario y no todos están de acuerdo", texto: "herencias sin repartir y copropiedades paralizan ventas durante años. Se resuelve antes de publicar, no cuando aparece el comprador." },
           { titulo: "Hay cargas o gravámenes", texto: "una hipoteca o una anotación pendiente no impide vender, pero hay que saberlo y decirlo. Que lo descubra el comprador es perder la venta." },
           { titulo: "Los linderos no coinciden con la realidad", texto: "el plano dice una cosa y el cerco está en otra. Es el problema que más negociaciones rompe en la recta final." },
@@ -6666,14 +6650,14 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Se trabaja con una comisión sobre el precio de venta que se acuerda caso por caso. Además del porcentaje, deja por escrito si el encargo es exclusivo, por cuánto tiempo y qué pasa si el comprador lo consigues tú. Esos tres puntos son los que generan discusiones después.",
       },
     ],
-    cierre: "En Suggestion trabajamos con proyectos e inmobiliarias que venden lotes, no con propietarios de un solo terreno: si ese es tu caso, esta guía es lo que podemos darte. Si vendes un proyecto, en la página de marketing inmobiliario están los servicios y los casos medidos.",
+    cierre: "En Suggestion trabajamos con proyectos e inmobiliarias que venden lotes, con el expediente y la medición en orden desde el primer día. En la página de marketing inmobiliario están los servicios y los casos medidos.",
     moneyPage: { label: "Ver marketing inmobiliario: servicios y casos", href: "/marketing-inmobiliario" },
     relacionados: ["como-conseguir-clientes-para-vender-terrenos", "publicidad-inmobiliaria-en-redes", "marketing-inmobiliario-ejemplos"],
   },
   {
     slug: "como-promocionar-un-hotel",
     categoria: "sectores",
-    title: "Cómo Promocionar un Hotel y Depender Menos de Booking",
+    title: "Cómo Promocionar un Hotel y Reducir Booking | Suggestion",
     description:
       "Cuánto te cuesta cada canal, por qué Booking no es el enemigo sino un escaparate caro, y cómo pasar reservas a canal directo sin romper la paridad de precios.",
     h1: "Cómo promocionar un hotel sin regalar el margen",
@@ -7064,7 +7048,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     imagen: { src: "/assets/servicios/crm-cierralead-aviso-celular.webp", alt: "Celular con el aviso de CierraLead «Nuevo lead · Meta» de una persona que pide el precio de un lote de 120 m²", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Por qué un CRM genérico se queda corto en inmobiliaria",
@@ -7169,41 +7153,22 @@ export const BLOG_POSTS: BlogPost[] = [
     // sobre un sueldo de ejemplo con las reglas del régimen general.
     slug: "cuanto-cobra-un-community-manager-en-peru",
     categoria: "marca",
-    title: "Cuánto Cobra un Community Manager en Perú 2027 | Suggestion",
+    title: "Cuánto Cobra un Community Manager en Perú 2026 | Suggestion",
     description:
-      "En Suggestion la gestión de redes cuesta S/800, S/1,500 o S/2,800 al mes más IGV. Los rangos del mercado por nivel y lo que cuesta tenerlo en planilla.",
+      "Cuánto cobra un community manager en Perú por nivel, cuánto cuesta tenerlo en planilla y los planes de redes de Suggestion, desde S/800 al mes más IGV.",
     h1: "Cuánto cobra un community manager en Perú",
     excerpt:
       "Hay avisos que piden planificar, diseñar, grabar y editar video por S/600 al mes, y hay equipos que cobran diez veces más. Las dos cosas se llaman community manager, y no son el mismo trabajo.",
     enCorto: [
-      "En Suggestion la gestión de redes cuesta S/800 al mes con 2 redes y 12 publicaciones, S/1,500 con 3 redes, 24 publicaciones y 4 reels, y S/2,800 con 4 redes o más y publicaciones diarias. Precios más IGV.",
       "En el mercado formal peruano, en octubre de 2026, un community manager júnior para una red cobraba de S/1,500 a S/2,500 al mes, y uno sénior con varias redes y pauta básica de S/2,500 a S/4,500, antes de IGV.",
+      "En Suggestion la gestión de redes cuesta S/800 al mes con 2 redes y 12 publicaciones, S/1,500 con 3 redes, 24 publicaciones y 4 reels, y S/2,800 con 4 redes o más y publicaciones diarias. Precios más IGV.",
       "En planilla, en el régimen general, un sueldo de S/2,000 le cuesta a la empresa unos S/2,738 al mes, casi 37 % más, por gratificaciones, CTS y EsSalud.",
       "La inversión en anuncios no va incluida en el pago mensual: se paga aparte, directo a la plataforma.",
     ],
-    whatsappEnCorto: {
-      label: "¿Quieres saber qué plan corresponde a tus redes? Escríbenos por WhatsApp",
-      mensaje: "Hola Suggestion, leí cuánto cobra un community manager. Quiero saber qué plan de redes corresponde a mi negocio. Rubro: … Redes que uso: …",
-    },
     imagen: { src: "/assets/blog/hero-cuanto-cobra-un-community-manager-en-peru.webp", alt: "Lo que cobra un community manager en Perú, de S/1,500 a S/8,000 al mes, y el costo en planilla de un sueldo de S/2,000: S/2,738 para la empresa", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-12-28",
     secciones: [
-      {
-        h2: "Lo que cobra Suggestion por gestionar tus redes",
-        parrafo:
-          "Son tres planes mensuales con el alcance escrito: cuántas redes, cuántas publicaciones y cuántos videos. Así se sabe qué se paga antes de empezar.",
-        tabla: {
-          cabeceras: ["Plan de redes sociales", "Precio al mes", "Alcance"],
-          filas: [
-            ["Inicial", "S/800", "2 redes sociales y 12 publicaciones al mes"],
-            ["Negocio", "S/1,500", "3 redes sociales, 24 publicaciones y 4 reels al mes"],
-            ["Premium", "S/2,800", "4 redes o más y publicaciones diarias"],
-          ],
-          nota: "Precios de Suggestion, más IGV. La inversión en anuncios va aparte.",
-        },
-        enlaces: [{ label: "Planes y precios de gestión de redes sociales", href: "/servicios/redes-sociales" }],
-      },
       {
         h2: "Los rangos del mercado peruano",
         parrafo:
@@ -7222,6 +7187,21 @@ export const BLOG_POSTS: BlogPost[] = [
           titulo: "Cuando el precio es demasiado bajo",
           texto: "En mayo de 2026 un aviso freelance en Lima ofrecía S/600 al mes por planificar contenidos, grabar y editar video y diseñar piezas. A ese precio alguien está haciendo cuatro trabajos a medias, o ninguno con el tiempo que necesita. Un precio bajo solo se sostiene cuando el alcance es corto y está escrito: cuántas redes, cuántas publicaciones y quién produce el video.",
         },
+      },
+      {
+        h2: "Lo que cobra Suggestion por gestionar tus redes",
+        parrafo:
+          "Son tres planes mensuales con el alcance escrito: cuántas redes, cuántas publicaciones y cuántos videos. Así se sabe qué se paga antes de empezar.",
+        tabla: {
+          cabeceras: ["Plan de redes sociales", "Precio al mes", "Alcance"],
+          filas: [
+            ["Inicial", "S/800", "2 redes sociales y 12 publicaciones al mes"],
+            ["Negocio", "S/1,500", "3 redes sociales, 24 publicaciones y 4 reels al mes"],
+            ["Premium", "S/2,800", "4 redes o más y publicaciones diarias"],
+          ],
+          nota: "Precios de Suggestion, más IGV. La inversión en anuncios va aparte.",
+        },
+        enlaces: [{ label: "Planes y precios de gestión de redes sociales", href: "/servicios/redes-sociales" }],
       },
       {
         h2: "Lo que cuesta tenerlo en planilla",
@@ -7307,8 +7287,8 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Meta no tiene una lista de precios. Tú decides cuánto gastar y una subasta decide cuánto te cuesta cada resultado. Por eso conviene preguntar cuánto necesitas invertir para que funcione.",
     enCorto: [
-      "Son dos pagos distintos: la inversión en anuncios, que se le paga a Meta, y la gestión. En Suggestion la gestión de Meta Ads cuesta S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas; la inversión en anuncios va aparte.",
       "Los anuncios no tienen tarifa fija: cada uno entra en una subasta. En octubre de 2026 el costo de referencia en Perú iba de S/8 a S/25 por mil impresiones y de S/3 a S/40 por lead, según el rubro.",
+      "Son dos pagos distintos: la inversión en anuncios, que se le paga a Meta, y la gestión. En Suggestion la gestión de Meta Ads cuesta S/800, S/1,500 o S/3,000 al mes más IGV; la inversión en anuncios va aparte.",
       "El presupuesto mínimo útil sale de multiplicar tu costo por resultado por 50, que son los resultados semanales que Meta necesita para aprender: con un lead de S/10, unos S/500 por semana.",
       "Aparte de los anuncios y la gestión se pagan la producción de las piezas y el IGV.",
     ],
@@ -7322,21 +7302,6 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-14",
     actualizado: "2026-12-28",
     secciones: [
-      {
-        h2: "Los dos pagos: los anuncios y la gestión",
-        parrafo:
-          "Anunciar en Facebook e Instagram tiene dos costos que conviene no mezclar. La inversión en anuncios se le paga a Meta y la decides tú. La gestión es el trabajo de armar, medir y corregir las campañas. Esto es lo que cobra Suggestion por la gestión; la inversión en anuncios va aparte.",
-        tabla: {
-          cabeceras: ["Plan de gestión", "Precio al mes", "Plataformas"],
-          filas: [
-            ["Inicial", "S/800", "Una plataforma"],
-            ["Negocio", "S/1,500", "Dos plataformas"],
-            ["Empresa", "S/3,000", "Todas las plataformas"],
-          ],
-          nota: "Precios de Suggestion, más IGV. No incluyen la inversión en anuncios, que se paga directamente a la plataforma. El detalle de cada plan está en la página del servicio.",
-        },
-        enlaces: [{ label: "Planes y precios de gestión de Meta Ads", href: "/servicios/meta-ads" }],
-      },
       {
         h2: "No hay tarifa: hay subasta",
         parrafo:
@@ -7357,11 +7322,26 @@ export const BLOG_POSTS: BlogPost[] = [
             ["CPM, costo por mil impresiones (rango habitual)", "de S/8 a S/25", "Lo que cuesta que tu anuncio se vea mil veces"],
             ["CPC en campañas de tráfico", "de S/0.20 a S/0.70", "Lo que cuesta cada clic hacia tu web"],
             ["Costo por lead", "de S/3 a S/40", "Lo que cuesta un contacto registrado (un lead)"],
-            ["CPM en rubros competidos (educación, seguros)", "de S/15 a S/25", "Precio alto y mucha competencia por el mismo público"],
+            ["CPM en rubros competidos (educación, seguros)", "de S/15 a S/25", "Productos de precio alto y mucha competencia por el mismo público"],
             ["CPM en consumo masivo (restaurantes, ropa)", "de S/5 a S/12", "Público amplio y menos pujas por el mismo espacio: por eso puede quedar por debajo del rango habitual"],
           ],
           nota: "Rangos publicados por otras agencias del Perú, consultados el 4 de octubre de 2026. Son costos de medios: lo que se le paga a la plataforma, sin la gestión.",
         },
+      },
+      {
+        h2: "Los dos pagos: los anuncios y la gestión",
+        parrafo:
+          "Anunciar en Facebook e Instagram tiene dos costos que conviene no mezclar. La inversión en anuncios se le paga a Meta y la decides tú. La gestión es el trabajo de armar, medir y corregir las campañas. Esto es lo que cobra Suggestion por la gestión; la inversión en anuncios va aparte.",
+        tabla: {
+          cabeceras: ["Plan de gestión", "Precio al mes"],
+          filas: [
+            ["Inicial", "S/800"],
+            ["Negocio", "S/1,500"],
+            ["Empresa", "S/3,000"],
+          ],
+          nota: "Precios de Suggestion, más IGV. No incluyen la inversión en anuncios, que se paga directamente a la plataforma. El detalle de cada plan está en la página del servicio.",
+        },
+        enlaces: [{ label: "Planes y precios de gestión de Meta Ads", href: "/servicios/meta-ads" }],
       },
       {
         h2: "El presupuesto mínimo que funciona",
@@ -7382,7 +7362,7 @@ export const BLOG_POSTS: BlogPost[] = [
         h2: "Lo que se paga además de los anuncios",
         parrafo: "El presupuesto de anuncios es la parte más visible, pero no la única. Conviene tener las cuatro cifras antes de decidir.",
         bullets: [
-          { titulo: "La gestión", texto: "si la lleva una agencia, se cobra aparte: un monto fijo al mes o un porcentaje de la inversión, que en el mercado peruano suele ir del 12 % al 18 %. En Suggestion es un monto fijo: S/800, S/1,500 o S/3,000 al mes más IGV, según las plataformas." },
+          { titulo: "La gestión", texto: "si la lleva una agencia, se cobra aparte: un monto fijo al mes o un porcentaje de la inversión, que en el mercado peruano suele ir del 12 % al 18 %." },
           { titulo: "Las piezas", texto: "fotos, videos y diseños. Un buen video corto suele rendir más que subir el presupuesto." },
           { titulo: "El IGV", texto: "si compras con RUC, el IGV de un servicio que te presta una empresa extranjera lo declaras y pagas tú, y normalmente lo usas como crédito fiscal. Sin RUC, revisa tu factura de Meta: desde el 1 de diciembre de 2024 los servicios digitales que empresas extranjeras prestan a personas en el Perú pagan IGV." },
           { titulo: "El tipo de cambio", texto: "si la cuenta publicitaria está en dólares, tu banco convierte cada cobro. Una cuenta en soles evita esa diferencia." },
@@ -7456,32 +7436,22 @@ export const BLOG_POSTS: BlogPost[] = [
     // publicados en 2026 por guías y comparativas, sin nombrar tarifas de cada pasarela.
     slug: "cuanto-cuesta-una-tienda-virtual-en-peru",
     categoria: "conversion",
-    title: "Cuánto Cuesta una Tienda Virtual en Perú 2027 | Suggestion",
+    title: "Cuánto Cuesta una Tienda Virtual en Perú 2026 | Suggestion",
     description:
       "Cuánto cuesta hacer una tienda virtual en Perú y cuánto mantenerla: construcción, plataforma, comisiones por venta, facturación electrónica y lo que se olvida.",
     h1: "Cuánto cuesta una tienda virtual en Perú",
     excerpt:
       "El precio de construir una tienda virtual es la mitad de la cuenta. La otra mitad se paga cada mes y con cada venta, y casi nunca aparece en la primera cotización.",
     enCorto: [
-      "En Suggestion la tienda en línea cuesta S/8,000 por proyecto más IGV, con catálogo, pasarela de pagos, inventario y 3 meses de soporte. Si vendes pocos productos, una landing page de S/1,500 más IGV puede bastar.",
       "En octubre de 2026 construir una tienda virtual en Perú iba desde S/2,500 hasta S/15,000, según productos, integraciones y diseño (rangos publicados por otras agencias).",
+      "En Suggestion la tienda en línea cuesta S/8,000 por proyecto más IGV, con catálogo, pasarela de pagos, inventario y 3 meses de soporte. Si vendes pocos productos, una landing page de S/1,500 más IGV puede bastar.",
       "Cada venta paga una comisión a la pasarela de pago: en Perú las guías publicadas en 2026 la ubican entre 2.99 % y 5.50 % más IGV, según proveedor y volumen.",
       "Si usas una plataforma de suscripción como Shopify, suma su cuota mensual y, con una pasarela externa, su propia comisión por venta.",
     ],
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-una-tienda-virtual-en-peru.webp", alt: "Tienda virtual de ejemplo y lo que cuesta: construirla de S/2,500 a S/15,000, la pasarela de 2.99 a 5.50 % por venta y Shopify Basic a US$39 al mes", w: 1200, h: 750 },
     date: "2026-11-14",
     actualizado: "2026-12-28",
-    whatsappEnCorto: {
-      label: "¿Quieres saber cuánto costaría tu tienda? Escríbenos por WhatsApp",
-      mensaje: "Hola Suggestion, leí cuánto cuesta una tienda virtual. Quiero saber cuánto costaría la mía. Qué vendo: … Cuántos productos: …",
-    },
     secciones: [
-      {
-        h2: "Lo que cobra Suggestion por una tienda virtual",
-        parrafo:
-          "El plan Tienda en línea de Suggestion cuesta S/8,000 por proyecto, más IGV. Incluye catálogo, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte. Las integraciones especiales se cotizan aparte. Si vendes uno o pocos productos, o cierras conversando por WhatsApp, una landing page de S/1,500 más IGV suele bastar para empezar.",
-        enlaces: [{ label: "Tienda virtual: qué incluye el plan y su precio", href: "/servicios/tienda-virtual" }],
-      },
       {
         h2: "Lo que cuesta construirla",
         parrafo:
@@ -7495,6 +7465,12 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
           nota: "Rangos publicados por otras agencias y estudios web del Perú, consultados el 4 de octubre de 2026. Son referencias de mercado, no una cotización.",
         },
+      },
+      {
+        h2: "Lo que cobra Suggestion por una tienda virtual",
+        parrafo:
+          "El plan Tienda en línea de Suggestion cuesta S/8,000 por proyecto, más IGV. Incluye catálogo, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte. Las integraciones especiales se cotizan aparte. Si vendes uno o pocos productos, o cierras conversando por WhatsApp, una landing page de S/1,500 más IGV suele bastar para empezar.",
+        enlaces: [{ label: "Tienda virtual: qué incluye el plan y su precio", href: "/servicios/tienda-virtual" }],
       },
       {
         h2: "Lo que cuesta tenerla funcionando",
@@ -7593,7 +7569,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-como-vender-maquinaria-pesada.webp", alt: "Línea de maquinaria XCMG exhibida en el patio del local, en Ica", w: 1200, h: 750 },
     date: "2026-11-14",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-23",
     secciones: [
       {
         h2: "Quién compra y cómo decide",
@@ -7718,7 +7694,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     imagen: { src: "/assets/blog/hero-chatbot-whatsapp-inmobiliaria.webp", alt: "Agente de IA en WhatsApp que califica a un interesado en un lote y agenda la visita, con la ficha del lead calificado", w: 1200, h: 750 },
     date: "2026-11-16",
-    actualizado: "2026-12-28",
+    actualizado: "2026-11-20",
     secciones: [
       {
         h2: "Por qué una inmobiliaria pierde leads en WhatsApp",
@@ -7956,7 +7932,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     cierre:
-      "En Suggestion conectamos tu WhatsApp a un CRM con etapas, reparto entre vendedores y el anuncio de origen guardado en cada chat, para que la publicidad se mida en ventas y no en mensajes. La implementación de CRM y automatización cuesta S/1,800, S/3,500 o S/6,500, pago único más IGV.",
+      "En Suggestion conectamos tu WhatsApp a un CRM con etapas, reparto entre vendedores y el anuncio de origen guardado en cada chat, para que la publicidad se mida en ventas y no en mensajes.",
     moneyPage: { label: "Ver planes y precios de CRM y automatización", href: "/servicios/crm-automatizacion" },
     relacionados: ["que-es-un-crm", "como-vender-por-whatsapp-paso-a-paso", "como-automatizar-whatsapp"],
   },

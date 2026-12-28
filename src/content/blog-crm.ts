@@ -185,7 +185,6 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-gestion-de-leads.webp", alt: "Las cinco etapas de la gestión de leads —captura, asignación, primer contacto en menos de 15 minutos, calificación A, B o C y seguimiento— con el aviso de un lead nuevo asignado a un asesor", w: 1200, h: 750 },
     date: "2026-12-10",
-    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es la gestión de leads",
@@ -418,7 +417,6 @@ export const POSTS_CRM: BlogPost[] = [
     },
     imagen: { src: "/assets/blog/hero-pipeline-de-ventas.webp", alt: "Tablero de pipeline de ventas con las columnas Nuevo, Contactado, Visita, Propuesta y Ganado, y una tarjeta por cliente con su producto, su origen y su asesor", w: 1200, h: 750 },
     date: "2026-12-10",
-    actualizado: "2026-12-28",
     secciones: [
       {
         h2: "Qué es un pipeline de ventas",

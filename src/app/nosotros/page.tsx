@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
   // agencia por la ciudad. No aparece en Search Console para búsquedas con
   // «Ica» (1 sep–26 dic), así que no se pierde posición. Que el equipo está en
   // Ica se sigue diciendo, como hecho.
-  title: "Nosotros | Agencia de Marketing en Perú | Suggestion",
+  title: "Nosotros | El Equipo y el Método de Suggestion",
   description:
     "Somos Suggestion, agencia de marketing del Perú con equipo en Ica. Medimos el trabajo en ventas, con una estrategia propia por sector. Conoce cómo trabajamos.",
   path: "/nosotros",
