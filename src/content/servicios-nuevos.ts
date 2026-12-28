@@ -47,7 +47,7 @@ const foto = (slug: string, n: number, alt: string, cap: string) => {
  * defecto). Texto fijado por el dueño del encargo: no cambiar cifras.
  */
 export const PRUEBA_GENERAL =
-  "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.";
+  "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.";
 
 /**
  * Prueba de quien compra producción física: el trabajo hecho y fotografiado.

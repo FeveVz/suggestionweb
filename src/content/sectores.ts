@@ -654,7 +654,7 @@ export const SECTORES: Sector[] = [
     // No hay un caso de salud publicado (auditoría CON-29, 20-nov-2026). Antes
     // iba vacío; desde el 28-dic-2026 lleva la línea general de las reglas para
     // rubros sin caso propio, que no afirma clientes de salud.
-    proof: "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.",
+    proof: "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.",
     hero: "Más pacientes, sin quemar tu presupuesto en clics que no agendan. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en llenar la agenda.",
     cta: "Agenda tu consultoría cero",
     secciones: [
@@ -828,7 +828,7 @@ export const SECTORES: Sector[] = [
     // página dice que el contacto con el importador lo lleva el cliente) y daba
     // un puesto de la región sin fuente.
     proof:
-      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.",
+      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.",
     secciones: [
       {
         h2: "Presencia B2B que genera confianza internacional",
@@ -978,7 +978,7 @@ export const SECTORES: Sector[] = [
     // Sin caso publicado en este rubro: va la línea general de las reglas, en
     // lugar de una barra que solo decía «conocemos…».
     proof:
-      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.",
+      "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.",
     secciones: [
       {
         h2: "Branding premium que justifica el precio",

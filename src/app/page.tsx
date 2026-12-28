@@ -99,7 +99,7 @@ const SECTORES = [
   { title: "Marcas y consumo", result: "Demanda que termina en venta.", href: "/marketing-marcas-consumo", icon: ShoppingBag, shape: 5 },
   { title: "Salud", result: "Agenda llena de pacientes sin quemar tu presupuesto.", href: "/marketing-salud", icon: Stethoscope, shape: 4 },
   { title: "Agroexportación", result: "Presencia B2B que te pone frente al importador correcto.", href: "/marketing-agroexportacion", icon: Sprout, shape: 3 },
-  { title: "Pisco y vino", result: "Tu tradición, contada para vender dentro y fuera de Ica.", href: "/marketing-pisco-vino", icon: Wine, shape: 7 },
+  { title: "Pisco y vino", result: "Tu tradición, contada para vender dentro y fuera del país.", href: "/marketing-pisco-vino", icon: Wine, shape: 7 },
 ];
 
 // Cada caso enlaza a su página: antes las tarjetas no llevaban a ningún sitio

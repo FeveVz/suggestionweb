@@ -23,7 +23,7 @@ export const metadata: Metadata = buildMetadata({
   // Sin «en Ica»: esta página no depende del lugar ni aparece en Search
   // Console para búsquedas con «Ica» (1 sep–26 dic 2026). Regla del dueño del
   // 27-dic-2026: lo que no depende del lugar es nacional.
-  title: "Casos de Marketing Medidos en Ventas | Suggestion",
+  title: "Casos de Éxito de Marketing en Perú | Suggestion",
   description:
     // Sin cifras de un caso suelto: en 155 caracteres no cabe la etiqueta ni la
     // fecha de corte de cada una (docs-fuente/21). Tampoco la de «S/350K en
@@ -136,7 +136,7 @@ const CASOS: {
   {
     tag: "Inmobiliario",
     href: "/casos/inmobiliaria-ceinys",
-    title: "Inmobiliaria Ceinys",
+    title: "Grupo Inmobiliario Ceinys",
     periodo: "Caso publicado en julio de 2026",
     // FALTA DATO DEL DUEÑO: confirmar la cifra de «S/350,000 en ventas» de este
     // caso. Mientras tanto la tarjeta del índice muestra lo que sí está contado
@@ -156,13 +156,14 @@ const CASOS: {
 ];
 
 const GALERIA = [
-  { src: "/assets/casos/ceinys-campana-1.webp", alt: "Campaña de lotes de Inmobiliaria Ceinys en Meta Ads", cap: "Ceinys — campaña de lotes (Meta Ads)" },
+  { src: "/assets/casos/ceinys-campana-1.webp", alt: "Campaña de lotes de Grupo Inmobiliario Ceinys en Meta Ads", cap: "Ceinys — campaña de lotes (Meta Ads)" },
   { src: "/assets/casos/ceinys-campana-2.webp", alt: "Campaña de bono por WhatsApp de Ceinys", cap: "Ceinys — bono de cierre por WhatsApp" },
   { src: "/assets/casos/ceinys-render.webp", alt: "Render del proyecto inmobiliario de Ceinys", cap: "Ceinys — render del proyecto" },
-  // Fuera de la galería (28-dic-2026): `ceinys-campana-3.webp` lleva el logo y
-  // el nombre de un proyecto del cliente, su precio y caras identificables. Las
-  // reglas del caso (docs-fuente/21) dicen que nunca se publican nombres de
-  // proyecto. El archivo sigue en /public por si el dueño decide otra cosa.
+  // El dueño pidió el 28-dic-2026 no quitar material de clientes de la web:
+  // esta pieza se queda. FALTA DATO DEL DUEÑO: lleva el logo y el nombre de un
+  // proyecto del cliente y las reglas del caso (docs-fuente/21) dicen que los
+  // nombres de proyecto no se publican; decidir si se queda o se cambia.
+  { src: "/assets/casos/ceinys-campana-3.webp", alt: "Pieza de campaña de lotes de Grupo Inmobiliario Ceinys", cap: "Ceinys — campaña de lotes" },
   // Aquí estaba una creatividad de Pacífico Motors, que no corresponde a
   // ninguno de los casos de esta página. La sección dice “las piezas que
   // hicieron el resultado”, así que solo entran piezas de esos resultados.
@@ -174,7 +175,7 @@ export default function Casos() {
     <>
       <JsonLd
         data={collectionPageSchema({
-          name: "Casos de marketing medidos en ventas",
+          name: "Casos de éxito de marketing en Perú",
           description: "Resultados de campañas de Suggestion para empresas del Perú, contados en ventas cerradas, con período y fecha de corte.",
           url: "/casos",
           items: CASOS_DETALLE.map((c) => ({ name: `${c.cliente}: ${c.h1}`, url: `/casos/${c.slug}` })),

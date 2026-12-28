@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 /** Biografía del autor: solo datos que ya están publicados y verificados (nada de «fundador»). */
 const BIO_AUTOR = [
   "Abraham Velásquez es Gerente General de Agencia de Marketing Suggestion, la agencia de marketing con equipo en Ica que trabaja con empresas de todo el Perú desde 2019. Dirige la estrategia comercial y de performance de cada cuenta: qué se mide, cuánto se invierte y qué se corta cuando un canal no rinde.",
-  "Su trabajo se ve en los casos publicados con cifra, período y fecha de corte: los lotes de Inmobiliaria Ceinys, los contratos de Granjas Bonanza, las reservas de Hoteles Señor de Luren y los autos vendidos en los eventos de Autoniza. Y en el lado físico de la agencia: activaciones BTL, producción gráfica y eventos para marcas automotrices, inmobiliarias y de consumo.",
+  "Su trabajo se ve en los casos publicados: los lotes de Grupo Inmobiliario Ceinys, con período y fecha de corte, los contratos de Granjas Bonanza, las reservas de Hoteles Señor de Luren y los autos vendidos en los eventos de Autoniza. Y en el lado físico de la agencia: activaciones BTL, producción gráfica y eventos para marcas automotrices, inmobiliarias y de consumo.",
   "Firma los artículos del blog de Suggestion sobre publicidad digital, marketing inmobiliario y automotriz, imprenta y BTL, con una regla: los precios de mercado del blog son rangos con su fuente y su fecha, y las tarifas de la agencia, cuando se citan, son las publicadas en la página de cada servicio.",
 ];
 

@@ -257,7 +257,7 @@ export default async function BlogPostPage({ params }: Params) {
                   enlace={
                     post.cierralead
                       ? { href: cierraleadHref(`blog-${post.slug}`), label: CTA_CIERRALEAD, externo: true }
-                      : { href: waCaso, label: "Pide el número para tu caso", externo: true }
+                      : { href: waCaso, label: "Pide el precio para tu caso", externo: true }
                   }
                   secundario={post.whatsappEnCorto && { href: whatsappLink(post.whatsappEnCorto.mensaje), label: post.whatsappEnCorto.label, cta: "en corto whatsapp", externo: true }}
                 />
@@ -341,7 +341,7 @@ export default async function BlogPostPage({ params }: Params) {
                     tenían un enlace para hablar con nosotros); la única otra salida
                     es el bloque «En corto», en los posts que lo tienen. */}
                 <a href={waCaso} target="_blank" rel="noopener noreferrer" className="hk-ulink" style={{ font: "var(--fw-medium) var(--fs-sm)/1.4 var(--font-body)", color: "var(--white)" }}>
-                  ¿Cuánto sería en tu caso? Dinos qué vendes y te mandamos el número por WhatsApp
+                  ¿Cuánto sería en tu caso? Dinos qué vendes y te mandamos el precio por WhatsApp
                 </a>
               </div>
             )}

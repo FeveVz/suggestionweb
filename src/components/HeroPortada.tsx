@@ -35,33 +35,57 @@ import { whatsappLink } from "@/lib/site";
  *   - Costo por venta = publicidad del mes / ventas del mes (259, 469, 253).
  *   - «Anuncio del mes»: el gancho con más gasto de las campañas de ese mes.
  *
- * PENDIENTE DEL DUEÑO antes de publicar:
- *   - Son datos internos de un cliente que no están publicados: publicarlos
- *     necesita su sí.
- *   - El caso publicado de septiembre da 18 unidades a S/230.51 con otro
- *     criterio (leads que entraron durante el período de pauta). Aquí
- *     septiembre da 13 a S/259 por fecha de venta. Hay que dejar un criterio.
- *   - Telecomunicaciones: solo consta su dicho (tres paneles, desde el
- *     13-nov-2026); no hay pieza en el portafolio.
+ * QUÉ SE PUBLICA Y QUÉ ESPERA (28-dic-2026):
+ *   - El desglose por mes son datos internos de un cliente que no están
+ *     publicados, y las reglas escritas de ese caso (docs-fuente/21) solo
+ *     autorizan las cifras de sus cortes de agosto y septiembre. Por eso el
+ *     desglose queda preparado y APAGADO (`PRUEBA_POR_MES = false`) hasta que
+ *     el dueño diga que sí a publicar esas cifras. Encenderlo es cambiar esa
+ *     constante a `true`.
+ *   - Mientras tanto la fila de resultados usa solo cifras ya publicadas en
+ *     /casos y /portafolio, una por rubro: lotes (corte de septiembre, con su
+ *     frase exacta en la nota), autos y educación.
+ *   - Telecomunicaciones: solo consta el dicho del dueño (tres paneles, desde
+ *     el 13-nov-2026); no hay pieza en el portafolio.
  */
+
+/** Ver «Qué se publica y qué espera» arriba. */
+const PRUEBA_POR_MES = false;
 
 const ROTULO = "Agencia de marketing · para marcas de todo el Perú";
 
 const WA_COTIZA = whatsappLink("Hola Suggestion, quiero cotizar un trabajo.");
 
-/** Un cliente activo de 2026, mes a mes. Ver «De dónde salen las cifras» arriba. */
-const MESES = [
-  { mes: "Septiembre", n: "13", costo: "S/259", anuncio: "Precio y evento" },
-  { mes: "Octubre", n: "7", costo: "S/469", anuncio: "Un mensaje por asesor" },
-  { mes: "Noviembre", n: "16", costo: "S/253", anuncio: "Video de avance y formulario" },
-] as const;
+type Celda = { rotulo: string; n: string; u: string; c: string; a: string };
 
-/** Servicios hechos en otros rubros. Los dos primeros están en /portafolio. */
-const OTROS = [
-  { rubro: "Restaurante", hecho: "Bicivalla iluminada cuatro noches para abrir un local" },
-  { rubro: "Educación", hecho: "390 interesados registrados en tres jornadas de calle" },
-  { rubro: "Telecomunicaciones", hecho: "Mantenimiento de tres paneles publicitarios" },
-] as const;
+/** Un cliente activo de 2026, mes a mes. Ver «De dónde salen las cifras» arriba. */
+const MESES: Celda[] = [
+  { rotulo: "Septiembre", n: "13", u: "ventas", c: "S/259 por venta", a: "Precio y evento" },
+  { rotulo: "Octubre", n: "7", u: "ventas", c: "S/469 por venta", a: "Un mensaje por asesor" },
+  { rotulo: "Noviembre", n: "16", u: "ventas", c: "S/253 por venta", a: "Video de avance y formulario" },
+];
+
+/** Cifras ya publicadas en /casos y /portafolio, una por rubro. */
+const PUBLICADOS: Celda[] = [
+  { rotulo: "Inmobiliario", n: "18", u: "lotes", c: "S/230.51 por lote", a: "26 ago al 29 sep" },
+  { rotulo: "Automotriz", n: "8", u: "autos", c: "vendidos en 2 eventos", a: "22 may y 25 jun" },
+  { rotulo: "Educación", n: "390", u: "interesados", c: "en 3 jornadas de calle", a: "27 al 29 nov" },
+];
+
+/** Servicios hechos en otros rubros. */
+const OTROS = PRUEBA_POR_MES
+  ? [
+      { rubro: "Restaurante", hecho: "Bicivalla iluminada cuatro noches para abrir un local" },
+      { rubro: "Educación", hecho: "390 interesados registrados en tres jornadas de calle" },
+      { rubro: "Telecomunicaciones", hecho: "Mantenimiento de tres paneles publicitarios" },
+    ]
+  : [
+      { rubro: "Restaurante", hecho: "Bicivalla iluminada cuatro noches para abrir un local" },
+      { rubro: "Telecomunicaciones", hecho: "Mantenimiento de tres paneles publicitarios" },
+    ];
+
+const CELDAS = PRUEBA_POR_MES ? MESES : PUBLICADOS;
+const CABECERA = PRUEBA_POR_MES ? "Un cliente activo en 2026, mes a mes" : "Resultados de 2026, contados uno por uno";
 
 const TITULAR = <>¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</>;
 const SUB = <>Casi todos saben cuánto gastan en publicidad. Casi nadie, cuánto le cuesta cada venta. Nosotros medimos <strong>hasta la venta cerrada</strong>, no hasta el clic.</>;
@@ -81,14 +105,14 @@ function Arte() {
           <text x="152" y="214" fontSize="20" fontWeight="500" fill="#000" style={{ fontFamily: "var(--font-body)" }}>por cada venta tuya</text>
         </g>
       </svg>
-      <p className="hk-h3-cab">Un cliente activo en 2026, mes a mes</p>
-      <ul className="hk-h3-fila hk-h3-meses" aria-label="Ventas y costo por venta de un cliente, mes a mes">
-        {MESES.map((m) => (
-          <li key={m.mes}>
-            <span className="hk-h3-r">{m.mes}</span>
-            <span><span className="hk-h3-n">{m.n}</span> <span className="hk-h3-u">ventas</span></span>
-            <span className="hk-h3-c">{m.costo} por venta</span>
-            <span className="hk-h3-a">{m.anuncio}</span>
+      <p className="hk-h3-cab">{CABECERA}</p>
+      <ul className="hk-h3-fila hk-h3-meses" aria-label={CABECERA}>
+        {CELDAS.map((m) => (
+          <li key={m.rotulo}>
+            <span className="hk-h3-r">{m.rotulo}</span>
+            <span><span className="hk-h3-n">{m.n}</span> <span className="hk-h3-u">{m.u}</span></span>
+            <span className="hk-h3-c">{m.c}</span>
+            <span className="hk-h3-a">{m.a}</span>
           </li>
         ))}
       </ul>
@@ -101,10 +125,17 @@ function Arte() {
           </li>
         ))}
       </ul>
-      <p className="hk-h2-nota hk-h3-nota">
-        Ventas: unidades vendidas en el mes a personas que llegaron por anuncios. Costo: la publicidad en Meta de ese mes entre esas ventas. Leído en el CRM del cliente el 21 de diciembre de 2026.{" "}
-        <Link href="/portafolio">Ver trabajos</Link>
-      </p>
+      {PRUEBA_POR_MES ? (
+        <p className="hk-h2-nota hk-h3-nota">
+          Ventas: unidades vendidas en el mes a personas que llegaron por anuncios. Costo: la publicidad en Meta de ese mes entre esas ventas. Leído en el CRM del cliente el 21 de diciembre de 2026.{" "}
+          <Link href="/portafolio">Ver trabajos</Link>
+        </p>
+      ) : (
+        <p className="hk-h2-nota hk-h3-nota">
+          Lotes cerrados por leads que entraron durante el período de pauta, a S/230.51 de publicidad por lote; resultado medido al 29 de septiembre de 2026. Autos: 3 el 22 de mayo y 5 el 25 de junio de 2026.{" "}
+          <Link href="/casos">Ver casos</Link> · <Link href="/portafolio">Ver trabajos</Link>
+        </p>
+      )}
     </>
   );
 }

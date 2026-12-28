@@ -27,7 +27,11 @@ import { SERVICIOS_CIUDAD } from "@/content/servicios-ciudad";
  * de verdad a TODO el sitio (el teléfono, la razón social, el dominio). Si el
  * cambio es de una página, su fecha va en ACTUALIZADA.
  */
-const CAMBIO_GLOBAL = "2026-09-27";
+// 2026-12-28: cambio que tocó todas las páginas (los menús de servicios y
+// rubros pasan a estar en el HTML de cada página, cambia la descripción general
+// del sitio y el pie enlaza la auditoría gratis) y el contenido de casi todas
+// (prueba por rubro, planes, oferta de entrada).
+const CAMBIO_GLOBAL = "2026-12-28";
 const GLOBAL = new Date(`${CAMBIO_GLOBAL}T12:00:00Z`);
 
 /**
@@ -112,8 +116,9 @@ const ACTUALIZADA: Record<string, string> = {
   "/servicios/crm-para-concesionarios": "2026-12-28",
 };
 const dia = (iso: string) => new Date(`${iso}T12:00:00Z`);
-const fecha = (path: string) => (ACTUALIZADA[path] ? dia(ACTUALIZADA[path]) : GLOBAL);
 const masReciente = (...ds: Date[]) => new Date(Math.max(...ds.map((d) => d.getTime())));
+// La más reciente entre la fecha propia de la página y el último cambio global.
+const fecha = (path: string) => (ACTUALIZADA[path] ? masReciente(dia(ACTUALIZADA[path]), GLOBAL) : GLOBAL);
 
 /**
  * Artículos: la fecha de su última revisión real (`actualizado`, sacado del

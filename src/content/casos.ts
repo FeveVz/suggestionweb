@@ -414,17 +414,16 @@ export const CASOS_DETALLE: Caso[] = [
         a: "No todos eran una pérdida. Una parte no calificaba, otra no estaba en su momento y otra quedó en seguimiento para etapas siguientes. En proyectos por fases, el embudo de una campaña alimenta la venta de la siguiente si alguien lo mantiene vivo.",
       },
     ],
-    // Fuera de la galería (28-dic-2026): `ceinys-campana-2.webp` lleva el logo
-    // con el nombre de un proyecto del cliente y a una presentadora con el
-    // uniforme del cliente (no consta si es modelo o parte de su equipo), y
-    // `ceinys-campana-3.webp` lleva el logo y el nombre de otro proyecto, su
-    // precio y caras identificables. Las reglas del cliente (docs-fuente/21)
-    // dicen que nunca se publican nombres de proyecto, de asesoras ni de
-    // compradores. Los archivos siguen en /public por si el dueño decide otra
-    // cosa. La primera pieza se queda sin nombrar el proyecto en su texto
-    // alternativo; ojo: la imagen enseña un precio y la palabra clave de la campaña.
+    // El dueño pidió el 28-dic-2026 no quitar material de clientes de la web:
+    // las tres piezas se quedan. FALTA DATO DEL DUEÑO: la segunda y la tercera
+    // llevan el logo y el nombre de proyectos del cliente, y las reglas del
+    // caso (docs-fuente/21) dicen que los nombres de proyecto no se publican;
+    // decidir si se quedan o se cambian. El texto alternativo y el pie ya no
+    // nombran el proyecto.
     imagenes: [
       { src: "/assets/casos/ceinys-campana-1.webp", alt: "Pieza de campaña de Ceinys sobre las áreas comunes de un proyecto de lotes", cap: "Pieza de campaña — amenidades del proyecto" },
+      { src: "/assets/casos/ceinys-campana-2.webp", alt: "Pieza de campaña de Ceinys con un bono por WhatsApp", cap: "Oferta de cierre — bono por WhatsApp" },
+      { src: "/assets/casos/ceinys-campana-3.webp", alt: "Pieza de campaña de lotes de Ceinys", cap: "Campaña de lotes" },
       { src: "/assets/casos/ceinys-render.webp", alt: "Render del proyecto inmobiliario", cap: "Render del proyecto" },
     ],
   },

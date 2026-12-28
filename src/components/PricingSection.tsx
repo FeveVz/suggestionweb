@@ -23,7 +23,7 @@ export default function PricingSection({ planes, nombre, nota }: { planes?: Plan
       </p>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "var(--space-4)", alignItems: "stretch" }}>
         {planes.map((p) => {
-          const waMsg = `Hola Suggestion, me interesa el plan ${p.nombre}${nombre ? ` de ${nombre}` : ""} (${p.precio} ${p.periodo} + IGV).`;
+          const waMsg = `Hola Suggestion, me interesa ${/^plan\b/i.test(p.nombre) ? `el ${p.nombre}` : `el plan ${p.nombre}`}${nombre ? ` de ${nombre}` : ""} (${p.precio} ${p.periodo} + IGV).`;
           return (
             <div
               key={p.nombre}

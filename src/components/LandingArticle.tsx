@@ -75,7 +75,7 @@ const COBERTURA: Record<string, string> = {
   "/marketing-marcas-consumo": "Trabajamos la demanda de marcas de consumo de todo el Perú. En Ica y sus provincias —del comercio de Parcona a las bodegas de Chincha— sumamos el material de punto de venta y las activaciones con el mismo equipo.",
   // FALTA DATO DEL DUEÑO: un trabajo publicable de salud. Hasta entonces la
   // página no afirma experiencia en clínicas; dice qué se hace y cómo se mide.
-  "/marketing-salud": "Trabajamos el marketing de clínicas y consultorios de cualquier ciudad del Perú cuidando el costo por paciente. El equipo está en Ica y atiende también a centros de salud de Ica, Parcona y Subtanjalla.",
+  "/marketing-salud": "Llevamos el marketing de clínicas y consultorios de cualquier ciudad del Perú y lo medimos en costo por paciente agendado. El equipo está en Ica.",
   // FALTA DATO DEL DUEÑO: un trabajo publicable de agroexportación.
   "/marketing-agroexportacion": "Trabajamos la presencia comercial de agroexportadoras de todo el corredor costero del Perú. El equipo está en Ica, tierra agroexportadora: cerca del corredor de Villacurí y Salas Guadalupe, con salida por el puerto de Pisco y San Juan de Marcona.",
   // FALTA DATO DEL DUEÑO: un trabajo publicable de pisco y vino.
@@ -204,7 +204,7 @@ export default function LandingArticle({
   // prueba propia la trae en su campo `proof`.
   const proofText =
     proof ??
-    "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos, cada caso con su período. Siete personas, desde 2019.";
+    "Medimos en ventas cerradas, no en clics: lotes, autos, reservas y contratos. Siete personas, desde 2019.";
   const heroItems = (incluye?.length ? incluye : beneficios ?? []).slice(0, 5).map((x) => x.titulo);
   const heroLabel = incluye?.length ? "Qué incluye" : "Lo que logras";
   return (
