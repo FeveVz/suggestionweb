@@ -158,7 +158,7 @@ export default function TarjetaPersonal({ t }: { t: Talento }) {
         <Rise reduce={reduce} delay={0.74} style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "18px 12px", marginTop: 38, paddingTop: 26, borderTop: "1px solid var(--hairline-inverse)" }}>
           {[
             [String(aniosActivos()), "años"],
-            ["+50", "marcas"],
+            ["+50", "marcas atendidas"],
             ["24", "marcas inmobiliarias"],
             ["19", "marcas de vehículos"],
           ].map(([v, l]) => (

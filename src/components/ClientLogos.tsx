@@ -49,7 +49,7 @@ export default function ClientLogos() {
     <section id="marcas" style={{ background: "var(--surface-raised)", borderTop: "1px solid var(--hairline)", borderBottom: "1px solid var(--hairline)", scrollMarginTop: 80 }} aria-label="Clientes">
       <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "clamp(2.5rem,4vw,3.5rem) 0" }}>
         <div style={{ padding: "0 var(--gutter)", marginBottom: 28 }}>
-          <Label>Más de 50 marcas confían en nosotros</Label>
+          <Label>Más de 50 marcas han trabajado con nosotros</Label>
         </div>
         <div style={{ overflow: "hidden", maskImage: "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)", WebkitMaskImage: "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)" }}>
           {/* 32s, no 55. La fila duplicada mide ~5.400 px en escritorio, así que

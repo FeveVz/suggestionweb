@@ -18,8 +18,8 @@
  *   del mismo cliente se enlazan sin cifra, porque no se comparan entre sí
  *   (docs-fuente/21) y la cifra de facturación del primero está pendiente de
  *   confirmación del dueño.
- * - Sin «más de 50 marcas»: el dueño aún no confirmó cuántos clientes
- *   directos son, y esta ficha es un sitio nuevo para esa cifra.
+ * - Sin «más de 50 marcas»: el dueño confirmó el 28 dic que es el histórico de marcas
+ *   atendidas, no clientes activos, y esta ficha es un sitio nuevo para esa cifra.
  *
  * Los precios se publican aquí por primera vez (antes la regla era «nada de
  * precios» en este archivo). Quedó preparado en la copia de prueba: qué

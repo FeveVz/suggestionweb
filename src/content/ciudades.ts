@@ -140,7 +140,7 @@ export const CIUDADES: Ciudad[] = [
     hero: "Chincha vende, pero compite con Lima, a unas tres horas de distancia. Armamos campañas que capturan al comprador local antes de que se le ocurra buscar afuera, y que le llegan también al cliente de Lima que compra aquí.",
     cta: "Agenda tu consultoría cero",
     proof:
-      "Trabajamos desde Ica con más de 50 marcas y estamos en el mercado de la región desde 2019.",
+      "Desde Ica, más de 50 marcas han trabajado con nosotros, y estamos en el mercado de la región desde 2019.",
     cobertura:
       "Chincha está a menos de dos horas de nuestra oficina en Ica. Reuniones presenciales cuando el proyecto lo pide, y el resto de la operación —campañas, reportes, seguimiento— funcionando a diario sin depender de que alguien viaje cada semana.",
     secciones: [
@@ -771,7 +771,7 @@ export const CIUDADES: Ciudad[] = [
     hero: "Palpa es un mercado pequeño con dos activos que pocos tienen: una fruta con nombre propio y unos geoglifos más antiguos que los de Nazca. Ninguno de los dos está bien contado, y ahí es donde hay negocio.",
     cta: "Agenda tu consultoría cero",
     proof:
-      "En Ica desde 2019, con más de 50 marcas y siete sectores con estrategia propia.",
+      "En Ica desde 2019: más de 50 marcas han trabajado con nosotros, en siete sectores con estrategia propia.",
     cobertura:
       "Palpa está a poco más de una hora de nuestra oficina en Ica, camino a Nazca, así que es mercado de casa: podemos estar presencialmente para grabar, fotografiar producto o sentarnos con el equipo, y llevar las campañas del día a día en remoto.",
     secciones: [

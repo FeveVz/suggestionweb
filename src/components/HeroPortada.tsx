@@ -28,7 +28,7 @@ import { whatsappLink } from "@/lib/site";
  *
  * DE DÓNDE SALEN LAS CIFRAS DEL DESGLOSE (leído el 28-dic-2026):
  *   - Ventas: unidades vendidas en el mes, por fecha de venta, a clientes cuyo
- *     origen en el CRM es la pauta pagada. Export del CRM del 21-dic-2026:
+ *     origen en el CRM es la pauta pagada. Export del CRM del 21-dic-2026 (totales reconfirmados el 22 y el 23):
  *     septiembre 13, octubre 7, noviembre 16.
  *   - Publicidad: gasto mensual de la cuenta de Meta del cliente, al sol:
  *     septiembre S/3,367, octubre S/3,283, noviembre S/4,043.
@@ -38,10 +38,13 @@ import { whatsappLink } from "@/lib/site";
  * QUÉ SE PUBLICA Y QUÉ ESPERA (28-dic-2026):
  *   - El desglose por mes son datos internos de un cliente que no están
  *     publicados, y las reglas escritas de ese caso (docs-fuente/21) solo
- *     autorizan las cifras de sus cortes de agosto y septiembre. Por eso el
- *     desglose queda preparado y APAGADO (`PRUEBA_POR_MES = false`) hasta que
- *     el dueño diga que sí a publicar esas cifras. Encenderlo es cambiar esa
- *     constante a `true`.
+ *     autorizan las cifras de sus cortes de agosto y septiembre. El dueño dijo
+ *     que sí a publicar septiembre, octubre y noviembre (lotes con origen de
+ *     anuncio de Meta) el 28-dic-2026, por lo que quedó ENCENDIDO
+ *     (`PRUEBA_POR_MES = true`). Apagarlo es volver esa constante a `false`.
+ *     Es otra cuenta que la del caso publicado (18 lotes, por leads que
+ *     entraron en el período de pauta): aquí es mes calendario y solo origen
+ *     de anuncio registrado. No mezclar ni dividir cifras entre ambas.
  *   - Mientras tanto la fila de resultados usa solo cifras ya publicadas en
  *     /casos y /portafolio, una por rubro: lotes (corte de septiembre, con su
  *     frase exacta en la nota), autos y educación.
@@ -50,7 +53,7 @@ import { whatsappLink } from "@/lib/site";
  */
 
 /** Ver «Qué se publica y qué espera» arriba. */
-const PRUEBA_POR_MES = false;
+const PRUEBA_POR_MES = true;
 
 const ROTULO = "Agencia de marketing · para marcas de todo el Perú";
 
@@ -60,9 +63,9 @@ type Celda = { rotulo: string; n: string; u: string; c: string; a: string };
 
 /** Un cliente activo de 2026, mes a mes. Ver «De dónde salen las cifras» arriba. */
 const MESES: Celda[] = [
-  { rotulo: "Septiembre", n: "13", u: "ventas", c: "S/259 por venta", a: "Precio y evento" },
-  { rotulo: "Octubre", n: "7", u: "ventas", c: "S/469 por venta", a: "Un mensaje por asesor" },
-  { rotulo: "Noviembre", n: "16", u: "ventas", c: "S/253 por venta", a: "Video de avance y formulario" },
+  { rotulo: "Septiembre", n: "13", u: "lotes", c: "S/259 por lote", a: "Precio y evento" },
+  { rotulo: "Octubre", n: "7", u: "lotes", c: "S/469 por lote", a: "Un mensaje por asesor" },
+  { rotulo: "Noviembre", n: "16", u: "lotes", c: "S/253 por lote", a: "Video de avance y formulario" },
 ];
 
 /** Cifras ya publicadas en /casos y /portafolio, una por rubro. */
@@ -75,6 +78,7 @@ const PUBLICADOS: Celda[] = [
 /** Servicios hechos en otros rubros. */
 const OTROS = PRUEBA_POR_MES
   ? [
+      { rubro: "Automotriz", hecho: "8 autos vendidos en dos eventos" },
       { rubro: "Restaurante", hecho: "Bicivalla iluminada cuatro noches para abrir un local" },
       { rubro: "Educación", hecho: "390 interesados registrados en tres jornadas de calle" },
       { rubro: "Telecomunicaciones", hecho: "Mantenimiento de tres paneles publicitarios" },
@@ -127,8 +131,8 @@ function Arte() {
       </ul>
       {PRUEBA_POR_MES ? (
         <p className="hk-h2-nota hk-h3-nota">
-          Ventas: unidades vendidas en el mes a personas que llegaron por anuncios. Costo: la publicidad en Meta de ese mes entre esas ventas. Leído en el CRM del cliente el 21 de diciembre de 2026.{" "}
-          <Link href="/portafolio">Ver trabajos</Link>
+          Lotes vendidos en cada mes calendario a compradores con origen de anuncio registrado en el CRM del cliente. Costo: la inversión en anuncios de Meta de ese mes entre esos lotes. Ventas registradas en el CRM al 21 de diciembre de 2026. Autos: 3 el 22 de mayo y 5 el 25 de junio de 2026.{" "}
+          <Link href="/casos">Ver casos</Link> · <Link href="/portafolio">Ver trabajos</Link>
         </p>
       ) : (
         <p className="hk-h2-nota hk-h3-nota">

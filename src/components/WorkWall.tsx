@@ -43,7 +43,7 @@ export default function WorkWall() {
             <CountUp to="+50" />
           </div>
           <h2 style={{ font: "var(--fw-bold) var(--fs-2xl)/1.1 var(--font-display)", letterSpacing: "var(--tracking-tight)", color: "var(--white)", margin: "14px 0 0", maxWidth: "16ch" }}>
-            marcas confiaron. Esto es lo que hicimos.
+            marcas han trabajado con nosotros. Esto es lo que hicimos.
           </h2>
           <p style={{ font: "var(--fw-light) var(--fs-md)/1.6 var(--font-body)", color: "var(--text-on-inverse-mut)", margin: "18px 0 0", maxWidth: "40ch" }}>
             Campañas, activaciones y rodajes de nuestro equipo, en Ica y en otras ciudades del Perú.
