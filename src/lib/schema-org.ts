@@ -134,7 +134,7 @@ export function organizationSchema(): Json {
     areaServed: [
       { "@type": "City", name: site.city },
       { "@type": "AdministrativeArea", name: "Región Ica" },
-      ...CIUDADES.map((c) => ({ "@type": "City", name: c.nombre })),
+      ...CIUDADES.filter((c) => c.nombre !== site.city).map((c) => ({ "@type": "City", name: c.nombre })),
       { "@type": "Country", name: "Perú" },
     ],
     numberOfEmployees: { "@type": "QuantitativeValue", value: EQUIPO.length },

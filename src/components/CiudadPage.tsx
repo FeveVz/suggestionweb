@@ -12,6 +12,10 @@ import { FOTOS_PORTAFOLIO, fotoPortafolio } from "@/content/portafolio-fotos";
  */
 const XCMG = "xcmg-linea-amarilla-nazca";
 const ENTEL = "cortatrafico-entel-nazca";
+const CONTINENTAL = "centro-idiomas-continental";
+const CAESARS = "bicivalla-little-caesars";
+const MITSUBISHI = "relanzamiento-mitsubishi-autoniza";
+const XCMG_ICA = "xcmg-linea-amarilla-ica";
 const FOTOS_CIUDAD: Record<
   string,
   {
@@ -19,6 +23,22 @@ const FOTOS_CIUDAD: Record<
     galeria: { src: string; alt: string; cap: string }[];
   }
 > = {
+  // Ica (28-dic-2026): fotos de cuatro piezas del portafolio hechas en la
+  // ciudad. Los pies repiten lo que ya dice cada pieza en /portafolio.
+  ica: {
+    hero: {
+      src: fotoPortafolio(CONTINENTAL, 1),
+      alt: "Publimanes de Suggestion junto a una bicivalla, una bicipluma y una mochivalla en un mismo punto de Ica",
+      w: FOTOS_PORTAFOLIO[CONTINENTAL]?.[0]?.[0],
+      h: FOTOS_PORTAFOLIO[CONTINENTAL]?.[0]?.[1],
+    },
+    galeria: [
+      { src: fotoPortafolio(CAESARS, 1, true), alt: "Bicivalla iluminada en la entrada de un local nuevo de pizzas en Ica, el día de la apertura", cap: "Octubre de 2026: bicivalla iluminada cuatro noches por el centro de Ica para la apertura de un local" },
+      { src: fotoPortafolio(CONTINENTAL, 2, true), alt: "Bicivalla iluminada de un centro de idiomas estacionada de noche frente a una universidad de Ica", cap: "27 al 29 de noviembre de 2026: 390 interesados registrados en tres jornadas de calle" },
+      { src: fotoPortafolio(MITSUBISHI, 2, true), alt: "Unidad cubierta y con moño, lista para el destape en el relanzamiento de una tienda de autos en Ica", cap: "22 de mayo de 2026: relanzamiento de una tienda de autos, con ocho canales de prensa" },
+      { src: fotoPortafolio(XCMG_ICA, 1, true), alt: "Maquinaria pesada de línea amarilla en exhibición durante su lanzamiento en Ica", cap: "Marzo de 2025: presentación de maquinaria pesada ante constructores y contratistas" },
+    ],
+  },
   // Cortatráfico para la tienda Entel de Nazca (12-18 nov 2026): son las
   // fotos de esa pieza del portafolio. Sin selfies ni placas legibles. La
   // foto de la sección va en content/ciudades.ts.

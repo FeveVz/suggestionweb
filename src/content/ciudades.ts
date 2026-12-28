@@ -22,6 +22,107 @@ import { FOTOS_PORTAFOLIO, fotoPortafolio } from "./portafolio-fotos";
 
 export const CIUDADES: Ciudad[] = [
   {
+    // PRUEBA (28-dic-2026, rama prueba/portada-y-whatsapp). La página propia de
+    // Ica que faltaba: había página de ocho ciudades y ninguna de la sede. El
+    // dueño pidió conservar todo lo de «en Ica» que ya posiciona y crear lo
+    // que falta. Aquí va lo que SÍ depende del lugar: el equipo, lo que se
+    // imprime y fabrica, y el trabajo de calle hecho en Ica. Todo lo que se
+    // afirma ya está publicado en /portafolio, /nosotros o las páginas de
+    // servicio; no se publica la calle de la oficina (decisión anterior del dueño).
+    slug: "ica",
+    enCorto: [
+      "El equipo de Suggestion, siete personas, trabaja en la ciudad de Ica desde 2019.",
+      "Lo que depende del lugar se hace aquí: imprenta, gigantografías, letreros, estructuras, publicidad móvil, activaciones y eventos.",
+      "Las campañas digitales, la web y el CRM se trabajan igual para un negocio de Ica que para uno de cualquier ciudad del Perú.",
+    ],
+    nombre: "Ica",
+    metaTitle: "Agencia de Marketing en Ica, con equipo local | Suggestion",
+    metaDescription:
+      "Agencia de marketing en Ica con equipo propio de siete personas: campañas, web, imprenta, letreros, publicidad móvil y activaciones. Trabajo hecho en Ica, con fotos.",
+    h1: "Agencia de marketing en Ica",
+    hero: "Aquí está el equipo: siete personas que hacen la estrategia, las campañas, la web, el diseño, el video y la producción. Por eso en Ica podemos hacer también lo que no se resuelve a distancia: imprimir, fabricar, montar y salir a la calle.",
+    cta: "Agenda tu consultoría cero",
+    proof: "Siete personas en Ica, desde 2019. El trabajo de calle está en el portafolio, con fotos propias.",
+    coberturaTitulo: "En la ciudad de Ica y sus distritos.",
+    cobertura:
+      "El equipo trabaja en la ciudad de Ica y atiende sus distritos. Desde aquí salimos también a Chincha, Pisco, Nazca y Palpa cuando el trabajo es físico. Lo digital no tiene esa frontera: se lleva igual para una empresa de Ica que para una de Lima, Arequipa o cualquier otra ciudad.",
+    secciones: [
+      {
+        h2: "Qué se hace en Ica y qué se hace para todo el Perú",
+        parrafo:
+          "Hay dos tipos de trabajo. Las campañas de anuncios, la web, el posicionamiento en buscadores y el CRM no dependen de dónde esté tu negocio: los trabajamos igual para todo el país. Lo físico sí depende del lugar: lo que se imprime, lo que se fabrica, lo que se monta y lo que sale a la calle se produce y se ejecuta en Ica y sus alrededores, con equipo propio.",
+        enlaces: [{ label: "Todos los servicios", href: "/servicios" }],
+      },
+      {
+        h2: "Imprenta, gigantografías y letreros",
+        parrafo:
+          "Volantes, tarjetas, banners, gigantografías, letreros luminosos, estructuras y material para el punto de venta. Se cotiza por WhatsApp con las medidas, la cantidad y la fecha en que lo necesitas, y el mismo equipo que diseña la pieza es el que la manda a producir, así que el arte y el impreso salen coordinados.",
+        enlaces: [
+          { label: "Imprenta en Ica", href: "/servicios/imprenta" },
+          { label: "Gigantografías", href: "/servicios/gigantografias" },
+          { label: "Letreros luminosos", href: "/servicios/letreros-luminosos" },
+        ],
+      },
+      {
+        h2: "Publicidad móvil y activaciones en la calle",
+        parrafo:
+          "En octubre de 2026 una bicivalla iluminada recorrió el centro de Ica cuatro noches, de miércoles a sábado, para avisar que abría un local nuevo de Little Caesars Pizza: dos rutas, con paradas frente a los locales de comida con más movimiento. Del 27 al 29 de noviembre de 2026, una bicivalla, una bicipluma y una mochivalla del Centro de Idiomas Continental trabajaron a la salida de la universidad y de los centros comerciales, y se registraron 390 interesados en tres jornadas.",
+        enlaces: [
+          { label: "Publicidad móvil", href: "/servicios/publicidad-movil" },
+          { label: "BTL y activaciones", href: "/servicios/btl" },
+        ],
+      },
+      {
+        h2: "Eventos y lanzamientos",
+        parrafo:
+          "El 22 de mayo de 2026 produjimos el relanzamiento de una tienda de autos en Ica: dirección del evento, protocolo, montaje del showroom y prensa. Ocho canales cubrieron la jornada. En marzo de 2025 montamos la presentación de maquinaria pesada de línea amarilla ante constructores y contratistas. Cada trabajo está en el portafolio, con sus fotos.",
+        enlaces: [
+          { label: "Eventos corporativos", href: "/servicios/eventos-corporativos" },
+          { label: "Portafolio de activaciones", href: "/portafolio" },
+        ],
+      },
+      {
+        h2: "Campañas digitales para negocios de Ica",
+        parrafo:
+          "Anuncios en Facebook, Instagram y Google, página web y seguimiento de cada contacto hasta la venta. Lo que cambia para un negocio de Ica es que la campaña y el material de calle salen del mismo equipo: el anuncio, el volante y el letrero dicen lo mismo y se miden juntos.",
+        enlaces: [
+          { label: "Meta Ads", href: "/servicios/meta-ads" },
+          { label: "Desarrollo web", href: "/servicios/desarrollo-web" },
+        ],
+      },
+      {
+        h2: "Qué medimos",
+        parrafo:
+          "Contactos, citas y ventas. En lo digital, cada mes ves cuántos contactos entraron, cuántos llegaron a visita o cotización y cuánto costó cada uno. En la calle se cuenta lo que se puede contar: jornadas, rutas, datos registrados y asistentes. Lo que no se pudo medir, se dice.",
+        enlaces: [{ label: "Cómo medimos una campaña", href: "/metodo" }],
+      },
+    ],
+    serviciosQueUsa: ["imprenta", "gigantografias", "letreros-luminosos", "publicidad-movil", "btl", "eventos-corporativos", "produccion-audiovisual", "meta-ads"],
+    faq: [
+      {
+        q: "¿Suggestion atiende solo a negocios de Ica?",
+        a: "No. Las campañas digitales, la web y el CRM se trabajan para empresas de todo el Perú. En Ica y sus alrededores hacemos además lo físico: imprenta, letreros, estructuras, publicidad móvil, activaciones y eventos.",
+      },
+      {
+        q: "¿Qué producen en Ica?",
+        a: "Imprenta, gigantografías, letreros luminosos, estructuras publicitarias, material para el punto de venta y merchandising, además de publicidad móvil con bicivallas y biciplumas, activaciones y eventos.",
+      },
+      {
+        q: "¿Cómo pido una cotización?",
+        a: "Por WhatsApp. Para algo impreso o fabricado, con las medidas, la cantidad y la fecha en que lo necesitas. Para una activación o un evento, con la fecha, el lugar y lo que quieres lograr.",
+      },
+      {
+        q: "¿En qué horario atienden?",
+        a: "De lunes a sábado, de 8:30 a 18:30. La reunión se coordina por WhatsApp.",
+      },
+      {
+        q: "¿Puedo contratar un solo servicio?",
+        a: "Sí. Puedes pedir solo un letrero, solo una campaña o solo la web. Si vemos que por separado no va a rendir, te lo decimos antes de cobrar.",
+      },
+    ],
+    cierre: { h2: "Cuéntanos qué necesitas en Ica", cta: "Agenda tu consultoría cero" },
+  },
+  {
     slug: "chincha",
     enCorto: [
       "Atendemos Chincha desde Ica, a menos de dos horas: reuniones presenciales cuando hacen falta y campañas operadas en remoto.",

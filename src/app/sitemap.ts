@@ -37,6 +37,7 @@ const GLOBAL = new Date(`${CAMBIO_GLOBAL}T12:00:00Z`);
  * no cuenta: al cambiar el texto de una página, se anota aquí su fecha.
  */
 const ACTUALIZADA: Record<string, string> = {
+  "/agencia-de-marketing-en-ica": "2026-12-28",
   "/": "2026-11-23",
   "/nosotros": "2026-11-23",
   "/metodo": "2026-11-23",

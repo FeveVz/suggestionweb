@@ -438,7 +438,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       href: cierraleadHref("crm-para-inmobiliarias"),
       banda: "En 20 minutos te mostramos cómo se vería tu equipo en CierraLead.",
     },
-    proof: "CierraLead es el CRM de Suggestion, la agencia de Ica que ha trabajado para 24 marcas inmobiliarias.",
+    proof: "CierraLead es el CRM de Suggestion, la agencia que ha trabajado para 24 marcas inmobiliarias.",
     lecturas: [
       { label: "CRM inmobiliario: qué debe tener y cómo elegirlo", href: "/blog/inmobiliario/crm-inmobiliario" },
       { label: "Chatbot de WhatsApp para inmobiliarias", href: "/blog/inmobiliario/chatbot-whatsapp-inmobiliaria" },
@@ -568,7 +568,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       href: cierraleadHref("crm-para-concesionarios"),
       banda: "En 20 minutos te mostramos cómo se vería tu equipo de ventas en CierraLead.",
     },
-    proof: "CierraLead es el CRM de Suggestion, la agencia de Ica que ha atendido 19 marcas de vehículos, de livianos a línea amarilla.",
+    proof: "CierraLead es el CRM de Suggestion, la agencia que ha atendido 19 marcas de vehículos, de livianos a línea amarilla.",
     lecturas: [
       { label: "Leads para concesionarios: de dónde salen y cómo atenderlos", href: "/blog/automotriz/leads-para-concesionarios" },
       { label: "Qué es un CRM y cuándo lo necesitas", href: "/blog/ia-automatizacion/que-es-un-crm" },
