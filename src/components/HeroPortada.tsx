@@ -14,35 +14,54 @@ import { whatsappLink } from "@/lib/site";
  * con la etiqueta sin precio y un resultado por rubro. Las otras dos (la
  * afirmación y el problema) están en el historial de la rama, commit b9a78a3.
  *
+ * El mismo día pidió cambiar la prueba: los casos del hotel y de la marca de
+ * consumo son reales pero tienen poca información. La prueba de ventas sale
+ * del cliente activo con más resultados del año, SIN nombrarlo y desglosado
+ * por mes; los otros rubros van como servicios hechos.
+ *
  * Reglas que se respetan aquí:
  *   - Sin «en Ica»: lo digital se ofrece a nivel nacional (dueño, 27-dic-2026).
- *   - Clientes por rubro, no por nombre.
- *   - Caso de la inmobiliaria: el 18 va con su frase completa y su fecha de
- *     corte, sin redondear (docs-fuente/21_Guardarrailes_Caso_Ceinys.md).
+ *   - Clientes por rubro, no por nombre. El cliente del desglose no se nombra
+ *     ni se dice su rubro.
  *   - El botón abre WhatsApp con una frase completa, sin hueco al final,
  *     porque la línea «Ref:» se añade después del texto.
- *   - PENDIENTE DEL DUEÑO antes de publicar: confirmar que los casos del hotel
- *     y de la marca de consumo son reales.
+ *
+ * DE DÓNDE SALEN LAS CIFRAS DEL DESGLOSE (leído el 28-dic-2026):
+ *   - Ventas: unidades vendidas en el mes, por fecha de venta, a clientes cuyo
+ *     origen en el CRM es la pauta pagada. Export del CRM del 21-dic-2026:
+ *     septiembre 13, octubre 7, noviembre 16.
+ *   - Publicidad: gasto mensual de la cuenta de Meta del cliente, al sol:
+ *     septiembre S/3,367, octubre S/3,283, noviembre S/4,043.
+ *   - Costo por venta = publicidad del mes / ventas del mes (259, 469, 253).
+ *   - «Anuncio del mes»: el gancho con más gasto de las campañas de ese mes.
+ *
+ * PENDIENTE DEL DUEÑO antes de publicar:
+ *   - Son datos internos de un cliente que no están publicados: publicarlos
+ *     necesita su sí.
+ *   - El caso publicado de septiembre da 18 unidades a S/230.51 con otro
+ *     criterio (leads que entraron durante el período de pauta). Aquí
+ *     septiembre da 13 a S/259 por fecha de venta. Hay que dejar un criterio.
+ *   - Telecomunicaciones: solo consta su dicho (tres paneles, desde el
+ *     13-nov-2026); no hay pieza en el portafolio.
  */
 
 const ROTULO = "Agencia de marketing · para marcas de todo el Perú";
 
 const WA_COTIZA = whatsappLink("Hola Suggestion, quiero cotizar un trabajo.");
 
-/** Un resultado por rubro, en la unidad en que vende cada negocio. */
-const RESULTADOS = [
-  { n: "18", unidad: "lotes", rubro: "Inmobiliaria", href: "/casos/ceinys-septiembre-2026" },
-  { n: "8", unidad: "autos", rubro: "Concesionaria", href: "/casos/autoniza-eventos" },
-  { n: "75", unidad: "reservas", rubro: "Hotel", href: "/casos/hoteles-senor-de-luren" },
-  { n: "15", unidad: "contratos", rubro: "Marca de consumo", href: "/casos/granjas-bonanza" },
+/** Un cliente activo de 2026, mes a mes. Ver «De dónde salen las cifras» arriba. */
+const MESES = [
+  { mes: "Septiembre", n: "13", costo: "S/259", anuncio: "Precio y evento" },
+  { mes: "Octubre", n: "7", costo: "S/469", anuncio: "Un mensaje por asesor" },
+  { mes: "Noviembre", n: "16", costo: "S/253", anuncio: "Video de avance y formulario" },
 ] as const;
 
-const NOTA_RESULTADOS = (
-  <>
-    Inmobiliaria: 18 lotes cerrados por leads que entraron durante el período de pauta, medido al 29 de septiembre de 2026. Cada caso dice qué se contó y qué no.{" "}
-    <Link href="/casos">Ver los casos</Link>
-  </>
-);
+/** Servicios hechos en otros rubros. Los dos primeros están en /portafolio. */
+const OTROS = [
+  { rubro: "Restaurante", hecho: "Bicivalla iluminada cuatro noches para abrir un local" },
+  { rubro: "Educación", hecho: "390 interesados registrados en tres jornadas de calle" },
+  { rubro: "Telecomunicaciones", hecho: "Mantenimiento de tres paneles publicitarios" },
+] as const;
 
 const TITULAR = <>¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</>;
 const SUB = <>Casi todos saben cuánto gastan en publicidad. Casi nadie, cuánto le cuesta cada venta. Nosotros medimos <strong>hasta la venta cerrada</strong>, no hasta el clic.</>;
@@ -62,18 +81,30 @@ function Arte() {
           <text x="152" y="214" fontSize="20" fontWeight="500" fill="#000" style={{ fontFamily: "var(--font-body)" }}>por cada venta tuya</text>
         </g>
       </svg>
-      <ul className="hk-h3-fila" aria-label="Ventas contadas con el cliente, por rubro">
-        {RESULTADOS.map((r) => (
-          <li key={r.rubro}>
-            <Link href={r.href}>
-              <span className="hk-h3-n">{r.n}</span>
-              <span className="hk-h3-u">{r.unidad}</span>
-              <span className="hk-h3-r">{r.rubro}</span>
-            </Link>
+      <p className="hk-h3-cab">Un cliente activo en 2026, mes a mes</p>
+      <ul className="hk-h3-fila hk-h3-meses" aria-label="Ventas y costo por venta de un cliente, mes a mes">
+        {MESES.map((m) => (
+          <li key={m.mes}>
+            <span className="hk-h3-r">{m.mes}</span>
+            <span><span className="hk-h3-n">{m.n}</span> <span className="hk-h3-u">ventas</span></span>
+            <span className="hk-h3-c">{m.costo} por venta</span>
+            <span className="hk-h3-a">{m.anuncio}</span>
           </li>
         ))}
       </ul>
-      <p className="hk-h2-nota hk-h3-nota">{NOTA_RESULTADOS}</p>
+      <p className="hk-h3-cab">Y en otros rubros</p>
+      <ul className="hk-h3-otros">
+        {OTROS.map((o) => (
+          <li key={o.rubro}>
+            <span className="hk-h3-r">{o.rubro}</span>
+            <span>{o.hecho}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="hk-h2-nota hk-h3-nota">
+        Ventas: unidades vendidas en el mes a personas que llegaron por anuncios. Costo: la publicidad en Meta de ese mes entre esas ventas. Leído en el CRM del cliente el 21 de diciembre de 2026.{" "}
+        <Link href="/portafolio">Ver trabajos</Link>
+      </p>
     </>
   );
 }

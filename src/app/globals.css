@@ -916,7 +916,7 @@ footer:hover .hk-foot-ghost { opacity: 0.9; -webkit-text-stroke-color: var(--ink
 
 /* ── PRUEBA: primera pantalla elegida el 28-dic-2026, la pregunta (HeroPortada.tsx) ── */
 .hk-h3 .hk-h2-art { align-items: center; width: 100%; }
-.hk-h2-art svg.hk-h3-etiqueta { width: min(100%, 340px); }
+.hk-h2-art svg.hk-h3-etiqueta { width: min(100%, 250px); }
 .hk-h3-nota { max-width: 54ch; margin-top: 12px; }
 .hk-h3-n { font: 700 2rem/1 var(--font-display); letter-spacing: -0.02em; color: var(--text-strong); }
 .hk-h3-u { font: 500 var(--fs-sm)/1.2 var(--font-body); color: var(--text-strong); }
@@ -926,11 +926,19 @@ footer:hover .hk-foot-ghost { opacity: 0.9; -webkit-text-stroke-color: var(--ink
 .hk-h3-fila li { padding: 14px 10px 2px; border-left: 1px solid var(--hairline); }
 .hk-h3-fila li:first-child { border-left: 0; padding-left: 0; }
 .hk-h3-fila a { display: flex; flex-direction: column; gap: 3px; color: inherit; text-decoration: none; }
-.hk-h3-fila .hk-h3-r { margin-top: 5px; }
+.hk-h3-fila li { display: flex; flex-direction: column; gap: 4px; }
+/* desglose por mes de un cliente y servicios de otros rubros (28-dic-2026) */
+.hk-h3-cab { align-self: center; width: 100%; max-width: 500px; margin: 16px 0 0; font: var(--fw-bold) 0.6875rem/1.3 var(--font-accent); text-transform: uppercase; letter-spacing: 0.06em; color: var(--cyan-text); }
+.hk-h3-fila.hk-h3-meses { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 8px; }
+.hk-h3-c { font: 700 var(--fs-sm)/1.25 var(--font-body); color: var(--text-strong); }
+.hk-h3-a { font: var(--fw-light) var(--fs-xs)/1.3 var(--font-body); color: var(--text-muted); }
+.hk-h3-otros { list-style: none; margin: 8px 0 0; padding: 0; width: 100%; max-width: 500px; border-top: 1px solid var(--hairline); }
+.hk-h3-otros li { display: grid; grid-template-columns: 9.2rem minmax(0, 1fr); column-gap: 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--hairline); font: var(--fw-light) var(--fs-sm)/1.35 var(--font-body); color: var(--text-body); }
 @media (max-width: 920px) {
   .hk-h3 .hk-h2-art { align-items: flex-start; margin-top: 4px; }
   .hk-h2-art svg.hk-h3-etiqueta { display: none; }
-  .hk-h3-fila { margin-top: 0; }
+  .hk-h3-cab { margin-top: 6px; }
+  .hk-h3-otros li { grid-template-columns: 8.2rem minmax(0, 1fr); }
   .hk-h3-fila .hk-h3-n { font-size: 1.6rem; }
   .hk-h3-fila .hk-h3-u { font-size: var(--fs-xs); }
   .hk-h3-nota { text-align: left; }
