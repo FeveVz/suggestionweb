@@ -666,6 +666,8 @@ export const POSTS_CRM: BlogPost[] = [
   //   con pago anual; prueba de 14 días.
   // Tipo de cambio: BCRP, venta del sistema bancario, 28-dic-2026: S/3.504.
   // Los precios de implementación son los de precios.ts (crm-automatizacion).
+  // CierraLead: desde S/390 al mes + IGV, dato del dueño (30-dic-2026), igual que
+  // en cierralead.pe. Si cambia allá, cambia aquí y en «mejores CRM».
   {
     slug: "cuanto-cuesta-un-crm-en-peru",
     categoria: "ia-automatizacion",
@@ -683,7 +685,7 @@ export const POSTS_CRM: BlogPost[] = [
     ],
     cierralead: {
       texto:
-        "Si tus leads llegan por formularios de Meta o TikTok, pide también una cotización de CierraLead, el CRM que hicimos en Suggestion: el lead suena en el celular del asesor en segundos y, si nadie lo llama en 15 minutos, se entera el supervisor.",
+        "Si tus leads llegan por formularios de Meta o TikTok, compara también CierraLead, el CRM que hicimos en Suggestion: cuesta desde S/390 al mes más IGV por equipo de hasta 4 asesores. El lead suena en el celular del asesor en segundos y, si nadie lo llama en 15 minutos, se entera el supervisor.",
     },
     imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-crm-en-peru.webp", alt: "Lo que paga al mes un equipo de cinco vendedores con el plan de entrada de siete CRM: de S/158 en Freshsales a S/438 en Salesforce", w: 1200, h: 750 },
     date: "2026-12-30",
@@ -703,7 +705,7 @@ export const POSTS_CRM: BlogPost[] = [
             ["Salesforce", "No; tiene prueba gratis", "Starter: US$25", "Pro: US$100 (anual)"],
             ["Bitrix24", "Sí, 1 o 2 usuarios", "Basic: US$49 o US$69 por empresa, con 5 usuarios", "Standard: US$99 o US$144 por empresa, con 50 usuarios"],
           ],
-          nota: "HubSpot ofrecía Starter desde US$7 a clientes nuevos en la fecha de consulta, y Sales Hub Pro suma un pago único de incorporación de US$1,500. Bitrix24 cobra por empresa; los demás, por usuario.",
+          nota: "HubSpot ofrecía Starter desde US$7 a clientes nuevos en la fecha de consulta, y Sales Hub Pro suma un pago único de incorporación de US$1,500. Bitrix24 cobra por empresa; los demás, por usuario. CierraLead, que es nuestro, cobra por equipo: desde S/390 al mes más IGV hasta 4 asesores.",
         },
         enlaces: [{ label: "Kommo CRM: precios en Perú y alternativas", href: "/blog/ia-automatizacion/kommo-crm-precios" }],
       },
@@ -796,7 +798,7 @@ export const POSTS_CRM: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuesta CierraLead?",
-        a: "Se cotiza según el tamaño del equipo. Puedes pedir una demo y el precio en cierralead.pe.",
+        a: "Desde S/390 al mes más IGV, por equipo de hasta 4 asesores. Cobra por equipo, así que los supervisores no pagan aparte. Los planes para equipos más grandes están en cierralead.pe.",
       },
     ],
     cierre:
@@ -947,7 +949,7 @@ export const POSTS_CRM: BlogPost[] = [
       "Comparativa de 8 CRM para pymes en Perú: para qué caso sirve cada uno, precio por usuario, plan gratis y las preguntas que conviene hacer antes de contratar.",
     h1: "Los mejores CRM para pequeñas empresas en Perú, según cómo vendes",
     excerpt:
-      "El mejor CRM para una pyme es el que resuelve cómo le llegan los clientes: por chat, por formularios o por propuestas largas. Esta comparativa ordena ocho herramientas por ese criterio, con el precio oficial de las que lo publican.",
+      "El mejor CRM para una pyme es el que resuelve cómo le llegan los clientes: por chat, por formularios o por propuestas largas. Esta comparativa ordena ocho herramientas por ese criterio, con el precio oficial de cada una.",
     enCorto: [
       "Si vendes por chat, mira Kommo. Si quieres empezar gratis, HubSpot o Zoho CRM.",
       "Si tu venta avanza por propuestas y reuniones, Pipedrive. Si además quieres tareas del equipo, Bitrix24, que cobra por empresa.",
@@ -975,7 +977,7 @@ export const POSTS_CRM: BlogPost[] = [
             ["Bitrix24", "CRM, tareas y comunicación interna juntos", "US$49 por empresa, 5 usuarios", "Sí, 1 o 2 usuarios"],
             ["Freshsales", "Bajo costo por usuario", "US$9", "No"],
             ["Salesforce Starter", "Empresas que planean crecer dentro de Salesforce", "US$25", "No"],
-            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con asesores en campo", "Se cotiza", "No"],
+            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con asesores en campo", "S/390 más IGV por equipo de hasta 4 asesores", "No"],
           ],
           nota: "CierraLead es nuestro. Está en la lista porque atiende un caso puntual, y por eso lo comparamos en la misma tabla que los demás.",
         },
