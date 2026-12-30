@@ -22,6 +22,8 @@ const LOGOS: { src: string; h: number; alt: string }[] = [
   { src: "/assets/clientes/trim/logo-4.webp", h: 46, alt: "Logo de yonda" }, // yonda (horizontal)
   { src: "/assets/clientes/trim/logo-5.webp", h: 58, alt: "Logo de El Charcutero" }, // El Charcutero (tarjeta, +caja)
   { src: "/assets/clientes/trim/logo-6.webp", h: 84, alt: "Logo de CGH" }, // CGH (recortado)
+  { src: "/assets/clientes/trim/logo-18.webp", h: 44, alt: "Logo de Universidad Continental" }, // Universidad Continental (horizontal, enviado por el dueño el 30-dic-2026)
+  { src: "/assets/clientes/trim/logo-19.webp", h: 74, alt: "Logo de Cablevisión Ica" }, // Cablevisión Ica (semi-cuadrado, sin el fondo blanco del original)
   { src: "/assets/clientes/trim/logo-7.webp", h: 46, alt: "Logo de Changan, marca atendida vía concesionario" }, // Changan (horizontal)
   { src: "/assets/clientes/trim/logo-8.webp", h: 52, alt: "Logo de Renault, marca atendida vía concesionario" }, // Renault (semi-ancho)
   { src: "/assets/clientes/trim/logo-9.webp", h: 46, alt: "Logo de Landini, marca atendida vía concesionario" }, // Landini (horizontal)
