@@ -17,6 +17,9 @@
  * - pipeline de ventas: 210 al mes; «… ejemplos», «… en excel», «… significado».
  * - kommo crm: 1,000 al mes (+640 en variantes), clic de S/25, «kommo precios».
  *
+ * Fase 3 (30-dic-2026): cuánto cuesta un CRM, CRM gratis, mejores CRM,
+ * control de vendedores y embudo de conversión. Fuentes en cada artículo.
+ *
  * Reglas: los pasos de Meta y TikTok salen de su centro de ayuda (consultado
  * el 10-dic-2026); los precios de Kommo, de su página oficial en español
  * (misma fecha). Nada de cifras de clientes de Suggestion. Cuando se nombra a
@@ -230,7 +233,7 @@ export const POSTS_CRM: BlogPost[] = [
           { titulo: "Conversión entre etapas", texto: "de cada 100 leads, cuántos se contactan, cuántos se califican, cuántos llegan a cita y cuántos compran." },
           { titulo: "Costo por venta por campaña", texto: "lo invertido en cada campaña dividido entre las ventas que trajo. Solo se puede calcular si cada lead guarda su origen." },
         ],
-        enlaces: [{ label: "Qué es un lead y cómo se califica", href: "/blog/conversion/que-es-un-lead" }],
+        enlaces: [{ label: "Control de vendedores: qué medir y planilla con fórmulas", href: "/blog/conversion/control-de-vendedores" }, { label: "Qué es un lead y cómo se califica", href: "/blog/conversion/que-es-un-lead" }],
       },
       {
         h2: "Con qué herramienta gestionar los leads",
@@ -358,7 +361,7 @@ export const POSTS_CRM: BlogPost[] = [
           { titulo: "Nadie mira la hoja a tiempo", texto: "la planilla no avisa: el lead nuevo espera hasta que alguien la abra." },
           { titulo: "No puedes saber quién llamó", texto: "si el registro depende de que cada asesor lo anote, el día que no lo anota el historial desaparece." },
         ],
-        enlaces: [{ label: "Gestión de leads: cómo organizar el proceso completo", href: "/blog/conversion/gestion-de-leads" }],
+        enlaces: [{ label: "CRM gratis: opciones y límites", href: "/blog/ia-automatizacion/crm-gratis" }, { label: "Gestión de leads: cómo organizar el proceso completo", href: "/blog/conversion/gestion-de-leads" }],
       },
       {
         h2: "Seguimiento por WhatsApp sin perder el control",
@@ -477,6 +480,7 @@ export const POSTS_CRM: BlogPost[] = [
           { titulo: "Oportunidades sin próxima acción", texto: "las que nadie está trabajando. Son las primeras que se pierden." },
           { titulo: "Valor del pipeline", texto: "la suma del valor de las oportunidades abiertas, para estimar cuánto se puede vender en el mes." },
         ],
+        enlaces: [{ label: "Control de vendedores: qué medir por persona", href: "/blog/conversion/control-de-vendedores" }],
       },
       {
         h2: "Pipeline de ventas en Excel o en un CRM",
@@ -607,7 +611,7 @@ export const POSTS_CRM: BlogPost[] = [
           ],
           nota: "CierraLead es el CRM que desarrollamos en Suggestion. Lo incluimos porque resuelve un caso que las demás no cubren de la misma forma, no porque sea mejor para todos.",
         },
-        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }],
+        enlaces: [{ label: "Mejores CRM para pequeñas empresas en Perú", href: "/blog/ia-automatizacion/mejores-crm-para-pequenas-empresas-peru" }, { label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }, { label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }],
       },
     ],
     faq: [
@@ -640,5 +644,736 @@ export const POSTS_CRM: BlogPost[] = [
       "Si tus leads llegan por formularios y tu problema es que nadie los llama a tiempo, CierraLead le avisa al asesor en segundos y te avisa a ti si no lo hizo. Pide una demo y compáralo con lo que usas hoy. Y si lo que necesitas es que alguien implemente el CRM con tu equipo, en Suggestion también lo hacemos.",
     moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
     relacionados: ["crm-para-whatsapp", "que-es-un-crm", "gestion-de-leads"],
+  },
+
+  // ---------------------------------------------------------------- PRECIOS DE CRM (fase 3, 30-dic-2026)
+  // Búsquedas: «cuanto cuesta un crm en perú», «crm precios peru», «cuanto
+  // cuesta un crm al mes», «crm personalizado» (Google Suggest Perú, 30-dic-2026).
+  // Precios leídos el 30-dic-2026 en las páginas oficiales:
+  // - HubSpot (hubspot.es/pricing/sales): gratis 2 usuarios; Starter US$20
+  //   (oferta desde US$7 para clientes nuevos); Pro US$100 o US$90 con pago
+  //   anual, más US$1,500 de incorporación única.
+  // - Zoho (zoho.com/es-xl/crm/zohocrm-pricing.html): gratis 3 usuarios;
+  //   Standard 12/18, Professional 20/30, Enterprise 35/45, Ultimate 45/55
+  //   (anual/mensual).
+  // - Pipedrive (pipedrive.com/es/pricing): Lite 14/19, Growth 24/34, Premium
+  //   49/64, Ultimate 69/89; prueba de 14 días.
+  // - Kommo (kommo.com/es/precios/comparar-planes): 20/30/45, mínimo 6 meses.
+  // - Bitrix24 (bitrix24.es/prices): por empresa; Free 1–2 usuarios y 5 GB;
+  //   Basic 49/69 con 5 usuarios; Standard 99/144 con 50; Professional 199/289.
+  // - Salesforce (salesforce.com/mx/small-business/pricing): Starter 25, Pro 100.
+  // - Freshsales (freshworks.com/crm/pricing): Growth 9, Pro 39, Enterprise 59
+  //   con pago anual; prueba de 14 días.
+  // Tipo de cambio: BCRP, venta del sistema bancario, 28-dic-2026: S/3.504.
+  // Los precios de implementación son los de precios.ts (crm-automatizacion).
+  {
+    slug: "cuanto-cuesta-un-crm-en-peru",
+    categoria: "ia-automatizacion",
+    title: "Cuánto Cuesta un CRM en Perú: Precios al Mes y por Usuario",
+    description:
+      "Precios de HubSpot, Zoho, Pipedrive, Kommo, Bitrix24, Salesforce y Freshsales, lo que paga un equipo de 5 vendedores en soles y cuánto cuesta implementarlo.",
+    h1: "Cuánto cuesta un CRM en Perú",
+    excerpt:
+      "El precio que muestra la página de un CRM es por usuario, en dólares y casi siempre con pago anual. Aquí están los precios oficiales de siete herramientas, la cuenta en soles para un equipo de cinco vendedores y los gastos que se suman después.",
+    enCorto: [
+      "Los planes de entrada pagados de los CRM más usados cuestan entre US$9 y US$25 por usuario al mes. Los intermedios van de US$20 a US$100.",
+      "Un equipo de cinco vendedores paga entre S/158 y S/438 al mes en licencias con un plan de entrada, según la herramienta.",
+      "La implementación se paga una vez y va aparte. En Suggestion cuesta S/1,800, S/3,500 o S/6,500 más IGV, según el alcance.",
+      "HubSpot, Zoho y Bitrix24 tienen planes gratis para uno a tres usuarios.",
+    ],
+    cierralead: {
+      texto:
+        "Si tus leads llegan por formularios de Meta o TikTok, pide también una cotización de CierraLead, el CRM que hicimos en Suggestion: el lead suena en el celular del asesor en segundos y, si nadie lo llama en 15 minutos, se entera el supervisor.",
+    },
+    imagen: { src: "/assets/blog/hero-cuanto-cuesta-un-crm-en-peru.webp", alt: "Lo que paga al mes un equipo de cinco vendedores con el plan de entrada de siete CRM: de S/158 en Freshsales a S/438 en Salesforce", w: 1200, h: 750 },
+    date: "2026-12-30",
+    secciones: [
+      {
+        h2: "Precios de CRM por usuario al mes",
+        parrafo:
+          "Estos son los precios de las páginas oficiales, consultadas el 30 de diciembre de 2026. Están en dólares y no incluyen impuestos. Donde hay dos cifras, la primera es con pago anual y la segunda con pago mes a mes.",
+        tabla: {
+          cabeceras: ["CRM", "Plan gratis", "Plan de entrada", "Plan intermedio"],
+          filas: [
+            ["Freshsales", "No; prueba de 14 días", "Growth: US$9 (anual)", "Pro: US$39 (anual)"],
+            ["Zoho CRM", "Sí, 3 usuarios", "Standard: US$12 o US$18", "Professional: US$20 o US$30"],
+            ["Pipedrive", "No; prueba de 14 días", "Lite: US$14 o US$19", "Growth: US$24 o US$34"],
+            ["HubSpot", "Sí, 2 usuarios", "Starter: US$20", "Sales Hub Pro: US$90 o US$100"],
+            ["Kommo", "No; prueba de 14 días", "Básico: US$20 (mínimo 6 meses)", "Avanzado: US$30 (mínimo 6 meses)"],
+            ["Salesforce", "No; tiene prueba gratis", "Starter: US$25", "Pro: US$100 (anual)"],
+            ["Bitrix24", "Sí, 1 o 2 usuarios", "Basic: US$49 o US$69 por empresa, con 5 usuarios", "Standard: US$99 o US$144 por empresa, con 50 usuarios"],
+          ],
+          nota: "HubSpot ofrecía Starter desde US$7 a clientes nuevos en la fecha de consulta, y Sales Hub Pro suma un pago único de incorporación de US$1,500. Bitrix24 cobra por empresa; los demás, por usuario.",
+        },
+        enlaces: [{ label: "Kommo CRM: precios en Perú y alternativas", href: "/blog/ia-automatizacion/kommo-crm-precios" }],
+      },
+      {
+        h2: "Cuánto paga un equipo de 5 vendedores, en soles",
+        parrafo:
+          "La cuenta usa el plan de entrada de cada herramienta, con pago anual cuando existe, y un tipo de cambio de S/3.50 por dólar. Es el equivalente mensual: con pago anual se cobra todo el año por adelantado.",
+        tabla: {
+          cabeceras: ["CRM y plan", "Al mes en dólares", "Al mes en soles"],
+          filas: [
+            ["Freshsales Growth", "5 × US$9 = US$45", "S/158"],
+            ["Bitrix24 Basic", "US$49 por los 5", "S/172"],
+            ["Zoho CRM Standard", "5 × US$12 = US$60", "S/210"],
+            ["Pipedrive Lite", "5 × US$14 = US$70", "S/245"],
+            ["HubSpot Starter", "5 × US$20 = US$100", "S/350"],
+            ["Kommo Básico", "5 × US$20 = US$100", "S/350"],
+            ["Salesforce Starter", "5 × US$25 = US$125", "S/438"],
+          ],
+          nota: "Tipo de cambio de referencia: S/3.504, venta del sistema bancario publicada por el BCRP para el 28 de diciembre de 2026. Montos redondeados, sin impuestos.",
+        },
+        nota: {
+          tipo: "info",
+          titulo: "Compara el plan que vas a necesitar",
+          texto: "La automatización, los reportes o un segundo número de WhatsApp suelen estar en el plan siguiente. Haz la lista de lo que tu equipo usará el primer día y cotiza el plan que lo incluye.",
+        },
+      },
+      {
+        h2: "Cuánto cuesta implementar un CRM",
+        parrafo:
+          "Implementar es dejar el CRM listo para vender: definir las etapas, cargar la base de clientes, conectar formularios y WhatsApp, repartir los leads y capacitar al equipo. En Suggestion se cobra como pago único, aparte de la licencia mensual de la herramienta.",
+        tabla: {
+          cabeceras: ["Plan de Suggestion", "Pago único", "Para qué alcanza"],
+          filas: [
+            ["Inicial", "S/1,800", "CRM básico, base de datos ordenada, embudo, asignación de leads, formularios y capacitación inicial"],
+            ["Negocio", "S/3,500", "Lo anterior, más seguimiento automático por etapas, WhatsApp y correo, alertas y panel de control"],
+            ["Empresa", "S/6,500", "Lo anterior, más automatización en varios canales, calificación de leads, integraciones y tableros de métricas"],
+          ],
+          nota: "Precios más IGV.",
+        },
+        enlaces: [{ label: "Planes de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" }],
+      },
+      {
+        h2: "Los gastos que no salen en la página de precios",
+        bullets: [
+          { titulo: "Mensajes de WhatsApp", texto: "Meta cobra los mensajes de plantilla aparte de cualquier CRM. Pesan si haces campañas o recordatorios masivos." },
+          { titulo: "Conexiones con otros programas", texto: "unir el CRM con tu facturación o tu inventario puede necesitar una herramienta intermedia o desarrollo." },
+          { titulo: "Usuarios que no venden", texto: "el gerente, el supervisor y quien hace marketing también ocupan una licencia si entran al sistema." },
+          { titulo: "Cambio de dólar e impuestos", texto: "la licencia se cobra en dólares. Consulta con tu contador cómo declarar un servicio contratado en el exterior." },
+          { titulo: "Horas del equipo", texto: "las primeras semanas alguien tiene que revisar que todos registren." },
+        ],
+      },
+      {
+        h2: "Ejemplo: el primer año completo",
+        parrafo:
+          "Un negocio con cinco vendedores contrata un plan de US$20 por usuario con pago anual y una implementación básica. Las licencias suman 5 × US$20 × 12 = US$1,200, unos S/4,200. La implementación de S/1,800 más IGV son S/2,124. El primer año cuesta S/6,324, o S/527 al mes, sin contar los mensajes de WhatsApp. Desde el segundo año queda solo la licencia, S/350 al mes.",
+      },
+      {
+        h2: "CRM a medida: cuándo conviene pagarlo",
+        parrafo:
+          "Un CRM hecho a medida se cotiza por proyecto y cuesta más que una licencia, porque pagas el desarrollo. Tiene sentido cuando tu operación no entra en una herramienta existente: un inventario de lotes por etapa, un cronograma de cuotas o una regla de reparto que ningún plan permite. Si lo que falta es un campo o un reporte, casi siempre se resuelve configurando.",
+        enlaces: [{ label: "CRM inmobiliario: qué debe tener", href: "/blog/ia-automatizacion/crm-inmobiliario" }],
+      },
+      {
+        h2: "Cómo saber si se paga solo",
+        parrafo:
+          "Divide el costo mensual entre lo que ganas por venta. Si el CRM cuesta S/527 al mes y cada venta te deja S/300 de margen, necesitas dos ventas adicionales al mes para cubrirlo. Mira cuántos leads se quedaron sin respuesta el mes pasado: ahí está la mayor parte de esas ventas.",
+        enlaces: [{ label: "Gestión de leads: cómo organizar el proceso completo", href: "/blog/conversion/gestion-de-leads" }],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cuánto cuesta un CRM al mes en Perú?",
+        a: "Con precios oficiales del 30 de diciembre de 2026, los planes de entrada cuestan entre US$9 y US$25 por usuario al mes. Para cinco vendedores son entre S/158 y S/438 al mes, sin impuestos.",
+      },
+      {
+        q: "¿Cuál es el CRM más barato?",
+        a: "Entre los planes pagados que comparamos, Freshsales Growth, con US$9 por usuario al mes y pago anual. Si son dos o tres usuarios, HubSpot, Zoho CRM y Bitrix24 tienen planes gratis.",
+      },
+      {
+        q: "¿Cuánto cuesta implementar un CRM?",
+        a: "En Suggestion, S/1,800, S/3,500 o S/6,500 más IGV, como pago único y según el alcance. La licencia mensual de la herramienta va aparte.",
+      },
+      {
+        q: "¿Se puede pagar un CRM mes a mes?",
+        a: "En varios, sí: Zoho CRM, Pipedrive, HubSpot Starter y Bitrix24 permiten pago mensual, a un precio mayor que el anual en la mayoría de casos. Kommo pide un mínimo de seis meses.",
+      },
+      {
+        q: "¿Cuánto cuesta un CRM inmobiliario?",
+        a: "Depende del número de asesores y de si incluye inventario de lotes o departamentos; muchos se cotizan por empresa. Un CRM general configurado para inmobiliaria cuesta la licencia por usuario más la implementación.",
+      },
+      {
+        q: "¿Cuánto cuesta CierraLead?",
+        a: "Se cotiza según el tamaño del equipo. Puedes pedir una demo y el precio en cierralead.pe.",
+      },
+    ],
+    cierre:
+      "Si tus leads llegan por formularios de Meta o TikTok, pide una demo de CierraLead y compara el precio con lo que hoy se pierde por no llamar a tiempo. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
+    relacionados: ["crm-gratis", "mejores-crm-para-pequenas-empresas-peru", "kommo-crm-precios"],
+  },
+
+  // ---------------------------------------------------------------- CRM GRATIS (fase 3)
+  // Búsquedas: «crm gratis», «crm gratis para whatsapp», «crm gratis para
+  // whatsapp business», «crm gratis para pymes», «crm gratis excel», «crm
+  // gratuito google», «crm gratis hubspot» (Suggest Perú, 30-dic-2026).
+  // Límites: hubspot.es/products/crm (2 usuarios, 1,000 contactos),
+  // zoho.com/es-xl (3 usuarios, 10 plantillas, 10 exportaciones), bitrix24.es
+  // (1–2 usuarios, 5 GB, 1 pipeline). WhatsApp Business: ficha de Google Play.
+  {
+    slug: "crm-gratis",
+    categoria: "ia-automatizacion",
+    title: "CRM Gratis: 5 Opciones, sus Límites y Cuándo Pagar",
+    description:
+      "Qué CRM son gratis de verdad (HubSpot, Zoho y Bitrix24), cuántos usuarios permiten, qué puedes hacer con WhatsApp Business o Excel y cuándo conviene pagar.",
+    h1: "CRM gratis: qué opciones hay y hasta dónde alcanzan",
+    excerpt:
+      "Hay CRM gratis sin fecha de vencimiento y otros que solo prestan una prueba de dos semanas. Esta guía separa unos de otros, con los límites que publica cada marca, y suma dos opciones que ya tienes a mano: WhatsApp Business y una hoja de cálculo.",
+    enCorto: [
+      "HubSpot, Zoho CRM y Bitrix24 tienen planes gratis permanentes: para 2, 3 y hasta 2 usuarios.",
+      "Kommo, Pipedrive, Freshsales y Salesforce ofrecen solo una prueba gratis; al terminar hay que pagar.",
+      "WhatsApp Business es gratis y sirve si una sola persona atiende: tiene listas, notas por cliente y respuestas rápidas.",
+      "Conviene pagar cuando venden más de tres personas, cuando entran leads todos los días o cuando necesitas que el sistema avise y reparta solo.",
+    ],
+    cierralead: {
+      texto:
+        "Un CRM gratis guarda el lead, pero nadie se entera hasta que alguien abre la pantalla. CierraLead lo hace sonar en el celular del asesor en segundos y le avisa al supervisor si pasaron 15 minutos sin llamada.",
+    },
+    imagen: { src: "/assets/blog/hero-crm-gratis.webp", alt: "Tres CRM con plan gratis permanente y su límite de usuarios: HubSpot 2, Zoho CRM 3 y Bitrix24 hasta 2", w: 1200, h: 750 },
+    date: "2026-12-30",
+    secciones: [
+      {
+        h2: "Qué CRM son gratis de verdad",
+        parrafo:
+          "Un plan gratis se usa sin fecha de vencimiento; una prueba termina en unos días. Estos son los tres que publican un plan permanente, con los límites que mostraban sus páginas el 30 de diciembre de 2026:",
+        tabla: {
+          cabeceras: ["CRM", "Usuarios", "Lo que incluye", "El límite que se siente primero"],
+          filas: [
+            ["HubSpot", "2", "Hasta 1,000 contactos, embudo de negocios, formularios y chat para la web", "El chat y los correos llevan la marca de HubSpot"],
+            ["Zoho CRM", "3", "Contactos, tareas, llamadas, reuniones, automatización básica y app para el celular", "Hasta 10 plantillas de correo; los informes son los estándar"],
+            ["Bitrix24", "1 o 2", "CRM básico, tareas, calendario, chat y videollamadas, con 5 GB", "Un solo embudo de ventas"],
+          ],
+          nota: "Fuentes: hubspot.es, zoho.com y bitrix24.es, consultadas el 30-dic-2026. Las marcas cambian estos límites; revísalos antes de cargar tu base.",
+        },
+      },
+      {
+        h2: "Los que parecen gratis y son una prueba",
+        parrafo:
+          "Kommo, Pipedrive y Freshsales dan 14 días de prueba. Salesforce también ofrece una prueba gratis de su plan Starter. Sirven para conocer la herramienta con datos reales, pero al terminar hay que elegir un plan pagado. Antes de cargar a todos tus clientes en una prueba, comprueba que puedas exportarlos.",
+        enlaces: [{ label: "Cuánto cuesta un CRM en Perú: precios por usuario y al mes", href: "/blog/ia-automatizacion/cuanto-cuesta-un-crm-en-peru" }],
+      },
+      {
+        h2: "WhatsApp Business como CRM gratis",
+        parrafo:
+          "Si atiende una sola persona, la app gratuita de WhatsApp Business puede cumplir la función de un CRM sencillo. Así se ordena:",
+        pasos: [
+          { titulo: "Crea una lista por etapa", texto: "nuevo, interesado, cotizado, cliente. Mueve cada chat cuando avance." },
+          { titulo: "Escribe una nota en cada cliente", texto: "qué pidió, qué precio le diste y cuándo le toca respuesta." },
+          { titulo: "Guarda respuestas rápidas", texto: "para precios, horarios, ubicación y formas de pago." },
+          { titulo: "Configura el mensaje de bienvenida y el de ausencia", texto: "para que nadie quede sin respuesta fuera de horario." },
+          { titulo: "Revisa las listas cada mañana", texto: "la app no te recuerda a quién le toca seguimiento, así que esa revisión depende de ti." },
+        ],
+        nota: {
+          tipo: "aviso",
+          titulo: "Lo que no resuelve",
+          texto: "No reparte los chats entre vendedores, no muestra quién atendió a cada cliente ni de qué anuncio vino. Cuando entra la segunda persona a atender, empieza a quedar corta.",
+        },
+        enlaces: [{ label: "CRM para WhatsApp: qué debe tener y cómo elegirlo", href: "/blog/ia-automatizacion/crm-para-whatsapp" }],
+      },
+      {
+        h2: "CRM gratis en Excel o Google Sheets",
+        parrafo:
+          "Google no tiene un CRM propio; lo que se usa es una hoja de Google Sheets compartida. Funciona con pocos clientes y uno o dos vendedores. Las columnas mínimas son fecha de entrada, nombre, teléfono, origen, responsable, etapa, próxima acción y fecha de esa acción.",
+        enlaces: [{ label: "Cómo armar la planilla de seguimiento, columna por columna", href: "/blog/conversion/seguimiento-de-clientes" }],
+      },
+      {
+        h2: "Cuál elegir según tu caso",
+        tabla: {
+          cabeceras: ["Tu situación", "Empieza con"],
+          filas: [
+            ["Atiendes tú solo, todo por WhatsApp", "WhatsApp Business"],
+            ["Son dos personas y también captas por la web", "HubSpot gratis"],
+            ["Son tres vendedores y quieres campos propios", "Zoho CRM gratis"],
+            ["Quieres CRM y tareas del equipo en el mismo lugar", "Bitrix24 gratis"],
+            ["Aún no sabes qué etapas tiene tu venta", "Una hoja de cálculo, durante un mes"],
+          ],
+        },
+      },
+      {
+        h2: "Cuándo conviene pasar a uno pagado",
+        bullets: [
+          { titulo: "Venden más de tres personas", texto: "es el tope de usuarios más alto entre los planes gratis que revisamos." },
+          { titulo: "Pautas y entran leads todos los días", texto: "hace falta que cada contacto llegue solo, con su campaña, y que alguien reciba un aviso." },
+          { titulo: "Compartes una clave entre varios", texto: "si dos personas usan el mismo usuario, ya no se sabe quién atendió a quién." },
+          { titulo: "Alguien arma los reportes a mano", texto: "si cada lunes toma una hora sacar cuántos leads se atendieron, esa hora ya cuesta más que una licencia." },
+        ],
+        nota: {
+          tipo: "info",
+          titulo: "Antes de empezar, prueba la salida",
+          texto: "Carga diez contactos, expórtalos y abre el archivo. Si salen con sus notas y su etapa, podrás cambiar de herramienta sin empezar de cero.",
+        },
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cuál es el mejor CRM gratis?",
+        a: "Depende de cuántos venden. HubSpot sirve para dos personas que también captan por la web, Zoho CRM para tres vendedores y Bitrix24 para quien quiere CRM y tareas juntos. Si atiendes tú solo por WhatsApp, basta con WhatsApp Business.",
+      },
+      {
+        q: "¿Hay un CRM gratis para WhatsApp?",
+        a: "La app WhatsApp Business es gratis y permite ordenar chats en listas, escribir notas y guardar respuestas rápidas. Un CRM que reparta los chats entre varios vendedores usa la API de WhatsApp y suele ser pagado.",
+      },
+      {
+        q: "¿HubSpot es gratis para siempre?",
+        a: "Sí, su plan gratuito no vence. Según su página, consultada el 30 de diciembre de 2026, permite hasta 2 usuarios y 1,000 contactos.",
+      },
+      {
+        q: "¿Google tiene un CRM gratis?",
+        a: "No tiene uno propio. Lo que se usa es una hoja de Google Sheets con columnas de etapa, responsable y próxima acción, o un CRM de otra marca conectado a Gmail.",
+      },
+      {
+        q: "¿Un CRM gratis sirve para una pyme?",
+        a: "Sí, mientras vendan hasta tres personas y los contactos se puedan cargar a mano. Pasado ese punto, lo que se pierde por leads sin atender suele costar más que la licencia.",
+      },
+    ],
+    cierre:
+      "Si ya pautas con formularios de Meta o TikTok, prueba cómo se siente que el lead le suene al asesor en segundos: pide una demo de CierraLead. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
+    relacionados: ["cuanto-cuesta-un-crm-en-peru", "crm-para-whatsapp", "seguimiento-de-clientes"],
+  },
+
+  // ---------------------------------------------------------------- MEJORES CRM (fase 3)
+  // Búsquedas: «mejores crm para pequeñas empresas», «mejor crm para pymes»,
+  // «mejores crm 2026», «crm peru» (Suggest Perú, 30-dic-2026). Se compara solo
+  // con lo que publica cada marca (mismas fuentes y fecha que el artículo de
+  // precios). CierraLead es nuestro: se dice en la tabla y en el texto.
+  {
+    slug: "mejores-crm-para-pequenas-empresas-peru",
+    categoria: "ia-automatizacion",
+    title: "Mejores CRM para Pequeñas Empresas en Perú: Comparativa",
+    description:
+      "Comparativa de 8 CRM para pymes en Perú: para qué caso sirve cada uno, precio por usuario, plan gratis y las preguntas que conviene hacer antes de contratar.",
+    h1: "Los mejores CRM para pequeñas empresas en Perú, según cómo vendes",
+    excerpt:
+      "El mejor CRM para una pyme es el que resuelve cómo le llegan los clientes: por chat, por formularios o por propuestas largas. Esta comparativa ordena ocho herramientas por ese criterio, con el precio oficial de las que lo publican.",
+    enCorto: [
+      "Si vendes por chat, mira Kommo. Si quieres empezar gratis, HubSpot o Zoho CRM.",
+      "Si tu venta avanza por propuestas y reuniones, Pipedrive. Si además quieres tareas del equipo, Bitrix24, que cobra por empresa.",
+      "Si tus leads llegan por formularios de Meta o TikTok y tus asesores están en campo, CierraLead, que es el CRM de Suggestion.",
+      "Antes de pagar un año, pruébalo una semana con leads reales y con el vendedor que menos usa la computadora.",
+    ],
+    cierralead: {
+      texto:
+        "En inmobiliarias y concesionarios el lead llega por un formulario y el asesor está en la calle. CierraLead, el CRM que hicimos en Suggestion, está pensado para ese caso: suena en su celular en segundos y el supervisor ve quién no llamó.",
+    },
+    imagen: { src: "/assets/blog/hero-mejores-crm-para-pequenas-empresas-peru.webp", alt: "Qué CRM mirar según cómo vende una pequeña empresa: por chat, gratis para empezar, por propuestas o por formularios de anuncios", w: 1200, h: 750 },
+    date: "2026-12-30",
+    secciones: [
+      {
+        h2: "Comparativa rápida: 8 CRM para pymes",
+        parrafo:
+          "Los precios son del plan de entrada, en dólares por usuario al mes, consultados en la página oficial de cada marca el 30 de diciembre de 2026. Con pago anual cuando la marca lo ofrece.",
+        tabla: {
+          cabeceras: ["CRM", "Mejor para", "Desde", "Plan gratis"],
+          filas: [
+            ["HubSpot", "Empezar sin pagar y captar también por la web", "US$20", "Sí, 2 usuarios"],
+            ["Zoho CRM", "Adaptar campos, reglas y reportes a tu operación", "US$12", "Sí, 3 usuarios"],
+            ["Pipedrive", "Venta por propuestas, una oportunidad a la vez", "US$14", "No"],
+            ["Kommo", "Vender conversando por WhatsApp e Instagram", "US$20, mínimo 6 meses", "No"],
+            ["Bitrix24", "CRM, tareas y comunicación interna juntos", "US$49 por empresa, 5 usuarios", "Sí, 1 o 2 usuarios"],
+            ["Freshsales", "Bajo costo por usuario", "US$9", "No"],
+            ["Salesforce Starter", "Empresas que planean crecer dentro de Salesforce", "US$25", "No"],
+            ["CierraLead (de Suggestion)", "Leads de formularios de Meta y TikTok, con asesores en campo", "Se cotiza", "No"],
+          ],
+          nota: "CierraLead es nuestro. Está en la lista porque atiende un caso puntual, y por eso lo comparamos en la misma tabla que los demás.",
+        },
+        enlaces: [{ label: "Cuánto cuesta cada CRM para un equipo de 5, en soles", href: "/blog/ia-automatizacion/cuanto-cuesta-un-crm-en-peru" }],
+      },
+      {
+        h2: "Si vendes por WhatsApp e Instagram",
+        parrafo:
+          "Kommo junta los chats en una bandeja compartida y convierte cada conversación en un lead con etapa y responsable. El plan Básico trae un número de WhatsApp; el Avanzado, tres, además de bots sin código. Ten en cuenta que se paga por seis meses como mínimo.",
+        enlaces: [{ label: "Kommo CRM: precios, cómo funciona y alternativas", href: "/blog/ia-automatizacion/kommo-crm-precios" }],
+      },
+      {
+        h2: "Si quieres empezar gratis",
+        parrafo:
+          "HubSpot permite dos usuarios y hasta 1,000 contactos sin pagar, con formularios y chat para la web. Zoho CRM permite tres usuarios, con tareas, llamadas y app para el celular. Los dos tienen planes pagados a los que pasar sin mover la base de datos.",
+        enlaces: [{ label: "CRM gratis: opciones y límites", href: "/blog/ia-automatizacion/crm-gratis" }],
+      },
+      {
+        h2: "Si tu venta avanza por propuestas",
+        parrafo:
+          "En servicios a empresas, obras o equipos, la venta dura semanas y pasa por reuniones y cotizaciones. Pipedrive está armado alrededor del embudo visual: cada oportunidad es una tarjeta con su próxima actividad. Bitrix24 suma tareas, calendario y chat interno, útil cuando quien vende también coordina la entrega.",
+        enlaces: [{ label: "Pipeline de ventas: qué es, etapas y ejemplos por rubro", href: "/blog/conversion/pipeline-de-ventas" }],
+      },
+      {
+        h2: "Si pautas con formularios de Meta o TikTok",
+        parrafo:
+          "El lead de un formulario no te escribió: dejó su número y siguió mirando el celular. Si nadie lo llama pronto, se enfría. Aquí pesa más el aviso que la bandeja. CierraLead hace sonar el lead en el celular del asesor en segundos y, si pasan 15 minutos sin contacto, avisa al supervisor.",
+        dato: DATO_PRIMERA_HORA,
+      },
+      {
+        h2: "Qué preguntar antes de contratar",
+        parrafo: "Estas preguntas sirven con cualquier marca. Pide que te las respondan mostrando la pantalla.",
+        pasos: [
+          { titulo: "¿Cómo entra un lead nuevo?", texto: "desde tu formulario, tu WhatsApp y tu web. Si alguien tiene que copiarlo, cuenta esa hora de trabajo diaria." },
+          { titulo: "¿Cómo se entera el vendedor?", texto: "aviso en el celular, correo o solo al abrir el sistema." },
+          { titulo: "¿Qué pasa si nadie lo atiende?", texto: "si se reasigna, si avisa al jefe o si se queda ahí." },
+          { titulo: "¿Cuánto pago con dos vendedores más?", texto: "pide el precio con el equipo que esperas tener en un año." },
+          { titulo: "¿Cómo saco mis datos?", texto: "en qué formato, con qué historial y quién puede hacerlo." },
+          { titulo: "¿Quién me ayuda en español?", texto: "en qué horario, durante la instalación y después." },
+        ],
+      },
+      {
+        h2: "Cómo probarlo en una semana",
+        pasos: [
+          { titulo: "Escribe tus etapas en un papel", texto: "cinco o seis, con la condición para pasar de una a otra." },
+          { titulo: "Carga veinte leads reales", texto: "recientes, con su origen. Los datos inventados no muestran los problemas." },
+          { titulo: "Dáselo a dos vendedores", texto: "al más ordenado y al que menos usa la computadora." },
+          { titulo: "Mide dos cosas", texto: "cuántos leads quedaron con próxima acción y cuánto tardó el primer contacto." },
+          { titulo: "Decide el viernes", texto: "si el segundo vendedor lo siguió usando sin que se lo recuerden, sirve." },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cuál es el mejor CRM para una pequeña empresa en Perú?",
+        a: "Depende de cómo llegan los clientes. Kommo para venta por chat, HubSpot o Zoho CRM para empezar gratis, Pipedrive para venta por propuestas y CierraLead, que es de Suggestion, para leads de formularios de Meta y TikTok.",
+      },
+      {
+        q: "¿Cuál es el CRM más fácil de usar?",
+        a: "El que tu equipo ya entiende en la primera semana. Pruébalo con leads reales y con el vendedor que menos usa la computadora antes de pagar un año.",
+      },
+      {
+        q: "¿Hay CRM peruanos?",
+        a: "Sí. CierraLead, por ejemplo, lo desarrolló Suggestion para equipos que venden con formularios de Meta y TikTok. En el rubro inmobiliario también hay opciones locales.",
+      },
+      {
+        q: "¿Una microempresa necesita un CRM?",
+        a: "Si atiende una sola persona, WhatsApp Business o una hoja de cálculo alcanzan. El CRM empieza a rendir cuando vende más de una persona o cuando entran leads todos los días.",
+      },
+      {
+        q: "¿Puedo cambiar de CRM después?",
+        a: "Sí, si puedes exportar tus contactos con su historial. Compruébalo durante la prueba, con diez contactos, antes de cargar toda la base.",
+      },
+    ],
+    cierre:
+      "Si tus leads llegan por formularios de Meta o TikTok, mete a CierraLead en tu semana de prueba: pide una demo y compáralo con los demás usando tus propios leads. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
+    relacionados: ["cuanto-cuesta-un-crm-en-peru", "crm-gratis", "que-es-un-crm"],
+  },
+
+  // ---------------------------------------------------------------- CONTROL DE VENDEDORES (fase 3)
+  // Búsquedas: «control de vendedores», «control de vendedores excel», «app para
+  // control de vendedores», «planilla para control de vendedores», «como
+  // controlar a los vendedores de una empresa», «funciones del supervisor de
+  // ventas» (Suggest Perú, 30-dic-2026). Los números del ejemplo son inventados
+  // y se dice en el texto.
+  {
+    slug: "control-de-vendedores",
+    categoria: "conversion",
+    title: "Control de Vendedores: Qué Medir, Planilla Excel y Apps",
+    description:
+      "Cómo controlar a los vendedores de una empresa: los 7 indicadores que importan, una planilla de Excel con fórmulas, qué app usar y qué revisa el supervisor.",
+    h1: "Control de vendedores: qué medir y cómo revisarlo sin perseguir a nadie",
+    excerpt:
+      "Controlar vendedores es saber, sin preguntarles, a quién atendieron, qué quedó pendiente y dónde se están cayendo las ventas. Hacen falta pocos indicadores, un registro que no dependa de la memoria y una rutina de revisión.",
+    enCorto: [
+      "Mide actividad y resultado: tiempo de primera respuesta, contactos efectivos, citas, cotizaciones, ventas, tasa de cierre y clientes sin próxima acción.",
+      "Una planilla de Excel alcanza con dos o tres vendedores. Más abajo están las columnas y las fórmulas.",
+      "Hay dos tipos de app: las que registran visitas y ubicación en ruta, y los CRM, que registran leads y seguimiento.",
+      "La revisión útil es corta: diez minutos al día para lo pendiente y una reunión semanal con cada vendedor.",
+    ],
+    cierralead: {
+      texto:
+        "CierraLead le muestra al supervisor qué leads recibió cada asesor, cuánto tardó en llamar y cuáles siguen sin contacto. Si pasan 15 minutos sin llamada, le llega un aviso, sin tener que preguntar en el grupo de WhatsApp.",
+    },
+    imagen: { src: "/assets/blog/hero-control-de-vendedores.webp", alt: "Tablero de ejemplo para controlar vendedores: leads asignados, minutos de primera respuesta, citas, ventas y clientes sin próxima acción por asesor", w: 1200, h: 750 },
+    date: "2026-12-30",
+    secciones: [
+      {
+        h2: "Qué medir en cada vendedor",
+        parrafo:
+          "Si solo miras ventas, te enteras tarde. Las ventas del mes dependen de lo que se hizo semanas antes, así que conviene seguir también la actividad que las produce.",
+        tabla: {
+          cabeceras: ["Indicador", "Cómo se calcula", "Qué te dice"],
+          filas: [
+            ["Tiempo de primera respuesta", "Hora del primer contacto menos hora en que entró el lead", "Si llega a tiempo o cuando el cliente ya habló con otro"],
+            ["Contactos efectivos", "Clientes con los que habló de verdad, por día", "Si trabaja su cartera"],
+            ["Citas o visitas cumplidas", "Las que ocurrieron, aparte de las agendadas", "Si filtra bien y si confirma"],
+            ["Cotizaciones con seguimiento", "Cotizaciones con próxima acción ÷ cotizaciones enviadas", "Si persigue lo que ofreció"],
+            ["Ventas y monto", "Del mes, por vendedor", "El resultado"],
+            ["Tasa de cierre", "Ventas ÷ leads asignados en el mismo período", "Si el problema es la cantidad de leads o la conversión"],
+            ["Clientes sin próxima acción", "Conteo de fichas sin fecha futura", "Lo que se va a perder si nadie lo mueve"],
+          ],
+        },
+        nota: {
+          tipo: "aviso",
+          titulo: "Compara vendedores con leads parecidos",
+          texto: "Si uno recibe a los referidos y otro los formularios de madrugada, sus tasas de cierre no se pueden comparar. Reparte por turnos o separa el cálculo por origen.",
+        },
+      },
+      {
+        h2: "Planilla de Excel para control de vendedores",
+        parrafo:
+          "Usa dos hojas. En la primera, «Registro», cada fila es un cliente. En la segunda, «Resumen», cada fila es un vendedor y las fórmulas cuentan solas.",
+        tabla: {
+          cabeceras: ["Columna de «Registro»", "Ejemplo"],
+          filas: [
+            ["A · Fecha y hora de entrada", "05/01/2027 10:12"],
+            ["B · Cliente y teléfono", "Rosa M., 9XX XXX XXX"],
+            ["C · Vendedor", "Ana"],
+            ["D · Origen", "Formulario de Facebook"],
+            ["E · Fecha y hora del primer contacto", "05/01/2027 10:20"],
+            ["F · Etapa", "Contactado, cita, cotizado, vendido o perdido"],
+            ["G · Próxima acción (fecha)", "07/01/2027"],
+            ["H · Monto vendido", "Vacío hasta que compre"],
+          ],
+          nota: "Usa listas desplegables en Vendedor, Origen y Etapa (Datos → Validación de datos). Si cada uno escribe la etapa a su manera, las fórmulas no cuentan bien.",
+        },
+        bullets: [
+          { titulo: "Leads asignados", texto: "=CONTAR.SI(Registro!C:C; \"Ana\")" },
+          { titulo: "Ventas", texto: "=CONTAR.SI.CONJUNTO(Registro!C:C; \"Ana\"; Registro!F:F; \"Vendido\")" },
+          { titulo: "Monto vendido", texto: "=SUMAR.SI(Registro!C:C; \"Ana\"; Registro!H:H)" },
+          { titulo: "Próximas acciones vencidas", texto: "=CONTAR.SI.CONJUNTO(Registro!C:C; \"Ana\"; Registro!G:G; \"<\"&HOY(); Registro!F:F; \"<>Vendido\"; Registro!F:F; \"<>Perdido\")" },
+          { titulo: "Minutos de primera respuesta", texto: "en una columna I de «Registro», =SI(E2=\"\"; \"\"; (E2-A2)*1440). En «Resumen», =PROMEDIO.SI(Registro!C:C; \"Ana\"; Registro!I:I)" },
+        ],
+        nota: {
+          tipo: "info",
+          titulo: "Si Excel marca error en la fórmula",
+          texto: "Cambia el punto y coma por coma. El separador depende de la configuración regional de tu computadora.",
+        },
+        enlaces: [{ label: "Planilla de seguimiento de clientes, columna por columna", href: "/blog/conversion/seguimiento-de-clientes" }],
+      },
+      {
+        h2: "Ejemplo: cómo se lee el resumen",
+        parrafo:
+          "Con números inventados, un mes de tres vendedores. Ana y Luis vendieron casi lo mismo, pero necesitan cosas distintas.",
+        tabla: {
+          cabeceras: ["Vendedor", "Leads", "Primera respuesta", "Citas", "Ventas", "Tasa de cierre", "Vencidas"],
+          filas: [
+            ["Ana", "60", "8 min", "18", "6", "10 %", "3"],
+            ["Luis", "90", "95 min", "14", "5", "6 %", "31"],
+            ["Marta", "55", "12 min", "20", "2", "4 %", "4"],
+          ],
+          nota: "Luis recibe más leads de los que alcanza a atender: hay que repartir mejor. Marta responde rápido y consigue citas, pero no cierra: necesita acompañamiento en la visita.",
+        },
+      },
+      {
+        h2: "App para control de vendedores: qué tipo necesitas",
+        tabla: {
+          cabeceras: ["Tipo", "Qué registra", "Para quién"],
+          filas: [
+            ["App de ruta o preventa", "Visitas a puntos de venta, ubicación, pedidos y stock", "Distribuidoras y consumo masivo, con vendedores que recorren bodegas o clientes fijos"],
+            ["CRM", "Leads, llamadas, etapas, próximas acciones y ventas", "Inmobiliarias, concesionarios, educación, salud y servicios, donde el cliente llega por anuncios o por chat"],
+            ["Hoja compartida", "Lo que cada uno anote", "Equipos de dos o tres personas que recién ordenan su venta"],
+          ],
+          nota: "Saber dónde estuvo un vendedor no dice si atendió bien. Si tu equipo vende con citas y seguimiento, el registro del lead te dará más información que el mapa.",
+        },
+        nota: {
+          tipo: "aviso",
+          titulo: "Si vas a registrar la ubicación",
+          texto: "La ubicación de una persona es un dato personal. Informa por escrito qué se registra, para qué y en qué horario, límitalo a la jornada y revísalo con tu asesor legal antes de activarlo.",
+        },
+        enlaces: [{ label: "Mejores CRM para pequeñas empresas en Perú", href: "/blog/ia-automatizacion/mejores-crm-para-pequenas-empresas-peru" }],
+      },
+      {
+        h2: "Qué hace un supervisor de ventas con esos datos",
+        pasos: [
+          { titulo: "Cada mañana, diez minutos", texto: "revisa los leads de ayer sin contacto y las acciones vencidas. Reasigna lo que nadie va a atender hoy." },
+          { titulo: "Durante el día, solo las alertas", texto: "un lead que lleva 15 minutos sin llamada se resuelve en el momento." },
+          { titulo: "Una vez por semana, con cada vendedor", texto: "veinte minutos sobre tres clientes concretos: qué pasó, qué sigue y qué necesita." },
+          { titulo: "Cada quince días, escucha o acompaña", texto: "una llamada o una visita por vendedor. Los números muestran dónde se cae la venta; la visita muestra por qué." },
+          { titulo: "A fin de mes, ajusta el reparto", texto: "según quién atendió a tiempo y quién cerró, por origen de lead." },
+        ],
+      },
+      {
+        h2: "Errores que vuelven inútil el control",
+        bullets: [
+          { titulo: "Pedir reportes por WhatsApp", texto: "el vendedor escribe lo que recuerda y tú no puedes sumar mensajes de texto." },
+          { titulo: "Medir veinte cosas", texto: "con siete indicadores ya tienes trabajo para la reunión. Con veinte, nadie llena la hoja." },
+          { titulo: "Premiar solo llamadas", texto: "si la meta es cantidad, aparecen llamadas de diez segundos. Ata la meta a citas cumplidas y ventas." },
+          { titulo: "Usar los datos solo para llamar la atención", texto: "el equipo deja de registrar. Usa el tablero también para repartir mejor y para reconocer." },
+        ],
+        enlaces: [{ label: "CRM y automatización con Suggestion, para equipos de venta de cualquier rubro", href: "/servicios/crm-automatizacion" }],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cómo controlar a los vendedores de una empresa?",
+        a: "Registra cada cliente con su vendedor, su etapa y su próxima acción, mide unos siete indicadores de actividad y resultado, y revisa lo pendiente cada día y a cada vendedor una vez por semana.",
+      },
+      {
+        q: "¿Qué debe tener una planilla de control de vendedores?",
+        a: "Fecha de entrada, cliente, vendedor, origen, fecha del primer contacto, etapa, próxima acción y monto vendido. Con esas columnas, un resumen por vendedor se calcula con fórmulas de Excel.",
+      },
+      {
+        q: "¿Qué app sirve para el control de vendedores?",
+        a: "Para rutas y pedidos en bodegas, una app de preventa con visitas y ubicación. Para equipos que atienden leads de anuncios, un CRM que registre primera respuesta, etapas y seguimiento.",
+      },
+      {
+        q: "¿Qué indicadores se usan para medir a un vendedor?",
+        a: "Tiempo de primera respuesta, contactos efectivos, citas cumplidas, cotizaciones con seguimiento, ventas, tasa de cierre y clientes sin próxima acción.",
+      },
+      {
+        q: "¿Cuáles son las funciones de un supervisor de ventas?",
+        a: "Repartir los clientes, revisar que se atiendan a tiempo, resolver los casos trabados, acompañar llamadas o visitas, capacitar al equipo y ajustar metas según los resultados.",
+      },
+    ],
+    cierre:
+      "Con CierraLead ves en una pantalla qué asesor atendió a tiempo, qué leads siguen sin llamar y quién necesita ayuda. Pide una demo con los datos de tu equipo. CierraLead es el CRM que hicimos en Suggestion, que además implementa CRM y automatización para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de CRM y automatización de Suggestion", href: "/servicios/crm-automatizacion" },
+    relacionados: ["gestion-de-leads", "seguimiento-de-clientes", "pipeline-de-ventas"],
+  },
+
+  // ---------------------------------------------------------------- EMBUDO DE CONVERSIÓN (fase 3)
+  // Búsquedas: «embudo de conversión» 480/mes, «embudo de marketing» 390,
+  // «funnel de conversión» 320 (Planificador, 10-dic-2026); «… etapas», «…
+  // ejemplo», «… tofu mofu bofu», «… aida», «tasa de conversión fórmula»
+  // (Suggest Perú, 30-dic-2026). Se enfoca en la web y la tienda: el recorrido
+  // comercial completo está en que-es-un-embudo-de-ventas. Pasos de GA4:
+  // support.google.com/analytics/answer/9327974; eventos: guía de comercio
+  // electrónico de GA4 (30-dic-2026). Los ejemplos usan cifras inventadas.
+  {
+    slug: "embudo-de-conversion",
+    categoria: "conversion",
+    title: "Embudo de Conversión: Etapas, Fórmula y Ejemplos",
+    description:
+      "Qué es un embudo de conversión en marketing, sus etapas (TOFU, MOFU, BOFU y AIDA), la fórmula de la tasa de conversión, dos ejemplos y cómo verlo en GA4.",
+    h1: "Embudo de conversión: etapas, fórmula y ejemplos",
+    excerpt:
+      "El embudo de conversión muestra cuántas personas completan cada paso hasta hacer lo que buscas en tu web: comprar, reservar o dejar sus datos. Con él sabes si el problema es el anuncio, la página, el formulario o el pago.",
+    enCorto: [
+      "Un embudo de conversión, o funnel de conversión, son los pasos que sigue una persona hasta completar una acción en tu web, con el porcentaje que avanza en cada uno.",
+      "La tasa de conversión se calcula así: personas que completaron la acción ÷ personas que entraron × 100.",
+      "Las etapas del embudo de marketing se conocen como TOFU, MOFU y BOFU: atraer, convencer y convertir.",
+      "En Google Analytics 4 se arma en Explorar, con la plantilla «Exploración de embudos de conversión».",
+    ],
+    cierralead: {
+      texto:
+        "Un formulario enviado es el final del embudo de la web y el comienzo del de ventas. CierraLead conecta los dos: el lead de Meta o TikTok suena en el celular del asesor en segundos, con la campaña de la que vino.",
+    },
+    imagen: { src: "/assets/blog/hero-embudo-de-conversion.webp", alt: "Ejemplo de embudo de conversión de una tienda virtual: 10,000 visitas, 4,200 vieron un producto, 420 agregaron al carrito, 210 iniciaron el pago y 126 compraron", w: 1200, h: 750 },
+    date: "2026-12-30",
+    secciones: [
+      {
+        h2: "Qué es un embudo de conversión en marketing",
+        parrafo:
+          "Es la secuencia de pasos que lleva a una persona desde que entra a tu web hasta que completa una acción que te interesa, contada paso por paso. Esa acción se llama conversión y depende del negocio: una compra en la tienda virtual, un formulario enviado, una reserva o un clic a WhatsApp. En cada paso quedan menos personas, y el dibujo se angosta como un embudo.",
+        enlaces: [{ label: "Embudo de ventas: el recorrido completo hasta que el cliente compra", href: "/blog/conversion/que-es-un-embudo-de-ventas" }],
+      },
+      {
+        h2: "Etapas del embudo: TOFU, MOFU, BOFU y AIDA",
+        parrafo:
+          "Son dos maneras de nombrar el mismo recorrido. TOFU, MOFU y BOFU vienen del inglés y significan parte alta, media y baja del embudo. AIDA son las siglas de atención, interés, deseo y acción.",
+        tabla: {
+          cabeceras: ["Parte del embudo", "En AIDA", "Qué contenido funciona", "Qué se mide"],
+          filas: [
+            ["Alta (TOFU): te descubre", "Atención", "Anuncios, videos cortos, artículos que responden una duda", "Visitas y costo por visita"],
+            ["Media (MOFU): compara", "Interés y deseo", "Página del servicio, casos, precios, preguntas frecuentes", "Vistas de producto, clics a precios, tiempo en la página"],
+            ["Baja (BOFU): decide", "Acción", "Formulario corto, WhatsApp, carrito, garantía y formas de pago", "Formularios enviados, compras y costo por conversión"],
+          ],
+        },
+      },
+      {
+        h2: "Fórmula de la tasa de conversión",
+        parrafo:
+          "Tasa de conversión = personas que completaron la acción ÷ personas que entraron × 100. Si 1,000 personas visitaron tu página y 30 dejaron sus datos, la tasa es 30 ÷ 1,000 × 100 = 3 %. La misma división se aplica entre dos pasos seguidos, y ahí es donde sirve: el total te dice cuánto conviertes; el paso a paso, dónde se van.",
+        nota: {
+          tipo: "aviso",
+          titulo: "Divide siempre entre la misma unidad",
+          texto: "Si arriba cuentas sesiones y abajo personas, la tasa sale mal. Usa usuarios en todos los pasos o sesiones en todos los pasos.",
+        },
+      },
+      {
+        h2: "Ejemplo 1: embudo de una tienda virtual",
+        parrafo: "Cifras inventadas, para ver cómo se lee.",
+        tabla: {
+          cabeceras: ["Paso", "Personas", "Avanzó desde el paso anterior"],
+          filas: [
+            ["Entró a la tienda", "10,000", "—"],
+            ["Vio un producto", "4,200", "42 %"],
+            ["Agregó al carrito", "420", "10 %"],
+            ["Inició el pago", "210", "50 %"],
+            ["Compró", "126", "60 %"],
+          ],
+          nota: "Conversión total: 126 ÷ 10,000 = 1.26 %. La mitad de quienes llenaron el carrito no inició el pago, y de los que lo iniciaron 84 no terminaron. Si el último paso sube de 60 % a 70 %, son 147 compras: 21 más con las mismas visitas.",
+        },
+      },
+      {
+        h2: "Ejemplo 2: embudo de una landing con formulario",
+        parrafo: "También con cifras inventadas, para un negocio que pauta y recibe consultas.",
+        tabla: {
+          cabeceras: ["Paso", "Personas", "Avanzó desde el paso anterior"],
+          filas: [
+            ["Hizo clic en el anuncio", "1,000", "—"],
+            ["La página cargó", "850", "85 %"],
+            ["Llegó al formulario", "340", "40 %"],
+            ["Envió el formulario", "68", "20 %"],
+            ["Alguien del equipo habló con la persona", "51", "75 %"],
+          ],
+          nota: "150 personas pagadas no llegaron a ver la página: conviene revisar la velocidad en el celular. Y 17 de las 68 que dejaron sus datos no fueron contactadas, que es la fuga más cara porque ya habían convertido.",
+        },
+        enlaces: [{ label: "Seguimiento de clientes: cada cuánto y qué decir", href: "/blog/conversion/seguimiento-de-clientes" }],
+      },
+      {
+        h2: "Dónde se cae la gente y qué probar",
+        tabla: {
+          cabeceras: ["Si la caída está en…", "Causa frecuente", "Prueba primero"],
+          filas: [
+            ["Del clic a la página", "La página tarda o el anuncio promete otra cosa", "Aligerar imágenes y repetir en el título la oferta del anuncio"],
+            ["De la página al formulario", "No se entiende la oferta o falta el precio", "Poner la oferta, el precio o un rango y el botón en la primera pantalla"],
+            ["Dentro del formulario", "Pide demasiados datos", "Dejar nombre, teléfono y una pregunta que ayude a vender"],
+            ["Del producto al carrito", "Dudas de envío, talla o cambio", "Mostrar costo de envío, plazos y cambios junto al precio"],
+            ["Del carrito al pago", "Aparecen costos nuevos o pide crear una cuenta", "Mostrar el total antes y permitir comprar sin registrarse"],
+            ["En el pago", "Falta el medio de pago que usa tu cliente", "Sumar Yape, Plin o contraentrega si tu operación lo permite"],
+          ],
+        },
+        nota: {
+          tipo: "info",
+          titulo: "Un cambio a la vez",
+          texto: "Si cambias el título, el formulario y el precio la misma semana, no sabrás cuál funcionó. Cambia uno, espera a tener datos suficientes y compara.",
+        },
+      },
+      {
+        h2: "Cómo ver tu embudo en Google Analytics 4",
+        pasos: [
+          { titulo: "Abre Explorar", texto: "elige la plantilla «Exploración de embudos de conversión»." },
+          { titulo: "Edita los pasos con el lápiz", texto: "pon un nombre y un evento a cada uno. Se pueden definir hasta diez." },
+          { titulo: "Usa los eventos de tu tipo de web", texto: "en una tienda: view_item, add_to_cart, begin_checkout y purchase. En una landing: la visita a la página y el envío del formulario." },
+          { titulo: "Elige embudo abierto o cerrado", texto: "el cerrado cuenta solo a quienes empezaron en el primer paso; el abierto, a quienes entraron en cualquiera." },
+          { titulo: "Aplica y desglosa por dispositivo", texto: "si el celular convierte mucho menos que la computadora, empieza por ahí." },
+        ],
+        nota: {
+          tipo: "info",
+          titulo: "Si no aparece ningún dato",
+          texto: "Los eventos de compra no se registran solos en todas las tiendas. Revisa que la plataforma o tu desarrollador los esté enviando a GA4.",
+        },
+        enlaces: [{ label: "Páginas web y landing pages con Suggestion", href: "/servicios/desarrollo-web" }],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Qué es un embudo de conversión?",
+        a: "Son los pasos que sigue una persona en tu web hasta completar una acción, como comprar o dejar sus datos, con el porcentaje que avanza en cada paso.",
+      },
+      {
+        q: "¿Cuáles son las etapas del embudo de conversión?",
+        a: "En marketing se usan tres: parte alta o TOFU (te descubre), parte media o MOFU (compara) y parte baja o BOFU (decide). En una tienda virtual los pasos concretos son ver producto, agregar al carrito, iniciar el pago y comprar.",
+      },
+      {
+        q: "¿Cómo se calcula la tasa de conversión?",
+        a: "Divide las personas que completaron la acción entre las que entraron y multiplica por 100. Con 30 formularios y 1,000 visitas, la tasa es 3 %.",
+      },
+      {
+        q: "¿Cuál es una buena tasa de conversión?",
+        a: "La que mejora frente a tu propio mes anterior con el mismo tipo de tráfico. Cambia mucho según el rubro, el precio y de dónde viene la visita, así que un promedio ajeno orienta poco.",
+      },
+      {
+        q: "¿Cómo se dice embudo de conversión en inglés?",
+        a: "Conversion funnel. En español también se usa funnel de conversión.",
+      },
+      {
+        q: "¿Qué diferencia hay entre embudo de conversión y embudo de ventas?",
+        a: "El de conversión mide los pasos dentro de la web hasta una acción. El de ventas sigue a la persona hasta que compra, incluidas las llamadas, las citas y las propuestas.",
+      },
+    ],
+    cierre:
+      "Si la fuga está después del formulario, pide una demo de CierraLead: le avisa al asesor en segundos y muestra qué leads nadie llamó. CierraLead es el CRM que hicimos en Suggestion, que además diseña landing pages e implementa CRM para equipos de venta de cualquier rubro.",
+    moneyPage: { label: "Ver el servicio de páginas web de Suggestion", href: "/servicios/desarrollo-web" },
+    relacionados: ["que-es-un-embudo-de-ventas", "gestion-de-leads", "que-es-un-lead"],
   },
 ];

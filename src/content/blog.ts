@@ -5928,7 +5928,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
           nota: "Separar marketing y ventas ayuda a repartir responsabilidades, pero conviene mirar el embudo completo: si cada área mira solo su mitad, nadie ve dónde se corta la cadena.",
         },
-        enlaces: [{ label: "Pipeline de ventas: qué es, etapas y ejemplos por rubro", href: "/blog/conversion/pipeline-de-ventas" }],
+        enlaces: [{ label: "Embudo de conversión: etapas, fórmula y ejemplos", href: "/blog/conversion/embudo-de-conversion" }, { label: "Pipeline de ventas: qué es, etapas y ejemplos por rubro", href: "/blog/conversion/pipeline-de-ventas" }],
       },
       {
         h2: "Cómo armar el tuyo en una tarde",
@@ -6082,7 +6082,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ],
           nota: "CierraLead es el CRM que desarrollamos en Suggestion. Está en la lista porque resuelve un caso puntual: los leads de formularios que se enfrían si nadie los llama a tiempo.",
         },
-        enlaces: [{ label: "Kommo CRM: precios en Perú y alternativas", href: "/blog/ia-automatizacion/kommo-crm-precios" }],
+        enlaces: [{ label: "Cuánto cuesta un CRM en Perú", href: "/blog/ia-automatizacion/cuanto-cuesta-un-crm-en-peru" }, { label: "Mejores CRM para pequeñas empresas en Perú", href: "/blog/ia-automatizacion/mejores-crm-para-pequenas-empresas-peru" }, { label: "Kommo CRM: precios en Perú y alternativas", href: "/blog/ia-automatizacion/kommo-crm-precios" }],
       },
       {
         h2: "Cuándo deja de alcanzar el Excel",
@@ -7107,7 +7107,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { titulo: "¿Los datos son tuyos?", texto: "pregunta cómo se exportan los contactos y el historial. Tu base de clientes es lo más valioso que tienes." },
           { titulo: "¿Cuánto cuesta cuando crece el equipo?", texto: "muchos se cobran por usuario al mes. Haz la cuenta con el equipo que vas a tener, no con el de hoy." },
         ],
-        enlaces: [{ label: "CierraLead, el CRM de Suggestion para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" }],
+        enlaces: [{ label: "Cuánto cuesta un CRM en Perú", href: "/blog/ia-automatizacion/cuanto-cuesta-un-crm-en-peru" }, { label: "CierraLead, el CRM de Suggestion para inmobiliarias", href: "/servicios/crm-para-inmobiliarias" }],
       },
       {
         h2: "Los errores que hacen fracasar un CRM",
@@ -7892,6 +7892,7 @@ export const BLOG_POSTS: BlogPost[] = [
           titulo: "Nunca sobre el número personal de un vendedor",
           texto: "El CRM tiene que conectarse a un número de la empresa. Es la única forma de que los clientes sigan siendo tuyos cuando alguien del equipo cambia de trabajo.",
         },
+        enlaces: [{ label: "CRM gratis: qué opciones hay y hasta dónde alcanzan", href: "/blog/ia-automatizacion/crm-gratis" }],
       },
       {
         h2: "Cómo implementarlo sin que el equipo lo abandone",

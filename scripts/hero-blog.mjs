@@ -839,6 +839,65 @@ ${[
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 40px;margin-top:8px">${["Ficha técnica en inglés", "Certificaciones vigentes", "Volúmenes y ventanas de campaña", "Capacidad de planta con fotos reales"].map((t) => `<div class="row" style="gap:12px;margin-top:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#dff5ff;color:#00739a">${ico.check}</span><span style="font:500 19px S">${t}</span></div>`).join("")}</div>
 </div>
 <div class="pill orange abs" style="left:60px;top:560px;font-size:17px;padding:12px 18px">Escribe a cada contacto de la feria en 48 horas, con algo concreto</div>`,
+
+  // ================================================================== CRM fase 3 (30-dic-2026)
+  // Precios: páginas oficiales, 30-dic-2026; S/3.50 por dólar (ver blog-crm.ts).
+  "cuanto-cuesta-un-crm-en-peru": `
+<div class="k abs" style="left:60px;top:58px;font-size:20px">Cinco vendedores, plan de entrada, al mes</div>
+${[["Freshsales", 158], ["Bitrix24", 172], ["Zoho CRM", 210], ["Pipedrive", 245], ["HubSpot", 350], ["Kommo", 350], ["Salesforce", 438]].map(([t, v], i) => `
+<div class="abs" style="left:60px;top:${112 + i * 72}px;width:180px;height:54px;display:flex;align-items:center;font:700 25px G">${t}</div>
+<div class="abs" style="left:250px;top:${112 + i * 72}px;width:${Math.round(v * 1.62)}px;height:54px;border-radius:12px;background:${i === 0 ? "#00bfff" : "#0b0b0b"}"></div>
+<div class="abs" style="left:${250 + Math.round(v * 1.62) + 18}px;top:${112 + i * 72}px;height:54px;display:flex;align-items:center;font:700 30px G">S/${v}</div>`).join("")}
+<div class="m abs" style="left:60px;top:630px;font-size:16px">Precios oficiales al 30-dic-2026, sin impuestos. S/3.50 por dólar.</div>`,
+
+  "crm-gratis": `
+<div class="k abs" style="left:60px;top:62px;font-size:20px">CRM con plan gratis permanente</div>
+${[
+  ["HubSpot", "2", "usuarios", ["Hasta 1,000 contactos", "Formularios y chat"]],
+  ["Zoho CRM", "3", "usuarios", ["Tareas y llamadas", "App para el celular"]],
+  ["Bitrix24", "1–2", "usuarios", ["CRM, tareas y chat", "Un embudo de ventas"]],
+].map(([n, c, u, items], i) => `
+<div class="card abs" style="left:${60 + i * 364}px;top:112px;width:336px;padding:30px 30px 34px${i === 1 ? ";border:3px solid #00bfff" : ""}">
+  <div class="t" style="font-size:30px">${n}</div>
+  <div style="margin-top:20px;font:700 112px/1 G;letter-spacing:-.03em">${c}</div>
+  <div class="m" style="margin-top:4px;font-size:22px">${u}</div>
+  <div style="height:1px;background:#e1e5ea;margin:22px 0 14px"></div>
+  ${items.map((t) => `<div class="row" style="gap:10px;margin-top:12px;font:500 21px/1.3 S"><span style="color:#00739a">${ico.check}</span>${t}</div>`).join("")}
+</div>`).join("")}
+<div class="pill orange abs" style="left:60px;top:578px;font-size:20px;padding:12px 20px">Kommo, Pipedrive y Freshsales: solo 14 días de prueba</div>`,
+
+  "mejores-crm-para-pequenas-empresas-peru": `
+<div class="k abs" style="left:60px;top:62px;font-size:20px">¿Cómo te llegan los clientes?</div>
+${[
+  ["Por chat", "Kommo"],
+  ["Empiezo sin presupuesto", "HubSpot o Zoho CRM"],
+  ["Por propuestas y reuniones", "Pipedrive o Bitrix24"],
+  ["Por formularios de anuncios", "CierraLead"],
+].map(([a, b], i) => `
+<div class="card abs" style="left:60px;top:${112 + i * 124}px;width:500px;height:98px;padding:0 28px;display:flex;align-items:center;font:700 28px/1.2 G">${a}</div>
+${flecha(580, 136 + i * 124, 70)}
+<div class="abs" style="left:672px;top:${112 + i * 124}px;width:468px;height:98px;padding:0 28px;border-radius:20px;display:flex;align-items:center;font:700 30px/1.2 G;${i === 3 ? "background:#00bfff;color:#04121a" : "background:#0b0b0b;color:#fff"}">${b}</div>`).join("")}
+<div class="m abs" style="left:60px;top:626px;font-size:17px">CierraLead es el CRM de Suggestion.</div>`,
+
+  "control-de-vendedores": `
+<div class="card abs" style="left:60px;top:70px;width:1080px;padding:32px 36px 26px">
+  <div class="k" style="font-size:20px">Tablero del mes · ejemplo</div>
+  <div style="display:grid;grid-template-columns:200px repeat(4,1fr);margin-top:20px;font:500 21px S;color:#4b5563">${["Vendedor", "1.ª respuesta", "Citas", "Ventas", "Vencidas"].map((t, i) => `<div style="padding:0 0 14px;${i ? "text-align:center" : ""}">${t}</div>`).join("")}</div>
+  ${[["Ana", "8 min", "18", "6", "3", ""], ["Luis", "95 min", "14", "5", "31", "l"], ["Marta", "12 min", "20", "2", "4", "m"]].map(([n, r, c, v, p, q]) => `
+  <div style="display:grid;grid-template-columns:200px repeat(4,1fr);align-items:center;border-top:1px solid #e1e5ea;height:104px;font:700 34px G">
+    <div class="row" style="gap:14px"><span class="av">${n[0]}</span><span style="font-size:28px">${n}</span></div>
+    ${[[r, q === "l"], [c, false], [v, q === "m"], [p, q === "l"]].map(([t, mal]) => `<div style="text-align:center"><span style="${mal ? "background:#ffe4d3;color:#8a3a00;padding:8px 18px;border-radius:14px" : ""}">${t}</span></div>`).join("")}
+  </div>`).join("")}
+</div>
+<div class="pill orange abs" style="left:60px;top:560px;font-size:21px;padding:13px 20px">Luis recibe más leads de los que atiende</div>
+<div class="pill cyan abs" style="left:556px;top:560px;font-size:21px;padding:13px 20px">Marta necesita apoyo en el cierre</div>`,
+
+  "embudo-de-conversion": `
+<div class="k abs" style="left:60px;top:52px;font-size:20px">Embudo de una tienda virtual · ejemplo</div>
+${[["Visitas", "10,000", 720], ["Vio un producto", "4,200", 610], ["Agregó al carrito", "420", 500], ["Inició el pago", "210", 400], ["Compró", "126", 310]].map(([t, v, w], i) => `
+<div class="abs" style="left:${420 - w / 2}px;top:${100 + i * 104}px;width:${w}px;height:88px;border-radius:16px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;font:700 ${i > 2 ? 23 : 26}px G;color:${i < 3 ? "#04121a" : "#fff"};background:${["#c6efff", "#8fdfff", "#3cc9ff", "#00739a", "#0b0b0b"][i]}"><span>${t}</span><span style="font-size:32px">${v}</span></div>`).join("")}
+${["42 %", "10 %", "50 %", "60 %"].map((t, i) => `<div class="abs" style="left:812px;top:${168 + i * 104}px;height:56px;display:flex;align-items:center;gap:12px;font:700 28px G;${i === 1 ? "color:#c2410c" : ""}"><span style="font:500 20px S;color:#6b7280">avanza</span>${t}</div>`).join("")}
+<div class="card abs" style="left:996px;top:222px;width:160px;padding:24px 20px;text-align:center"><div class="m" style="font-size:19px">Conversión</div><div style="margin-top:10px;font:700 40px/1 G">1.26 %</div></div>`,
 };
 
 const pedidas = process.argv.slice(2);

@@ -326,7 +326,7 @@ export default function Secciones({ secciones }: { secciones: Seccion[] }) {
               {sec.bullets.map((b, j) => (
                 <li key={j} style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
                   <span aria-hidden style={{ width: 7, height: 7, borderRadius: "50%", background: "var(--cyan)", marginTop: 9, flexShrink: 0 }} />
-                  <p style={{ font: "var(--fw-light) var(--fs-base)/1.55 var(--font-body)", color: "var(--text-body)", maxWidth: "64ch" }}>
+                  <p style={{ font: "var(--fw-light) var(--fs-base)/1.55 var(--font-body)", color: "var(--text-body)", maxWidth: "64ch", minWidth: 0, overflowWrap: "anywhere" }}>
                     {b.titulo && <strong style={{ fontWeight: 700, color: "var(--text-strong)" }}>{/[?!.:]$/.test(b.titulo) ? `${b.titulo} ` : `${b.titulo}. `}</strong>}
                     {b.titulo ? conMayuscula(b.texto) : b.texto}
                   </p>
