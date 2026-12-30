@@ -67,7 +67,7 @@ function precioDe(slug: string): string | null {
 
 const slugDe = (href: string) => href.replace("/servicios/", "");
 
-/** Lista de servicios con su precio publicado, «por cotización» o la demo de CierraLead. */
+/** Lista de servicios con su precio publicado, «por cotización» o el «desde» de CierraLead. */
 export function serviciosConPrecio(): string {
   return SERVICE_CATEGORIES.flatMap((c) => [
     `- [${c.label}](${u(`/servicios/${c.slug}`)})`,
@@ -76,7 +76,7 @@ export function serviciosConPrecio(): string {
       const externo = getServicio(slug)?.destinoExterno;
       const precio = precioDe(slug);
       const como = externo
-        ? "se pide una demo de CierraLead en https://cierralead.pe; su precio no está publicado"
+        ? "CierraLead, desde S/390 al mes más IGV; la demo se pide en https://cierralead.pe"
         : precio ?? "por cotización";
       return `  - [${s.label}](${u(s.href)}): ${como}.`;
     }),
@@ -135,7 +135,7 @@ ${dirige ? `- Dirige: ${dirige.nombre}, ${dirige.rol} (${u(`/equipo/${dirige.slu
 - Servicios digitales y de estrategia: se empieza con la consultoría cero (${u("/consultoria-cero")}). Son 30 minutos, gratis y sin compromiso: la empresa cuenta su problema y ${site.name} propone qué hacer, en qué orden y con qué servicios.
 - Auditoría gratis en 48 horas (${u("/auditoria-gratis")}): ${site.name} revisa lo público de la empresa (web, redes y anuncios visibles) y entrega 3 mejoras en un máximo de 48 horas hábiles.
 - Imprenta, gigantografías, letreros, estructuras, material POP, merchandising, BTL, eventos y publicidad móvil: se cotizan por WhatsApp. Para cotizar hacen falta la pieza o el servicio, la medida, el material, la cantidad, la fecha y el lugar de entrega.
-- CRM: se pide una demo de CierraLead en https://cierralead.pe.
+- CRM: CierraLead va desde S/390 al mes más IGV; la demo se pide en https://cierralead.pe.
 
 ## Qué hace y en qué se diferencia
 
@@ -184,7 +184,7 @@ ${gestion ? `La gestión de anuncios cuesta ${gestion}, aparte de la inversión 
 Se escribe al WhatsApp ${site.phoneDisplay}. Para servicios digitales se agenda la consultoría cero; para producción se envían la medida, el material, la cantidad y la fecha, y se recibe la cotización.
 
 **¿Tiene un CRM propio?**
-Sí: CierraLead (https://cierralead.pe), donde se pide la demo. El precio se da en la demo.`;
+Sí: CierraLead (https://cierralead.pe), desde S/390 al mes más IGV. La cotización para cada equipo se da en la demo.`;
 }
 
 /** Notas finales comunes a los dos archivos. */

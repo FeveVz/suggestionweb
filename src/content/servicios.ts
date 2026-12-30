@@ -1476,7 +1476,7 @@ const SERVICIOS_BASE: Servicio[] = [
       {
         h2: "CierraLead, el CRM de Suggestion para equipos que venden por formulario",
         parrafo:
-          "Si tus clientes llegan por formularios de Meta o TikTok y tus asesores trabajan desde el celular, no necesitas un proyecto de implementación: necesitas que nadie deje un lead sin atender. Para eso hicimos CierraLead. El lead suena en el celular del asesor en segundos, con su campaña de origen, y si en 15 minutos nadie lo contactó, se entera el supervisor.",
+          "Si tus clientes llegan por formularios de Meta o TikTok y tus asesores trabajan desde el celular, no necesitas un proyecto de implementación: necesitas que nadie deje un lead sin atender. Para eso hicimos CierraLead. El lead suena en el celular del asesor en segundos, con su campaña de origen, y si en 15 minutos nadie lo contactó, se entera el supervisor. Va desde S/390 al mes + IGV.",
         bullets: [
           { titulo: "Aviso en segundos", texto: "con la ficha del lead y el botón de WhatsApp con el mensaje de presentación ya escrito." },
           { titulo: "Alerta a los 15 minutos", texto: "si no hubo llamada, WhatsApp ni gestión registrada." },

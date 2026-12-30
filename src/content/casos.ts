@@ -410,11 +410,12 @@ export const CASOS_DETALLE: Caso[] = [
       },
     ],
     // El dueño pidió el 28-dic-2026 no quitar material de clientes de la web:
-    // las tres piezas se quedan. FALTA DATO DEL DUEÑO: la segunda y la tercera
-    // llevan el logo y el nombre de proyectos del cliente, y las reglas del
-    // caso (docs-fuente/21) dicen que los nombres de proyecto no se publican;
-    // decidir si se quedan o se cambian. El texto alternativo y el pie ya no
-    // nombran el proyecto.
+    // las piezas se quedan. El 30-dic-2026 pidió quitar los nombres de
+    // proyecto («quitalos»): se borraron dentro de las tres imágenes (la
+    // palabra clave de la primera, el nombre bajo el icono de la segunda, y
+    // el nombre bajo la palmera y el rótulo del mapa de la tercera). Los
+    // iconos y el logo del cliente siguen. El texto alternativo y el pie no
+    // nombran ningún proyecto.
     imagenes: [
       { src: "/assets/casos/ceinys-campana-1.webp", alt: "Pieza de campaña de Ceinys sobre las áreas comunes de un proyecto de lotes", cap: "Pieza de campaña — amenidades del proyecto" },
       { src: "/assets/casos/ceinys-campana-2.webp", alt: "Pieza de campaña de Ceinys con un bono por WhatsApp", cap: "Oferta de cierre — bono por WhatsApp" },

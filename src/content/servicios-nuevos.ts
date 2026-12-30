@@ -464,8 +464,10 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
   // Búsquedas: «crm para inmobiliarias», «crm inmobiliario perú», «mejor crm
   // inmobiliario» (S/20.86, el clic más caro del grupo en el Planificador).
   // El artículo /blog/inmobiliario/crm-inmobiliario es la guía; esta, la oferta.
-  // Solo se describe lo que publica cierralead.pe. Sin precios ni cifras de
-  // clientes: cierralead.pe cotiza por asesor, y sus cifras de uso quedan allí.
+  // Solo se describe lo que publica cierralead.pe. Precio: «desde S/390 al mes»
+  // (dato del dueño, 30-dic-2026, para CierraLead y las dos páginas de CRM;
+  // cierralead.pe lo publica «+ IGV» y fijo por equipo, no por asesor).
+  // Sin cifras de clientes: sus cifras de uso quedan en cierralead.pe.
   {
     slug: "crm-para-inmobiliarias",
     tipo: "servicio",
@@ -473,7 +475,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     nombre: "CRM para inmobiliarias",
     destinoExterno: {
       href: cierraleadHref("crm-para-inmobiliarias"),
-      banda: "En 20 minutos te mostramos cómo se vería tu equipo en CierraLead.",
+      banda: "En 20 minutos te mostramos cómo se vería tu equipo en CierraLead. Desde S/390 al mes + IGV.",
     },
     proof: "CierraLead es el CRM de Suggestion, la agencia que ha trabajado para 24 marcas inmobiliarias.",
     lecturas: [
@@ -491,7 +493,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       "CierraLead es el CRM de Suggestion para inmobiliarias que venden lotes, casas o departamentos con formularios de Meta y TikTok.",
       "Cuando entra un lead, el aviso suena en el celular del asesor en segundos. Si en 15 minutos no hay llamada, WhatsApp ni gestión registrada, se entera el supervisor.",
       "El gerente ve cuántos leads atendió a tiempo cada asesor y el costo por lead de cada campaña junto a lo que pasó con cada lead.",
-      "Funciona en el celular del asesor, iPhone o Android. El precio va por asesor y se cotiza según el tamaño del equipo.",
+      "Funciona en el celular del asesor, iPhone o Android. Va desde S/390 al mes + IGV y se cotiza según el tamaño del equipo.",
     ],
     cta: CTA_CIERRALEAD,
     keyword: "crm para inmobiliarias",
@@ -584,7 +586,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Cuánto cuesta un CRM para inmobiliarias?",
-        a: "En CierraLead el precio va por asesor y depende de lo que necesites conectar. Pide la demo en cierralead.pe y te mandamos la cotización para tu equipo.",
+        a: "CierraLead va desde S/390 al mes + IGV. El monto para tu equipo depende de su tamaño y de lo que necesites conectar: pide la demo en cierralead.pe y te mandamos la cotización.",
       },
     ],
     enlazaA: ["crm-para-concesionarios", "crm-automatizacion", "meta-ads", "chatbot-whatsapp"],
@@ -603,7 +605,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     nombre: "CRM para concesionarios",
     destinoExterno: {
       href: cierraleadHref("crm-para-concesionarios"),
-      banda: "En 20 minutos te mostramos cómo se vería tu equipo de ventas en CierraLead.",
+      banda: "En 20 minutos te mostramos cómo se vería tu equipo de ventas en CierraLead. Desde S/390 al mes + IGV.",
     },
     proof: "CierraLead es el CRM de Suggestion, la agencia que ha atendido 19 marcas de vehículos, de livianos a línea amarilla.",
     lecturas: [
@@ -620,7 +622,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       "CierraLead es el CRM de Suggestion para concesionarios de autos, motos y maquinaria que reciben leads por formularios de Meta y TikTok.",
       "El lead suena en el celular del asesor en segundos, con la campaña y el anuncio de origen. Si en 15 minutos no hay intento de contacto, se entera el supervisor.",
       "El jefe de ventas ve cuántos leads atendió a tiempo cada asesor y el costo por lead de cada campaña junto a lo que pasó con cada uno.",
-      "Funciona en el celular del asesor, iPhone o Android. El precio va por asesor y se cotiza según el tamaño del equipo.",
+      "Funciona en el celular del asesor, iPhone o Android. Va desde S/390 al mes + IGV y se cotiza según el tamaño del equipo.",
     ],
     cta: CTA_CIERRALEAD,
     keyword: "crm para concesionarios",
@@ -710,7 +712,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
       {
         q: "¿Cuánto cuesta un CRM para concesionarios?",
-        a: "En CierraLead el precio va por asesor y depende de lo que necesites conectar. Pide la demo en cierralead.pe y te mandamos la cotización para tu equipo.",
+        a: "CierraLead va desde S/390 al mes + IGV. El monto para tu equipo depende de su tamaño y de lo que necesites conectar: pide la demo en cierralead.pe y te mandamos la cotización.",
       },
     ],
     enlazaA: ["crm-para-inmobiliarias", "crm-automatizacion", "meta-ads", "chatbot-whatsapp"],
