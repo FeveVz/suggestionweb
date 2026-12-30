@@ -96,7 +96,7 @@ export const CIUDADES: Ciudad[] = [
       {
         h2: "Qué medimos",
         parrafo:
-          "Contactos, citas y ventas. En lo digital, cada mes ves cuántos contactos entraron, cuántos llegaron a visita o cotización y cuánto costó cada uno. En la calle se cuenta lo que se puede contar: jornadas, rutas, datos registrados y asistentes. Lo que no se pudo medir, se dice.",
+          "Contactos, citas y ventas. En lo digital, cada mes ves cuántos contactos entraron, cuántos llegaron a visita o cotización y cuánto costó cada uno. En la calle se cuentan jornadas, rutas, datos registrados y asistentes.",
         enlaces: [{ label: "Cómo medimos una campaña", href: "/metodo" }],
       },
     ],

@@ -124,8 +124,11 @@ Excel y aunque sea cierta.
 - Desistidos, tasa de cierre sobre leads gestionados y conteos absolutos de
   leads.
 - Campañas pausadas, presupuesto diario y reparto de inversión por proyecto.
-- **Cualquier cifra de facturación.** En las once hojas del reporte no existe
-  una sola cifra de ingreso: derivarla sería inventarla.
+- **Cualquier cifra de facturación** de estos dos cortes. Regla del dueño
+  (30-dic-2026): si el monto no va, simplemente no se pone. En la web no se
+  explica por qué no está ni se dice que «no se mide» o que calcularlo «sería
+  inventarlo». El caso anterior de S/350,000 es real y medido (ranking de
+  ventas del cliente) y ningún texto debe contradecirlo.
 
 ---
 

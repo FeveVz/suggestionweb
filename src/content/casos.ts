@@ -184,10 +184,6 @@ export const CASOS_DETALLE: Caso[] = [
         a: "Que todavía no están contados. Un lead inmobiliario tarda semanas en decidir, así que la cohorte de septiembre sigue abierta y el número puede subir. Por eso cada cifra lleva su fecha de corte desde el primer día: si la actualizamos, se verá la fecha nueva al lado de la anterior.",
       },
       {
-        q: "¿Cuánto facturó Ceinys con esos lotes?",
-        a: "De este período no publicamos facturación, y no es discreción: en las once hojas del reporte cruzado no hay una sola cifra de ingresos. Lo que mide es inversión publicitaria y unidades vendidas —S/4,149.21 y 18 lotes al 29 de septiembre de 2026—, nada más. Estimar los ingresos multiplicando lotes por un precio sería inventar un número que nadie midió, y preferimos quedarnos cortos. Cuánto factura Ceinys es asunto de Ceinys.",
-      },
-      {
         q: "¿Cómo sé que estas cifras son reales?",
         a: "Ceinys autorizó por escrito su publicación y puede confirmarlas abriendo su propio CRM. Si estás evaluando trabajar con nosotros y quieres verificarlo, se puede coordinar.",
       },
@@ -277,7 +273,6 @@ export const CASOS_DETALLE: Caso[] = [
         parrafo:
           "El reporte del que salen estas cifras tiene diez hojas y la mayor parte no es publicable. No por adorno: hay nombres de compradores, nombres y desempe\u00f1o de las asesoras, nombres de campa\u00f1as y de proyectos, y el detalle de c\u00f3mo est\u00e1 montada la cuenta del cliente. Nada de eso sale, ni siquiera con iniciales.",
         bullets: [
-          { titulo: "Ninguna cifra de facturaci\u00f3n", texto: "En las diez hojas del reporte no existe una sola cifra de ingreso. Derivarla multiplicando lotes por un precio ser\u00eda inventarla, y se nota." },
           { titulo: "Ning\u00fan n\u00famero redondeado", texto: "No vas a leer \u00abcasi 20 lotes\u00bb ni \u00abtres de cada cuatro\u00bb. Son 14 de 17, que es el 82%, y la inversi\u00f3n son S/3,152.43." },
           { titulo: "Ninguna cifra sin su fecha de corte", texto: "Todo lo de esta p\u00e1gina est\u00e1 medido al 20 de agosto de 2026. Un n\u00famero sin corte no se puede auditar, y uno que no se puede auditar no vale nada." },
         ],
@@ -310,10 +305,11 @@ export const CASOS_DETALLE: Caso[] = [
     cliente: "Grupo Inmobiliario Ceinys",
     sector: "Inmobiliario",
     sectorHref: "/marketing-inmobiliario",
-    // FALTA DATO DEL DUEÑO: confirmar si la cifra de S/350,000 es real o se retira
-    // (sale en metaTitle, metaDescription, h1, stats y en la nota «Lo que este
-    // caso NO demuestra»). Fuera de esta página ya no se usa en sectores.ts ni
-    // en ciudades.ts.
+    // S/350,000: confirmada por el dueño el 30-dic-2026. Es un caso real y
+    // medido; sale del ranking de ventas del cliente, donde se ingresaron los
+    // precios de los lotes vendidos. Ningún otro texto del sitio debe
+    // contradecirla ni decir que la facturación «no se mide» o que calcularla
+    // «sería inventarla»: si en un caso no va el monto, simplemente no se pone.
     // FALTA DATO DEL DUEÑO: período y fechas de esta campaña (el caso no tiene).
     metaTitle: "Caso Ceinys: S/350,000 en Ventas con S/3,000 | Suggestion",
     metaDescription:
@@ -322,7 +318,6 @@ export const CASOS_DETALLE: Caso[] = [
     resumen:
       "Una inmobiliaria de Ica con buen producto y poca predictibilidad comercial. Con una sola campaña bien armada —segmentación, landing, creatividades de valorización y seguimiento— el proyecto pasó de esperar compradores a recibir visitas en su sala de ventas y cerrar lotes.",
     stats: [
-      // FALTA DATO DEL DUEÑO: confirmar si la cifra de S/350,000 es real o se retira
       { valor: "S/350,000", label: "En ventas generadas" },
       { valor: "350", label: "Leads captados" },
       { valor: "20", label: "Visitas a sala de ventas" },
