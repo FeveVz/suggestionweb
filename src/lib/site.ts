@@ -60,6 +60,7 @@ export const site = {
   social: {
     instagram: "https://www.instagram.com/suggestion.mkt/",
     facebook: "https://www.facebook.com/Suggestion.mk",
+    linkedin: "https://www.linkedin.com/company/agencia-suggestion/",
   },
 } as const;
 

@@ -141,7 +141,7 @@ export function organizationSchema(): Json {
     ],
     numberOfEmployees: { "@type": "QuantitativeValue", value: EQUIPO.length },
     hasOfferCatalog: catalogoServicios(),
-    sameAs: [site.social.instagram, site.social.facebook],
+    sameAs: [site.social.instagram, site.social.facebook, site.social.linkedin],
   };
 }
 

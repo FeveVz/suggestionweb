@@ -126,7 +126,7 @@ export function fichaEmpresa(): string {
 ${dirige ? `- Dirige: ${dirige.nombre}, ${dirige.rol} (${u(`/equipo/${dirige.slug}`)})\n` : ""}- Rubros con página propia: ${SECTORS.length} (${rubros()}). Hay casos publicados con cifras en inmobiliario, automotriz, turismo y consumo.
 - Experiencia: 24 marcas inmobiliarias para las que ha trabajado y 19 marcas de vehículos atendidas a través de concesionarios (son conteos distintos: el primero son clientes; el segundo, marcas de vehículos).
 - CRM propio: CierraLead (https://cierralead.pe)
-- Perfiles: ${site.social.instagram} · ${site.social.facebook}
+- Perfiles: ${site.social.instagram} · ${site.social.facebook} · ${site.social.linkedin}
 
 ## Contacto y cómo empezar
 
