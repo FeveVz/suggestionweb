@@ -256,8 +256,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       {
         h2: "Qué incluye el plan Tienda en línea (e-commerce)",
         bullets: [
-          // FALTA DATO DEL DUEÑO: si el catálogo tiene tope de productos (decía «Catálogo ilimitado»).
-          { titulo: "Catálogo de productos", texto: "con categorías, filtros y fichas de producto completas." },
+          { titulo: "Catálogo de productos", texto: "con categorías, filtros y fichas de producto completas. La carga inicial cubre hasta 100 productos." },
           { titulo: "Pasarela de pagos", texto: "para cobrar con tarjeta y los medios que usa tu cliente." },
           { titulo: "Gestión de inventario", texto: "el stock se descuenta solo con cada venta." },
           { titulo: "SEO avanzado", texto: "para que tus productos aparezcan cuando alguien los busca en Google." },

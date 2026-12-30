@@ -12,9 +12,10 @@
  * Empresa, Retainer → Acompañamiento mensual, E-commerce → Tienda en línea).
  * No cambió ningún precio ni período, ni lo que incluye cada plan: el dueño
  * pidió dejarlo como está hasta que él diga qué incluye de verdad cada uno.
- * FALTA DATO DEL DUEÑO: las viñetas «ilimitado», «sin límite», «24/7» y «en
- * tiempo real» siguen publicadas y chocan con lo que la propia web dice que
- * no promete (ver los comentarios FALTA DATO).
+ * 30-dic-2026: el dueño pidió cambiar «ilimitado», «sin límite», «24/7» y «en
+ * tiempo real» «por lo que de verdad incluye cada plan» y aprobó la propuesta
+ * de textos («dale publicalo»): 11 viñetas en 7 planes. Las cifras son las de
+ * esa propuesta; si las corrige, se cambian aquí.
  */
 
 import type { PlanPrecio } from "./types";
@@ -38,8 +39,7 @@ export const PRECIOS: Record<string, PlanPrecio[]> = {
       nombre: "Acompañamiento mensual",
       precio: "S/2,000",
       periodo: "/mes",
-      // FALTA DATO DEL DUEÑO: qué soporte incluye de verdad este plan (decía «Soporte ilimitado»; sigue publicado).
-      incluye: ["Consultor dedicado", "Reuniones semanales", "Ajustes continuos", "Soporte ilimitado"],
+      incluye: ["Consultor dedicado", "Reuniones semanales", "Ajustes continuos", "Consultas por WhatsApp de lunes a sábado, de 8:30 a 18:30"],
     },
   ],
   // FALTA DATO DEL DUEÑO: estos planes se pisan con los de redes-sociales, seo y
@@ -67,8 +67,7 @@ export const PRECIOS: Record<string, PlanPrecio[]> = {
       nombre: "Empresa",
       precio: "S/4,500",
       periodo: "/mes",
-      // FALTA DATO DEL DUEÑO: cuántas redes y cada cuánto se reporta (decía «Redes ilimitadas» y «Reporte en tiempo real»; siguen publicados).
-      incluye: ["Estrategia integral", "Redes ilimitadas", "Múltiples campañas", "SEO avanzado", "Reporte en tiempo real", "Reunión semanal"],
+      incluye: ["Estrategia integral", "Hasta 5 redes sociales", "Múltiples campañas", "SEO avanzado", "Reporte semanal", "Reunión semanal"],
     },
   ],
   // FALTA DATO DEL DUEÑO: qué es «una plataforma» (¿Google Ads y Meta Ads, o
@@ -86,18 +85,15 @@ export const PRECIOS: Record<string, PlanPrecio[]> = {
       precio: "S/1,500",
       periodo: "/mes",
       popular: true,
-      // FALTA DATO DEL DUEÑO: cuántos grupos de anuncios y cada cuánto se reporta
-      // (decía «Grupos ilimitados» y «Reporte en tiempo real»; siguen publicados). Y si
-      // la «Landing page» de este plan mensual es la misma que se vende aparte a
-      // S/1,500 por proyecto.
-      incluye: ["2 plataformas", "Grupos ilimitados", "Reporte en tiempo real", "Pruebas A/B", "Landing page"],
+      // FALTA DATO DEL DUEÑO: si la «Landing page» de este plan mensual es la
+      // misma que se vende aparte a S/1,500 por proyecto.
+      incluye: ["2 plataformas", "Hasta 8 grupos de anuncios", "Reporte semanal y reunión quincenal", "Pruebas A/B", "Landing page"],
     },
     {
       nombre: "Empresa",
       precio: "S/3,000",
       periodo: "/mes",
-      // FALTA DATO DEL DUEÑO: cuántas campañas (decía «Campañas ilimitadas»; sigue publicado).
-      incluye: ["Todas las plataformas", "Campañas ilimitadas", "Consultor dedicado", "Embudo completo", "Modelo de atribución"],
+      incluye: ["Google, Meta y TikTok", "Hasta 6 campañas activas", "Consultor dedicado", "Embudo completo", "Modelo de atribución"],
     },
   ],
   "desarrollo-web": [
@@ -118,8 +114,7 @@ export const PRECIOS: Record<string, PlanPrecio[]> = {
       nombre: "Tienda en línea",
       precio: "S/8,000",
       periodo: "proyecto",
-      // FALTA DATO DEL DUEÑO: si el catálogo tiene tope de productos (decía «Catálogo ilimitado»).
-      incluye: ["Catálogo ilimitado", "Pasarela de pagos", "Gestión de inventario", "SEO avanzado", "Soporte 3 meses"],
+      incluye: ["Carga inicial de hasta 100 productos", "Pasarela de pagos", "Gestión de inventario", "SEO avanzado", "Soporte 3 meses"],
     },
   ],
   seo: [
@@ -140,11 +135,9 @@ export const PRECIOS: Record<string, PlanPrecio[]> = {
       nombre: "Empresa",
       precio: "S/5,000",
       periodo: "/mes",
-      // FALTA DATO DEL DUEÑO: cuántas palabras clave y cuánto contenido al mes
-      // (decía «Sin límite de keywords» y «Contenido ilimitado»; siguen publicados).
-      // Además, la página de SEO critica vender por número de palabras clave y
-      // los planes Básico y Profesional se venden así.
-      incluye: ["Estrategia completa", "Sin límite de palabras clave", "Contenido ilimitado", "Link building premium", "Consultoría dedicada"],
+      // La página de SEO critica vender por número de palabras clave y los tres
+      // planes se venden así (anotado para el dueño).
+      incluye: ["Estrategia completa", "40 palabras clave", "8 artículos al mes", "Link building premium", "Consultoría dedicada"],
     },
   ],
   "redes-sociales": [
@@ -165,9 +158,7 @@ export const PRECIOS: Record<string, PlanPrecio[]> = {
       nombre: "Premium",
       precio: "S/2,800",
       periodo: "/mes",
-      // FALTA DATO DEL DUEÑO: en qué horario se atiende la comunidad en este plan
-      // (decía «Gestión de comunidad 24/7»; queda como en el plan Negocio).
-      incluye: ["4+ redes sociales", "Publicaciones diarias", "Historias diarias", "8 Reels/TikToks mensuales", "Gestión de comunidad 24/7", "Diseño premium animado", "Reporte semanal", "Estrategia personalizada"],
+      incluye: ["4+ redes sociales", "Publicaciones diarias", "Historias diarias", "8 Reels/TikToks mensuales", "Respuesta a comentarios y mensajes de lunes a sábado, de 8:30 a 18:30", "Diseño premium animado", "Reporte semanal", "Estrategia personalizada"],
     },
   ],
   "crm-automatizacion": [

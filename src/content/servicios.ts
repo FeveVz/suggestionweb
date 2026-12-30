@@ -1302,10 +1302,9 @@ const SERVICIOS_BASE: Servicio[] = [
     h1: "Agencia SEO que te hace visible cuando te buscan",
     hero: "El mejor lugar para esconder un cadáver es la segunda página de Google. Trabajamos para sacarte de ahí y que te encuentren justo cuando tu cliente busca lo que ofreces —sin pagar por cada clic.",
     enCorto: [
-      // FALTA DATO DEL DUEÑO: qué incluye el plan Empresa (decía «sin límite de
-      // palabras clave»; se quitó). Y esta página critica vender SEO por número
-      // de palabras clave mientras los planes Básico y Profesional se venden así.
-      "Planes mensuales: Básico S/1,200 con 5 palabras clave, Profesional S/2,500 con 15 y contenido mensual, y Empresa S/5,000 con estrategia completa y consultoría dedicada. Precios más IGV.",
+      // Esta página critica vender SEO por número de palabras clave mientras los
+      // tres planes se venden así (anotado para el dueño).
+      "Planes mensuales: Básico S/1,200 con 5 palabras clave, Profesional S/2,500 con 15 y contenido mensual, y Empresa S/5,000 con 40 palabras clave, 8 artículos al mes y consultoría dedicada. Precios más IGV.",
       "Los primeros movimientos se ven en semanas y los resultados sólidos en meses. Nadie honesto puede garantizar el primer puesto.",
       "Empezamos por una auditoría: qué tienes indexado de verdad, qué te frena en lo técnico y para qué búsquedas te encuentran hoy.",
       "Si tu equipo ya escribe y edita la web, también trabajamos como consultor SEO: auditamos, priorizamos y revisamos lo que publica.",
