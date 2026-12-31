@@ -95,7 +95,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     metaDescription:
       "Agencia de Meta Ads (Facebook Ads) en Perú: anuncios en Facebook e Instagram medidos en ventas, con campañas a WhatsApp. Consultoría cero: 30 minutos, gratis.",
     h1: "Agencia de Meta Ads: anuncios en Facebook e Instagram que venden",
-    hero: "Tus anuncios de Facebook e Instagram traen mensajes de «precio» y ahí se acaba la conversación. Cada uno ya lo pagaste. Armamos campañas de Meta Ads que separan al curioso del comprador y las medimos hasta la venta.",
+    hero: "En Facebook e Instagram tu cliente no está buscando comprar. Si no lo interrumpes con una oferta que valga la pena, sigue de largo y el anuncio lo pagas igual. Armamos tus campañas y las medimos hasta la venta.",
     enCorto: [
       "Meta Ads, lo que antes se llamaba Facebook Ads, son los anuncios de Facebook, Instagram y Messenger, incluidos los que abren una conversación de WhatsApp. Se compran todos desde el mismo administrador.",
       // FALTA DATO DEL DUEÑO: qué es «una plataforma», «dos» y «todas» en una
@@ -209,7 +209,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
     ],
     enlazaA: ["publicidad-digital", "redes-sociales", "chatbot-whatsapp"],
-    cierre: { h2: "Que el próximo mensaje termine en venta", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Que tus anuncios vendan", cta: "Agenda tu consultoría cero" },
   },
 
   // ---------------------------------------------------------------- TIENDA VIRTUAL
@@ -227,7 +227,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     metaDescription:
       "Diseño de tienda virtual en Perú con catálogo, pasarela de pagos e inventario, lista para vender. Plan Tienda en línea de S/8,000 por proyecto + IGV.",
     h1: "Diseño de tienda virtual lista para vender",
-    hero: "Quien quiere comprar a las once de la noche no espera a que le respondas mañana. Diseñamos tu tienda virtual con catálogo, pasarela de pagos e inventario, y la conectamos con tu publicidad.",
+    hero: "Una tienda virtual necesita tráfico, confianza y un proceso de pago que funcione: si se cae en el último paso, pierdes la venta. La diseñamos con catálogo, pasarela de pagos e inventario, y la conectamos con tu publicidad.",
     enCorto: [
       "El plan Tienda en línea cuesta S/8,000 por proyecto, más IGV, e incluye catálogo de productos, pasarela de pagos, gestión de inventario, SEO avanzado y 3 meses de soporte.",
       "Si vendes pocos productos o cierras por WhatsApp, una landing page de S/1,500 más IGV puede bastar antes que una tienda completa.",
@@ -325,7 +325,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
     ],
     enlazaA: ["desarrollo-web", "meta-ads", "seo"],
-    cierre: { h2: "Que puedan comprarte a cualquier hora", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Abramos tu tienda", cta: "Agenda tu consultoría cero" },
   },
 
   // ---------------------------------------------------------------- AGENTE DE IA PARA WHATSAPP
@@ -737,7 +737,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
     metaDescription:
       "Producimos eventos corporativos en Ica y el Perú: lanzamientos, inauguraciones, eventos con clientes y de fin de año. Convocatoria, montaje y registro. Cotiza.",
     h1: "Eventos corporativos que dejan algo más que fotos",
-    hero: "¿Qué quedó del último evento de tu empresa? Si nadie anotó quién fue, el gasto terminó esa noche. En tus eventos corporativos nos encargamos de la convocatoria, el montaje, la producción y el registro de asistentes.",
+    hero: "Un evento sin objetivo deja fotos y una cuenta por pagar. Nos encargamos de la convocatoria, el montaje, la producción y el registro de tu lanzamiento, inauguración, relanzamiento de tienda, evento con clientes o de fin de año, para que cumpla su objetivo.",
     enCorto: [
       "Producimos lanzamientos, inauguraciones, relanzamientos de tienda, eventos con clientes y eventos de fin de año.",
       "No hay precio fijo: cotizamos según el tipo de evento, la fecha, la ciudad, los invitados y lo que necesitas que pongamos.",
@@ -852,7 +852,7 @@ export const SERVICIOS_NUEVOS: Servicio[] = [
       },
     ],
     enlazaA: ["btl", "estructuras-publicitarias", "produccion-audiovisual"],
-    cierre: { h2: "Que tu próximo evento deje contactos", cta: "Cotiza tu evento" },
+    cierre: { h2: "Que tu evento cumpla su objetivo", cta: "Cotiza tu evento" },
   },
 
   // ---------------------------------------------------------------- GIGANTOGRAFÍAS

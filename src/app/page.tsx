@@ -430,10 +430,10 @@ export default function Home() {
         <div className="hk-cta" style={{ position: "relative", zIndex: 1, maxWidth: "var(--container-max)", margin: "0 auto", padding: "var(--section-y) var(--gutter)", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(2rem,5vw,4.5rem)", alignItems: "center" }}>
           <div>
             <SectionHeading level={2} kicker="Consultoría cero · gratis" tone="dark" maxWidth="14ch">
-              ¿Qué venta se te está escapando?
+              ¿Hablamos 30 minutos?
             </SectionHeading>
             <p style={{ font: "var(--fw-light) var(--fs-md)/1.55 var(--font-body)", color: "var(--text-on-inverse-mut)", marginTop: 20, maxWidth: "40ch" }}>
-              Cuéntanoslo en 30 minutos y te decimos por dónde empezar. Gratis y sin compromiso.
+              Agenda tu consultoría cero: 30 minutos para contarnos qué quieres resolver. Gratis y sin compromiso.
             </p>
             <div style={{ display: "flex", gap: 26, marginTop: 30, flexWrap: "wrap" }}>
               <a href={WA_CONSULTORIA} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 10, font: "var(--fw-light) var(--fs-sm) var(--font-body)", color: "var(--white)" }}>

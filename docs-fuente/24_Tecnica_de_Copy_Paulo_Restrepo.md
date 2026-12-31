@@ -19,11 +19,12 @@ Además: una sola emoción de principio a fin (preocupación o humor), texto cor
 ## Plantilla para la entrada de una página
 > [Dolor en palabras del cliente]. [Qué le cuesta si sigue igual]. [Qué hacemos y qué recibe].
 
-Entre 25 y 40 palabras, dos o tres frases. Ejemplo publicado en `/servicios/publicidad-digital`:
+Entre 25 y 45 palabras, dos o tres frases. Ejemplo publicado en `/servicios/publicidad-digital`:
 
 > Ahora mismo alguien busca en Google lo que vendes. Si no apareces, llama al que sí salió. Gestionamos tus campañas de Google Ads para que te encuentre a ti, y medimos cada sol invertido en leads y ventas.
 
 ## Revisión antes de publicar
+- **¿Se mantiene la idea original?** Regla del dueño (30-dic-2026): no cambiar ideas ni contextos. Se parte del texto publicado, se conserva su idea central, lo que ofrece y a quién le habla, y solo se suma la consecuencia. Si el texto original lista servicios, rubros o países, el nuevo también.
 - **¿Habla del cliente antes que de nosotros?** La primera frase no empieza con «somos», «diseñamos» ni «ayudamos».
 - **¿Los comienzos varían?** Como máximo una de cada cuatro entradas empieza con pregunta; las demás abren con una escena o un hecho. En `/servicios` y `/sectores` se leen juntas y la repetición suena a plantilla.
 - **¿Critica algo que vendemos?** Volanteo, lapiceros e imprenta son servicios nuestros: no se usan como ejemplo de lo que sale mal.
@@ -47,7 +48,8 @@ Los dolores publicados salen de lo que ya decía la web, sin entrevistas a clien
 - Quien busca imprenta, gigantografías o letreros quiere un precio: esas páginas van directo a cotizar.
 
 ## Qué se cambió con esta guía (30-dic-2026)
-- Portada: subtítulo, la línea «Si sigue así…» en los seis problemas y el cierre.
+- Portada: subtítulo y la línea «Si sigue así…» en los seis problemas.
 - Entrada o cierre de 23 páginas de servicio y categoría, y de los 7 rubros, más la entrada de `/servicios` y `/sectores`.
-- Titular y entrada de `/consultoria-cero`.
+- Entrada de `/consultoria-cero`.
+- Una primera versión reemplazaba la idea de varias páginas (Meta Ads, bodegas, turismo, eventos, consultoría). Se rehízo a partir del original antes de publicar.
 - Se dejaron igual, porque ya cumplen la técnica o porque quien entra busca un precio: chatbot de WhatsApp, CRM para inmobiliarias, CRM para concesionarios, imprenta, gigantografías, letreros, auditoría gratis y las páginas de ciudad.

@@ -24,7 +24,7 @@ export const SERVICIOS_PILAR = {
     "Todos nuestros servicios de marketing, de performance a BTL e imprenta. Todo tu marketing bajo un mismo método: de la estrategia al cierre. Agenda hoy.",
   h1: "Servicios de marketing que convierten en ventas",
   intro:
-    "Uno te hace los anuncios, otro la web y otro el letrero. Si no vendes, cada uno culpa al otro y el costo lo pagas tú. Nosotros llevamos todo el proceso, de la estrategia al cierre, en un solo equipo.",
+    "Si contratas piezas sueltas, nadie responde por la venta. Nos encargamos de todo el proceso (digital, marca, web y calle) bajo un mismo método: de la estrategia al cierre.",
   cta: "Agenda tu consultoría cero",
 } as const;
 
@@ -134,7 +134,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     metaDescription:
       "Estrategia y datos para crecer con certeza: consultoría e investigación de mercado antes de invertir. Consultoría cero: 30 minutos, gratis.",
     h1: "Estrategia y datos para crecer con certeza",
-    hero: "Gastas en marketing todos los meses y no sabes qué parte te trajo ventas. El próximo mes vas a decidir otra vez a ciegas. Aquí ordenamos qué vender, a quién y con cuánto presupuesto.",
+    hero: "Si gastas en marketing sin entender antes el terreno, pagas por acciones que no venden. Aquí ordenamos la estrategia que hace rentable todo lo demás.",
     cta: "Agenda tu consultoría cero",
     keyword: "estrategia de marketing",
     secciones: [
@@ -202,7 +202,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       },
     ],
     enlazaA: ["consultoria", "investigacion-de-mercado"],
-    cierre: { h2: "Decide con un plan", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Ordenemos tu estrategia", cta: "Agenda tu consultoría cero" },
   },
   {
     slug: "marketing-digital-publicidad",
@@ -212,7 +212,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     metaDescription:
       "Marketing y publicidad digital de performance: estrategia, pauta y comunidad conectadas en un solo embudo. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing y publicidad digital de performance",
-    hero: "Alguien te lleva los anuncios, otro las redes y nadie mira las ventas. Así pagas por mensajes que no terminan en nada. Unimos estrategia, pauta y comunidad, y lo medimos hasta la venta.",
+    hero: "Si tus anuncios van por un lado y tus redes por otro, pagas por mensajes que no terminan en venta. Unimos estrategia, pauta y comunidad en un solo embudo para atraer al cliente correcto y convertirlo en venta.",
     cta: "Agenda tu consultoría cero",
     keyword: "marketing y publicidad digital",
     secciones: [
@@ -285,7 +285,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     metaDescription:
       "Web, SEO y automatización que venden: una web que convierte, posicionamiento que te hace visible y CRM que no deja caer ningún lead.",
     h1: "Web, SEO y automatización que venden",
-    hero: "Si tu web tarda en cargar o nadie contesta lo que llega, el cliente se va con otro y tú ni te enteras. Trabajamos la web, el SEO y la automatización para que ese contacto llegue a tu equipo.",
+    hero: "Si tu web no convierte, no sale en Google o deja mensajes sin responder, el cliente se va con otro. Trabajamos la web, el posicionamiento y la automatización para que vendan todos los días y no se pierda ningún lead.",
     cta: "Agenda tu consultoría cero",
     keyword: "web seo y automatización",
     secciones: [
@@ -349,7 +349,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     ],
     enlazaA: ["desarrollo-web", "seo", "crm-automatizacion"],
     cierre: {
-      h2: "Que ningún contacto se pierda en el camino",
+      h2: "Construyamos tu máquina de ventas",
       cta: "Agenda tu consultoría cero",
     },
   },
@@ -361,7 +361,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     metaDescription:
       "Marca y contenido que dejan huella: branding que justifica el precio y producción audiovisual que mueve a la acción. Construyamos tu marca.",
     h1: "Marca y contenido que dejan huella",
-    hero: "Cuando todas las marcas se ven iguales, el cliente elige la más barata. Trabajamos tu marca y tu contenido para que tenga otra razón para elegirte.",
+    hero: "Cuando tu marca se parece a las demás, nadie la recuerda y el cliente elige por precio. Trabajamos la marca que se recuerda y el contenido que mueve a la acción, para que te elijan a ti y paguen más.",
     cta: "Agenda tu consultoría cero",
     keyword: "marca y contenido",
     secciones: [
@@ -433,7 +433,7 @@ const CATEGORIAS_RAW: Servicio[] = [
     metaDescription:
       "Activación y medios físicos de alto impacto: BTL, publicidad móvil, estructuras, material POP, imprenta y merchandising. Pide tu cotización.",
     h1: "Activación y medios físicos de alto impacto",
-    hero: "Tu cliente camina entre locales, vitrinas y avisos. Si el tuyo no se nota, compra en otro lado. Con activaciones y medios físicos ponemos tu marca en la calle, en el punto de venta y en sus manos.",
+    hero: "Lo digital atrae; lo físico convence y se queda. Si tu marca solo está en la pantalla, en la tienda se llevan otra. La ponemos en la calle, el punto de venta y las manos de tu cliente.",
     cta: "Pide tu cotización",
     keyword: "activación y medios físicos",
     secciones: [
@@ -510,7 +510,7 @@ const CATEGORIAS_RAW: Servicio[] = [
       "imprenta",
       "merchandising",
     ],
-    cierre: { h2: "Que te vean donde compran", cta: "Pide tu cotización" },
+    cierre: { h2: "Pide tu cotización", cta: "Pide tu cotización" },
   },
 ];
 
@@ -540,7 +540,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Consultoría de marketing: diagnóstico, estrategia y detección de fugas para que tu negocio venda más. Empieza con la consultoría cero: 30 minutos, gratis.",
     h1: "Consultoría de marketing digital que ordena tu crecimiento",
-    hero: "Pruebas un canal, luego otro, y sigues sin saber cuál funciona. Cada intento suelto te cuesta dinero y meses. En la consultoría de marketing revisamos dónde estás, qué te frena y qué conviene hacer primero.",
+    hero: "Invertir más en marketing sin estrategia es acelerar en la dirección equivocada: cuanto más gastas, más te alejas. Primero ordenamos dónde estás, a dónde vas y qué te está frenando. Después, ejecutas con foco.",
     enCorto: [
       "La consultoría ordena antes de invertir: dónde estás, a dónde vas y qué te está frenando, con un plan atado a metas de venta.",
       "Hay tres formatos de pago: Diagnóstico por S/1,500 en pago único, Plan completo por S/3,500 con 2 meses de seguimiento y Acompañamiento mensual de S/2,000 al mes con un consultor dedicado. Precios más IGV.",
@@ -632,7 +632,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
     ],
     enlazaA: ["investigacion-de-mercado", "marketing-digital"],
-    cierre: { h2: "Empieza por lo que más te frena", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Ordenemos tu estrategia", cta: "Agenda tu consultoría cero" },
   },
   {
     slug: "investigacion-de-mercado",
@@ -643,7 +643,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Investigación de mercado con datos para decidir con menos riesgo: demanda, competencia y consumidor. Pide tu estudio. Consultoría cero: 30 minutos, gratis.",
     h1: "Investigación de mercados que guía tus decisiones",
-    hero: "Abrir un local o lanzar un producto a ciegas puede salirte más caro que preguntar antes. Con una investigación de mercado sabes si hay demanda, a qué precio y qué hace tu competencia antes de invertir.",
+    hero: "Decidir por intuición es caro: lanzas un producto y recién ahí descubres que no había demanda. Te damos datos y hallazgos reales sobre tu demanda, tu competencia y tu consumidor, para que inviertas donde sí hay oportunidad.",
     enCorto: [
       "Un estudio de mercado responde una pregunta de negocio concreta: si hay demanda, a qué precio, qué hace tu competencia y qué quiere tu cliente.",
       "Hay tres planes por proyecto: S/1,500 con 50 encuestas, S/3,000 con 150 y S/6,000 con 300 encuestas más 10 a 15 entrevistas a clientes reales. Precios más IGV.",
@@ -722,7 +722,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
     ],
     enlazaA: ["consultoria", "seo"],
-    cierre: { h2: "Pregunta antes de invertir", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Decide con datos", cta: "Agenda tu consultoría cero" },
   },
   // ---------- Marketing y publicidad digital ----------
   {
@@ -742,7 +742,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Agencia de marketing digital para empresas y pymes en Perú: estrategia, contenidos, pauta y SEO orientados a ventas. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing digital para empresas que genera ventas",
-    hero: "¿Tus redes suman likes y tus ventas siguen igual? Mientras solo midas likes, no vas a saber qué parte de tu inversión vende. Conectamos todo tu marketing digital y te reportamos leads, citas y cierres.",
+    hero: "La mayoría de marcas invierte en marketing digital, mide likes y sigue sin saber qué le trajo ventas. Nosotros medimos leads, citas y cierres, con una sola estrategia y todo el embudo conectado.",
     enCorto: [
       "Una sola estrategia con todo el embudo conectado, medida en leads, citas y cierres.",
       "Planes mensuales: Inicial S/1,500 con 2 redes y 8 publicaciones, Profesional S/2,500 con 4 redes, 15 publicaciones y una campaña, y Empresa S/4,500 con varias campañas y SEO avanzado. Precios más IGV.",
@@ -1009,7 +1009,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Community manager y gestión de redes para empresas en Perú: contenido, respuesta a tiempo y reportes que terminan en una decisión. Desde S/800 al mes + IGV.",
     h1: "Community manager para empresas: redes que traen clientes",
-    hero: "Publicas todas las semanas y nadie te escribe para comprar. Son horas que le quitas a tu negocio. Nuestro community manager planifica, produce y responde las dudas de tu cliente antes de comprar.",
+    hero: "Tus redes son un canal de venta. Si publicas todas las semanas y nadie te escribe, ese trabajo se pierde. Creamos contenido que conecta con tu audiencia y la mueve hacia la acción.",
     enCorto: [
       "La gestión de redes cuesta S/800 al mes con 2 redes y 12 publicaciones, S/1,500 con 3 redes, 24 publicaciones y 4 reels, y S/2,800 con 4 redes o más y publicaciones diarias. Precios más IGV.",
       "Medimos conversaciones iniciadas y clics al WhatsApp.",
@@ -1169,7 +1169,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Diseño de páginas web para empresas en Perú: rápidas, con SEO básico y pensadas para convertir visitas en clientes. Landing desde S/1,500 + IGV.",
     h1: "Diseño de páginas web para empresas que convierten visitas en clientes",
-    hero: "Quien entra a tu web y no encuentra tu trabajo, tu precio o tu WhatsApp se va a buscar a otro. Diseñamos páginas web rápidas y claras para que tu visitante compre, escriba o agende.",
+    hero: "Una web bonita que no vende es un gasto: quien entra y no sabe qué hacer se va con otro. Diseñamos páginas web rápidas y claras para que el visitante haga lo que tú necesitas: comprar, escribir o agendar.",
     enCorto: [
       "Tres formatos por proyecto: landing page por S/1,500, web corporativa por S/4,000 y tienda virtual por S/8,000. Precios más IGV.",
       "Si vendes un producto o cierras por WhatsApp, muchas veces basta una landing page: una sola página pensada para una sola acción.",
@@ -1454,7 +1454,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "CRM para ventas y WhatsApp: captura cada lead, automatiza el seguimiento y califica solo. Con el campo de origen bien puesto desde el primer contacto.",
     h1: "CRM para pequeñas empresas que no deja caer ningún lead",
-    hero: "¿Cuántas personas te escribieron este mes y nadie las volvió a llamar? Ya pagaste por traerlas y le compran a quien sí contestó. Con un CRM, cada lead queda registrado, con un responsable y un seguimiento.",
+    hero: "¿Cuántos leads se te enfrían por no responder a tiempo? Ya pagaste por traerlos y terminan comprándole a otro. Automatizamos la captura, el seguimiento y la calificación para que ningún cliente potencial se pierda y tu equipo cierre más.",
     enCorto: [
       "La implementación es en pago único: plan Inicial S/1,800, plan Negocio S/3,500 con integración de WhatsApp y correo, y plan Empresa S/6,500 con automatizaciones multicanal y puntuación de leads (lead scoring). Precios más IGV.",
       "La campaña queda guardada en cada lead desde el primer contacto, para saber qué publicidad trajo cada venta.",
@@ -1599,7 +1599,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Branding estratégico que deja huella y vende: naming, logotipo, manual de marca e identidad visual. Consultoría cero: 30 minutos, gratis.",
     h1: "Branding que deja huella y vende",
-    hero: "¿Te comparan por precio aunque tu producto sea mejor? Sin una razón visible para elegirte, terminas bajando el precio. En branding definimos qué te diferencia y lo llevamos a tu nombre, tu logo y todo lo que tu cliente ve.",
+    hero: "Tu marca es la razón por la que alguien te elige y paga más. Sin esa razón, te comparan por precio. Construimos branding estratégico que se queda en la mente de tu cliente y empuja la decisión de compra.",
     enCorto: [
       "Tres alcances en pago único: plan Inicial S/1,800 con logotipo, paleta, tipografías y manual básico; plan Negocio S/3,500 con sistema visual completo y aplicaciones; plan Empresa S/6,500 con la estrategia de marca completa. Precios más IGV.",
       "Primero definimos qué debe sentir y pensar tu cliente; el diseño viene después.",
@@ -1695,7 +1695,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
     ],
     enlazaA: ["produccion-audiovisual", "desarrollo-web", "merchandising"],
-    cierre: { h2: "Que te elijan sin pedirte descuento", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Que te elijan y paguen más", cta: "Agenda tu consultoría cero" },
   },
   {
     slug: "produccion-audiovisual",
@@ -1710,7 +1710,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Servicios de producción audiovisual y postproducción en Ica: spots, video sell, fotografía y drone. Productora propia. Consultoría gratis.",
     h1: "Productora audiovisual: videos corporativos que cuentan y venden",
-    hero: "Quien no te conoce decide por lo que ve. Si tu video no muestra bien lo que haces, sigue buscando. Somos productora audiovisual: hacemos videos que enseñan tu trabajo y dan un motivo para escribirte.",
+    hero: "El video es lo que más se ve y lo que más vende, si está bien hecho. Si no lo está, tu cliente sigue de largo. Producimos contenido audiovisual de alto impacto que cuenta tu historia y mueve a la acción.",
     enCorto: [
       "Planes mensuales: Inicial S/1,200 con 1 jornada de grabación y 8 piezas, Negocio S/2,500 con 3 jornadas y 16 piezas, y Empresa S/4,500 con 5 jornadas y 31 piezas. Precios más IGV.",
       "De un solo rodaje salen el video principal, los cortes verticales para redes, fotos y material de recurso para meses.",
@@ -1836,7 +1836,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
     ],
     enlazaA: ["branding", "redes-sociales", "publicidad-digital"],
-    cierre: { h2: "Que tu video se vea tan bien como tu trabajo", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Contemos tu historia", cta: "Agenda tu consultoría cero" },
   },
   // ---------- Activación y medios físicos ----------
   {
@@ -1852,7 +1852,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "BTL y activaciones que conectan: marketing experiencial, sampling y presencia en puntos clave con captación de datos. Cotiza tu activación.",
     h1: "Activaciones BTL que conectan y captan datos",
-    hero: "La gente pasa por tu activación, se lleva el obsequio y se va. Sin un teléfono, no la vuelves a encontrar. Diseñamos activaciones BTL donde prueba, participa y deja sus datos para seguir vendiéndole.",
+    hero: "Lo presencial convence, pero si nadie deja sus datos, pierdes a esa gente al terminar el evento. Diseñamos activaciones BTL que hacen vivir tu marca y, a la vez, capturan datos para seguir vendiendo después.",
     enCorto: [
       "Cada activación se cotiza según lo que quieres lograr, el lugar, la fecha, la duración y el personal: nos escribes por WhatsApp y te pasamos la propuesta.",
       "Antes de montar definimos qué cuenta como resultado: muestras entregadas, datos capturados, ventas del día o citas.",
@@ -2019,7 +2019,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Publicidad móvil en Ica: bicivallas, publicidad rodante y volanteo con captura de datos. Cotiza bicivallas y publicidad rodante por WhatsApp.",
     h1: "Publicidad móvil y bicivallas: tu marca en movimiento",
-    hero: "Abres un local o lanzas una oferta y el barrio ni se entera. La gente sigue comprando donde siempre. Con publicidad móvil llevamos tu marca por las calles de Ica: bicivallas, rotulación y volanteo.",
+    hero: "Si esperas a que te encuentren, la gente sigue comprando donde siempre. La publicidad móvil va a donde está tu cliente: llevamos tu marca por las calles de Ica con bicivallas, rotulación y volanteo.",
     enCorto: [
       // FALTA DATO DEL DUEÑO: qué es una bicipluma, en una frase. La palabra sale
       // aquí y en el pedido de WhatsApp y ninguna parte de la web la explica.
@@ -2165,7 +2165,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
     ],
     enlazaA: ["btl", "estructuras-publicitarias", "material-pop"],
-    cierre: { h2: "Que todo el barrio se entere", cta: "Pide tu cotización" },
+    cierre: { h2: "Lleva tu marca a la calle", cta: "Pide tu cotización" },
   },
   {
     // Piezas del portafolio con módulos y stands montados (antes enlazaba el
@@ -2185,7 +2185,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Paneles publicitarios y estructuras de alto impacto: paneles LED, tótems, toldos, stands y módulos para tu marca. Diseño, fabricación e instalación. Cotiza hoy.",
     h1: "Paneles publicitarios y estructuras de alto impacto",
-    hero: "Por la misma avenida pasa tu cliente todos los días. Si ahí ve a tu competencia, la va a llamar a ella. Diseñamos y fabricamos paneles y estructuras publicitarias para que vea tu marca.",
+    hero: "Tu cliente pasa todos los días por la misma avenida. Si ahí solo ve a tu competencia, la va a llamar a ella. Diseñamos y fabricamos las estructuras que ponen tu marca en grande, con una presencia que no se ignora.",
     enCorto: [
       "Diseñamos, fabricamos e instalamos paneles, paneles LED, tótems, letreros, módulos y stands para ferias, y toldos.",
       "No hay precio fijo: cotizamos según la estructura, la medida, el lugar y si necesitas diseño e instalación.",
@@ -2377,7 +2377,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Material POP que destaca en el punto de venta: exhibidores, displays y letras volumétricas. Diseño y producción a medida. Pide tu cotización.",
     h1: "Material POP que destaca en el punto de venta",
-    hero: "Tu producto está en la tienda, al lado de otros parecidos. Si nada lo señala, el cliente se lleva el que ya conoce. Diseñamos y producimos material POP para que vea el tuyo primero.",
+    hero: "La decisión de compra se gana en el último metro. Si nada señala tu producto, el cliente se lleva otro. Diseñamos y producimos material POP que hace que el tuyo sea el primero que ve y elige.",
     enCorto: [
       "Displays, exhibidores, letras volumétricas y cartelería para el punto de venta, diseñados según el espacio real de la tienda.",
       "No hay precio fijo: cotizamos según la pieza, la medida, el material y la cantidad.",
@@ -2752,7 +2752,7 @@ const SERVICIOS_BASE: Servicio[] = [
     metaDescription:
       "Merchandising que refuerza tu marca: llaveros, gorras, tazas y regalos corporativos personalizados. Pide tu cotización por WhatsApp hoy.",
     h1: "Merchandising y regalos corporativos que refuerzan tu marca",
-    hero: "¿Cuántos regalos con tu logo terminaron en un cajón? Los pagaste tú y nadie los usó. Diseñamos y producimos merchandising publicitario que la gente sí lleva a la oficina, al auto y a la casa.",
+    hero: "Un regalo que termina en un cajón no hace nada por tu marca. Diseñamos y producimos merchandising publicitario que la gente sí quiere usar, para que tu nombre esté todos los días en las manos de tus clientes.",
     enCorto: [
       "Llaveros, gorras, tazas, polos y regalos corporativos con tu marca, para clientes, eventos o tu propio equipo.",
       "No hay precio fijo: cotizamos según el producto, la cantidad y cómo va la marca.",
@@ -2879,7 +2879,7 @@ const SERVICIOS_BASE: Servicio[] = [
       },
     ],
     enlazaA: ["imprenta", "eventos-corporativos", "branding"],
-    cierre: { h2: "Regala algo que sí se use", cta: "Pide tu cotización" },
+    cierre: { h2: "Tu marca en manos de tus clientes", cta: "Pide tu cotización" },
   },
 ];
 

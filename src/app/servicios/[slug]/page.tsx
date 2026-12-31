@@ -34,7 +34,7 @@ const delPortafolio = (slug: string, n: number, alt: string) => {
 };
 
 const SERVICE_IMG: Record<string, { src: string; alt: string; w?: number; h?: number }> = {
-  btl: { src: "/assets/servicios/btl.webp", alt: "Activación de marca BTL con stand y dinámica en punto de venta", w: 1100, h: 825 },
+  btl: { src: "/assets/servicios/btl-activacion-autoplan.webp", alt: "Activación de marca BTL con stand y dinámica en punto de venta", w: 1100, h: 825 },
   "produccion-audiovisual": { src: "/assets/servicios/produccion-audiovisual.webp", alt: "Rodaje audiovisual con cámara e iluminación profesional", w: 828, h: 1100 },
   imprenta: delPortafolio("ahorra-o-nunca-despliegue", 1, "Gigantografía impresa instalada en la fachada de vidrio de un concesionario en Ica"),
   "material-pop": delPortafolio("ahorra-o-nunca-despliegue", 2, "Colgantes, banderolas y roll-ups de campaña instalados en una sala de ventas"),

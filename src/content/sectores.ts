@@ -13,7 +13,7 @@ export const SECTORES_HUB = {
     "Marketing de performance por industria en Perú: inmobiliario, automotriz, turismo, marcas, salud, agroexportación y pisco y vino. Elige tu sector y hablemos.",
   h1: "Cada mercado tiene su perspectiva. Elige el tuyo.",
   intro:
-    "Una clínica, un concesionario y un hotel no venden igual. Si tu publicidad sirve para cualquiera, tu cliente no siente que le hablas a él. Por eso armamos una estrategia propia por sector.",
+    "Cada industria tiene su cliente, su ciclo y su forma de cerrar. Si tu marketing es igual al de todos, tu cliente no siente que le hablas a él. Por eso trabajamos con una estrategia propia por sector.",
   cta: "Agenda tu consultoría cero",
 } as const;
 
@@ -36,7 +36,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Agencia de marketing inmobiliario en Perú: citas calificadas, drone y CRM con el origen de cada lead escrito. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing inmobiliario que llena tu agenda de citas",
-    hero: "Te llegan interesados todos los días y la sala de ventas sigue vacía. Si tu asesor responde horas después, el comprador ya habló con otro proyecto. Generamos leads, los filtramos y los llevamos a tu sala listos para decidir.",
+    hero: "Interesados hay. Lo que falta son citas que cierren, y cada interesado sin filtrar le quita tiempo a tu equipo. Generamos leads calificados, los filtramos y los llevamos a tu sala de ventas listos para decidir.",
     cta: "Agenda tu consultoría cero",
     // La prueba del rubro es el caso de septiembre de 2026, con su frase exacta
     // y su fecha de corte (docs-fuente/21). El caso antiguo y su cifra de
@@ -190,7 +190,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing automotriz que lleva del clic a la prueba de manejo: leads listos para cierre en piso. Campañas para concesionarios de todo el Perú.",
     h1: "Marketing automotriz: del clic a la prueba de manejo",
-    hero: "Quien pregunta por un auto está comparando. Si nadie lo llama pronto, termina manejando el de otra marca. Nuestras campañas califican al interesado y lo llevan a la prueba de manejo, donde tu equipo cierra.",
+    hero: "Un lead de auto que no llega al piso es una venta que se puede llevar otra marca. Diseñamos campañas que generan interesados, los califican y los empujan a la prueba de manejo, donde tu equipo cierra.",
     cta: "Agenda tu consultoría cero",
     // La prueba del rubro es el caso publicado (Autoniza). Lo de Pacífico Motors
     // no tiene página de caso ni cifras: se dice como hecho, no como «Caso».
@@ -340,7 +340,7 @@ export const SECTORES: Sector[] = [
     // FALTA DATO DEL DUEÑO: inversión y fechas de la campaña de Hoteles Señor de
     // Luren. Sin costo publicado, la página dice qué se mide (el costo de cada
     // reserva), no que haya un «costo medido» que enseñar.
-    hero: "¿Lleno en temporada alta y vacío el resto del año? Cada habitación libre es una noche que ya no vas a vender. Hacemos campañas que buscan reservas todo el año y medimos cuánto cuesta cada una.",
+    hero: "En turismo, el reto es no vaciarse en temporada baja: los gastos siguen aunque no lleguen clientes. Diseñamos campañas que buscan reservas todo el año y medimos cuánto cuesta cada una.",
     cta: "Agenda tu consultoría cero",
     proof:
       "Caso Hoteles Señor de Luren: 75 reservas generadas en una sola campaña, dentro y fuera de temporada.",
@@ -498,7 +498,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing para marcas y consumo: demanda que se convierte en venta. Posicionamiento, performance y activación. Consultoría cero: 30 minutos, gratis.",
     h1: "Marcas y consumo: demanda que se vuelve venta",
-    hero: "Tu producto está en la tienda y nadie lo pide por su nombre. Así compite solo por precio. Hacemos la campaña para que te pidan y lo que tu cliente encuentra al llegar: material POP, merchandising y exhibición.",
+    hero: "Si tu campaña atrae y en la tienda no te ven, pierdes la venta. Trabajamos dos capas a la vez: la campaña que hace que te escriban hoy y el punto de venta, con material POP, merchandising y exhibición. Y medimos cuánto cuesta conseguir cada cliente.",
     cta: "Agenda tu consultoría cero",
     // FALTA DATO DEL DUEÑO: qué vende Granjas Bonanza, qué es un «contrato» y en
     // qué fechas fue la campaña. Es la única prueba de esta página, que habla de
@@ -630,7 +630,7 @@ export const SECTORES: Sector[] = [
         a: "Depende de qué estés midiendo. Una campaña de demanda directa se lee en días; el efecto de marca, en meses. Mezclar los dos plazos es lo que hace que se apaguen inversiones justo cuando empezaban a funcionar.",
       },
     ],
-    cierre: { h2: "Que te pidan por tu nombre", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Demanda que se vuelve venta", cta: "Agenda tu consultoría cero" },
   },
   {
     // Salud no tiene caso publicado: «La prueba» enlaza al método y a los casos
@@ -654,7 +654,7 @@ export const SECTORES: Sector[] = [
     // No hay un caso de salud publicado (auditoría CON-29, 20-nov-2026). Antes
     // va vacío a propósito: lotes y autos no prueban nada en salud.
     proof: "",
-    hero: "El alquiler y el personal se pagan igual con la agenda llena que con horas libres. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en llenar esas horas.",
+    hero: "Pagar clics que no agendan quema tu presupuesto y deja horas libres. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en traer más pacientes y llenar la agenda.",
     cta: "Agenda tu consultoría cero",
     secciones: [
       {
@@ -820,7 +820,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing y web B2B para agroexportadoras: fichas de producto, material para ferias y CRM de seguimiento a importadores. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para agroexportadoras que abren mercados",
-    hero: "Un importador te busca en internet antes de contestarte. Si encuentra una web vieja, o nada, sigue con otro proveedor. Construimos tu presencia B2B para que un comprador de Estados Unidos, Europa o Asia pueda evaluarte.",
+    hero: "Tu producto ya compite en calidad, pero si el importador correcto no te encuentra o no confía, le compra a otro. Construimos tu presencia B2B (web, catálogo y contenido institucional) para que pueda evaluarte desde Estados Unidos, Europa o Asia antes de escribirte.",
     cta: "Agenda tu consultoría cero",
     // Sin caso publicado en este rubro: va la línea general de las reglas. La
     // barra anterior afirmaba conocer «al comprador internacional» (la propia
@@ -972,7 +972,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing para bodegas de pisco y vino: marca, tienda en línea, enoturismo y contenido que cuenta tu tradición. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para bodegas de pisco y vino",
-    hero: "Quien visita tu bodega se lleva una botella y no vuelve a saber de ti. La siguiente la compra en el supermercado, y es de otra marca. Unimos marca, tienda en línea y enoturismo para seguirle vendiendo.",
+    hero: "Tu pisco tiene historia y medallas, pero si poca gente lo conoce, compran otro. Unimos marca, tienda en línea y enoturismo para que tu bodega venda dentro y fuera de Ica.",
     cta: "Agenda tu consultoría cero",
     // Sin caso publicado en este rubro: va la línea general de las reglas, en
     // lugar de una barra que solo decía «conocemos…».
@@ -1084,7 +1084,7 @@ export const SECTORES: Sector[] = [
         a: "Sí. Nuestro equipo está en Ica, así que para las bodegas de la región la grabación es más fácil de agendar; para las demás viajamos para el rodaje y el resto se maneja a distancia con reuniones fijas.",
       },
     ],
-    cierre: { h2: "Que la primera botella no sea la última", cta: "Agenda tu consultoría cero" },
+    cierre: { h2: "Tu bodega merece más visitas y más ventas", cta: "Agenda tu consultoría cero" },
   },
 ];
 
