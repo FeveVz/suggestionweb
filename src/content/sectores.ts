@@ -36,7 +36,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Agencia de marketing inmobiliario en Perú: citas calificadas, drone y CRM con el origen de cada lead escrito. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing inmobiliario que llena tu agenda de citas",
-    hero: "Te llegan interesados todos los días y la sala de ventas sigue vacía. Mientras tu asesor responde horas después, ese comprador ya habló con otro proyecto. Generamos leads, los filtramos y los llevamos a tu sala de ventas listos para decidir.",
+    hero: "Te llegan interesados todos los días y la sala de ventas sigue vacía. Si tu asesor responde horas después, el comprador ya habló con otro proyecto. Generamos leads, los filtramos y los llevamos a tu sala listos para decidir.",
     cta: "Agenda tu consultoría cero",
     // La prueba del rubro es el caso de septiembre de 2026, con su frase exacta
     // y su fecha de corte (docs-fuente/21). El caso antiguo y su cifra de
@@ -190,7 +190,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing automotriz que lleva del clic a la prueba de manejo: leads listos para cierre en piso. Campañas para concesionarios de todo el Perú.",
     h1: "Marketing automotriz: del clic a la prueba de manejo",
-    hero: "¿Te piden cotizaciones y el piso sigue vacío? Quien pregunta por un auto está comparando, y si nadie lo llama, maneja el de otra marca. Diseñamos campañas que califican al interesado y lo llevan a la prueba de manejo, donde tu equipo cierra.",
+    hero: "Quien pregunta por un auto está comparando. Si nadie lo llama pronto, termina manejando el de otra marca. Nuestras campañas califican al interesado y lo llevan a la prueba de manejo, donde tu equipo cierra.",
     cta: "Agenda tu consultoría cero",
     // La prueba del rubro es el caso publicado (Autoniza). Lo de Pacífico Motors
     // no tiene página de caso ni cifras: se dice como hecho, no como «Caso».
@@ -340,7 +340,7 @@ export const SECTORES: Sector[] = [
     // FALTA DATO DEL DUEÑO: inversión y fechas de la campaña de Hoteles Señor de
     // Luren. Sin costo publicado, la página dice qué se mide (el costo de cada
     // reserva), no que haya un «costo medido» que enseñar.
-    hero: "¿Lleno en temporada alta y vacío el resto del año? Los sueldos se pagan igual con el local lleno que con el local vacío. Diseñamos campañas que buscan reservas todo el año y medimos cuánto cuesta cada una.",
+    hero: "¿Lleno en temporada alta y vacío el resto del año? Cada habitación libre es una noche que ya no vas a vender. Hacemos campañas que buscan reservas todo el año y medimos cuánto cuesta cada una.",
     cta: "Agenda tu consultoría cero",
     proof:
       "Caso Hoteles Señor de Luren: 75 reservas generadas en una sola campaña, dentro y fuera de temporada.",
@@ -498,7 +498,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing para marcas y consumo: demanda que se convierte en venta. Posicionamiento, performance y activación. Consultoría cero: 30 minutos, gratis.",
     h1: "Marcas y consumo: demanda que se vuelve venta",
-    hero: "¿Tu producto está en la tienda y nadie lo pide por su nombre? Entonces compite solo por precio. Trabajamos la campaña que hace que te pidan y lo que tu cliente encuentra al llegar: material POP, merchandising y exhibición. Y medimos cuánto cuesta conseguir cada cliente.",
+    hero: "Tu producto está en la tienda y nadie lo pide por su nombre. Así compite solo por precio. Hacemos la campaña para que te pidan y lo que tu cliente encuentra al llegar: material POP, merchandising y exhibición.",
     cta: "Agenda tu consultoría cero",
     // FALTA DATO DEL DUEÑO: qué vende Granjas Bonanza, qué es un «contrato» y en
     // qué fechas fue la campaña. Es la única prueba de esta página, que habla de
@@ -654,7 +654,7 @@ export const SECTORES: Sector[] = [
     // No hay un caso de salud publicado (auditoría CON-29, 20-nov-2026). Antes
     // va vacío a propósito: lotes y autos no prueban nada en salud.
     proof: "",
-    hero: "¿Tienes horas libres en la agenda y pagas clics que no reservan? El alquiler y el personal se pagan igual, con pacientes o sin ellos. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en llenar la agenda.",
+    hero: "El alquiler y el personal se pagan igual con la agenda llena que con horas libres. Diseñamos campañas para clínicas, consultorios y profesionales de la salud, enfocadas en llenar esas horas.",
     cta: "Agenda tu consultoría cero",
     secciones: [
       {
@@ -820,7 +820,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing y web B2B para agroexportadoras: fichas de producto, material para ferias y CRM de seguimiento a importadores. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para agroexportadoras que abren mercados",
-    hero: "Un importador te busca en internet antes de contestarte. Si no encuentra nada, o encuentra una web vieja, sigue con el siguiente proveedor. Construimos tu presencia B2B (web, catálogo y contenido institucional) para que un comprador de Estados Unidos, Europa o Asia pueda evaluarte antes de escribirte.",
+    hero: "Un importador te busca en internet antes de contestarte. Si encuentra una web vieja, o nada, sigue con otro proveedor. Construimos tu presencia B2B para que un comprador de Estados Unidos, Europa o Asia pueda evaluarte.",
     cta: "Agenda tu consultoría cero",
     // Sin caso publicado en este rubro: va la línea general de las reglas. La
     // barra anterior afirmaba conocer «al comprador internacional» (la propia
@@ -972,7 +972,7 @@ export const SECTORES: Sector[] = [
     metaDescription:
       "Marketing para bodegas de pisco y vino: marca, tienda en línea, enoturismo y contenido que cuenta tu tradición. Consultoría cero: 30 minutos, gratis.",
     h1: "Marketing para bodegas de pisco y vino",
-    hero: "¿Quien visita tu bodega se lleva una botella y no vuelve a saber de ti? La siguiente la compra en el supermercado, y es de otra marca. Unimos marca, tienda en línea y enoturismo para que tu bodega siga vendiendo después de la visita, dentro y fuera de Ica.",
+    hero: "Quien visita tu bodega se lleva una botella y no vuelve a saber de ti. La siguiente la compra en el supermercado, y es de otra marca. Unimos marca, tienda en línea y enoturismo para seguirle vendiendo.",
     cta: "Agenda tu consultoría cero",
     // Sin caso publicado en este rubro: va la línea general de las reglas, en
     // lugar de una barra que solo decía «conocemos…».

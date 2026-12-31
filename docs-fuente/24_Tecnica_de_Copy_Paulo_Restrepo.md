@@ -19,17 +19,23 @@ Además: una sola emoción de principio a fin (preocupación o humor), texto cor
 ## Plantilla para la entrada de una página
 > [Dolor en palabras del cliente]. [Qué le cuesta si sigue igual]. [Qué hacemos y qué recibe].
 
-Entre 30 y 50 palabras, tres o cuatro frases. Ejemplo publicado en `/servicios/publicidad-digital`:
+Entre 25 y 40 palabras, dos o tres frases. Ejemplo publicado en `/servicios/publicidad-digital`:
 
 > Ahora mismo alguien busca en Google lo que vendes. Si no apareces, llama al que sí salió. Gestionamos tus campañas de Google Ads para que te encuentre a ti, y medimos cada sol invertido en leads y ventas.
 
 ## Revisión antes de publicar
 - **¿Habla del cliente antes que de nosotros?** La primera frase no empieza con «somos», «diseñamos» ni «ayudamos».
+- **¿Los comienzos varían?** Como máximo una de cada cuatro entradas empieza con pregunta; las demás abren con una escena o un hecho. En `/servicios` y `/sectores` se leen juntas y la repetición suena a plantilla.
+- **¿Critica algo que vendemos?** Volanteo, lapiceros e imprenta son servicios nuestros: no se usan como ejemplo de lo que sale mal.
+- **¿Alguien podría ofenderse?** El problema es de la situación; no se juzga el trabajo que el cliente ya hizo.
 - **¿La consecuencia es cierta?** Se describe algo que le pasa a un negocio real. Sin cifras inventadas ni alarmas.
 - **4U del titular:** útil, específico, único y, solo si la fecha es real, urgente.
 - **4C del texto:** claro, conciso, convincente y creíble.
 - **Las cinco objeciones:** tiempo, dinero, si funciona, si es creíble y si de verdad lo necesita. Se responden en las preguntas frecuentes, cerca del botón.
 - **Un solo botón principal** por bloque.
+
+## Lo que falta
+Los dolores publicados salen de lo que ya decía la web, sin entrevistas a clientes. El siguiente paso es cambiarlos por frases reales: qué escribieron la primera vez y qué dijeron cuando no compraron (sin nombres ni teléfonos).
 
 ## Límites de Suggestion (mandan sobre la técnica)
 - El H1 lleva la palabra clave de la página y no se cambia por un gancho. La técnica va en la entrada, el cierre, las descripciones y los anuncios.
