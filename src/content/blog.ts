@@ -3577,7 +3577,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Meta Ads genera deseo y capta interesados; Google Ads captura a quien ya busca la marca o el modelo. Juntos cubren todo el recorrido del comprador.",
       "La conversión que predice la venta es la prueba de manejo: mide el costo por prueba agendada y por unidad vendida, y contesta el formulario por WhatsApp antes de cinco minutos.",
     ],
-    imagen: { src: "/assets/blog/hero-publicidad-para-venta-de-autos.webp", alt: "Prueba de manejo de Changan en la vía pública de Ica, con interesados junto a la unidad", w: 1169, h: 731 },
+    imagen: { src: "/assets/blog/hero-publicidad-para-venta-de-autos-2.webp", alt: "Prueba de manejo de Changan en la vía pública de Ica, con interesados junto a la unidad", w: 1169, h: 731 },
     date: "2026-06-17",
     actualizado: "2026-12-28",
     secciones: [

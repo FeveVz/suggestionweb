@@ -24,7 +24,7 @@ const FOTOS = [
   ["posicionamiento-de-marca", "sectores/marcas-el-charcutero-gorra-pack.webp", "centre"],
   ["vender-proyecto-en-preventa", "blog/lotizacion-desierto-dron.webp", "centre"],
   ["marketing-automotriz-ejemplos", "servicios/btl-activacion-autoplan.webp", "centre", "-2"],
-  ["publicidad-para-venta-de-autos", "portafolio/test-drive-changan-ica-1.dd0364ac.webp", "centre"],
+  ["publicidad-para-venta-de-autos", "portafolio/test-drive-changan-ica-1.bedc40f0.webp", "centre", "-2"],
   ["gigantografias-medidas-materiales-precios", "portafolio/cortatrafico-entel-nazca-1.2485503b.webp", "centre"],
   ["merchandising-corporativo-que-regalar", "servicios/merchandising-gorra-bordada.webp", "centre"],
   ["material-pop-punto-de-venta", "portafolio/gira-conduce-tu-rumbo-2.5202df9d.webp", "centre"],

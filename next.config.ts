@@ -130,9 +130,14 @@ const nextConfig: NextConfig = {
       // Googlebot-Image, Bing y Facebook las seguían pidiendo unas 240 veces
       // al mes y recibían 404 (registros de Vercel, 26-nov a 27-dic).
       { source: "/assets/og/:archivo*", destination: "/assets/og2/:archivo*", permanent: true },
-      // Dos fotos que cambiaron de nombre al difuminar una placa (30-dic-2026).
+      // Fotos que cambiaron de nombre al difuminar una placa (30-dic-2026).
       { source: "/assets/servicios/btl.webp", destination: "/assets/servicios/btl-activacion-autoplan.webp", permanent: true },
       { source: "/assets/blog/hero-marketing-automotriz-ejemplos.webp", destination: "/assets/blog/hero-marketing-automotriz-ejemplos-2.webp", permanent: true },
+      { source: "/assets/blog/hero-publicidad-para-venta-de-autos.webp", destination: "/assets/blog/hero-publicidad-para-venta-de-autos-2.webp", permanent: true },
+      { source: "/assets/wall/wall-10.webp", destination: "/assets/wall/wall-29.webp", permanent: true },
+      { source: "/assets/wall/wall-10-180.webp", destination: "/assets/wall/wall-29-180.webp", permanent: true },
+      { source: "/assets/wall/wall-17.webp", destination: "/assets/wall/wall-30.webp", permanent: true },
+      { source: "/assets/wall/wall-17-180.webp", destination: "/assets/wall/wall-30-180.webp", permanent: true },
       // Los lectores de RSS prueban la ruta típica: 87 veces en un mes.
       { source: "/feed", destination: "/blog/rss.xml", permanent: true },
       // iPhone pide el icono en estas dos rutas; el que existe es /apple-icon.png.

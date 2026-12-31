@@ -20,8 +20,8 @@ const W = (n: number) => `/assets/wall/wall-${n}.webp`;
 const COLS: string[][] = [
   [W(1), W(24), W(9), W(21), W(15), W(4), W(27)],
   [W(7), W(2), W(19), W(8), W(16), W(12), W(5)],
-  [W(14), W(10), W(22), W(25), W(3), W(23), W(6)],
-  [W(13), W(17), W(28), W(11), W(26), W(20), W(18)],
+  [W(14), W(29), W(22), W(25), W(3), W(23), W(6)],
+  [W(13), W(30), W(28), W(11), W(26), W(20), W(18)],
 ];
 
 const DUR = [48, 64, 55, 72]; // s — velocidades distintas = movimiento orgánico

@@ -176,7 +176,7 @@ const RUBROS_TEST: RubroTest[] = [
   },
   {
     k: 'autos', chip: 'Autos', cosa: 'tu auto',
-    img: '/assets/wall/wall-10.webp', alt: 'Camioneta en exhibición nocturna en la plaza',
+    img: '/assets/wall/wall-29.webp', alt: 'Camioneta en exhibición nocturna en la plaza',
     prueba: 'los 8 autos que Autoniza vendió en dos eventos',
     miradas: [
       { quien: 'El papá práctico', ve: 'espacio, consumo y garantía', dot: 'var(--cyan)', pos: POS[0] },

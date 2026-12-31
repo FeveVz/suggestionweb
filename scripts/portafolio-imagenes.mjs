@@ -47,12 +47,45 @@ const ALTO_CHICO = 440;
 /**
  * Placas de rodaje que se leen, por archivo original: [izq, arriba, ancho, alto]
  * en píxeles de la foto ya enderezada. Se difuminan antes de reducir, así que
- * no reaparecen al regenerar (30-dic-2026).
+ * no reaparecen al regenerar. El 30-dic-2026 se revisaron todas las fotos
+ * publicadas; si se agrega una foto con vehículos, hay que mirar sus placas.
  */
 const PLACAS = {
+  // autoplan-portafolio-marcas
   "IMG_20250512_170334.jpg": [[1880, 2325, 270, 160]],
   "IMG_20250512_165256.jpg": [[1270, 2370, 250, 145]],
   "IMG_20250512_170407.jpg": [[1730, 2230, 275, 155]],
+  // aniversario-paracas-gwm
+  "IMG_20240303_123844.jpg": [[1281, 1550, 81, 82], [2702, 1369, 96, 53]],
+  "IMG_20240303_123438.jpg": [[492, 1421, 91, 50], [2119, 1415, 75, 92]],
+  "IMG_20240303_123835.jpg": [[347, 1401, 127, 65], [2154, 1334, 106, 85]],
+  // enduro-yancay-subaru
+  "IMG_20240831_091638.jpg": [[1575, 1910, 41, 34]],
+  // gira-conduce-tu-rumbo
+  "IMG_20250109_123602.jpg": [[1787, 2259, 158, 88]],
+  "IMG_20250114_125749.jpg": [[789, 1578, 230, 165]], // un documento de identidad
+  // grifo-repsol-jac
+  "IMG_20250520_165212.jpg": [[159, 1757, 168, 86]],
+  "IMG_20250520_165218.jpg": [[346, 1885, 78, 46]],
+  // inauguracion-autoplan
+  "IMG_20240920_214344.jpg": [[3185, 654, 260, 543]],
+  // mercado-santo-domingo-dfsk
+  "IMG_20250709_105221.jpg": [[2827, 2509, 81, 79]],
+  "IMG_20250709_105238.jpg": [[2700, 2989, 78, 81]],
+  // stand-up-derco
+  "IMG_20240615_223956.jpg": [[0, 2917, 172, 211]],
+  "IMG_20240615_203314.jpg": [[2644, 1720, 130, 74]],
+  "IMG_20240615_223940.jpg": [[1489, 2667, 471, 182]],
+  // subaru-plaza-barranca
+  "IMG_20240921_202913.jpg": [[2390, 2195, 90, 75]],
+  // test-drive-changan-ica
+  "IMG_20240419_122239.jpg": [[3805, 2364, 275, 260]],
+  "IMG_20240418_163135.jpg": [[2425, 1626, 147, 92]],
+  "1000051610-01.jpeg": [[2231, 2448, 134, 143]],
+  "IMG_20240419_122253.jpg": [[2148, 2073, 82, 104]],
+  // xcmg-linea-amarilla-nazca
+  "IMG_20250207_092804.jpg": [[3074, 1642, 61, 40], [2943, 1682, 55, 36]],
+  "IMG_20250206_165021.jpg": [[763, 1699, 59, 33]],
 };
 
 /** La foto enderezada, con sus placas difuminadas si las tiene. */
@@ -62,7 +95,7 @@ async function sinPlacas(archivo) {
   const base = await sharp(archivo).rotate().toColourspace("srgb").png({ compressionLevel: 1 }).toBuffer();
   const parches = [];
   for (const [left, top, width, height] of zonas) {
-    parches.push({ input: await sharp(base).extract({ left, top, width, height }).blur(Math.round(height / 3)).toBuffer(), left, top });
+    parches.push({ input: await sharp(base).extract({ left, top, width, height }).blur(Math.round(Math.min(width, height) / 3)).toBuffer(), left, top });
   }
   return sharp(base).composite(parches).png({ compressionLevel: 1 }).toBuffer();
 }
