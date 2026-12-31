@@ -3332,7 +3332,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Son siete acciones: el modelo del mes, la cuota al frente, el evento con convocatoria previa, la posventa, el auto en uso, volver a quien cotizó y la venta de línea amarilla a empresas.",
       "Si solo puedes hacer una cosa, ordena tu base y activa posventa y remarketing antes de invertir en captación nueva.",
     ],
-    imagen: { src: "/assets/blog/hero-marketing-automotriz-ejemplos.webp", alt: "Activación en la tienda de AutoPlan: camioneta en exhibición, ruleta de premios y la mascota de la marca", w: 1100, h: 688 },
+    imagen: { src: "/assets/blog/hero-marketing-automotriz-ejemplos-2.webp", alt: "Activación en la tienda de AutoPlan: camioneta en exhibición, ruleta de premios y la mascota de la marca", w: 1100, h: 688 },
     date: "2026-06-08",
     actualizado: "2026-12-28",
     secciones: [

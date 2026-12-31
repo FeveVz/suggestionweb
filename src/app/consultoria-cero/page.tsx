@@ -101,7 +101,7 @@ export default function ConsultoriaCero() {
                 30 minutos para entender tu negocio y proponerte el camino.
               </h1>
               <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", margin: "22px 0 0", maxWidth: "54ch" }}>
-                Nos cuentas tu problema o lo que quieres mejorar y te decimos qué hacer y con qué servicios. Gratis y sin compromiso.
+                Probar cosas sueltas te cuesta dinero y meses. Nos cuentas tu problema o lo que quieres mejorar y te decimos qué hacer y con qué servicios. Gratis y sin compromiso.
               </p>
               <div className="hk-enter-4" style={{ marginTop: 26 }}>
                 <WaConsultoria>Agenda tu consultoría cero <ArrowRight size={18} /></WaConsultoria>

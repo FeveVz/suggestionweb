@@ -59,14 +59,17 @@ const WA_CONSULTORIA = whatsappLink("Hola Suggestion, quiero agendar mi consulto
  * · Por dónde empezar"), la pieza más clara que hay escrita en el sitio. Aquí
  * va en la voz del cliente —"no me llegan clientes", no "no llegan
  * contactos"— y cada solución lleva a la página del servicio.
+ *
+ * `efecto` (30-dic-2026) es lo que pasa si no se resuelve: el segundo paso de
+ * la técnica de Paulo Restrepo (docs-fuente/24). Se escribe sin cifras.
  */
-const PROBLEMAS: { problema: string; causa: string; Icono: typeof Car; lleva: { label: string; href: string }[] }[] = [
-  { problema: "No me llegan clientes nuevos", causa: "Nadie sabe que existes, o no te encuentran cuando te buscan.", Icono: SearchX, lleva: [{ label: "Publicidad digital", href: "/servicios/publicidad-digital" }, { label: "SEO", href: "/servicios/seo" }] },
-  { problema: "Me escriben, pero no compran", causa: "Le hablas al público equivocado o nadie filtra quién está listo para comprar.", Icono: UserX, lleva: [{ label: "Estrategia", href: "/servicios/estrategia" }, { label: "CRM", href: "/servicios/crm-automatizacion" }] },
-  { problema: "Preguntan y después desaparecen", causa: "Nadie les responde a tiempo: el interés dura menos de lo que crees.", Icono: Hourglass, lleva: [{ label: "CRM y automatización", href: "/servicios/crm-automatizacion" }] },
-  { problema: "Solo me comparan por precio", causa: "No hay una razón visible para elegirte a ti y no al de al lado.", Icono: BadgeDollarSign, lleva: [{ label: "Branding", href: "/servicios/branding" }, { label: "Contenido", href: "/servicios/marca-contenido" }] },
-  { problema: "Mi web no vende", causa: "La página tarda en cargar o no guía a nadie a escribirte; casi nunca es el diseño.", Icono: MonitorX, lleva: [{ label: "Desarrollo web", href: "/servicios/desarrollo-web" }] },
-  { problema: "En la calle nadie me ve", causa: "Toda tu inversión está en la pantalla y tu local no se nota.", Icono: EyeOff, lleva: [{ label: "BTL y activaciones", href: "/servicios/btl" }, { label: "Imprenta", href: "/servicios/imprenta" }] },
+const PROBLEMAS: { problema: string; causa: string; efecto: string; Icono: typeof Car; lleva: { label: string; href: string }[] }[] = [
+  { problema: "No me llegan clientes nuevos", causa: "Nadie sabe que existes, o no te encuentran cuando te buscan.", efecto: "Quien te busca hoy le compra a otro.", Icono: SearchX, lleva: [{ label: "Publicidad digital", href: "/servicios/publicidad-digital" }, { label: "SEO", href: "/servicios/seo" }] },
+  { problema: "Me escriben, pero no compran", causa: "Le hablas al público equivocado o nadie filtra quién está listo para comprar.", efecto: "Tu equipo gasta el día en gente que no iba a comprar.", Icono: UserX, lleva: [{ label: "Estrategia", href: "/servicios/estrategia" }, { label: "CRM", href: "/servicios/crm-automatizacion" }] },
+  { problema: "Preguntan y después desaparecen", causa: "Nadie les responde a tiempo: el interés dura menos de lo que crees.", efecto: "La venta por la que pagaste se la lleva quien respondió primero.", Icono: Hourglass, lleva: [{ label: "CRM y automatización", href: "/servicios/crm-automatizacion" }] },
+  { problema: "Solo me comparan por precio", causa: "No hay una razón visible para elegirte a ti y no al de al lado.", efecto: "Cada venta te deja menos, porque la cierras bajando el precio.", Icono: BadgeDollarSign, lleva: [{ label: "Branding", href: "/servicios/branding" }, { label: "Contenido", href: "/servicios/marca-contenido" }] },
+  { problema: "Mi web no vende", causa: "La página tarda en cargar o no guía a nadie a escribirte; casi nunca es el diseño.", efecto: "Pagas publicidad para llevar gente a una página de la que se va.", Icono: MonitorX, lleva: [{ label: "Desarrollo web", href: "/servicios/desarrollo-web" }] },
+  { problema: "En la calle nadie me ve", causa: "Toda tu inversión está en la pantalla y tu local no se nota.", efecto: "La gente pasa por tu puerta y entra al local de al lado.", Icono: EyeOff, lleva: [{ label: "BTL y activaciones", href: "/servicios/btl" }, { label: "Imprenta", href: "/servicios/imprenta" }] },
 ];
 
 /** La consultoría cero, en tres pasos. Definición del owner (2026-10-15):
@@ -209,13 +212,14 @@ export default function Home() {
           </p>
         </div>
         <ul className="hk-prob reveal">
-          {PROBLEMAS.map(({ problema, causa, Icono, lleva }) => (
+          {PROBLEMAS.map(({ problema, causa, efecto, Icono, lleva }) => (
             <li key={problema} className="hk-prob-c">
               <div className="hk-prob-cab">
                 <span className="hk-prob-ico" aria-hidden><Icono size={20} strokeWidth={2} /></span>
                 <h3>{problema}</h3>
               </div>
               <p className="hk-prob-causa"><span>Suele pasar porque</span> {causa.charAt(0).toLowerCase() + causa.slice(1)}</p>
+              <p className="hk-prob-efecto">Si sigue así, {efecto.charAt(0).toLowerCase() + efecto.slice(1)}</p>
               <p className="hk-prob-sol">
                 <span aria-hidden>→</span>
                 {lleva.map((s, i) => (

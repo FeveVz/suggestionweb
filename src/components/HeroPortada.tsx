@@ -92,7 +92,7 @@ const CELDAS = PRUEBA_POR_MES ? MESES : PUBLICADOS;
 const CABECERA = PRUEBA_POR_MES ? "Un cliente activo en 2026, mes a mes" : "Resultados de 2026, contados uno por uno";
 
 const TITULAR = <>¿Cuánto te cuesta <span style={{ color: "var(--cyan-text)" }}>cada venta</span>?</>;
-const SUB = <>Casi todos saben cuánto gastan en publicidad. Casi nadie, cuánto le cuesta cada venta. Nosotros medimos <strong>hasta la venta cerrada</strong>, no hasta el clic.</>;
+const SUB = <>Casi todos saben cuánto gastan en publicidad. Casi nadie, cuánto le cuesta cada venta, y así se siguen pagando anuncios que no venden. Nosotros medimos <strong>hasta la venta cerrada</strong>, no hasta el clic.</>;
 const BOTON = "Averígualo en 30 minutos, gratis";
 const WA_HERO = whatsappLink("Hola Suggestion, quiero saber cuánto me cuesta cada venta. Les cuento qué vendo.");
 

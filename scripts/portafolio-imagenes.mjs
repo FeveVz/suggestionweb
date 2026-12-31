@@ -44,6 +44,29 @@ const MANIFIESTO = path.join(process.cwd(), "src", "content", "portafolio-fotos.
 const ALTO_GRANDE = 880;
 const ALTO_CHICO = 440;
 
+/**
+ * Placas de rodaje que se leen, por archivo original: [izq, arriba, ancho, alto]
+ * en píxeles de la foto ya enderezada. Se difuminan antes de reducir, así que
+ * no reaparecen al regenerar (30-dic-2026).
+ */
+const PLACAS = {
+  "IMG_20250512_170334.jpg": [[1880, 2325, 270, 160]],
+  "IMG_20250512_165256.jpg": [[1270, 2370, 250, 145]],
+  "IMG_20250512_170407.jpg": [[1730, 2230, 275, 155]],
+};
+
+/** La foto enderezada, con sus placas difuminadas si las tiene. */
+async function sinPlacas(archivo) {
+  const zonas = PLACAS[path.basename(archivo)];
+  if (!zonas) return archivo;
+  const base = await sharp(archivo).rotate().toColourspace("srgb").png({ compressionLevel: 1 }).toBuffer();
+  const parches = [];
+  for (const [left, top, width, height] of zonas) {
+    parches.push({ input: await sharp(base).extract({ left, top, width, height }).blur(Math.round(height / 3)).toBuffer(), left, top });
+  }
+  return sharp(base).composite(parches).png({ compressionLevel: 1 }).toBuffer();
+}
+
 /** carpeta de Notion -> slug del sitio */
 const SLUGS = {
   "Activación Grifo Repsol": "grifo-repsol-jac",
@@ -242,7 +265,7 @@ for (const contenedor of CARPETAS) {
 
     const fotos = [];
     for (let i = 0; i < ordenadas.length; i++) {
-      const src = ordenadas[i].file;
+      const src = await sinPlacas(ordenadas[i].file);
       const n = i + 1;
 
       // Metadatos dentro del propio archivo. No los lee Google —para eso

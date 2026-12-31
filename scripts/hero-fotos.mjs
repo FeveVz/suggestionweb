@@ -17,13 +17,13 @@ import sharp from "sharp";
 const raiz = process.cwd();
 const A = (p) => path.join(raiz, "public", "assets", p);
 
-/** [slug del artículo, foto de origen, posición del recorte] */
+/** [slug del artículo, foto de origen, posición del recorte, sufijo si la foto cambió y necesita otra URL] */
 const FOTOS = [
   ["como-crear-un-logo", "servicios/branding-empaque-aura-andina.webp", "centre"],
   ["publicidad-inmobiliaria-en-redes", "sectores/inmobiliario-paso-alto-dron.webp", "centre"],
   ["posicionamiento-de-marca", "sectores/marcas-el-charcutero-gorra-pack.webp", "centre"],
   ["vender-proyecto-en-preventa", "blog/lotizacion-desierto-dron.webp", "centre"],
-  ["marketing-automotriz-ejemplos", "servicios/btl.webp", "centre"],
+  ["marketing-automotriz-ejemplos", "servicios/btl-activacion-autoplan.webp", "centre", "-2"],
   ["publicidad-para-venta-de-autos", "portafolio/test-drive-changan-ica-1.dd0364ac.webp", "centre"],
   ["gigantografias-medidas-materiales-precios", "portafolio/cortatrafico-entel-nazca-1.2485503b.webp", "centre"],
   ["merchandising-corporativo-que-regalar", "servicios/merchandising-gorra-bordada.webp", "centre"],
@@ -38,13 +38,13 @@ const FOTOS = [
 ];
 
 const pedidas = process.argv.slice(2);
-for (const [slug, origen, posicion] of FOTOS.filter(([s]) => !pedidas.length || pedidas.includes(s))) {
+for (const [slug, origen, posicion, sufijo = ""] of FOTOS.filter(([s]) => !pedidas.length || pedidas.includes(s))) {
   const img = sharp(A(origen));
   const { width, height } = await img.metadata();
   // 16:10 dentro de la foto, sin pasar de 1200 de ancho ni agrandarla.
   const w = Math.min(1200, width, Math.floor((height * 16) / 10));
   const h = Math.round((w * 10) / 16);
-  const salida = A(`blog/hero-${slug}.webp`);
+  const salida = A(`blog/hero-${slug}${sufijo}.webp`);
   const { size } = await img.resize(w, h, { fit: "cover", position: posicion }).webp({ quality: 82 }).toFile(salida);
   console.log(`ok hero-${slug}.webp ${w}x${h} ${Math.round(size / 1024)} KB`);
 }
