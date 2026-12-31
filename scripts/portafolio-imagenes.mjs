@@ -21,7 +21,7 @@
  *   5. Genera src/content/portafolio-fotos.ts con las medidas reales, para
  *      que la página pueda reservar el espacio y elegir la variante.
  *
- * Uso: node scripts/portafolio-imagenes.mjs
+ * Uso: node scripts/portafolio-imagenes.mjs [slug ...]   (sin argumentos, todos)
  */
 import sharp from "sharp";
 import crypto from "node:crypto";
@@ -88,16 +88,26 @@ const PLACAS = {
   "IMG_20250206_165021.jpg": [[763, 1699, 59, 33]],
 };
 
+/** Fotos que la cámara guardó de lado: grados que hay que girarlas hacia la derecha. */
+const GIRAR = {
+  // inauguracion-autoplan
+  "IMG_20240920_214048.jpg": 90,
+  "IMG_20240920_214344.jpg": 90,
+};
+
 /** La foto enderezada, con sus placas difuminadas si las tiene. */
 async function sinPlacas(archivo) {
-  const zonas = PLACAS[path.basename(archivo)];
-  if (!zonas) return archivo;
+  const zonas = PLACAS[path.basename(archivo)] ?? [];
+  const giro = GIRAR[path.basename(archivo)] ?? 0;
+  if (!zonas.length && !giro) return archivo;
   const base = await sharp(archivo).rotate().toColourspace("srgb").png({ compressionLevel: 1 }).toBuffer();
   const parches = [];
   for (const [left, top, width, height] of zonas) {
     parches.push({ input: await sharp(base).extract({ left, top, width, height }).blur(Math.round(Math.min(width, height) / 3)).toBuffer(), left, top });
   }
-  return sharp(base).composite(parches).png({ compressionLevel: 1 }).toBuffer();
+  const tapada = await sharp(base).composite(parches).png({ compressionLevel: 1 }).toBuffer();
+  // El giro va aparte y al final: las zonas de PLACAS están medidas sin girar.
+  return giro ? sharp(tapada).rotate(giro).png({ compressionLevel: 1 }).toBuffer() : tapada;
 }
 
 /** carpeta de Notion -> slug del sitio */
@@ -248,9 +258,25 @@ if (fotosDeOrigen === 0) {
  */
 fs.mkdirSync(DESTINO, { recursive: true });
 const slugsDeNotion = new Set(Object.values(SLUGS));
+
+/** Con slugs como argumento solo se regeneran esos trabajos; el resto conserva sus fotos. */
+const SOLO = process.argv.slice(2);
+const desconocidos = SOLO.filter((s) => !slugsDeNotion.has(s));
+if (desconocidos.length) {
+  console.error("Slug desconocido: " + desconocidos.join(", ") + ". No se cambió nada.");
+  process.exit(1);
+}
+const seOmite = (slug) => SOLO.length > 0 && !SOLO.includes(slug);
+const anteriores = {};
+if (SOLO.length) {
+  for (const [, slug, fotos] of fs.readFileSync(MANIFIESTO, "utf8").matchAll(/^  "([^"]+)": (\[.*\]),\r?$/gm)) {
+    anteriores[slug] = JSON.parse(fotos).map(([w, h, hash]) => ({ w, h, hash }));
+  }
+}
+
 for (const f of fs.readdirSync(DESTINO)) {
   const m = /^(.+)-\d+(?:-s)?\.[0-9a-f]+\.webp$/i.exec(f);
-  if (m && slugsDeNotion.has(m[1])) fs.rmSync(path.join(DESTINO, f), { force: true });
+  if (m && slugsDeNotion.has(m[1]) && !seOmite(m[1])) fs.rmSync(path.join(DESTINO, f), { force: true });
 }
 
 const manifiesto = {};
@@ -267,6 +293,10 @@ for (const contenedor of CARPETAS) {
     const slug = SLUGS[carpeta.name];
     if (!slug) {
       console.log("  ! carpeta sin slug, se omite:", carpeta.name);
+      continue;
+    }
+    if (seOmite(slug) && anteriores[slug]) {
+      manifiesto[slug] = anteriores[slug];
       continue;
     }
 
