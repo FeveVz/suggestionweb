@@ -98,10 +98,10 @@ export default function ConsultoriaCero() {
             <div>
               <div className="hk-enter"><Label dot>Consultoría cero · gratis</Label></div>
               <h1 className="hk-enter-2" style={{ font: "var(--fw-bold) var(--fs-4xl)/1.04 var(--font-display)", letterSpacing: "var(--tracking-tight)", color: "var(--text-strong)", margin: "16px 0 0", maxWidth: "18ch" }}>
-                30 minutos para entender tu negocio y proponerte el camino.
+                Cuéntanos qué frena tus ventas. En 30 minutos te decimos por dónde empezar.
               </h1>
               <p className="hk-enter-3" style={{ font: "var(--fw-light) var(--fs-md)/1.62 var(--font-body)", color: "var(--text-body)", margin: "22px 0 0", maxWidth: "54ch" }}>
-                Nos cuentas tu problema o lo que quieres mejorar y te decimos qué hacer y con qué servicios. Gratis y sin compromiso.
+                ¿Llevas meses probando cosas sueltas? Cada intento sale de tu bolsillo. Cuéntanos tu caso y te decimos qué conviene hacer y con qué servicios, gratis y sin compromiso.
               </p>
               <div className="hk-enter-4" style={{ marginTop: 26 }}>
                 <WaConsultoria>Agenda tu consultoría cero <ArrowRight size={18} /></WaConsultoria>

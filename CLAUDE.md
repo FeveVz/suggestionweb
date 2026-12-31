@@ -31,6 +31,7 @@ Sitio de Suggestion: agencia de marketing del Perú que mide hasta la venta. Hoy
 | **Sistema de diseño** | `docs-fuente/17_Sistema_de_Diseno.md` |
 | **Índice ruta → contenido** | `docs-fuente/18_Indice_Contenido_y_Rutas.md` |
 | Keywords (matriz por página) | `docs-fuente/03_Keywords_Master_Suggestion.xlsx` |
+| **Técnica de copy (dolor, consecuencia, solución)** | `docs-fuente/24_Tecnica_de_Copy_Paulo_Restrepo.md` |
 
 ## Reglas de oro
 1. **Una keyword principal por página**; respeta la asignación de `docs-fuente/10_…md` (Home = "agencia de marketing digital"; Marketing Digital = head del servicio; Publicidad Digital = "google ads/pauta").

@@ -657,6 +657,7 @@ img, svg, video { max-width: 100%; }
 .hk-prob-c h3 { font: var(--fw-medium) var(--fs-lg)/1.2 var(--font-display); letter-spacing: var(--tracking-snug); color: var(--text-strong); margin: 0; }
 @media (max-width: 640px) { .hk-prob-c { padding: 16px 18px; gap: 6px; } .hk-prob-c h3 { font-size: var(--fs-md); } }
 .hk-prob-causa { font: var(--fw-light) var(--fs-sm)/1.5 var(--font-body); color: var(--text-muted); margin: 0; }
+.hk-prob-efecto { font: var(--fw-medium) var(--fs-sm)/1.5 var(--font-body); color: var(--text-strong); margin: 0; }
 .hk-prob-sol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 6px 0 0; font: var(--fw-medium) var(--fs-sm)/1.4 var(--font-body); color: var(--text-strong); }
 .hk-prob-sol > span[aria-hidden] { color: var(--cyan-text-sm); }
 .hk-prob-sol a { padding-block: 6px; margin-block: -6px; color: var(--text-strong); text-decoration: underline; text-decoration-color: var(--border-subtle); text-underline-offset: 3px; }
